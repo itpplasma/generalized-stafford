@@ -507,7 +507,16 @@ than being worked around.
    with p>1 is described by LMM as anticipated, not proved. So, if the
    audit passes, the remaining part of Losev's conjecture for (h+h*)/W over
    complex reflection groups would be the imprimitive family G(m,p,n),
-   p>1. Independent audit (job 70) is running.
+   p>1. *Independent model audit (job 70): PASS for all nine,* with all nine
+   groups rebuilt from Cohen's root vectors, fresh GAP4 character tables, all
+   525 standard-character data and 18 auxiliary groups recomputed, the 70
+   proper classes checked against a published census, and both repairs
+   re-derived. Status: WRITTEN, MODEL-AUDITED; human review open; no deciding
+   prior result found for these nine. Together with the rank-two family and
+   Losev–Shelley-Abrahamson's Coxeter groups: canonical simplicity holds for
+   (h+h*)/W for EVERY exceptional complex reflection group W (model-audited;
+   novelty not certified). Open within this class: G(m,p,n) with p>1
+   (job 72 running).
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
