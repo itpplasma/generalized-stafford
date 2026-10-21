@@ -119,6 +119,23 @@ Q(R)=M_s(D), mu_anch(d)<=floor(s/r)+1, survives this counterexample.
 Connections with C*-comparison remain research questions, not a proved
 dichotomy or an established equivalence of regularity properties.
 
+*Repaired C2, conjecture K (job 46, unaudited; 36 matrix certificates and
+Weyl, Leavitt, smooth-torus and Dedekind examples checked exactly).* With
+rho the normalized Goldie rank (support trace tau(supp(dd*)) on
+A_theta^infinity) and b=ceil(1/rho(d)): mu(d)=b+delta_o, mu_anch(d)=b+delta_a.
+If b*rho(d)>1 both corrections vanish. If b*rho(d)=1, delta_o=0 exactly
+when d is von Neumann regular and R~=I^b, and delta_a=0 exactly when d is
+regular and R/I~=I^(b-1) (I=dR); otherwise the correction is 1. Proved
+without K: the lower bound b and these zero-defect criteria at exact
+equality (lemma L). K's open content is the strict-surplus implication
+m*rho(d)>1 => mu_anch(d)<=m. Scope: simple bilateral Noetherian rings with
+infinite central field, End of projectives over S1 Ore domains (recovered
+from Conjecture U), A_theta^infinity, and regular d over Dedekind domains.
+The purely infinite branch is proved with the absorbing scale {0,omega}
+(AGP Thm 1.6). Unrestricted generic-rank comparison over Dedekind domains
+is false even at strict surplus (residue-rank drops), so K is a scoped
+comparison conjecture, not a universal rank formula.
+
 **C3. Local-to-global obstruction and reconstruction.** Find an intrinsic
 unstable obstruction theory, grown from the Gabriel-quotient machinery,
 whose vanishing forces exact global solutions: Stafford identities,
