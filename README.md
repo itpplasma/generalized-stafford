@@ -4,19 +4,24 @@ Private research dossier for a common proof of Stafford identities:
 
     1 = d u + (B + H a) d v,     d != 0, a != 0.
 
-The written theorem covers simple algebras over an infinite central field with
+The weighted-localization theorem gives one proof for two structural classes:
+simple crossed products D*Z^N over division rings, and simple algebras with
 an exhaustive unital nonnegative filtration whose actual symbol domain is
 finite over a graded commutative Noetherian central algebra of finite Krull
-dimension. Commutative symbols are a special case. Connectedness and
-finite-dimensional filtration pieces are unnecessary.
+dimension. An infinite central field is assumed. Commutative symbols are a
+special case. Connectedness and finite-dimensional filtration pieces are
+unnecessary.
 
 The proof, its structural applications, projective transport and module
 consequences are written and model-reviewed. Human review, originality,
 formal correspondence and the full constructive theorem remain separate
-obligations. [PLAN.md](PLAN.md) gives exact status, including the active
-quantum/crossed-product extension.
+obligations. [PLAN.md](PLAN.md) gives exact status, including the open
+constructive and intrinsic targets.
 
 - [Theorem and written proof](docs/proof.md)
+- [Common S1 localization mechanism](docs/localization-theorem.md)
+- [Coordinate producer and division-coefficient Weyl algebras](docs/coordinate-producer.md)
+- [Simple crossed products and quantum tori](docs/crossed-products.md)
 - [Centrally finite symbol extension](docs/central-finite-symbols.md)
 - [Applications and projective transport](docs/applications.md)
 - [Effective construction and quantitative limits](docs/effective-construction.md)

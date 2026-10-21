@@ -1,6 +1,6 @@
 schema_version: 1
 title: Generalized Stafford proof dependencies
-terminal_claim: gst-central-finite
+terminal_claim: gst-weighted
 status_authority: ../PLAN.md
 purpose: Logical dependencies only; live review and formalization states are in PLAN.md.
 nodes:
@@ -34,7 +34,7 @@ nodes:
     source: central-finite-symbols.md
   - id: gst-central-finite
     statement: "The affine identity with domain symbols finite over a graded Noetherian central subring."
-    depends_on: [gst-central-producer, gst-source]
+    depends_on: [gst-central-producer, gst-weighted]
     source: central-finite-symbols.md
   - id: gst-opposite
     statement: The full opposite affine identity under the same symbol hypotheses.
@@ -72,3 +72,19 @@ nodes:
     statement: Fixed-source bounds, generic specialization, marked recovery and presentation transfer.
     depends_on: [gst-compression]
     source: effective-construction.md
+  - id: gst-weighted
+    statement: S1 and affine identity from actual Ore charts with bounded weights and finite-length top quotients.
+    depends_on: [gst-source]
+    source: localization-theorem.md
+  - id: gst-coordinate
+    statement: Ordered one-variable torsion and actual nested coordinate fractions supply the weighted chart conditions.
+    depends_on: []
+    source: coordinate-producer.md
+  - id: gst-crossed
+    statement: Full affine identities and torsion cyclicity for every simple D*Z^N over an infinite central field.
+    depends_on: [gst-weighted, gst-coordinate]
+    source: crossed-products.md
+  - id: gst-weyl-division
+    statement: Weyl coordinate localizations for arbitrary characteristic-zero division coefficients.
+    depends_on: [gst-weighted, gst-coordinate]
+    source: coordinate-producer.md

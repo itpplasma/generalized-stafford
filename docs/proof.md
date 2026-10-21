@@ -22,6 +22,9 @@ $$
 
 A stronger theorem with noncommutative symbols finite over a central
 Noetherian algebra is proved in [Section 5](#5-centrally-finite-symbols).
+The [weighted-localization theorem](localization-theorem.md) supplies one
+common proof for this filtered class and for simple crossed products
+$D*\mathbb Z^m$; see [Section 6](#6-one-localization-theorem).
 
 The opposite-handed conclusion is
 $1=u'd+v'd(B+aH')$ for some $H',u',v'\in U$.
@@ -145,12 +148,25 @@ requires right Noetherianity. Under Theorem 1 that hypothesis was proved in
 Fact 1. Lift a generator of $I/aR$ to obtain $I=aR+bR$. $\square$
 
 **Corollary 4.** For right Ore domains, (S1) is equivalent to the affine
-identity in Theorem 1.
+identity in Theorem 1 and to prescribed-tail compression
+$xR+yR=(x+yHt)R$ for all torsion elements $x,y$ and every $t\ne0$.
 
 **Proof.** The affine identity with $a=1,B=0$ gives (S1). Conversely, in
 $R/dR$ put $x=Bd+dR$, $y=1+dR$ and $t=ad\ne0$. Lemma 2 gives a generator
 $x+yHad=(B+Ha)d+dR$, since $y$ already generates the quotient. Hence
-$1=d u+(B+Ha)dv$ for some $u,v$. $\square$
+$1=d u+(B+Ha)dv$ for some $u,v$.
+
+For the remaining converse, suppose prescribed-tail compression holds.
+The cyclic module $R/dR$ is torsion by the right Ore property. Take
+$x=0$, $y=1+dR$ and $t=d$. Compression gives
+$R/dR=(Hd+dR)R$, hence $1=du+Hdv$. Thus the equivalence requires neither
+left Ore nor Noetherianity. Restricting compression to finitely generated
+torsion modules already suffices for this converse. $\square$
+
+Universal (S1) forces simplicity: any nonzero two-sided ideal containing
+$d\ne0$ also contains $du+Hdv=1$. A broader nonsimple theory must therefore
+modify the conclusion. Regular-element and projective versions retain their
+own hypotheses in the application note.
 
 **Corollary 5.** $R$ has right stable range at most two: if
 $aR+bR+cR=R$, then for some $f,g$,
@@ -198,7 +214,8 @@ The full twisted-symbol and intrinsic simple-Noetherian-domain statements are
 not consequences of Theorem 1. Noncommutative quantum tori have no nonnegative filtration
 with commutative domain symbols: their unit generators must all have degree
 zero, forcing the whole noncommutative algebra into degree zero. Extending
-the theorem requires a new integral source-selection mechanism. The exact
+the theorem requires another localization producer. The coordinate producer
+in Section 6 supplies it for simple crossed products. The exact
 research frontier and proof obligations are in [PLAN.md](../PLAN.md).
 
 ## 5. Centrally finite symbols
@@ -232,5 +249,56 @@ The opposite construction proves the left identity. $\square$
 
 For G commutative choose the central subring G itself, recovering Theorem 1.
 For noncommutative G the stronger theorem is a written result; it is not
-asserted to be present in the current Lean library. The quantum and intrinsic
-summits in PLAN remain open.
+asserted to be present in the current Lean library. The intrinsic and arbitrary
+twisted-symbol statements in PLAN remain open.
+
+## 6. One localization theorem
+
+**Theorem 7 (weighted localizations).** Let $R$ be a simple right Ore domain
+over an infinite central field. Give actual right Ore fraction rings
+$T_\eta=RS_\eta^{-1}$ with integer weights $0\le w_\eta\le N$.
+For every nonzero right ideal $I$, call a chart active when
+$IT_\eta\ne T_\eta$. Assume:
+
+1. No chart is active exactly when $I=R$.
+2. Among active charts, those of maximum weight form a finite set and
+   $T_\eta/IT_\eta$ has finite length at each of them.
+
+Then, for $d,a\ne0$ and arbitrary $B$, there are $H,u,v\in R$ with
+$1=du+(B+Ha)dv$.
+
+The [complete proof](localization-theorem.md) uses the same finite-length
+source lemma and colon identity as Theorem 1. It synchronizes the two
+recursive calls at a common weight and removes all active charts at that
+weight. Only the two stated localization properties enter the induction.
+There is no cyclicity or generation assumption in them.
+
+For centrally finite symbols, take charts at primes $\mathfrak p$ of the
+full graded center and weights $\dim Z/\mathfrak p$. Maximum-weight active
+primes are minimal in the central support, where the filtered producer
+already proves finite length. This recovers Theorems 1 and 6.
+
+For coordinate rings, use all subsets of a fixed finite coordinate list,
+weight a subset by its size, and invert every nonzero element of its
+coordinate subring. At a maximum surviving chart, all one-coordinate
+enlargements vanish. One-variable Ore division and ordered PBW spanning
+then give finite dimension over the coefficient division ring. The
+[coordinate producer](coordinate-producer.md) proves this step, including
+Weyl algebras over arbitrary characteristic-zero division rings.
+
+**Theorem 8 (simple crossed products).** Let $D$ be a division ring and
+$R=D*\mathbb Z^m$ a simple crossed product containing an infinite central
+field. Then the affine identity holds for all nonzero $d,a$ and all $B$.
+The full opposite identity holds as well. Every finitely generated torsion
+right or left module is cyclic.
+
+The [crossed-product proof](crossed-products.md) constructs the actual
+coordinate fraction rings and their nested localizations, then applies
+Theorem 7. It uses no GK-dimension identification or parameter-genericity
+assumption. Simple algebraic quantum tori are instances.
+
+Jaikin-Zapirain already proves controlled two-generation throughout this
+crossed-product class. The fixed-first-divisor identity and torsion cyclicity
+require comparison with that stronger prior literature before any novelty
+claim; see the [source ledger](../literature/SOURCES.md). These written
+extensions are outside the present Lean theorem's scope.

@@ -70,5 +70,31 @@ survey does not discharge them.
   PBW; archival verification remains separate from its self-contained
   simplicity argument.
 
+- **Entire crossed-product class already has controlled two-generation.**
+  Jaikin-Zapirain, *Modules over Crossed Products*, J. Algebra 215 (1999),
+  114–134, DOI [10.1006/jabr.1998.7733](https://doi.org/10.1006/jabr.1998.7733).
+  The inspected [author DVI](https://matematicas.uam.es/~andrei.jaikin/preprints/crprod.dvi)
+  bears 19 March 2000; numbering has not been checked against the publisher
+  typesetting. Theorem 2.1 treats simple domain crossed products T*G with G
+  supersolvable and T either a division ring or an appropriate dimension-one
+  simple Ore ring. It gives prescribed corrections to both retained ideal
+  generators. Corollary 2.19 includes stable two-generation of finitely
+  generated torsion modules. Thus it includes every simple D*Z^N in our
+  crossed-product theorem and has broader group scope. Proposition 2.2 already
+  chooses original-ring affine corrections for localized targets. Our
+  fixed-first-divisor identity and cyclicity of all finitely generated torsion
+  modules are stronger displayed outputs; their novelty is not established.
+  Proposition 2.2 already implies the exact affine identity for simple
+  Krull-dimension-one domains (apply it to the opposite ring for right
+  ideals). The unresolved comparison therefore concerns nonhereditary
+  higher-dimensional cases, not that classical specialization.
+- **Special quantum cyclicity is prior.** Gupta,
+  [*Modules over quantum Laurent polynomials*, arXiv:1105.0596v2](https://arxiv.org/abs/1105.0596v2),
+  Proposition 4.4, proves finite length and cyclicity for strongly holonomic
+  modules. Generic hereditary quantum tori also lie within classical
+  finite-length cyclic compression. These do not by their stated hypotheses
+  cover all torsion modules. The full Brookes–Groves I/II texts and the
+  published Jaikin comparison remain outstanding source checks.
+
 These comparisons establish premises and limits. They do not establish
 originality of the central-finite, quantum or unified localization results.

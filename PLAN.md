@@ -52,6 +52,22 @@ finite-length tests. A_n(D) for finite-dimensional division D, including real
 quaternions, gives a strict example beyond every commutative-symbol filtration.
 This stronger theorem is not yet in Lean.
 
+The [weighted-localization theorem](docs/localization-theorem.md) now gives
+one proof for central-support charts and finite coordinate charts. Its
+structural conditions are actual Ore fractions, detection of proper ideals,
+and finite-length quotients at finitely many maximum-weight active charts.
+No source-generating or cyclicity assumption is hidden in the interface.
+
+The [crossed-product producer](docs/crossed-products.md) proves the full
+affine identity and torsion cyclicity for every simple D*Z^N containing an
+infinite central field. Its coordinate charts, nested denominators and top
+finite-length argument have separate audits; the common induction has its
+own audit. No GK-dimension identification is used. The
+[ordered-coordinate producer](docs/coordinate-producer.md) also covers
+A_n(D) for arbitrary characteristic-zero division D, without central
+finiteness. All three are written results with agent audits; none of these
+extensions is yet formalized.
+
 [Applications](docs/applications.md) verify Weyl and old Symplectic structural
 inputs, smooth integral finite-type differential operators, and Laurent–Euler
 examples beyond both earlier structural classes. Essentially finite-type D(A)
@@ -71,8 +87,10 @@ written in [rank consequences](docs/rank-consequences.md), with precise sides.
 [Quantum finite-return certificates](docs/quantum-finite-return.md) give the
 affine identity for coefficient inputs d,a and arbitrary B, with exact
 integral witnesses. For d=product(x_i-1), the least possible number of source
-shifts is exactly n. This is a proved sparsity tradeoff, not a full quantum
-structural theorem or a practical-performance claim.
+shifts is exactly n. This is a proved sparsity tradeoff. The separate full
+crossed-product
+theorem supplies qualitative existence for arbitrary inputs; it does not
+supply these controlled sources or establish practical performance.
 
 [Effective reductions](docs/effective-construction.md) include the existing
 Aschenbrenner–Leykin Weyl degree baseline, explicit height bounds, bounded
@@ -90,44 +108,45 @@ bound and linear-degree explicit witnesses. The full effective target is open.
 | Independent mathematical audit | MODEL COMPLETE; HUMAN OPEN | Separate scopes and integration reviewed; no human review is claimed. |
 | Concrete structural applications | WRITTEN; MODEL-REVIEWED | Application proofs; geometric Lean adapters remain absent; broad PBW source boundary retained. |
 | Rank and cancellation suffix | WRITTEN; MODEL-REVIEWED | Explicit functionals and shears; no Noetherianity needed here; opposite S1 retained where used. |
-| Full quantum/crossed-product theorem | CANDIDATE UNDER INTEGRATION | New finite coordinate-chart descent and self-contained top-chart producer are being checked; see active frontier below. |
+| Common weighted-localization theorem | WRITTEN; MODEL-REVIEWED | Independently audited common induction, central-support composition and ordered-coordinate producer. |
+| Full quantum/crossed-product theorem | WRITTEN; MODEL-REVIEWED | Source-free actual coordinate charts for all simple D*Z^N; opposite producer and torsion cyclicity included. |
 | Effective construction and bounds | OPEN | Proved suffix and baseline bounds do not yet compute controlled sources in the full structural classes. |
 | Literature and contribution comparison | OPEN | Exact classical finite-length and dimension-one predecessors identified; no novelty conclusion for the stronger results. |
 | Renamed commutative Lean replay | PASSED | Native full verifier passed at d6a0eaba9dbef273a324fed8e0018728f92296db; subsequent affine-left patch also passed. Formal repository owns exact revision evidence. |
-| Written-to-Lean correspondence | PARTIAL | Existing commutative theorem replayed; pinned current dossier map and new formal changes need integration. No central-finite, quantum or effective formal theorem claimed. |
+| Written-to-Lean correspondence | CHECKED COMMUTATIVE BASELINE | Formal repository has 19 source-map cards, all 19 endpoints and checked declaration ownership. Broader written extensions are explicitly outside the map. |
 | Publication/Palomar | DEFERRED | Stable theorem scope, completed correspondence and human release decisions first; no submission performed. |
 
 ## Active mathematical frontier
 
-A new route may close the full simple quantum-torus theorem, including
-arbitrary divisors and tails. Localize at all nonzero elements of coordinate
-subgroup algebras for one fixed lattice basis. Define dimension directly as
-the maximum rank of a surviving coordinate chart. The chart family is finite.
-At top rank, vanishing of one-coordinate enlargements makes complementary
-monomial orbits finite over the subgroup division ring. This can produce the
-finite-length tests without a GK-dimension identification.
+The structural core is S1: for every nonzero d, some H,u,v satisfy
+1=du+Hdv. Over right Ore domains, prescribed-tail compression gives the full
+affine identity, torsion cyclicity and the generic module consequences.
+Stafford38's controlled source belongs to a stronger layer. The weighted
+localization theorem supplies a noncircular S1 producer; the filtered and
+coordinate classes instantiate its actual localization hypotheses.
 
-The two recursive calls are synchronized at the same chart rank. The existing
-colon certificate controls their union at every actual localization; ordinary
-and activated pencils then kill all top-rank charts. The conditional induction
-has passed its separate proof audit. The source-free producer, general
-crossed-product coefficient scope and final composition remain under integration.
-Do not promote this candidate until those proofs are frozen and checked.
+The next gap is constructive source selection. The finite chart index set
+alone does not compute active charts, simple quotients, Schur-space escape
+witnesses or bounded original-ring sources. Seek an explicit bounded family
+and certified selection procedure, accounting for input tail complexity as
+well as localized module dimension. Exhaustive witness enumeration and
+existing generic membership bounds do not close this objective.
 
-Seek one weighted-localization theorem containing this finite-chart argument
-and the already proved central-support argument. Its conditions must be
-independently constructed localization/dimension properties, never a disguised
-assumption of cyclicity or of the Stafford identity.
+In parallel, compare exact fixed-divisor and cyclicity conclusions against
+the full crossed-product literature. Jaikin-Zapirain already proves controlled
+stable TWO-generation throughout the simple D*Z^N class, and affine corrections
+chosen in the original ring for localized targets. Neither two-generation nor
+localization-based lifting is a new contribution of this programme. The
+precise stronger output and proof comparison remain open.
 
-Ordinary coefficient-point complements are not Ore even in one quantum pair;
-the explicit obstruction is in the central-finite note. This defeats that
-specific localization route, not quantum geometry. Division-localized
-certificates alone give a nonzero coefficient after denominator clearing,
-which cannot be silently promoted to 1. The finite-chart route instead aims
-to construct integral certificates through descent.
+The intrinsic simple-Noetherian-domain conjecture and arbitrary twisted-symbol
+producer remain open. Ordinary coefficient-point complements are not Ore even
+in one quantum pair; the explicit obstruction defeats that localization route,
+not quantum geometry. Clearing a division-localized certificate cannot turn
+a nonzero coefficient into 1. The established coordinate descent avoids that
+invalid inference and constructs original-ring qualitative witnesses.
 
-After the structural proof is stable, identify effective primitives for the
-actual local tests and source choices. The abstract filtered proof's first
+Identify effective primitives for the actual local tests and source choices. The abstract filtered proof's first
 algorithmic gap is computing homogeneous ideal generators with lifts,
 representations and bounded decompositions. Later Schur-space and module
 operations need separate effective contracts. No generic-source argument may
