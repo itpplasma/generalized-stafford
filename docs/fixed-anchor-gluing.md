@@ -26,7 +26,13 @@ admissible tests can first be satisfied by finite affine source selection.
 The proof extends the [intrinsic producer](intrinsic-finite-krull.md) to ordinal strata
 and replaces the changed-divisor recursion of the [weighted
 theorem](categorical-localization.md#6-the-weighted-categorical-theorem) by an induction
-which fixes d. No global finite integer bound on R is used.
+which fixes d. No global finite integer bound on R is used. Here N is
+Kdim(R/dR), not the global N=Kdim R of the intrinsic finite-Krull note.
+The theorem is per d; universal S1 and its module and projective consequences
+require the identity for every nonzero scalar input. The corollary supplies
+that quantifier. Units lie outside the finite-integer quotient hypothesis,
+since their quotient is zero of dimension -infinity; they are handled
+directly, after any required finite affine source selection.
 
 ## 1. Ordinal strata and finite top length
 
@@ -214,7 +220,10 @@ This proof is written and independently model-audited in a separate context. It 
 human-reviewed or formally verified. No originality claim is made. Relative to Robson
 (1976) and Stafford (1976, 1977), the proposed additional content is affine
 one-slot descent with a fixed d and carried tests under a finite
-principal-quotient bound; later literature remains unchecked.
+principal-quotient bound. [PLAN.md](../PLAN.md) records the reported
+Stafford (1978, 1982) inspections and remaining source gaps; the comparison
+is not exhaustive and priority remains open. These documentary attributions
+do not supply exact archival theorem statements sufficient to decide priority.
 The arbitrary-ordinal
 assertion remains open. For fixed d with infinite Kdim(R/dR), finite top length supplies
 no uniform smaller ceiling for the second affine input adTa with its added tests.

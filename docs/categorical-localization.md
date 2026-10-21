@@ -16,6 +16,9 @@ ell_r:R->R is right R-linear. If x:A->V, define
     x r=x composed with F(ell_r).
 
 Then (x r)s=x(rs). A map x generates V when it is an epimorphism.
+Here A is the object F(R), Q below is a simple object, and E is its
+Schur division ring; r denotes a ring element. These differ from the base
+domain A, fraction ring Q and rank r in the projective and rank notes.
 We use the canonical central k-action: multiplication by lambda in k is a
 natural endomorphism of the identity on Mod-R and descends to C. It commutes
 with every morphism. For a nonzero simple Q this embeds k into the center
@@ -178,10 +181,17 @@ alpha still hold: if gd s=dc, then
 Only F is required to be exact. Exactness of the section functor, splitting
 of epimorphisms and denominator coefficients play no role.
 
+The second ideal here is dLR+gdLR, with changed divisor dL. It must not
+be combined with the fixed-anchor ceiling N=Kdim(R/dR): R/dLR can have
+larger dimension. [Fixed-anchor gluing](fixed-anchor-gluing.md#2-the-mixed-anchor-colon-lemma)
+uses the different second ideal dR+gdLR and keeps d fixed.
+
 ## 6. The weighted categorical theorem
 
 Let F_eta:Mod-R -> C_eta be exact Gabriel quotients with fixed weights
-w_eta in {0,...,N}. For nonzero right ideals I define
+w_eta in {0,...,N}. Here N is a fixed global weight bound, not the
+per-d principal-quotient dimension in fixed-anchor gluing. For nonzero
+right ideals I define
 
     delta(I)=max {w_eta : F_eta(R/I)!=0},
 
@@ -201,7 +211,10 @@ Equivalently, for d,a!=0 and arbitrary B, there are H,U,V in R with
 
 **Proof.** Use the
 [shared synchronized induction](localization-theorem.md#4-the-theorem-and-synchronized-induction),
-carrying finite admissible categorical tests. Its assertion P_h produces
+carrying finite admissible categorical tests. This is a dependency of the
+proof here; the [fixed-d induction](fixed-anchor-gluing.md#3-induction-with-the-anchor-fixed)
+is given separately and uses the mixed-anchor ideal instead. The synchronized
+assertion P_h produces
 f=B+Ha satisfying those tests and delta(dR+fdR)<=N-h. Section 3 proves P_0.
 
 For its step let e=N-h. The first call gives f and I, and choose fdL=dC.
@@ -227,7 +240,10 @@ actual ideal dR+f'dR=R, yielding U,V in R and the affine identity. QED.
 
 Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
 content is simultaneous constrained-source selection and synchronized
-one-slot gluing; later literature remains unchecked.
+one-slot gluing. [PLAN.md](../PLAN.md) records the reported Stafford
+(1978, 1982) inspections and remaining source gaps; the comparison is not
+exhaustive and priority remains open. These documentary attributions do not
+supply exact archival theorem statements sufficient to decide priority.
 
 ## 7. Concrete quotient families
 

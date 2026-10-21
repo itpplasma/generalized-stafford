@@ -28,6 +28,11 @@ lemma, elementary localization, and vector-space linear algebra are inputs.
 | Unimodular correction in M directsum R, rank M>=2 | bilateral Ore, S1(R^op), M finitely generated |
 | M directsum P=N directsum P implies M=N | bilateral Ore, S1(R^op), M finite of rank>=2, P finitely generated projective |
 
+The intrinsic right-dimension hypotheses supply right Ore and S1(R) in
+their stated scope, but do not supply left Ore or S1(R^op) here. Bilateral
+Noetherianity supplies left Ore; cancellation still requires a separate
+opposite dimension bound or independent proof of opposite S1.
+
 No theorem in this table needs Noetherianity. The separate claim that EVERY
 right ideal is two-generated needs all ideals finitely generated, e.g. right
 Noetherianity. Only the right-ideal residual description needs torsionfreeness.

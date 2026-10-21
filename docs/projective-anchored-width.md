@@ -4,6 +4,11 @@ This conditional theorem supersedes the `ceil(n/r)+1` bound of
 [matrix anchored width](matrix-anchored-width.md). It gives `floor(n/r)+1`
 for every finite projective, without heredity or a split saturated image.
 All modules are right modules; multiplication of maps means composition.
+Here A is the base domain and K=Q(A) its fraction division ring; n and r
+are K-dimensions until Section 3, where they are quotient composition
+lengths. The map E in Section 2 is unrelated to the Schur ring E in the
+categorical note. Section 5 uses L=dP and N=P/L locally; its N is not a
+Krull-dimension ceiling.
 
 ## Exact conditional theorem
 
@@ -101,6 +106,9 @@ A is bilateral Goldie, and this property is Morita invariant. The
 [integral denominator argument](matrix-anchored-width.md#2-regular-s1-for-endomorphisms-of-projectives-over-a)
 identifies Q(R)=End_K(G_K)=M_s(K); its essential-ideal argument uses
 semiprime Goldie hypotheses and does not require Noetherianity here.
+This identification depends on that linked denominator argument; it is not
+a consequence of rational matrix units alone. Goldie and Morita structure
+theorems remain foundational inputs, rather than results proved here.
 Define n=length_(Q(R))(P_Q) and r=length_(Q(R))(im(d_Q)). These are
 exactly the A-ranks after transfer: a simple right M_s(K)-module tensors
 with K^s to one K-dimension. There is no extra factor s in the bound.
@@ -181,7 +189,11 @@ Combining this theorem with [fixed-anchor gluing](fixed-anchor-gluing.md)
 gives the bound for every finite projective over a simple bilateral
 Noetherian domain containing an infinite central field with right
 Gabriel–Rentschler Kdim<=omega, and over its integral Morita partners.
-The dimension hypothesis produces scalar S1; it is not used in Section 2.
+The dimension hypothesis produces universal scalar S1; it is not used in
+Section 2. A finite principal quotient for only one d does not supply this
+universal hypothesis. Left Ore is separately needed for Section 2
+and is supplied here by bilateral Noetherianity; opposite S1 is not a
+hypothesis of this projective construction.
 The same conclusion applies to the existing [filtered](proof.md),
 [centrally finite symbol](central-finite-symbols.md), and
 [coordinate](coordinate-producer.md) S1 classes with their stated inputs.
@@ -219,6 +231,10 @@ Noetherian rings remains open: rational matrix units do not supply an
 integral projective generator with domain endomorphism ring and scalar S1.
 No originality claim is made. Relative to Robson (1976) and Stafford (1976, 1977),
 the proposed additional content is the conditional integral affine bound
-floor(n/r)+1 and its marked-image equality criteria; later literature remains unchecked. The [proof dossier](proof.md) and
+floor(n/r)+1 and its marked-image equality criteria. [PLAN.md](../PLAN.md)
+records the reported Stafford (1978, 1982) inspections and remaining source
+gaps; the comparison is not exhaustive and priority remains open. These
+documentary attributions do not supply exact archival theorem statements
+sufficient to decide priority. The [proof dossier](proof.md) and
 [live plan](../PLAN.md) retain separate application, attribution, semantic
 correspondence, formal-verification and human-review gates.

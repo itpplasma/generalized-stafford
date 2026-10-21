@@ -3,6 +3,9 @@
 Let `Kdim` denote right Gabriel–Rentschler Krull dimension, defined by
 deviation of the submodule lattice, with `Kdim(0)=-infinity`.
 Dimension zero means Artinian; a finite dimension here is a nonnegative integer.
+In the theorem and Sections 1–4, N=Kdim R is a global ceiling. In
+[fixed-anchor gluing](fixed-anchor-gluing.md), N=Kdim(R/dR) is instead a
+ceiling for one fixed nonunit d; that argument also covers Kdim R<=omega.
 
 **Theorem.** Let R be a simple right Noetherian domain containing an infinite
 central field, with `Kdim R=N<infinity`. For every nonzero d in R there are
@@ -25,7 +28,11 @@ the dimension input independently of that theorem's source-selection and
 colon arguments.
 Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
 content is dimension-independent affine S1, torsion cyclicity and prescribed-first
-two-generation beyond dimension one; later literature remains unchecked.
+two-generation beyond dimension one. [PLAN.md](../PLAN.md) records the
+reported Stafford (1978, 1982) inspections and remaining source gaps;
+the literature comparison is not exhaustive and priority remains open.
+These attributions are documentary references, not exact archival theorem
+statements sufficient to settle priority.
 
 ## 1. Finite dimension and exact sequences
 
@@ -182,7 +189,11 @@ therefore give `1=du+Hdv`, with all witnesses in R. The
 [elementary module mechanism](proof.md#2-the-elementary-module-mechanism)
 gives the full affine identity, torsion cyclicity and the ideal conclusion.
 Applying the same result to R^op proves the stated opposite conclusions
-when its separate hypotheses hold.
+when its separate hypotheses hold. Right Noetherianity and the right
+dimension bound alone supply neither left Ore nor opposite S1 here.
+[Cancellation](rank-consequences.md#exact-hypotheses-and-theorem-inventory)
+requires bilateral Ore and opposite S1; bilateral Noetherianity supplies
+left Ore, but opposite S1 still needs its own dimension bound or another proof.
 
 ## 5. A direct filtered dimension bridge
 

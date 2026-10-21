@@ -36,7 +36,9 @@ formal replay and correspondence states are recorded separately in
 manuscript has not been prepared.
 Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
 content is the filtered-class affine identity with a fixed first divisor
-and repeated right divisor; later literature remains unchecked.
+and repeated right divisor. Literature comparisons, including the reported
+Stafford (1978, 1982) inspections, are recorded in [PLAN.md](../PLAN.md);
+the comparison is not exhaustive and priority remains open.
 
 ## 1. Proof of the affine identity
 
@@ -185,6 +187,10 @@ $R/dR=(Hd+dR)R$, hence $1=du+Hdv$. Thus the equivalence requires neither
 left Ore nor Noetherianity. Restricting compression to finitely generated
 torsion modules already suffices for this converse. $\square$
 
+Corollary 4 concerns the identity alone; it does not preserve external
+admissible tests. The test-carrying intrinsic result uses the actual
+[fixed-anchor induction](fixed-anchor-gluing.md#3-induction-with-the-anchor-fixed).
+
 Universal (S1) forces simplicity: any nonzero two-sided ideal containing
 $d\ne0$ also contains $du+Hdv=1$. A broader nonsimple theory must therefore
 modify the conclusion. Regular-element and projective versions retain their
@@ -223,6 +229,10 @@ $$
 
 This transports the identity to regular matrix inputs and to domain Morita
 endpoints. It retains the module $P$ and its injective maps explicitly.
+For the transport used here, the [integral projective construction](projective-anchored-width.md#2-integral-projective-reconstruction)
+also requires left Ore to clear left denominators. Thus the supplied
+construction supports the bilateral Ore version; the right-Ore-only
+strengthening above is not derived here.
 
 ## 4. Bounds and the remaining extension problem
 
@@ -283,11 +293,14 @@ The opposite construction proves the left identity. $\square$
 
 For G commutative choose the central subring G itself, recovering Theorem 1.
 For noncommutative G the stronger theorem is a written result; it is not
-asserted to be present in the current Lean library. The intrinsic and arbitrary
-twisted-symbol statements in PLAN remain open.
+asserted to be present in the current Lean library. The intrinsic
+finite-principal-quotient and $\operatorname{Kdim} R\le\omega$ results are
+[written and model-audited, human review open](fixed-anchor-gluing.md).
+The unrestricted ordinal and arbitrary twisted-symbol statements remain open.
 Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
 content is the affine identity for centrally finite domain symbols via
-central-support gluing; later literature remains unchecked.
+central-support gluing; the nonexhaustive literature comparison and open
+priority gate are recorded in [PLAN.md](../PLAN.md).
 
 ## 6. One localization theorem
 
@@ -311,7 +324,8 @@ weight. Only the two stated localization properties enter the induction.
 There is no cyclicity or generation assumption in them.
 Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
 content is constrained-source, synchronized one-slot gluing for the stated
-weighted charts; later literature remains unchecked.
+weighted charts; the nonexhaustive literature comparison and open priority
+gate are recorded in [PLAN.md](../PLAN.md).
 
 For centrally finite symbols, take charts at primes $\mathfrak p$ of the
 full graded center and weights $\dim Z/\mathfrak p$. Maximum-weight active
@@ -344,11 +358,13 @@ claim; see the [source ledger](../literature/SOURCES.md). These written
 extensions are outside the present Lean theorem's scope.
 Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
 content is the crossed-product fixed-first-divisor identity and all-torsion
-cyclicity; later literature remains unchecked.
+cyclicity; the nonexhaustive literature comparison and open priority gate
+are recorded in [PLAN.md](../PLAN.md).
 
 The [categorical version](categorical-localization.md) replaces fraction-ring
-charts by exact Gabriel quotients. A proposed application to finite integer
-right Krull dimension is written in [the intrinsic candidate](intrinsic-finite-krull.md).
-Its model-audit, human-review and unresolved classical-source comparison
-boundaries are recorded in PLAN; it is not promoted here as an established
-replacement for the structural theorems above.
+charts by exact Gabriel quotients. The application to finite integer
+right Krull dimension is written in [the intrinsic theorem](intrinsic-finite-krull.md);
+[fixed-anchor gluing](fixed-anchor-gluing.md) extends it to finite principal
+quotients and to $\operatorname{Kdim} R\le\omega$. These results are written
+and model-audited, human review open. Their separate formal-verification and
+unresolved priority gates remain recorded in PLAN.
