@@ -2,109 +2,151 @@
 
 Updated: 21 October 2026. Private repository; work on `main`.
 
-## Scope and authority
+## Objective and scope
 
-Develop a common theorem containing the main Stafford identities from the
-Weyl, Global and Symplectic settings. Keep the stronger Weyl prescribed-source
-and degree-bound conclusions distinct. Stafford38 remains an independent first
-paper; this repository develops the subsequent general theory.
+Develop one structural proof of Stafford identities that contains the main
+Weyl, Global and Symplectic results and reaches further classes. Preserve
+Stafford38 as a separate first paper. Its controlled Weyl source is stronger
+than the qualitative identity and remains an additional theorem.
 
-Explicit computability is a central objective, as requested by Chris. Aim for
-the broadest structural theorem supported by proof, together with a uniform
-effective construction on precisely specified computable presentations. The
-construction should return the actual witnesses in the original algebra,
-with independently checkable certificates and explicit degree, coefficient-size
-or complexity bounds where achievable. Qualitative existence and exhaustive
-witness enumeration do not by themselves meet this effective objective.
+Explicit computability is a central objective. The eventual construction must
+return witnesses in the original algebra, exact reconstruction maps and
+independently checkable certificates. Seek degree, coefficient, sparsity and
+presentation bounds. Qualitative existence or exhaustive witness enumeration
+does not meet this objective. Minimum generator count can increase every
+other cost; useful algorithms must measure the whole presentation.
 
-The intended culmination combines a reusable proof mechanism, exact recovery
-of the three predecessor developments (including separately proved controlled
-Weyl sources), and genuinely new applications beyond them. Test every structural
-restriction for removal or an exact obstruction. Generality, computability and
-quantitative control are separate obligations; no present claim resolves every
-simple Noetherian ring or every generation question.
+The intrinsic horizon is the affine identity for every simple bilateral
+Noetherian domain over an infinite central field. It remains conjectural.
+The cocycle-twisted-symbol target is also broader than the currently proved
+structural hypotheses. Neither is an established culmination of the programme.
 
-The structural question is when noncommutative systems admit simpler
-presentations, how to construct them with controlled cost, and which exact
-obstructions prevent further simplification. Twisted symbols are a first
-decisive test, not the ceiling. The intrinsic domain statement remains a
-conjectural horizon to falsify as well as prove. A precise obstruction and the
-strongest correct replacement can be a substantial outcome.
+This file owns research status. The written dossier starts at
+[docs/proof.md](docs/proof.md), with dependencies in
+[docs/proof-graph.yaml](docs/proof-graph.yaml). Model audits, human review,
+formal verification, correspondence and originality are separate obligations.
+No journal level or priority is established by a proof or an audit alone.
 
-Useful computation concerns the whole presentation: generators, relations,
-and reconstruction maps. Minimum generator count is not automatically useful;
-seek tradeoffs with order, degree, sparsity, coefficient size and denominators,
-including intermediate reductions and lower bounds where possible. Require
-evidence from downstream tasks before claiming practical improvement. Keep
-one research repository and one formal repository; decide paper and Palomar
-entry boundaries from the proved contributions, without duplicating the core.
+## Established written results
 
-This file is the sole live research status. `docs/proof.md` is the written
-proof dossier and `docs/proof-graph.yaml` its dependency map. The initial note
-is an outline, not a complete audited written proof. No publication claim is made.
+The complete commutative-symbol proof is in
+[filtered localization](docs/proof-filtered.md) and
+[source descent](docs/proof-source-descent.md). Separate mathematical scopes
+were independently reconstructed and cross-audited, followed by an integration
+audit. The exact result is Theorem 1 of the dossier: simple U over infinite
+central k, exhaustive unital nonnegative filtration, actual commutative
+Noetherian domain symbols of finite Krull dimension imply
+
+    forall d,a != 0, forall B, exists H,u,v: 1=d u+(B+H a)d v.
+
+No connectedness or finite-dimensional-piece hypothesis is used. The opposite
+identity is proved with its full affine offset. Degree-zero extraction uses
+injectivity of the symbol map, never invertibility of arbitrary F_0 elements.
+
+The [central-finite extension](docs/central-finite-symbols.md), Theorem 6,
+allows the actual symbol domain to be noncommutative but finite over a graded
+commutative Noetherian central subring of finite Krull dimension. Its producer
+has a complete written proof and independent model audit. Passing to the full
+center repairs central-denominator closure; minimal central support supplies
+finite-length tests. A_n(D) for finite-dimensional division D, including real
+quaternions, gives a strict example beyond every commutative-symbol filtration.
+This stronger theorem is not yet in Lean.
+
+[Applications](docs/applications.md) verify Weyl and old Symplectic structural
+inputs, smooth integral finite-type differential operators, and Laurent–Euler
+examples beyond both earlier structural classes. Essentially finite-type D(A)
+uses Bavula's stated extension; its zero-dimensional fields need not be finite
+algebraic. The Lie–Rinehart criterion is proved conditional on projective PBW;
+the original PBW theorem's archival PDF inspection remains a source obligation,
+not a refutation of that conditional argument.
+
+[Projective transport](docs/applications.md) proves the identity in End_R(P)
+for injective d,a when R is an S1 right Ore domain. The
+[finite-top argument](docs/intrinsic-finite-top.md) gives a different local
+version over any simple non-Artinian ring: ad!=0 and finite semisimple top of
+P/dP suffice. The Weyl A2 example shows why finite top cannot be assumed for
+all torsion cokernels. All rank, splitting and cancellation suffixes are
+written in [rank consequences](docs/rank-consequences.md), with precise sides.
+
+[Quantum finite-return certificates](docs/quantum-finite-return.md) give the
+affine identity for coefficient inputs d,a and arbitrary B, with exact
+integral witnesses. For d=product(x_i-1), the least possible number of source
+shifts is exactly n. This is a proved sparsity tradeoff, not a full quantum
+structural theorem or a practical-performance claim.
+
+[Effective reductions](docs/effective-construction.md) include the existing
+Aschenbrenner–Leykin Weyl degree baseline, explicit height bounds, bounded
+rank-one feasibility, generic specialization, reconstruction and relation
+transfer. The power-coordinate family d=x^m has a sharp source-order lower
+bound and linear-degree explicit witnesses. The full effective target is open.
 
 ## Gates
 
-| Gate | State | Required evidence |
+| Gate | State | Evidence or remaining obligation |
 | --- | --- | --- |
-| Exact target and scope | CANDIDATE | Check the full filtration/associated-graded interface and every quantifier. |
-| Complete written abstract proof | OPEN | Lemma-by-lemma proof under weakened hypotheses, including localization, survival, source selection, induction and terminal extraction. |
-| Independent mathematical audit | OPEN | Review the completed proof and its first unsupported bridge, if any. Model review and human review remain distinct. |
-| Weyl and original Symplectic applications | OPEN | Explicit structural hypotheses and exact conclusion comparison. |
-| Global differential-operator application | OPEN | Exact PBW, domain, finite Krull dimension and simplicity inputs, including field and zero-dimensional cases. |
-| Laurent–Euler example | OPEN | Complete admissibility and separation proofs. |
-| Literature and contribution comparison | OPEN | Audit exact prior statements and what is new beyond Stafford38; background citations are not novelty evidence. |
-| Effective construction and bounds | OPEN | Specify effective presentations and required primitive algorithms; construct exact witnesses, prove termination and certificate correctness, and seek explicit bounds. Compare with existing constructive Stafford algorithms. |
-| Migrated Lean replay | PENDING | Full build, actual statement and endpoint axiom audit in the formal repository. |
-| Written-to-Lean correspondence | OPEN | Match each completed written claim and application to declarations at pinned revisions. |
-| Publication manuscript | DEFERRED | Stable audited scope and corresponding formal evidence before a separate paper/Overleaf repository. |
+| Exact commutative-symbol target | WRITTEN; MODEL-REVIEWED | Theorem 1 and complete two-part proof; actual symbol-map interface checked. |
+| Complete abstract written proof | WRITTEN; MODEL-REVIEWED | Localization, survival, finite tests, source selection, colon identities, both recursive calls and extraction are explicit. |
+| Stronger central-finite symbols | WRITTEN; MODEL-REVIEWED | Theorem 6 and actual central-support producer; formalization and prior-art comparison pending. |
+| Independent mathematical audit | MODEL COMPLETE; HUMAN OPEN | Separate scopes and integration reviewed; no human review is claimed. |
+| Concrete structural applications | WRITTEN; MODEL-REVIEWED | Application proofs; geometric Lean adapters remain absent; broad PBW source boundary retained. |
+| Rank and cancellation suffix | WRITTEN; MODEL-REVIEWED | Explicit functionals and shears; no Noetherianity needed here; opposite S1 retained where used. |
+| Full quantum/crossed-product theorem | CANDIDATE UNDER INTEGRATION | New finite coordinate-chart descent and self-contained top-chart producer are being checked; see active frontier below. |
+| Effective construction and bounds | OPEN | Proved suffix and baseline bounds do not yet compute controlled sources in the full structural classes. |
+| Literature and contribution comparison | OPEN | Exact classical finite-length and dimension-one predecessors identified; no novelty conclusion for the stronger results. |
+| Renamed commutative Lean replay | PASSED | Native full verifier passed at d6a0eaba9dbef273a324fed8e0018728f92296db; subsequent affine-left patch also passed. Formal repository owns exact revision evidence. |
+| Written-to-Lean correspondence | PARTIAL | Existing commutative theorem replayed; pinned current dossier map and new formal changes need integration. No central-finite, quantum or effective formal theorem claimed. |
+| Publication/Palomar | DEFERRED | Stable theorem scope, completed correspondence and human release decisions first; no submission performed. |
 
-## Existing evidence and limits
+## Active mathematical frontier
 
-A predecessor isolated Lean experiment passed a full build and endpoint axiom
-audit with the weaker filtration fields. The imported renamed Lean tree is
-preserved in `generalized-stafford-formal`; its own replay remains pending.
-This evidence does not close the written proof, concrete applications, semantic
-correspondence, or originality gates.
+A new route may close the full simple quantum-torus theorem, including
+arbitrary divisors and tails. Localize at all nonzero elements of coordinate
+subgroup algebras for one fixed lattice basis. Define dimension directly as
+the maximum rank of a surviving coordinate chart. The chart family is finite.
+At top rank, vanishing of one-coordinate enlargements makes complementary
+monomial orbits finite over the subgroup division ring. This can produce the
+finite-length tests without a GK-dimension identification.
 
-The candidate removes `F_0 U = k` and finite-dimensional filtration pieces.
-The predecessor abstract core already used an infinite field and a Noetherian
-graded domain of finite Krull dimension; do not count those as new discoveries.
-No claim covers all simple Noetherian Ore domains, arbitrary reduced graded
-rings, finite fields, or infinite Krull dimension. The matrix example in the
-outline shows that dropping the graded-domain condition indiscriminately fails.
+The two recursive calls are synchronized at the same chart rank. The existing
+colon certificate controls their union at every actual localization; ordinary
+and activated pencils then kill all top-rank charts. The conditional induction
+has passed its separate proof audit. The source-free producer, general
+crossed-product coefficient scope and final composition remain under integration.
+Do not promote this candidate until those proofs are frozen and checked.
 
-## Next mathematical task
+Seek one weighted-localization theorem containing this finite-chart argument
+and the already proved central-support argument. Its conditions must be
+independently constructed localization/dimension properties, never a disguised
+assumption of cyclicity or of the Stafford identity.
 
-Use the [literature workflow and source ledger](literature/README.md) for a
-bounded initial audit followed by searches attached to exact proof gaps.
-Reuse existing Stafford PDFs from mailuefterl and Zotero where available;
-keep PDF bytes, extracted text and the machine-local inventory ignored, while
-tracking source identifiers, exact theorem comparisons and verified premises.
-Acquisition is not mathematical verification. Prioritize the existing structural
-generation theorems, constructive algorithms, membership bounds and quantum
-module theory; do not postpone proof work until an exhaustive collection exists.
+Ordinary coefficient-point complements are not Ore even in one quantum pair;
+the explicit obstruction is in the central-finite note. This defeats that
+specific localization route, not quantum geometry. Division-localized
+certificates alone give a nonzero coefficient after denominator clearing,
+which cannot be silently promoted to 1. The finite-chart route instead aims
+to construct integral certificates through descent.
 
-Aschenbrenner--Leykin already give explicit ideal-membership degree bounds for
-Weyl algebras (Corollary 0.3 / Proposition 5.11). Conditional on the exact
-fixed-source theorem and an admissible linear source, applying their bound in
-the opposite algebra gives bounded Bezout coefficients. Treat that composition
-as a baseline corollary; seek sharper special-certificate bounds, controlled
-presentations, or a new mechanism beyond the existing effective classes.
+After the structural proof is stable, identify effective primitives for the
+actual local tests and source choices. The abstract filtered proof's first
+algorithmic gap is computing homogeneous ideal generators with lifts,
+representations and bounded decompositions. Later Schur-space and module
+operations need separate effective contracts. No generic-source argument may
+infer generic membership merely from one good specialization.
 
-The [frontier candidate report](docs/frontier-candidates-2026-10-21.md)
-records the broader literature exploration requested on 21 October. It proposes
-twisted-symbol and intrinsic Noetherian-domain targets, with separate matrix,
-quantitative and canonical-simplicity branches. These are unproved research
-candidates; they do not close any gate above or certify their originality.
+## Literature and repository boundaries
 
-For the effective branch, identify the first step of the written proof that
-does not yet produce computable data. Give its input/output contract and either
-construct it from independently available algorithms or state the exact missing
-effective hypothesis. Bounds must account for representation and coefficients;
-a degree bound alone does not make the joint witness equations linear.
+Use the [literature workflow](literature/README.md) and
+[source ledger](literature/SOURCES.md). The ignored corpus contains 64 PDFs
+(61 distinct hashes), including the existing mailuefterl collection. PDF
+bytes, extracted text and the local manifest remain ignored. Zotero yielded
+no matching local items; no account reconfiguration was performed.
 
-Write the full abstract proof dossier and review the changed degree-zero and
-localization bridges before new Lean development. Then establish the concrete
-applications and compare exact conclusions. The broader targets and effective
-construction remain open.
+Stafford's finite-length prescribed-tail methods and dimension-one results
+are prior inputs. Generic Weyl membership bounds, constructive generation
+algorithms and reconstruction methods also exist. Compare the exact strongest
+statements before attributing any extension to this programme.
+
+Keep one research repository and one formal repository. Select eventual paper
+and Palomar entry boundaries from the actual proved contributions. There is no
+publication/Overleaf repository yet. Preserve historical research notes as
+evidence; this PLAN remains the only live status authority.

@@ -27,3 +27,48 @@ and theorem/page, ring and field hypotheses, multiplication side, quantifiers,
 conclusion, effective inputs, bounds, and the precise implication to our claim.
 Record residual obligations explicitly. A downloaded PDF or a citation in a
 survey does not discharge them.
+
+## Exact comparisons inspected on 21 October 2026
+
+- **Finite-length and dimension-one predecessors.** Stafford's 1982 chapter,
+  *Generating modules efficiently over noncommutative rings*, Proposition 1.3,
+  already gives prescribed-tail finite-length generation over simple
+  Noetherian non-Artinian rings. Proposition 2.4 and Theorem 2.6 use critical
+  modules and Krull dimension for general generation bounds. These bounds do
+  not by themselves give cyclicity of every finitely generated torsion module
+  in arbitrary dimension. The field-free finite-top proof in this dossier
+  minimizes the finite-length mechanism; its priority is not established.
+- **Constructive comparison.** The locally inspected Leykin text is
+  arXiv:math/0204303v2 (12 May 2002), with a later generated cover. Its finite-
+  length and Weyl algorithms and expression-swell examples are genuine prior
+  constructive work. Hillebrand–Schmale concerns rational-function coefficient
+  differential operators; do not silently extend its algorithm to polynomial
+  coefficients. Quadrat–Robertz Definition 3/Eq. (7) and Corollary 1/Eq. (11)
+  provide controlled reductions and a two-source quadratic certificate, which
+  does not prescribe the first left coefficient to be 1. Its abstract's
+  two-generator torsion conclusion is not cyclicity. Details and exact bounds
+  are in [the effective note](../docs/effective-construction.md).
+- **Gupta version discrepancy.** arXiv:1505.00363v1 introduction lists a fourth
+  cyclicity clause for Theorem 4.1; the body's theorem states and proves only
+  dimension, torsion-freeness and finite length. It supplies no full S1 claim
+  for arbitrary divisors. Section 3, PDF p.5, explicitly discusses coordinate
+  subgroups for each fixed lattice basis. The new finite-chart argument is
+  being reconstructed independently rather than relying on the unproved
+  fourth clause.
+- **Differential operators.** Bavula arXiv:math/0504475v2, Theorems 3.4 and 3.7
+  and Section 4 supply structural normal forms, simplicity and the essentially
+  finite-type extension. His standing nonmaximal-prime convention does not
+  cover the finite-type zero-dimensional field case; that case is proved
+  separately. Essentially finite-type fields such as k(x) are different.
+- **Lie–Rinehart PBW.** Rinehart, *Differential forms on general commutative
+  algebras*, Theorem 3.1, DOI
+  [10.1090/S0002-9947-1963-0154906-3](https://doi.org/10.1090/S0002-9947-1963-0154906-3),
+  states PBW for a projective Lie–Rinehart module. An extracted reproduction
+  of the original theorem text was inspected; the publisher PDF was refused.
+  Muller arXiv:0908.3662, Section 2, was checked in its stated smooth locally
+  free setting. The broad application is explicitly conditional on projective
+  PBW; archival verification remains separate from its self-contained
+  simplicity argument.
+
+These comparisons establish premises and limits. They do not establish
+originality of the central-finite, quantum or unified localization results.

@@ -1,50 +1,74 @@
 schema_version: 1
-title: Generalized Stafford candidate dependency tree
-terminal_claim: gst-affine
+title: Generalized Stafford proof dependencies
+terminal_claim: gst-central-finite
 status_authority: ../PLAN.md
-purpose: Dependency map only; node labels do not promote live research status.
+purpose: Logical dependencies only; live review and formalization states are in PLAN.md.
 nodes:
   - id: gst-interface
     statement: Exact unital filtration and actual associated-graded interface.
     depends_on: []
     source: proof.md
   - id: gst-filtered-engine
-    statement: Leading-symbol lifting, good filtrations and Artin-Rees under the weaker hypotheses.
+    statement: Degree arithmetic and finite homogeneous lifting with bounded decompositions.
     depends_on: [gst-interface]
-    source: general-filtered-theorem.md
+    source: proof-filtered.md
   - id: gst-localization
-    statement: Actual symbol Ore fractions, survival and finite-length support tests.
+    statement: Symbol Ore fractions, saturated survival and finite length at minimal support.
     depends_on: [gst-filtered-engine]
-    source: general-filtered-theorem.md
+    source: proof-filtered.md
   - id: gst-source
-    statement: Simultaneous affine source selection over an infinite central field.
-    depends_on: [gst-localization]
-    source: general-filtered-theorem.md
+    statement: Simultaneous affine source selection in finite-length fraction-ring tests.
+    depends_on: []
+    source: proof-source-descent.md
   - id: gst-descent
-    statement: Strengthened two-call support-dimension induction with carried tests.
-    depends_on: [gst-source, gst-filtered-engine]
-    source: general-filtered-theorem.md
+    statement: Common-colon support union and two-call dimension descent with carried tests.
+    depends_on: [gst-source, gst-localization]
+    source: proof-source-descent.md
   - id: gst-affine
-    statement: "For d,a nonzero and arbitrary B, there exist H,R,S with 1=dR+(B+Ha)dS."
+    statement: "Commutative symbols: for d,a nonzero and every B, 1=du+(B+Ha)dv."
     depends_on: [gst-descent, gst-interface]
     source: proof.md
-  - id: gst-opposite-consequences
-    statement: Opposite-handed identity and module consequences at their exact hypotheses.
+  - id: gst-central-producer
+    statement: Full-center Ore denominators and finite-length central-module support tests.
+    depends_on: [gst-interface, gst-filtered-engine]
+    source: central-finite-symbols.md
+  - id: gst-central-finite
+    statement: "The affine identity with domain symbols finite over a graded Noetherian central subring."
+    depends_on: [gst-central-producer, gst-source]
+    source: central-finite-symbols.md
+  - id: gst-opposite
+    statement: The full opposite affine identity under the same symbol hypotheses.
+    depends_on: [gst-affine, gst-central-finite]
+    source: proof.md
+  - id: gst-compression
+    statement: S1 gives prescribed-tail torsion compression, cyclicity and ideal generation.
     depends_on: [gst-affine]
     source: proof.md
-  - id: gst-weyl-symplectic-inputs
-    statement: Explicit structural instances and comparison with the stronger Weyl source theorem.
+  - id: gst-rank
+    statement: Rank bounds, integral functionals, splitting, stable freeness and cancellation.
+    depends_on: [gst-compression, gst-opposite]
+    source: rank-consequences.md
+  - id: gst-application-inputs
+    statement: Independent PBW, simplicity and dimension inputs for the stated structural classes.
     depends_on: []
-    source: proof.md
-  - id: gst-global-inputs
-    statement: Smooth PBW, graded domain and dimension, and differential-operator simplicity.
-    depends_on: []
-    source: general-filtered-theorem.md
-  - id: gst-euler-inputs
-    statement: Laurent-Euler simplicity, graded structure and separation from the older classes.
-    depends_on: []
-    source: general-filtered-theorem.md
+    source: applications.md
   - id: gst-applications
-    statement: Exact specializations to the intended concrete algebras.
-    depends_on: [gst-affine, gst-weyl-symplectic-inputs, gst-global-inputs, gst-euler-inputs]
-    source: proof.md
+    statement: Weyl, original Symplectic, smooth differential-operator and Laurent-Euler instances.
+    depends_on: [gst-affine, gst-application-inputs]
+    source: applications.md
+  - id: gst-projective
+    statement: Marked affine identity for injective maps on finite projectives over an S1 Ore domain.
+    depends_on: [gst-compression]
+    source: applications.md
+  - id: gst-finite-top
+    statement: Field-free finite-top compression, local projective identity and finite-test obstruction.
+    depends_on: []
+    source: intrinsic-finite-top.md
+  - id: gst-quantum-finite-return
+    statement: Integral coefficient-input quantum certificates and sharp source shift-sparsity.
+    depends_on: []
+    source: quantum-finite-return.md
+  - id: gst-effective-suffix
+    statement: Fixed-source bounds, generic specialization, marked recovery and presentation transfer.
+    depends_on: [gst-compression]
+    source: effective-construction.md

@@ -11,8 +11,14 @@ This repository now owns the written research dossier. The imported Lean
 experiment, exact source fingerprints, upstream attribution and pinned
 verification setup are preserved in
 [Generalized Stafford formal](https://github.com/itpplasma/generalized-stafford-formal/blob/main/docs/provenance.md).
-The initial outline has been relabeled to distinguish candidates from audited
-proofs. Its mathematical arguments have not been extended by this setup.
+The infrastructure setup preserved an outline. On 21 October 2026 the full
+filtered proof was reconstructed in writing and model-audited in separate
+localization and source-descent scopes, followed by an integration check.
+The central-finite symbol extension and additional algebraic suffixes were
+then proved and separately reviewed. PLAN records their exact status.
+The existing renamed commutative-symbol Lean library replayed at
+d6a0eaba9dbef273a324fed8e0018728f92296db. This is evidence for that library,
+not formal verification of the subsequent central-finite or quantum research.
 
 The earlier [Global Stafford](https://github.com/itpplasma/global-stafford)
 workflow supplies the separation between live PLAN, written proof, dependency
