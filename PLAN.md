@@ -253,6 +253,15 @@ than being worked around.
    natural nilpotent there has width exactly three, attaining floor(n/r)+1,
    and invertible affine inputs follow; arbitrary injective noninvertible
    affine inputs remain open.
+   *Krull dimension one (job 39, unaudited):* Conjecture U holds for every
+   finite projective, nonzero d, injective a (including nonunits) and offsets
+   over every simple bilateral Noetherian ring of right Krull dimension one,
+   with no central-field hypothesis and no domain assumption, by integral
+   uniform-column compression; this covers the characteristic-two Lorenz
+   ring. Certificates for n=2,r=1 and n=4,r=3 pass exact arithmetic. Its
+   relation to Stafford 1977's finite-length shortening needs checking for
+   priority. Higher-dimensional Lorenz cases need an explicit
+   torsion-compression input.
    *Beyond omega (job 14, single worker, unaudited):* an explicit simple
    bilateral Noetherian domain with infinite central field and Kdim>=omega+2
    has d,f with Kdim(R/(dR+fdR))=omega and top Gabriel image of length one,
