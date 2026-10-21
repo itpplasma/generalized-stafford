@@ -380,6 +380,16 @@ than being worked around.
    algebras have Krull dimension one, S1 itself is also deducible from
    Stafford 1977 Thm 2.2; the new content is the descent template, which
    fails unchanged in higher rank (finite-length descent breaks).
+   *Reduction (job 47, unaudited):* conditional on the written intrinsic
+   theorem, universal S1 for a canonical quantization U_X is equivalent to
+   its simplicity; the filtration supplies domain, bilateral Noetherianity
+   and finite Krull dimensions, so C3's S1 content is exactly Losev's
+   conjecture. First test case: X=(h+h*)/G_5 with dim h=2, an exceptional
+   case left open in the inspected LMM sources (Example 5.18; not certified
+   as globally smallest open). Canonical parameter zero excludes both
+   two-dimensional leaves as maximal characteristic supports; the remaining
+   step is the origin, equivalently that the canonical U_X has no
+   finite-dimensional modules. G_4 is already covered in the literature.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
