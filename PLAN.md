@@ -24,6 +24,21 @@ restriction for removal or an exact obstruction. Generality, computability and
 quantitative control are separate obligations; no present claim resolves every
 simple Noetherian ring or every generation question.
 
+The structural question is when noncommutative systems admit simpler
+presentations, how to construct them with controlled cost, and which exact
+obstructions prevent further simplification. Twisted symbols are a first
+decisive test, not the ceiling. The intrinsic domain statement remains a
+conjectural horizon to falsify as well as prove. A precise obstruction and the
+strongest correct replacement can be a substantial outcome.
+
+Useful computation concerns the whole presentation: generators, relations,
+and reconstruction maps. Minimum generator count is not automatically useful;
+seek tradeoffs with order, degree, sparsity, coefficient size and denominators,
+including intermediate reductions and lower bounds where possible. Require
+evidence from downstream tasks before claiming practical improvement. Keep
+one research repository and one formal repository; decide paper and Palomar
+entry boundaries from the proved contributions, without duplicating the core.
+
 This file is the sole live research status. `docs/proof.md` is the written
 proof dossier and `docs/proof-graph.yaml` its dependency map. The initial note
 is an outline, not a complete audited written proof. No publication claim is made.
@@ -60,6 +75,22 @@ rings, finite fields, or infinite Krull dimension. The matrix example in the
 outline shows that dropping the graded-domain condition indiscriminately fails.
 
 ## Next mathematical task
+
+Use the [literature workflow and source ledger](literature/README.md) for a
+bounded initial audit followed by searches attached to exact proof gaps.
+Reuse existing Stafford PDFs from mailuefterl and Zotero where available;
+keep PDF bytes, extracted text and the machine-local inventory ignored, while
+tracking source identifiers, exact theorem comparisons and verified premises.
+Acquisition is not mathematical verification. Prioritize the existing structural
+generation theorems, constructive algorithms, membership bounds and quantum
+module theory; do not postpone proof work until an exhaustive collection exists.
+
+Aschenbrenner--Leykin already give explicit ideal-membership degree bounds for
+Weyl algebras (Corollary 0.3 / Proposition 5.11). Conditional on the exact
+fixed-source theorem and an admissible linear source, applying their bound in
+the opposite algebra gives bounded Bezout coefficients. Treat that composition
+as a baseline corollary; seek sharper special-certificate bounds, controlled
+presentations, or a new mechanism beyond the existing effective classes.
 
 The [frontier candidate report](docs/frontier-candidates-2026-10-21.md)
 records the broader literature exploration requested on 21 October. It proposes
