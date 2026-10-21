@@ -119,7 +119,7 @@ Q(R)=M_s(D), mu_anch(d)<=floor(s/r)+1, survives this counterexample.
 Connections with C*-comparison remain research questions, not a proved
 dichotomy or an established equivalence of regularity properties.
 
-*Repaired C2, conjecture K (job 46, unaudited; 36 matrix certificates and
+*Repaired C2, conjecture K (job 46; lemma L and all examples PASSED audit, job 52; 36 matrix certificates and
 Weyl, Leavitt, smooth-torus and Dedekind examples checked exactly).* With
 rho the normalized Goldie rank (support trace tau(supp(dd*)) on
 A_theta^infinity) and b=ceil(1/rho(d)): mu(d)=b+delta_o, mu_anch(d)=b+delta_a.
@@ -337,7 +337,7 @@ than being worked around.
    flag valuations is not flat (explicit tensor kernel for I=(u,v)R).
    Neither witness refutes C1; all-module length-two C1 stays open, and a
    proof must treat each height-one stratum, not only one flag.
-   *All strata (job 44, unaudited):* fixing a generic generating tuple
+   *All strata (job 44; conditional claims PASSED independent audit, job 52):* fixing a generic generating tuple
    leaves only finitely many exceptional divisors, and each height-one DVR
    argument works separately (conditional on scalar S1). The first
    unsupported step is gluing: Goldie torsion can survive on every height-one
@@ -347,7 +347,7 @@ than being worked around.
    missing statement is a one-extra-slot simultaneous gluing lemma across
    finitely many exceptional divisors; its conditional consequence is
    proved.
-   *Architecture (job 45, unaudited):* Stafford 1981 pays one generator per
+   *Architecture (job 45; deductions PASSED audit, job 52; Stafford page attribution still to be checked):* Stafford 1981 pays one generator per
    one-sided dimension in its residual critical-module descent (Prop 3.4 to
    Thm 3.1, pp.321–327); patch continuity is §4. Numerical propagation along
    proper prime specializations is proved, and fixed-anchor nesting replaces
@@ -399,7 +399,7 @@ than being worked around.
    algebras have Krull dimension one, S1 itself is also deducible from
    Stafford 1977 Thm 2.2; the new content is the descent template, which
    fails unchanged in higher rank (finite-length descent breaks).
-   *Reduction (job 47, unaudited):* conditional on the written intrinsic
+   *Reduction (job 47; reduction and G_5 leaf exclusions PASSED audit, job 52):* conditional on the written intrinsic
    theorem, universal S1 for a canonical quantization U_X is equivalent to
    its simplicity; the filtration supplies domain, bilateral Noetherianity
    and finite Krull dimensions, so C3's S1 content is exactly Losev's
@@ -511,8 +511,8 @@ consequences outside Stafford theory, otherwise C1–C3 may be three
 theories. The leading candidate is the Rees-algebra pole-order mechanism
 (C1 semiclassical cost), linking classical Poisson strata to quantum
 spectra. C2 is the least mature summit after the M_2(A_1) refutation and
-stays last until a precise repaired statement exists. *Job 48 (unaudited):* the
-direct identification is refuted: C1's prime and rank data for the Weyl
+stays last until a precise repaired statement exists. *Job 48 (separating pair PASSED audit,
+job 52):* the direct identification is refuted: C1's prime and rank data for the Weyl
 Rees algebra do not determine pole order (nu(x_1^2)=3 but nu(x_1^2+hbar)=2
 with identical rank profiles in A_1 and A_2; same-profile families have
 unbounded nu). What survives is coarser: Poisson simplicity controls
