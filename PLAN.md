@@ -149,11 +149,24 @@ than being worked around.
    localizing kernels C_alpha, finite top length, cyclic-top and lifting
    arguments. Absent from Robson: Schur-space escape with prescribed tails,
    affine source selection, activated pencils and colon support,
-   synchronized and fixed-anchor descent. Remaining priority sources:
-   Stafford, Completely faithful modules and ideals of simple Noetherian
-   rings, BLMS 8 (1976) 168–173, DOI 10.1112/blms/8.2.168, and Stafford,
-   Stable structure of noncommutative Noetherian rings, J. Algebra 47
-   (1977) 244–267, DOI 10.1016/0021-8693(77)90224-1. C1 is partly prior: Warfield's fully bounded branch, Goodearl's
+   synchronized and fixed-anchor descent. *Stafford 1976 and 1977 settled
+   (full texts, job 19):* neither states S1 in Krull dimension >=2, all-
+   dimension torsion cyclicity or all-dimension prescribed-first
+   two-generation. Prior and to be attributed: S1 whenever R/dR has finite
+   length, hence for all simple right Noetherian domains of Kdim 1, with no
+   central-field hypothesis (deduced from S77 Thm 2.2), so the Wave 1
+   finite-centre dimension-one result is a consequence of Stafford 1977;
+   the element-wise dimension-reduction lemma (S77 Prop 2.1, ordinal-valid,
+   so one-level ordinal elimination is prior); prescribed-right-tail affine
+   unimodularity (S77 Thm 4.1); a fixed regular principal generator in
+   ideal shortening (S77 Thm 2.6, with n further slots); prescribed
+   essential first generator plus n others (S76 Cor 1.5); sr<=Kdim+1 under
+   ideal invariance (S77 Thm 2.5); Weyl bounds of five (S77 Thm 6.5,
+   Cor 6.6), improved to range two in Stafford 1978 (Thm 3.1, Cor 3.2).
+   New relative to Robson 1976 and Stafford 1976–78 (wider literature
+   unchecked): S1 for simple domains of finite Krull dimension >=2 and
+   Kdim<=omega, the synchronized and fixed-anchor descent, and sharp
+   Conjecture U. C1 remains unresolved. C1 is partly prior: Warfield's fully bounded branch, Goodearl's
    conditional J-spectrum bound and the dimension-equality cases follow from
    published results; the universal replacement of one-sided by
    prime-chain dimension with the stated rounding remains the open claim
