@@ -133,3 +133,53 @@ survey does not discharge them.
 
 These comparisons establish premises and limits. They do not establish
 originality of the central-finite, quantum or unified localization results.
+
+## Ordinal boundary
+
+Yekutieli–Zhang, *Dualizing Complexes and Tilting Complexes over Simple Rings*,
+[Example 6.1, printed p.8](https://arxiv.org/pdf/math/0110008), explicitly
+describes Goodearl–Warfield's simple Noetherian domain of infinite Krull
+dimension over an infinite extension of Q. The example rules out deriving
+finite integer dimension from the intrinsic candidate's other hypotheses.
+The cited original Goodearl–Warfield construction (1989, Section 4.6) and
+Shamsuddin (1977) have not been reconstructed here. This is no counterexample
+to S1. The ordinal extension still lacks a descending invariant for its
+second recursive divisor.
+
+## Constructive comparison: inspected scope
+
+Leykin's [arXiv:math/0204303v2](https://arxiv.org/abs/math/0204303v2)
+(2002, 13 PDF pages) is the inspected version of the work published in
+JSC 38 (2004), 1535–1550. Theorem 3/Lemma 4/Remark 5, pp.4–5, give a
+constructive finite-length cyclic-vector procedure avoiding irreducible
+submodule computation. Theorem 6, pp.6–11, proves controlled polynomial-Weyl
+two-generation; Gröbner syzygies, Ore matching, elimination and length descent
+are already explicit primitives. These statements do not give S1's fixed
+first coefficient and repeated divisor. The support-adapted finite-rank grids
+and affine same-divisor output in the dossier require this exact comparison,
+not a general claim that Stafford generation has only now become constructive.
+The full 2004 journal PDF has not been compared line by line.
+
+Hillebrand–Schmale, published pp.707–715, supplies rational-coefficient
+source enumeration and coordinate descent; its inner enumeration has no
+supplied source-degree bound. Quadrat–Robertz's inspected 2014 published-format
+PDF, Lemma 4/Corollary 1 and Algorithms 1, 3 and 6, already supplies controlled
+reduction, explicit presentation isomorphisms and cancellation maps. Its two
+variable left coefficients do not fix the first coefficient at 1 in S1.
+These are prior constructive achievements, with implementation and measured
+presentation cost still separate from the dossier's written algorithms.
+
+## Two-sided dimension: existing bounded branch
+
+Goodearl, [*Patch-continuity of normalized ranks of modules over one-sided
+Noetherian rings*](https://msp.org/pjm/1986/122-1/pjm-v122-n1-p07-p.pdf),
+Section 3(a), pp.92–93, states Warfield's local-ceiling-plus-J-dimension
+module-generator bound for right fully bounded right Noetherian rings.
+Section 3(b)'s alternative hypotheses must also be retained. Warfield's
+[*Cancellation of modules and groups and stable range of endomorphism
+rings*](https://msp.org/pjm/1980/91-2/pjm-v91-n2-p20-s.pdf), p.472 and
+Theorem 3.10, gives a distinct stable-range theorem. These inspected primary
+sources establish that two-sided spectral overhead is already classical
+on that branch. The [precise comparison](../docs/two-sided-dimension-frontier.md)
+separates it from the still-open simple non-Artinian torsion-absorption step.
+The original Warfield generation papers have not been independently inspected.

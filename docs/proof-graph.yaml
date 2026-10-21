@@ -120,3 +120,19 @@ nodes:
     statement: Imported unpublished Stafford38 fixed sources plus published AL syzygy and membership bounds give explicit affine degree bounds.
     depends_on: []
     source: affine-weyl-baseline.md
+  - id: gst-sharp-univariate
+    statement: Sharp prescribed source order for univariate Weyl inputs, bounded coefficient extraction and explicit power-tail witnesses.
+    depends_on: []
+    source: sharp-univariate-sources.md
+  - id: gst-matrix-width
+    statement: Hereditary S1 bases give integral anchored matrix width at most ceil(n/r)+1, sharp on divisible-rank diagonal examples.
+    depends_on: [gst-compression, gst-projective]
+    source: matrix-anchored-width.md
+  - id: gst-explicit-matrix-certificates
+    statement: Explicit diagonal Weyl matrices attain anchored width floor(n/r)+1 with degree and denominator bounds.
+    depends_on: []
+    source: explicit-matrix-certificates.md
+  - id: gst-anchoring-obstruction
+    statement: Stable finite simple M2(A1) has an idempotent with ordinary width two and anchored width three.
+    depends_on: []
+    source: anchoring-obstruction.md

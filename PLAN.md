@@ -39,7 +39,9 @@ For Noetherian R and finitely generated M,
 with g_P the strict rank-excess count in Q(R/P) (one unit of integral
 slack; over a simple ring, torsion counts 1 and rank r counts r+1) and
 clKdim the length of chains of two-sided primes; fixing g_P exactly is part
-of the problem. Analogous bounds are sought for stable range, Serre
+of the problem. The [precise local-count comparison](docs/two-sided-dimension-frontier.md)
+records the strict formula, the existing Warfield fully bounded branch,
+and the unresolved torsion-absorption step. Analogous bounds are sought for stable range, Serre
 splitting, cancellation and K_1 stability. For quantizations the
 two-sided spectrum is compared with the Poisson spectrum of the symbol
 algebra (Goodearl-type correspondences): zero bracket recovers Bass and
@@ -55,18 +57,25 @@ spectrum can be smaller than the Poisson one; that gap is C3's benchmark.
 | Purely infinite simple | xdy=1 | at most 1 |
 | U(g), quantum groups, Azumaya over Z | predicted from two-sided spectrum | open |
 
-**C2. Comparison and anchoring (algebraic Rørdam dichotomy).** For any
-ring, mu(d)=min{m: 1=sum_(i<=m) a_i d b_i} is algebraic Cuntz comparison,
-1 <~ m[d], via 1=X diag(d,...,d) Y; mu_anch(d) fixes the first left
-multiplier to 1, and mu<=mu_anch<=mu+1. In A_n, mu<=2 is Stafford's Theorem
-3.1, so the content of Conjecture 3.8 is that anchoring is free. Gap 0 in
-M_n(k) and A_n, gap 1 in purely infinite rings. Conjecture: in stably
-finite simple rings anchoring is free, and for simple Noetherian R with
-Q(R)=M_s(D) and d of rank r, mu_anch(d)<=floor(s/r)+1=min{m: mr>s}.
-Algebraic Toms–Winter target: dimension collapse, strict algebraic
-comparison and an algebraic regularity property playing the role of
-Z-stability coincide, with the anchoring gap detecting the
-stably-finite/purely-infinite fork.
+**C2. Comparison and anchoring: original dichotomy refuted.** For any
+ring, mu(d)=min{m: 1=sum_(i<=m) a_i d b_i} is the unanchored comparison
+width; mu_anch(d) fixes the first left multiplier to 1, and
+mu<=mu_anch<=mu+1. The proposed implication "stably finite simple implies
+free anchoring" is FALSE. The [explicit counterexample](docs/anchoring-obstruction.md)
+in M_2(A_1(Q)) has an idempotent e with mu(e)=2 and mu_anch(e)=3.
+Its proof passed a separate model audit and exact PBW checks. The gap is
+caused by a noncyclic projective complement, despite stable finiteness.
+Thus it cannot detect the stably-finite/purely-infinite fork.
+
+The repaired question is an exact relative-comparison/cancellation
+criterion retaining the marked embedding. For idempotent e, ordinary
+width compares R with copies of eR; anchored width compares (1-e)R with
+one fewer copy. Cancellativity of the projective-module monoid suffices
+for free anchoring of idempotents, but stable finiteness does not.
+The separate strict-rank conjecture for simple Noetherian R with
+Q(R)=M_s(D), mu_anch(d)<=floor(s/r)+1, survives this counterexample.
+Connections with C*-comparison remain research questions, not a proved
+dichotomy or an established equivalence of regularity properties.
 
 **C3. Local-to-global obstruction and reconstruction.** Find an intrinsic
 unstable obstruction theory, grown from the Gabriel-quotient machinery,
@@ -98,7 +107,7 @@ than being worked around.
    Rieffel, Putnam, Rørdam, Toms–Winter, algebraic Cuntz semigroups,
    Goodearl, Losev). *Decision:* which simple-ring results are new.
 1. **Complete the simple layer.** Theorem A for every nonzero d in simple
-   Noetherian rings: floor(s/r)+1 width, free anchoring, the full module
+   Noetherian rings: floor(s/r)+1 width and the full module
    package, ideally no dimension or field-size hypothesis. *Decision:*
    rank-2 d in M_3(A_1); finite-centre skew Laurent PIDs; a well-founded
    consumer for ordinal Krull dimension.
@@ -107,9 +116,9 @@ than being worked around.
    *Decision:* U(sl_2), an Azumaya algebra over a surface, a quantum group;
    compare measured stable range and overhead with the prediction.
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
-   side; Leavitt and purely infinite rings; the anchoring gap versus
-   stable finiteness. *Decision:* a ring where gap and finiteness disagree
-   refutes C2.
+   side; Leavitt and purely infinite rings; exact relative cancellation.
+   *Decision already reached:* M_2(A_1) refutes free anchoring from stable
+   finiteness. Retain the projective-complement obstruction in any repair.
 4. **Local-to-global: C3.** Canonical quantizations of conical symplectic
    singularities, starting with Kleinian and Slodowy cases; an obstruction
    whose vanishing yields simplicity, then module generation by Stages 1–2.
@@ -201,7 +210,10 @@ and lifts actual integral maps through an essential ideal, rather than
 assuming rational sections are integral. It passed a separate model audit.
 The bound is sharp on diag(x I_r,0) for nonunit x when r divides n. For
 nondivisible ranks it is still one term above the new strict-rank target;
-that gap and the full intrinsic/Omega targets remain open.
+that gap and the full intrinsic/Omega targets remain open. The
+[explicit diagonal certificates](docs/explicit-matrix-certificates.md) attain
+exact width floor(n/r)+1 for diag(x I_r,0) at every rank, with degree
+and denominator bounds; this does not prove the arbitrary-matrix target.
 
 [Quantum finite-return certificates](docs/quantum-finite-return.md) give the
 affine identity for coefficient inputs d,a and arbitrary B, with exact
@@ -300,7 +312,8 @@ substantially better bounds and useful presentation costs remain open.
 | Constructive Weyl descent | WRITTEN; MODEL-REVIEWED | Polarized all-subquotient normalization, effective finite models, corrected source grids and adaptive recursion; no executable implementation. |
 | Weyl quantitative comparison | WRITTEN; MODEL-REVIEWED | Rank=multiplicity, bounded Cayley chart search/heights, and predecessor-plus-AL global degree baseline; improved bounds and practical usefulness open. |
 | Full quantum/crossed-product theorem | WRITTEN; MODEL-REVIEWED | Source-free actual coordinate charts for all simple D*Z^N; opposite producer and torsion cyclicity included. |
-| Rank-sensitive matrix checkpoint | WRITTEN; MODEL-REVIEWED | Conditional hereditary-base bound ceil(n/r)+1; sharp divisible-rank examples. Nondivisible strict target and general simple Goldie rings remain open. |
+| Rank-sensitive matrix checkpoint | WRITTEN; MODEL-REVIEWED | Conditional hereditary-base bound ceil(n/r)+1; explicit diagonal family has exact width floor(n/r)+1 at every rank. Arbitrary nondivisible-rank target remains open. |
+| Free anchoring from stable finiteness | REFUTED; MODEL-REVIEWED | Explicit idempotent in M_2(A_1(Q)): ordinary width 2, anchored width 3; exact projective-complement obstruction. |
 | Effective construction across structural classes | OPEN | Weyl algorithms and bounds are written; the full filtered/crossed-product classes lack a comparable constructive producer. |
 | Literature and contribution comparison | OPEN | Exact classical finite-length and dimension-one predecessors identified; no novelty conclusion for the stronger results. |
 | Renamed commutative Lean replay | PASSED | Native full verifier passed at d6a0eaba9dbef273a324fed8e0018728f92296db; subsequent affine-left patch also passed. Formal repository owns exact revision evidence. |
@@ -441,3 +454,24 @@ Keep one research repository and one formal repository. Select eventual paper
 and Palomar entry boundaries from the actual proved contributions. There is no
 publication/Overleaf repository yet. Preserve historical research notes as
 evidence; this PLAN remains the only live status authority.
+
+## Handover: paused at Chris's request
+
+Current research is paused; all running worker agents were interrupted for
+handover. The written additions in this checkpoint include sharp univariate
+sources, the conditional hereditary-base matrix bound, exact diagonal matrix
+certificates, the free-anchoring counterexample and the two-sided-dimension
+source boundary. They are not additional Lean theorems. The formal repository
+retains its separately pinned, checked commutative baseline.
+
+One worker's last, UNREVIEWED lead may improve the matrix bound when the
+saturated image L is free. Write P=L direct-sum K, N=im d, C=L/N and
+q=floor(n/r). The surplus qr-rank(K)>0 may allow a map L^q->K surjective
+on N^q whose projective kernel absorbs the cyclic torsion module C, then
+lift to P and reconstruct q corrected terms plus the anchor. The complete
+factorization and applicability of free-image hypotheses have not been
+audited; do not promote this lead. General nonfree saturation remains open.
+Ignored proof/review/oracle packets remain under .lake/research/active/;
+reviewed mathematical content is preserved in the linked tracked documents.
+Human review, primary-source priority, the general intrinsic/Omega claims,
+and the full constructive complexity target remain open.

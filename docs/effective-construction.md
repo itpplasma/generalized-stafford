@@ -241,6 +241,12 @@ Each displayed denominator divides Q=(2m-1)!, since its two factorial arguments 
 
 A further question is whether an analogous low-degree certificate exists for d=f(x) with arbitrary univariate f, and then for multi-variable principal symbols. The proof above uses the special Euler-polynomial factorization and does **not** establish that extension.
 
+The [sharp univariate theorem](sharp-univariate-sources.md) extends this to
+all nonzero f,g in k[x] and polynomial offsets B. The optimal source order
+is the largest multiplicity of fg at a root of f, with a bounded linear
+coefficient system for recovery. Its power-tail specialization gives exact
+source order m+s for d=x^m and a=x^s, with linear recovery-degree bounds.
+
 ## 9. First hard gap and proposed next proof experiment
 
 The fixed-source quantitative baseline is complete **conditional on the fixed-source existence premise and a supplied source**. For Weyl algebras,
