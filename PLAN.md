@@ -409,6 +409,13 @@ than being worked around.
    two-dimensional leaves as maximal characteristic supports; the remaining
    step is the origin, equivalently that the canonical U_X has no
    finite-dimensional modules. G_4 is already covered in the literature.
+   *Candidate, unaudited (job 49):* the origin step closes: at the
+   canonical parameter c(s)=-1/2 on all reflections, exact characters of all
+   21 standard modules give five spherical formulas whose degrees (numerator
+   <=15, denominator 18) force eM=0 for every finite-dimensional
+   H_{1,c}(G_5)-module, so U_X has no finite-dimensional modules and, with
+   the leaf exclusions, is simple. Independent audit and priority check
+   are running; nothing is promoted until both report.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
