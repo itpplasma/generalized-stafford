@@ -2,6 +2,76 @@
 
 Updated: 21 October 2026. Private repository; work on `main`.
 
+## The mathematical programme
+
+Stafford's Conjecture 3.8 (1978; listed open in Bellamy's 2026 survey) is
+formally proved in Lean by Stafford38. This programme aims at the most
+general principle behind it. Everything below is a target, an instance,
+proof machinery or a test of the summit; nothing new here is yet proved.
+
+**Summit, master principle Omega (conjecture).** Generation overhead is
+paid in two-sided dimension; one-sided dimension costs nothing. For a
+Noetherian ring R and finitely generated M,
+
+    mu(M) <= max over primes P of [ g_P(M) + clKdim(R/P) ],
+
+where g_P(M) is the strict rank-excess count of M in the Goldie quotient
+Q(R/P) (the ceil/floor rank count with one unit of slack, normalized so
+that over a simple ring torsion modules count 1 and rank-r torsion-free
+modules count r+1), and clKdim is classical Krull dimension: length of
+chains of two-sided primes. Fixing g_P exactly is part of the problem.
+Omega has anchored element and categorical forms.
+
+| Setting | Generation | Overhead |
+| --- | --- | --- |
+| Commutative Noetherian (Forster–Swan) | local + Kdim | dim Spec R |
+| Simple Noetherian, e.g. A_n of Kdim n (Stafford; Conj. 3.8) | torsion cyclic, rank r needs r+1 | 1 in every dimension |
+| M_n(k) | ceil(n/rank d) | 0 |
+| Purely infinite simple rings | xdy=1 | at most 1 |
+| Azumaya over Z (prediction) | matrix rank count | dim Z |
+
+Omega would contain Forster–Swan, Stafford's generation theorems,
+Conjecture 3.8, the matrix-rank formula and Azumaya algebras, and predict
+new bounds for U(g), quantum groups, polycyclic group algebras and
+D-modules on singular varieties.
+
+**Proof template.** Noetherian induction on the two-sided spectrum. Inside
+one prime stratum, the existing Gabriel-localization and dimension descent
+in Q(R/P) nest all corrections into one slot through nonzero tails, because
+every nonzero tail generates the unit two-sided ideal there. Each step up a
+chain of two-sided primes loses that absorption and costs one new slot, as
+in Forster–Swan.
+
+**Three targets under the summit.**
+1. *Structural classification:* rings and elements admitting compressed
+   simplicity certificates, in checkable invariants. Candidate: anchored
+   width w(d)<=floor(s/r)+1=min{m: mr>s} for d of reduced rank r in
+   simple Goldie R with Q(R)=M_s(D) (strict rank excess, strict comparison).
+2. *Universal mechanism:* a categorical, source-preserving generation
+   theorem; the basic-element essence (nested corrections in one slot).
+3. *Effective realization:* optimal certificates from computable
+   presentations; oracle form, effective classes, deg H <= C_R delta.
+
+Below these sit Theorem A (simple Noetherian, all dimensions), the finite-
+Krull candidate, the structural classes, and Conjecture 3.8 as the sharp
+Weyl instance with fixed source ell^(deg d).
+
+**Outer horizons (speculative).** Simple bimodules (M=mB+hmB: Morita
+contexts, D-module transfer bimodules, quantized Lagrangians, Hilbert
+C*-bimodules); sheaves of algebras on schemes and stacks (D_X on projective
+varieties, sheaf quantizations), with overhead the dimension of two-sided
+ideal-sheaf supports; strict comparison in simple C*-algebras; triangulated
+categories, where Rouquier generation time >= dim X in commutative geometry
+suggests a derived Omega governed by the Balmer spectrum.
+
+**Decisive next actions.** (1) Robson 1976 pp.153–172 and Stafford 1981
+noncommutative Forster–Swan, Warfield stable range and Coutinho basic
+elements, asking exactly whether overhead by two-sided rather than one-sided
+dimension is known. (2) Falsification tests: U(sl_2) (clKdim 1, predicted
+overhead 2), an Azumaya algebra over a surface, rank-one d in M_3(A_1).
+(3) Human reading of the finite-Krull and categorical documents.
+If Omega survives (1)–(2), it heads the paper programme.
+
 ## Objective and scope
 
 Develop one structural proof of Stafford identities that contains the main
@@ -10,7 +80,7 @@ Stafford38 as a separate first paper. Its controlled Weyl source is stronger
 than the qualitative identity and remains an additional theorem.
 
 Containment is exact at the level of the main identities. Stafford38 is
-Stafford's Theorem 3.8, 1=dR+FdS in A_n(k), char k=0. A_n(k) is both D(A^n)
+Stafford's Conjecture 3.8, 1=dR+FdS in A_n(k), char k=0. A_n(k) is both D(A^n)
 and a filtered algebra with polynomial symbols, so Global and Symplectic
 each contain it, and Theorem 1 contains both. Only the fixed-source
 refinement F=ell^(deg d) is recovered by none of them; it is the Weyl
@@ -233,7 +303,8 @@ proposal; none of its new claims is proved.
   w(d)=min{m: 1=dv_0+sum_(j<m) h_j d v_j}, simplicity is w<infinity and S1
   is w<=2. In M_n(k), w(d)=ceil(n/rank d) exactly, which is the M_3(k)
   failure. Conjecture: for simple Noetherian R with quotient M_n(D) and d of
-  reduced rank r, w(d)<=ceil(n/r)+1. The lower bound ceil(n/r) holds by
+  reduced rank r, w(d)<=floor(n/r)+1=min{m: mr>n} (strict rank excess;
+  sharper than ceil(n/r)+1 when r does not divide n). The lower bound ceil(n/r) holds by
   subadditivity of reduced rank; r=n is S1. Test first in M_3(A_1).
 - **Theorem B (oracle form).** Write the induction with named oracles:
   O1 active charts or quotient categories with finite-length data,
@@ -256,7 +327,11 @@ proposal; none of its new claims is proved.
   centre k (Weyl, D(X), A_n(D), quantum tori, Laurent-Euler, simple affine-gr
   quotients), O1-O4 are computable. For fixed H the identity is linear in
   (u,v); random H plus one linear solve is a Las Vegas algorithm whose output
-  is checked by multiplication, with Schwartz-Zippel failure bounds. Sketch,
+  is checked by multiplication, with Schwartz-Zippel failure bounds.
+  This needs a proved finite sampling space; A_n(D) is effective only for D
+  with computable arithmetic and equality; a degree bound alone does not
+  make a solver efficient, since coefficient growth and membership costs
+  may dominate. Sketch,
   unverified: given Theorem B over all extensions K, Chevalley
   constructibility and Noetherian induction on the input space give
   computable uniform bounds D(delta), E(delta) for H and u,v.
