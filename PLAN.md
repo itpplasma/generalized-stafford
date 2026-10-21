@@ -131,6 +131,18 @@ than being worked around.
    Warfield and Coutinho; inspect the bridge literature (Bass, Vaserstein,
    Rieffel, Putnam, Rørdam, Toms–Winter, algebraic Cuntz semigroups,
    Goodearl, Losev). *Decision:* which simple-ring results are new.
+   *Wave 1 (21 Oct, model workers, reports in `.lake/research/active/wave1-*.md`):*
+   a fresh-context audit, not a fork, passed the finite-Krull and
+   categorical proofs with no unsupported implication (still not human
+   review). Robson pp.153–172 and Stafford's 1976–77 originals could not be
+   obtained online; library or interlibrary access by Chris is the next
+   step. C1 is partly prior: Warfield's fully bounded branch, Goodearl's
+   conditional J-spectrum bound and the dimension-equality cases follow from
+   published results; the universal replacement of one-sided by
+   prime-chain dimension with the stated rounding remains the open claim
+   (priority not exhaustive; Warfield originals and McConnell–Robson Ch. 11
+   body inaccessible). S1 for every nonzero element of simple Noetherian
+   rings fails without the regular/domain qualification (M_3(Q)).
 1. **Complete the simple layer.** Precise target, Conjecture U: for simple
    bilateral Noetherian R with an infinite central field, Q(R)=M_s(D),
    finite projective P, V=P tensor Q(R) of length n, nonzero
@@ -149,14 +161,44 @@ than being worked around.
    exactly Stafford's Theorem 3.1, 1=h_1d_1v_1+h_2d_2v_2, and rows 1–2 add
    a compatibility condition; finite-centre skew Laurent PIDs before
    dropping the field hypothesis; the gluing lemma itself.
+   *Wave 1 results (single model workers; independent audit pending):*
+   (i) Conjecture U at rank two holds conditionally on scalar S1: over any
+   bilateral Ore domain A with S1, every d in M_3(A) of rank two has
+   anchored width exactly two, with full affine offsets, via affine torsion
+   compression and a rank-one module lemma; five explicit PBW certificates
+   in M_3(A_1) verified exactly, including a rank-two idempotent with the
+   noncyclic marked complement. (ii) Fixed-anchor gluing: a mixed-anchor
+   colon lemma (Q=dR+gdLR with L=Tad, recursive tail a'=adTa) keeps d fixed,
+   so S1 with affine form holds for every d with Kdim(R/dR) a finite
+   integer; since Kdim(R/dR)<Kdim R for nonunits, S1 holds for all simple
+   right Noetherian domains with infinite central field and Kdim R<=omega.
+   I checked the colon lemma and the affine bookkeeping against the
+   written proof; the pencil step reuses the audited categorical lemma.
+   Beyond omega remains open; low-dimensional denominator selection and
+   the naive (weight,length) measure fail in A_2(Q). (iii) Finite centre:
+   S1 with affine form holds for simple skew Laurent PIDs, including
+   K=F_p(x_i), sigma(x_i)=x_(i+1), centre exactly F_p; infinite Schur rank,
+   not central scalars, drives escape, and finite central pencils fail.
+   The field hypothesis in higher dimension stays open.
 2. **Leave simplicity: prove C1.** Noetherian induction on the two-sided
    spectrum, with the existing one-slot nesting inside each stratum.
    *Decision:* U(sl_2), an Azumaya algebra over a surface, a quantum group;
    compare measured stable range and overhead with the prediction.
+   *Wave 1:* no refutation. U(sl_2) and its primitive quotients follow from
+   Coutinho's basic-dimension bound; Azumaya surfaces and A_1 in
+   characteristic p follow from the fully bounded branch (central ideals of
+   char-p A_1 need unboundedly many generators, as C1 predicts). These are
+   classical consequences, not evidence for general C1.
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
    finiteness. Retain the projective-complement obstruction in any repair.
+   *Wave 1:* Ara–Goodearl–Pardo Theorem 1.6 verified (purely infinite
+   characterizes ordinary width one, not free anchoring); the 2025 Selecta
+   and September 2026 Ara–Perera–Quingles papers exist and were read; stable
+   rank one of the marked corner eRe suffices for free anchoring of regular
+   elements. Repaired target (hypothesis): strict comparison of finite
+   projectives by Goldie rank, equality governed by the actual complement.
 4. **Local-to-global: C3.** Statement (Q): for every complex affine
    conical symplectic singularity X with canonical quantization U_X, every
    nonzero d has 1=du+hdv. (Q) implies simplicity, hence Losev's
@@ -165,7 +207,13 @@ than being worked around.
    to Poisson ideals; for singular X the task is to rule out proper leaf
    closures as characteristic supports of two-sided ideals by a computable
    obstruction, then derive the package. Start with Kleinian and Slodowy
-   cases.
+   cases. *Wave 1:* BFN abelianization embeds quantized Coulomb branches in
+   localized difference operators, and in a simple field crossed product
+   only after fixing hbar!=0 and scalar flavours; S1 does not descend along
+   such embeddings, even in rank-one BFN (special-parameter quotient), so
+   the target is parameter-controlled descent with image constraints.
+   Canonical simplicity is proved for subfamilies (nilpotent covers,
+   Kleinian, quiver cases; slice claims tentative) and open in general.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
@@ -199,9 +247,17 @@ results are obtained:
 | Paper | Content | Fed by |
 | --- | --- | --- |
 | I Foundation | Stafford's Conjecture 3.8 and the prescribed-source theorem, with the Lean development | Stafford38 (independent; submitted first) |
-| II Structure | dimension-independent generation in simple Noetherian rings: intrinsic S1, Conjecture U, C1 on simple strata | Stages 0–1, 2 |
+| II Structure | dimension-independent generation in simple Noetherian rings: intrinsic S1 (finite Krull and Kdim<=omega), Conjecture U, C1 on simple strata; absorbs Symplectic Stafford (its Target A is essentially Theorem 1, its package the consequences section) and Global Stafford (D(X) as an application, its Lean development cited) | Stages 0–1, 2 |
 | III Summit | one mechanism with consequences beyond Stafford theory (C1 with C3, C2 only if made precise) | Stages 2–4 |
-| IV Construction | certified algorithms, quantitative bounds and demonstrations | Stage 5 |
+| IV Complexity and software | implementations, complexity bounds and benchmarks against Leykin, Quadrat–Robertz and NeatIBP | Stage 5 |
+
+Each paper carries its own constructive layer (oracle form, certified
+examples, lower bounds), since computability is a central objective, not
+an appendix. Paper II fallback: if Robson or Stafford's 1976–77 originals
+already give finite-Krull S1, its new content is Conjecture U (projective,
+rank-sensitive, affine), the Kdim<=omega and per-d finite-quotient
+extension, finite-centre results, and C1 beyond Stafford 1981's one-sided
+bound.
 
 Physics results go separately to physics venues. Level of ambition: the
 realistic target is Paper II; Paper III requires a lemma or invariant that
@@ -399,7 +455,8 @@ substantially better bounds and useful presentation costs remain open.
 | Rank and cancellation suffix | WRITTEN; MODEL-REVIEWED | Explicit functionals and shears; no Noetherianity needed here; opposite S1 retained where used. |
 | Common weighted-localization theorem | WRITTEN; MODEL-REVIEWED | Independently audited common induction, central-support composition and ordered-coordinate producer. |
 | Categorical localization theorem | WRITTEN; MODEL-REVIEWED | Gabriel-quotient form of the weighted theorem; nonzero-tail escape scope. |
-| Finite-Krull intrinsic candidate | WRITTEN; FORK-AUDITED; PRIORITY OPEN | Dimension producer and categorical consumer audited by sibling forks; human review and primary-source priority check first. |
+| Finite-Krull intrinsic candidate | WRITTEN; FRESH-CONTEXT AUDIT PASSED; PRIORITY OPEN | Sibling-fork audits plus one fresh-context model audit (Wave 1) passed; human review and Robson/Stafford 1976–77 originals outstanding. |
+| Fixed-anchor extension to Kdim R<=omega | WORKER REPORT; UNAUDITED | Wave 1 gluing report; to be written into docs and independently audited. |
 | Controlled differential/quantum chart sources | WRITTEN; MODEL-REVIEWED | Differential coefficient polynomials have degree <=m+r-1, with r the localized module dimension; Weyl source degree <=m+2r-2. Scalar-moving hypothesis retained; general top charts open. |
 | Constructive Weyl descent | WRITTEN; MODEL-REVIEWED | Polarized all-subquotient normalization, effective finite models, corrected source grids and adaptive recursion; no executable implementation. |
 | Weyl quantitative comparison | WRITTEN; MODEL-REVIEWED | Rank=multiplicity, bounded Cayley chart search/heights, and predecessor-plus-AL global degree baseline; improved bounds and practical usefulness open. |
@@ -435,10 +492,11 @@ extension; M_3(k) shows regularity is needed for S1 itself); all nonzero d
 via rank-sensitive width ([matrix anchored width](docs/matrix-anchored-width.md)
 proves ceil(n/r)+1 in M_n(A) for simple Noetherian hereditary S1 domains A,
 hence M_n(A_1), model audit only; floor(n/r)+1 open when r does not divide
-n); ordinal Krull dimension (the localization producer extends, but the
-synchronized divisor dL can raise principal-quotient dimension,
-Kdim(R/dLR)=max(Kdim(R/dR),Kdim(R/LR)); no well-founded consumer exists,
-and simple Noetherian domains of infinite Krull dimension exist; see the
+n; rank two in M_3 now conditional width two, Stage 1); ordinal Krull
+dimension (the synchronized divisor dL can raise principal-quotient
+dimension, Kdim(R/dLR)=max(Kdim(R/dR),Kdim(R/LR)); fixed-anchor gluing
+avoids this and gives Kdim R<=omega, Stage 1; arbitrary ordinals open, and
+simple Noetherian domains of infinite Krull dimension exist; see the
 ledger); a field-size bound |k| > local length. S1 passes to injective
 directed unions (A_infinity(k) is non-Noetherian with S1), so beyond
 Noetherianity the question is an intrinsic mechanism.
