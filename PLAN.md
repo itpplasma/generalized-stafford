@@ -516,7 +516,14 @@ than being worked around.
    Losev–Shelley-Abrahamson's Coxeter groups: canonical simplicity holds for
    (h+h*)/W for EVERY exceptional complex reflection group W (model-audited;
    novelty not certified). Open within this class: G(m,p,n) with p>1
-   (job 72 running). Dossier: [exceptional higher-rank
+   (job 72). *Imprimitive candidate, unaudited (job 72):* a uniform
+   hook-formula/Clifford degree bound and an essential-parabolic slice
+   argument give canonical simplicity for EVERY G(m,p,n), p>1 (checks:
+   G(4,2,3) 13<18, G(3,3,3) 8<12, G(4,4,3) 21/2<15, D_4 control 11<16;
+   47 groups and 2,268 standards). With G(m,1,n) prior and the exceptional
+   results this would give Losev's conjecture for (h+h*)/W for all complex
+   reflection groups W. Audit (job 75) and priority (job 76) run.
+   Dossier: [exceptional higher-rank
    simplicity](docs/exceptional-higher-rank-simplicity.md).
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
