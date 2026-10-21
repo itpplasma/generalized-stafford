@@ -144,7 +144,12 @@ regularity is necessary by a residue-rank counterexample), and in class
 domains, hence for Kdim<=omega domain bases via fixed anchor. Unrestricted
 class (i) is open: Goldie localization does not supply the integral
 comparison step. With lemma L, K is thus proved in three of its four
-classes.
+classes. *Class (i) (job 57, unaudited):* the first gap is torsion
+compression with singular tails; its unshifted form is equivalent to the
+needed comparison, rank-one tails suffice, and it would give integral
+strict-surplus reconstruction. Lorenz uniform endomorphism domains fail S1
+even with Kdim<=2 (an explicit nilpotent has both widths three), so class
+(i) needs singular-tail compression, not domain S1.
 
 **C3. Local-to-global obstruction and reconstruction.** Find an intrinsic
 unstable obstruction theory, grown from the Gabriel-quotient machinery,
@@ -356,6 +361,12 @@ than being worked around.
    proof: generic small-rank compression (first gap; includes unresolved
    simple-ring cases), preservation of finite tests, and boundary fusion
    (the job 44 gluing lemma; the Weyl–cusp tensor kernel is its test).
+   *Generic compression (job 58, unaudited):* stated precisely and proved
+   from regular S1 in the central-localization domain case, for integral
+   Morita partners and fractional normalized ranks, keeping affine tails
+   and correction ideals; residuals have a central annihilator.
+   Non-Morita fractional-rank compression, protected tests and boundary
+   fusion remain open.
    *Gluing (job 51, unaudited):* central product weights glue the cyclic
    local residuals of one fixed generic tuple simultaneously without new
    exceptional divisors (the Chinese-remainder half works), but a fixed
@@ -427,6 +438,12 @@ than being worked around.
    algebras. Status: WRITTEN, MODEL-AUDITED; unresolved in the checked
    sources but not certified new; human review open. One case of Losev's
    conjecture, not C3 in general.
+   *Family candidate, unaudited (job 55):* the same degree obstruction
+   gives simplicity of the canonical quantization eH_{1,-1/2}(W)e for all 19
+   rank-two exceptional groups W=G_4..G_22 (1,011 exact standard
+   characters; cyclic slices of orders 2–5 pass; G_4 matches the published
+   control; no counterexample). Independent audit (job 61) and family
+   priority check (job 62) are running; nothing is promoted yet.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
