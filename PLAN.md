@@ -356,6 +356,15 @@ than being worked around.
    proof: generic small-rank compression (first gap; includes unresolved
    simple-ring cases), preservation of finite tests, and boundary fusion
    (the job 44 gluing lemma; the Weyl–cusp tensor kernel is its test).
+   *Gluing (job 51, unaudited):* central product weights glue the cyclic
+   local residuals of one fixed generic tuple simultaneously without new
+   exceptional divisors (the Chinese-remainder half works), but a fixed
+   generic tuple cannot always be repaired with one slot, and product
+   weights can miss the required closed-fiber rank even when both local
+   residuals are cyclic; explicit modules show both, and both satisfy C1
+   (M_n needs exactly n generators; a two-column certificate repairs N).
+   The remaining step is selecting the retained tuple and the affine slot
+   together so that closed-fiber Goldie rank is preserved.
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
