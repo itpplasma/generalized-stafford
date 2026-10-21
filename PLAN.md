@@ -400,6 +400,17 @@ than being worked around.
    M=(u,v)^e tensor_C (x_1,(u,v)^d)R needs exactly e+2 generators for all
    e>=2, d>=1, its lower bound detecting closed-fiber torsion beyond Goldie
    rank (consistent with job 64's z+1 term).
+   *Sharpness (job 69, unaudited):* modules needing exactly r+2 exist, but
+   their counts are forced by the closed fiber, so whether the generic term
+   r+2 is sharp is open; every Goldie fiber rank is at most z, and lowering
+   the bound to z+1 is equivalent to a relative torsion-cyclicity statement
+   (already open in the length-one model). Commutative and Azumaya local
+   counts have zero overhead (Nakayama), while an explicit ideal in a central
+   quotient of U(sl_2) refutes any formula using centre dimension alone.
+   Conjectural C1' (scoped, speculative): overhead at a non-FBN prime factor
+   S governed by Jdim of its centre plus the length v(S) of prime chains with
+   identical central contraction; it reproduces both localized Weyl models
+   (generic term r+2) and Azumaya algebras. C1 stays the universal target.
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
