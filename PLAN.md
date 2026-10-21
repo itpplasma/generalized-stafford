@@ -391,6 +391,14 @@ than being worked around.
    conditional on scalar S1. This implies C1 here and is SHARPER at the
    generic stratum (r+2 instead of C1's r+3), suggesting C1's dimension term
    is not sharp. Audit (job 68) and a sharp-overhead study (job 69) run.
+   *Refutation search (job 65, unaudited):* no counterexample among
+   systematically tested families (centrally induced modules, arbitrarily
+   many divisors, large central tensor kernels, the selection obstructions,
+   specified nonsplit extensions; 1,728 central presentation families
+   checked exactly). A sharp nonflat family attains C1's bound:
+   M=(u,v)^e tensor_C (x_1,(u,v)^d)R needs exactly e+2 generators for all
+   e>=2, d>=1, its lower bound detecting closed-fiber torsion beyond Goldie
+   rank (consistent with job 64's z+1 term).
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
