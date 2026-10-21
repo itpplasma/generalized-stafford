@@ -95,6 +95,18 @@ survey does not discharge them.
   finite-length cyclic compression. These do not by their stated hypotheses
   cover all torsion modules. The full Brookes–Groves I/II texts and the
   published Jaikin comparison remain outstanding source checks.
+- **Robson 1976, full text inspected 21 October 2026** (local
+  `literature/pdfs/nextcloud/robson1976.pdf`, ignored). Theorem 4.3 (p.166):
+  simple Noetherian R of finite Kdim n; Noetherian modules of Kdim m<n have
+  m+1 generators; right ideals n+1 (credited to Stafford [13] = BLMS 8
+  (1976) 168–173). Theorem 4.4: finite-length modules cyclic iff no Artinian
+  factor ring. Theorem 5.4: Noetherian Asano rings, n+1 generators. The
+  ideal proof keeps an essential prescribed first generator, giving
+  prescribed-first two-generation for domains of Kdim 1. No S1 statement.
+  Quotient kernels C_alpha, finite top length and cyclic-top lifting must be
+  credited to Robson and Gordon–Robson; escape with prescribed tails, affine
+  selection and synchronized/fixed-anchor descent are absent there.
+  Report: `.lake/research/active/wave3-robson-full.md`.
 - **Categorical dimension descent is prior.** J. C. Robson,
   *Cyclic and faithful objects in quotient categories with applications to
   Noetherian simple or Asano rings*, LNM 545 (1976), 151–172, DOI

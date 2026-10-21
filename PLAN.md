@@ -140,9 +140,20 @@ than being worked around.
    *Wave 1 (21 Oct, model workers, reports in `.lake/research/active/wave1-*.md`):*
    a fresh-context audit, not a fork, passed the finite-Krull and
    categorical proofs with no unsupported implication (still not human
-   review). Robson pp.153–172 and Stafford's 1976–77 originals could not be
-   obtained online; library or interlibrary access by Chris is the next
-   step. C1 is partly prior: Warfield's fully bounded branch, Goodearl's
+   review). *Robson settled (full text, job 18):* LNM 545 (1976) 151–172
+   proves only dimension-dependent bounds (Theorem 4.3: modules of
+   Kdim m<n need m+1 generators, right ideals n+1, credited to Stafford
+   1976) and finite-length cyclicity; no S1, no dimension-free torsion
+   cyclicity, no prescribed-first two-generation beyond Kdim 1 (where his
+   essential-subideal proof already gives it). Prior and to be attributed:
+   localizing kernels C_alpha, finite top length, cyclic-top and lifting
+   arguments. Absent from Robson: Schur-space escape with prescribed tails,
+   affine source selection, activated pencils and colon support,
+   synchronized and fixed-anchor descent. Remaining priority sources:
+   Stafford, Completely faithful modules and ideals of simple Noetherian
+   rings, BLMS 8 (1976) 168–173, DOI 10.1112/blms/8.2.168, and Stafford,
+   Stable structure of noncommutative Noetherian rings, J. Algebra 47
+   (1977) 244–267, DOI 10.1016/0021-8693(77)90224-1. C1 is partly prior: Warfield's fully bounded branch, Goodearl's
    conditional J-spectrum bound and the dimension-equality cases follow from
    published results; the universal replacement of one-sided by
    prime-chain dimension with the stated rounding remains the open claim
