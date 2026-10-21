@@ -181,7 +181,8 @@ than being worked around.
    K=F_p(x_i), sigma(x_i)=x_(i+1), centre exactly F_p; infinite Schur rank,
    not central scalars, drives escape, and finite central pencils fail.
    The field hypothesis in higher dimension stays open.
-   *Wave 2 (job 13, single worker, audit pending):* conditional on scalar
+   *Wave 2 (job 13; independent model audit, job 16, PASSED with nine
+   certificates re-verified by separate code):* conditional on scalar
    S1, Conjecture U holds for every nonzero finite projective over a
    bilateral Ore domain, hence for every ring integrally Morita equivalent
    to one; no heredity, Noetherianity, central field or split image is
@@ -477,6 +478,7 @@ substantially better bounds and useful presentation costs remain open.
 | Common weighted-localization theorem | WRITTEN; MODEL-REVIEWED | Independently audited common induction, central-support composition and ordered-coordinate producer. |
 | Categorical localization theorem | WRITTEN; MODEL-REVIEWED | Gabriel-quotient form of the weighted theorem; nonzero-tail escape scope. |
 | Finite-Krull intrinsic candidate | WRITTEN; FRESH-CONTEXT AUDIT PASSED; PRIORITY OPEN | Sibling-fork audits plus one fresh-context model audit (Wave 1) passed; human review and Robson/Stafford 1976–77 originals outstanding. |
+| Conjecture U over S1 Ore domains (conditional) | WORKER PROOF; INDEPENDENT MODEL AUDIT PASSED | wave2-conjU-general.md and wave2-conjU-audit.md; dossier document pending; unrestricted simple-Noetherian U open. |
 | Fixed-anchor extension to Kdim R<=omega | WRITTEN; INDEPENDENT MODEL AUDIT PASSED | [Fixed-anchor gluing](docs/fixed-anchor-gluing.md), from the Wave 1 proof, passed a separate-context audit; human review and priority outstanding; arbitrary ordinals open. |
 | Controlled differential/quantum chart sources | WRITTEN; MODEL-REVIEWED | Differential coefficient polynomials have degree <=m+r-1, with r the localized module dimension; Weyl source degree <=m+2r-2. Scalar-moving hypothesis retained; general top charts open. |
 | Constructive Weyl descent | WRITTEN; MODEL-REVIEWED | Polarized all-subquotient normalization, effective finite models, corrected source grids and adaptive recursion; no executable implementation. |
