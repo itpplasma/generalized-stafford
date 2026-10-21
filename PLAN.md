@@ -45,6 +45,12 @@ outline shows that dropping the graded-domain condition indiscriminately fails.
 
 ## Next mathematical task
 
+The [frontier candidate report](docs/frontier-candidates-2026-10-21.md)
+records the broader literature exploration requested on 21 October. It proposes
+twisted-symbol and intrinsic Noetherian-domain targets, with separate matrix,
+quantitative and canonical-simplicity branches. These are unproved research
+candidates; they do not close any gate above or certify their originality.
+
 Write the full abstract proof dossier and review the changed degree-zero and
 localization bridges before new Lean development. Then establish the concrete
 applications and compare exact conclusions. This infrastructure commit performs
