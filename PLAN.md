@@ -449,8 +449,13 @@ than being worked around.
    gives simplicity of the canonical quantization eH_{1,-1/2}(W)e for all 19
    rank-two exceptional groups W=G_4..G_22 (1,011 exact standard
    characters; cyclic slices of orders 2–5 pass; G_4 matches the published
-   control; no counterexample). Independent audit (job 61) and family
-   priority check (job 62) are running; nothing is promoted yet.
+   control; no counterexample). *Priority (job 62):* G_4 and G_12 already
+   follow from prior results (G_12 from Balagović–Policastro,
+   arXiv:1011.4126, with Losev's criterion), so they must be excluded from
+   any novelty claim; no deciding result was found for the remaining 17
+   groups, and LMM keeps the exceptional family as a conjectural residual
+   branch (not a certificate of openness). The independent audit (job 61)
+   is running; nothing is promoted yet.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
