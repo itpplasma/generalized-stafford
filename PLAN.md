@@ -383,7 +383,8 @@ than being worked around.
    exceptional divisors, so alternating repairs cycle. Enlarged explicit
    choices repair this example and all earlier test modules. C1 is not
    refuted; a proof must use non-generic (existential) selection.
-   *Candidate proof, unaudited (job 64):* by explicit non-generic selection
+   *Proof, independent model audit PASSED (job 64; audit job 68, which also
+   checked every height-one prime and found a family attaining the bound):* by explicit non-generic selection
    (retained closed generators, element-wise mergers, a curve-valuation
    argument killing divisorial residual rank, product weights, nilpotent
    lifting), every finitely generated module over A_2(Q)[u,v]_(u,v)
