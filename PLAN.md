@@ -454,8 +454,14 @@ than being worked around.
    arXiv:1011.4126, with Losev's criterion), so they must be excluded from
    any novelty claim; no deciding result was found for the remaining 17
    groups, and LMM keeps the exceptional family as a conjectural residual
-   branch (not a certificate of openness). The independent audit (job 61)
-   is running; nothing is promoted yet.
+   branch (not a certificate of openness). *Independent model audit (job 61):
+   PASS for all 19 groups,* with independently reconstructed matrix groups
+   and character tables, all 1,011 spherical standard characters recomputed,
+   canonical parameter -1/2 on every reflection class, the degree
+   obstruction, every cyclic slice, and Losev's criterion with all
+   quantifiers. Status: WRITTEN, TWICE MODEL-AUDITED (G_5 and family); human
+   review open; new in the checked sources for 17 groups (all except G_4,
+   G_12), not certified new.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
