@@ -290,6 +290,13 @@ than being worked around.
    normal parameters and, by CRT, to finitely many central primes.
    U(sl_2) has classical Krull dimension two, outside this class; its
    primitive quotients satisfy C1 by classical bounds.
+   *Length two (job 38, unaudited):* a conditional chain fusion lemma holds,
+   but its direct iteration fails for R=A_2(Q)[u,v] localized at (u,v):
+   inverting u leaves torsion modules M_n=(R/vR)^n needing unboundedly many
+   generators (consistent with C1 at the prime vR), and composing the two
+   flag valuations is not flat (explicit tensor kernel for I=(u,v)R).
+   Neither witness refutes C1; all-module length-two C1 stays open, and a
+   proof must treat each height-one stratum, not only one flag.
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
