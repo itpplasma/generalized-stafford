@@ -202,6 +202,23 @@ The two goals, maximal generality and algebraic constructibility, are served
 by one proof stated in three layers plus examples. This is a planning
 proposal; none of its new claims is proved.
 
+- **Star target (speculative): inner comparison with overhead one.**
+  Let c(d)=min{m: R_R is a direct summand of (dR)^m}. A comparison uses
+  arbitrary maps dR->R; S1-type theorems realize it by inner maps
+  dx->h_j dx. Conjecture, for simple rings with a suitable comparison or
+  dimension theory: w(d)<=c(d)+1, with no extra term in the Artinian case.
+  Instances: division rings (w=1); regular d in simple Noetherian domains
+  (c=1, w<=2, Stafford); M_n(k) (c=w=ceil(n/rank d)); purely infinite
+  simple rings, where xdy=1 gives w<=2 at once (Ara–Goodearl–Pardo
+  characterization, recalled, not inspected). So the boundary of S1 is
+  comparison, not Noetherianity. The statement covers every nonzero d, is
+  Morita invariant where S1 is not, and lives in the categorical layer.
+  Commutative Forster–Swan pays overhead about Kdim; the claimed phenomenon
+  is that simplicity reduces it to one in every dimension. First tests:
+  rank-one d in M_3(A_1), the AGP characterization, and a simple ring that
+  is neither Noetherian nor purely infinite. Stafford's 1981 module-level
+  generation bounds must be compared; the candidate new content is the
+  inner, anchored, dimension-free form and its effective realization.
 - **Theorem A (general).** For simple right Noetherian R with large centre,
   every regular d, nonzero a and arbitrary B satisfy the affine identity,
   with the full module package. Three widenings of the finite-Krull
