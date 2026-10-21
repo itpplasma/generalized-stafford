@@ -449,7 +449,15 @@ consequences outside Stafford theory, otherwise C1–C3 may be three
 theories. The leading candidate is the Rees-algebra pole-order mechanism
 (C1 semiclassical cost), linking classical Poisson strata to quantum
 spectra. C2 is the least mature summit after the M_2(A_1) refutation and
-stays last until a precise repaired statement exists.
+stays last until a precise repaired statement exists. *Job 48 (unaudited):* the
+direct identification is refuted: C1's prime and rank data for the Weyl
+Rees algebra do not determine pole order (nu(x_1^2)=3 but nu(x_1^2+hbar)=2
+with identical rank profiles in A_1 and A_2; same-profile families have
+unbounded nu). What survives is coarser: Poisson simplicity controls
+homogeneous hbar-saturated two-sided ideals and proves Weyl simplicity,
+while pole order measures central-torsion thickness under a two-term
+factorization constraint. A unifying lemma would need a marked, filtered
+refinement of C1; none is established.
 
 Provenance is a publication obligation: some journals now require authors
 to describe AI contributions and their locations (Annals policy as
