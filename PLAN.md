@@ -461,7 +461,8 @@ than being worked around.
    obstruction, every cyclic slice, and Losev's criterion with all
    quantifiers. Status: WRITTEN, TWICE MODEL-AUDITED (G_5 and family); human
    review open; new in the checked sources for 17 groups (all except G_4,
-   G_12), not certified new.
+   G_12), not certified new. Dossier: [exceptional rank-two
+   simplicity](docs/exceptional-rank-two-simplicity.md).
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.

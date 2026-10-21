@@ -144,3 +144,7 @@ nodes:
     statement: Over a bilateral Ore domain with scalar S1, every finite projective has anchored width floor(n/r)+1, sharp, ceil(n/r) when r does not divide n, with integral Morita transfer.
     depends_on: [gst-compression]
     source: projective-anchored-width.md
+  - id: gst-exceptional-rank-two
+    statement: The canonical quantization of (h+h*)/W is simple for every rank-two exceptional complex reflection group W=G_4..G_22, by a spherical degree obstruction, cyclic slices and Losev's total-asphericity criterion; S1 and the module package follow.
+    depends_on: [gst-fixed-anchor]
+    source: exceptional-rank-two-simplicity.md
