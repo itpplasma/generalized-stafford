@@ -9,6 +9,17 @@ Weyl, Global and Symplectic results and reaches further classes. Preserve
 Stafford38 as a separate first paper. Its controlled Weyl source is stronger
 than the qualitative identity and remains an additional theorem.
 
+Containment is exact at the level of the main identities. Stafford38 is
+Stafford's Theorem 3.8, 1=dR+FdS in A_n(k), char k=0. A_n(k) is both D(A^n)
+and a filtered algebra with polynomial symbols, so Global and Symplectic
+each contain it, and Theorem 1 contains both. Only the fixed-source
+refinement F=ell^(deg d) is recovered by none of them; it is the Weyl
+benchmark for the constructive layer, not a gap in the generalization.
+Global's proof consumes Stafford38 on charts; the D(X) adapter here uses
+PBW and simplicity only, so Theorem 1 gives an independent proof. Theorem 1
+is Symplectic Target A without F_0=k and finite-dimensional pieces; novelty
+relative to Symplectic lies beyond commutative affine symbols.
+
 Explicit computability is a central objective. The eventual construction must
 return witnesses in the original algebra, exact reconstruction maps and
 independently checkable certificates. Seek degree, coefficient, sparsity and
@@ -27,6 +38,8 @@ This file owns research status. The written dossier starts at
 [docs/proof.md](docs/proof.md), with dependencies in
 [docs/proof-graph.yaml](docs/proof-graph.yaml). Model audits, human review,
 formal verification, correspondence and originality are separate obligations.
+Audits by forks of one controller share model and context; they are useful
+bug finders but count as correlated, not independent, review.
 No journal level or priority is established by a proof or an audit alone.
 
 ## Established written results
@@ -183,6 +196,54 @@ substantially better bounds and useful presentation costs remain open.
 | Written-to-Lean correspondence | CHECKED COMMUTATIVE BASELINE | Formal repository has 19 source-map cards, all 19 endpoints and checked declaration ownership. Broader written extensions are explicitly outside the map. |
 | Publication/Palomar | DEFERRED | Stable theorem scope, completed correspondence and human release decisions first; no submission performed. |
 
+## Target architecture
+
+The two goals, maximal generality and algebraic constructibility, are served
+by one proof stated in three layers plus examples. This is a planning
+proposal; none of its new claims is proved.
+
+- **Theorem A (general).** For simple right Noetherian R with large centre,
+  every regular d, nonzero a and arbitrary B satisfy the affine identity,
+  with the full module package. Three widenings of the finite-Krull
+  candidate, in decreasing confidence: regular d in simple Noetherian rings
+  (scratch Goldie extension; M_3(k) shows regularity is needed in the ring
+  form); ordinal Krull dimension (maximum formula, critical filtrations and
+  top finite length appear ordinal-valid and weights only descend, so first
+  locate where the categorical theorem uses finitely many weights; if
+  inessential, this is the full intrinsic conjecture); and a field-size
+  bound |k| > local length instead of an infinite centre.
+- **Theorem B (oracle form).** Write the induction with named oracles:
+  O1 active charts or quotient categories with finite-length data,
+  O2 simple composition types and Hom-spaces, O3 finite exceptional
+  lambda-sets for each escape, O4 lifting through colon and recursive calls.
+  Given oracles, witnesses follow in finitely many calls, and if every
+  source choice is "all lambda outside a finite set" then generic H works.
+  The good-H set is constructible but not automatically open
+  ((u,v)->(u,hu) hits (1,0) only at h=0), so genericity must come from O3,
+  not from one good specialization.
+- **Theorem C (effective classes).** In Groebner/normal-form classes with
+  centre k (Weyl, D(X), A_n(D), quantum tori, Laurent-Euler, simple affine-gr
+  quotients), O1-O4 are computable. For fixed H the identity is linear in
+  (u,v); random H plus one linear solve is a Las Vegas algorithm whose output
+  is checked by multiplication, with Schwartz-Zippel failure bounds. Sketch,
+  unverified: given Theorem B over all extensions K, Chevalley
+  constructibility and Noetherian induction on the input space give
+  computable uniform bounds D(delta), E(delta) for H and u,v.
+- **Conjecture.** D(delta)=O(delta). The x^m and product(x_i-1) lower
+  bounds, controlled charts m+r-1 and Stafford38's F=ell^(deg d) make it
+  natural and sharp; E is governed by membership bounds (doubly
+  exponential for AL Weyl).
+- **Examples** run the meta-algorithm with exact integral witnesses,
+  machine-checked identities and measured source count and degree:
+  A_1/A_n, D(X) for a smooth affine curve, k_q[Z^N], A_n(H),
+  Laurent-Euler, and M_n(A_1) or End(P) with regular d.
+
+Usefulness beyond unification: Theorem A would close the stable-structure
+line for simple Noetherian rings if new; the constructive layer extends
+effective Stafford, used for bases of free modules and flat outputs of
+linear time-varying systems over Weyl algebras, to D(X), difference and
+quantum settings.
+
 ## Active mathematical frontier
 
 The structural core is S1: for every nonzero d, some H,u,v satisfy
@@ -236,6 +297,10 @@ Use the [literature workflow](literature/README.md) and
 (61 distinct hashes), including the existing mailuefterl collection. PDF
 bytes, extracted text and the local manifest remain ignored. Zotero yielded
 no matching local items; no account reconfiguration was performed.
+
+For the constructive layer, check and ledger Quadrat–Robertz (bases of free
+modules over Weyl algebras via effective Stafford) and Hillebrand–Schmale
+(towards an effective Stafford theorem); both are recalled, not inspected.
 
 Stafford's finite-length prescribed-tail methods and dimension-one results
 are prior inputs. Generic Weyl membership bounds, constructive generation
