@@ -35,6 +35,35 @@ Conjecture 3.8, the matrix-rank formula and Azumaya algebras, and predict
 new bounds for U(g), quantum groups, polycyclic group algebras and
 D-modules on singular varieties.
 
+**Second summit: comparison and anchoring.** For any unital ring R and
+d in R let mu(d)=min{m: 1=sum_(i<=m) a_i d b_i} and
+mu_anch(d)=min{m: 1=d b_1+sum_(2<=i<=m) a_i d b_i}. Then R is simple iff
+mu<infinity for all d!=0, and mu<=mu_anch<=mu+1. Also mu(d)<=m iff
+1=X diag(d,...,d) Y, so mu(d)=min{m: 1 <~ m[d]} is algebraic Cuntz
+comparison; that comparison theory is prior and must be cited from primary
+sources. In A_n, mu(d)<=2 is Stafford's Theorem 3.1 with d_1=d_2=d, and
+mu(d)=2 for nonunits (adb=1 forces a scalar). Hence the entire content of
+Conjecture 3.8 is that anchoring is free: mu_anch=mu.
+
+| Ring | mu | mu_anch | gap |
+| --- | --- | --- | --- |
+| M_n(k), rank r | ceil(n/r) | ceil(n/r) | 0 |
+| A_n (Thm 3.1 + Conj. 3.8) | 2 | 2 | 0 |
+| Purely infinite simple, d not right invertible | 1 | 2 | 1 |
+
+*Anchoring conjecture (hypothesis).* In a stably finite simple ring
+(XY=1 implies YX=1 for square matrices; e.g. Noetherian), anchoring is
+free: mu_anch(d)=mu(d). The gap would detect infiniteness. The theory thus
+splits into two layers: comparison (how many terms; rank, integral slack,
+two-sided dimension as in Omega; Cuntz-semigroup theory) and anchoring
+(whether the first multiplier can be 1; Stafford-specific, invisible to
+ordinary comparison). Anchored comparison is generation of R/dR by the
+image of Rd, i.e. relative comparison over R/dR, the setting of the
+existing proof machinery. Omega concerns modules and mu elements; they meet
+at M=R/dR and are stated as two layers, not merged. Check anchored or
+relative comparison against Ara, Goodearl, Pardo and Perera (stable rank,
+exchange and purely infinite rings) before claiming it.
+
 **Proof template.** Noetherian induction on the two-sided spectrum. Inside
 one prime stratum, the existing Gabriel-localization and dimension descent
 in Q(R/P) nest all corrections into one slot through nonzero tails, because
