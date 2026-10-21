@@ -411,7 +411,8 @@ than being worked around.
    S governed by Jdim of its centre plus the length v(S) of prime chains with
    identical central contraction; it reproduces both localized Weyl models
    (generic term r+2) and Azumaya algebras. C1 stays the universal target.
-   *Relative torsion cyclicity (job 73, unaudited):* RC_1 and RC_2 hold via
+   *Relative torsion cyclicity (job 73; independent model audit PASSED, job 77,
+   with 113 PBW identities rechecked):* RC_1 and RC_2 hold via
    a relative fixed-anchor theorem for an Ore set of full elements with
    Gabriel kernels restricted to its torsion class, giving mu(M)<=s+1 over
    A_2(Q)[t]_(t) and mu(M)<=z+1 over A_2(Q)[u,v]_(u,v), sharp at the closed
@@ -420,7 +421,7 @@ than being worked around.
    length, as in Stafford's simple case; C1's two-sided-dimension term then
    matters only for non-local centres (Forster–Swan behaviour). C1' agrees
    with C1 on U(sl_2) and all its central quotients; a separating test is
-   (U(sl_2)[u,v]_(u,v))/(Omega+1). Audit (job 77) running.
+   (U(sl_2)[u,v]_(u,v))/(Omega+1).
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
