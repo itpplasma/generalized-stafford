@@ -212,6 +212,12 @@ proposal; none of its new claims is proved.
   locate where the categorical theorem uses finitely many weights; if
   inessential, this is the full intrinsic conjecture); and a field-size
   bound |k| > local length instead of an infinite centre.
+  Rank-graded width should replace "regular d". With anchored width
+  w(d)=min{m: 1=dv_0+sum_(j<m) h_j d v_j}, simplicity is w<infinity and S1
+  is w<=2. In M_n(k), w(d)=ceil(n/rank d) exactly, which is the M_3(k)
+  failure. Conjecture: for simple Noetherian R with quotient M_n(D) and d of
+  reduced rank r, w(d)<=ceil(n/r)+1. The lower bound ceil(n/r) holds by
+  subadditivity of reduced rank; r=n is S1. Test first in M_3(A_1).
 - **Theorem B (oracle form).** Write the induction with named oracles:
   O1 active charts or quotient categories with finite-length data,
   O2 simple composition types and Hom-spaces, O3 finite exceptional
@@ -221,6 +227,14 @@ proposal; none of its new claims is proved.
   The good-H set is constructible but not automatically open
   ((u,v)->(u,hu) hits (1,0) only at h=0), so genericity must come from O3,
   not from one good specialization.
+  Candidate O3 construction: an effective two-sided certificate
+  1=sum a_i d b_i gives h(t)=a_1+t a_2+...+t^(m-1) a_m. If R/dR (or the
+  top-weight test object) had s maximal obstructions, at most s(m-1)
+  scalars fail. At real tests the obstruction set is a finite union of
+  Schur spaces Hom(V,Q) of dimension >1, where the certificate makes each
+  functional nonzero for some t but not the evaluation injective at one t.
+  The repair needs a determinant-degree argument and enough parameters;
+  it bounds scalar trials, not deg u,v.
 - **Theorem C (effective classes).** In Groebner/normal-form classes with
   centre k (Weyl, D(X), A_n(D), quantum tori, Laurent-Euler, simple affine-gr
   quotients), O1-O4 are computable. For fixed H the identity is linear in
@@ -237,6 +251,16 @@ proposal; none of its new claims is proved.
   machine-checked identities and measured source count and degree:
   A_1/A_n, D(X) for a smooth affine curve, k_q[Z^N], A_n(H),
   Laurent-Euler, and M_n(A_1) or End(P) with regular d.
+
+Exposition: introduce S1 by width and simultaneous avoidance. Since
+dR+hdR=R iff hd lies in no maximal right ideal containing dR, simplicity
+gives one correction per obstruction and S1 one correction for all. With
+finitely many maximal obstructions, avoiding finitely many proper subspaces
+over infinite k already proves S1. This explains the mechanism; the
+finite-test escape lemma strictly generalizes it, and "finite-obstruction
+compression" is the existing weighted-localization theorem, not a new
+programme. Producing S1 without assuming simplicity would prove simplicity
+first, so a new simplicity criterion is deprioritized.
 
 Usefulness beyond unification: Theorem A would close the stable-structure
 line for simple Noetherian rings if new; the constructive layer extends
@@ -298,9 +322,11 @@ Use the [literature workflow](literature/README.md) and
 bytes, extracted text and the local manifest remain ignored. Zotero yielded
 no matching local items; no account reconfiguration was performed.
 
-For the constructive layer, check and ledger Quadrat–Robertz (bases of free
-modules over Weyl algebras via effective Stafford) and Hillebrand–Schmale
-(towards an effective Stafford theorem); both are recalled, not inspected.
+For the constructive layer, Leykin (2004), Hillebrand–Schmale (2001),
+Quadrat–Robertz (2007, 2014; Stafford/OreModules), Stafford's 1981
+Forster–Swan theory and Coutinho's basic-element papers are already in the
+ledger but not yet compared. Compare Leykin's algorithm and primitives first,
+before any constructive novelty claim.
 
 Stafford's finite-length prescribed-tail methods and dimension-one results
 are prior inputs. Generic Weyl membership bounds, constructive generation
