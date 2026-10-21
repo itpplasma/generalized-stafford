@@ -95,6 +95,41 @@ survey does not discharge them.
   finite-length cyclic compression. These do not by their stated hypotheses
   cover all torsion modules. The full Brookes–Groves I/II texts and the
   published Jaikin comparison remain outstanding source checks.
+- **Categorical dimension descent is prior.** J. C. Robson,
+  *Cyclic and faithful objects in quotient categories with applications to
+  Noetherian simple or Asano rings*, LNM 545 (1976), 151–172, DOI
+  [10.1007/BFb0080310](https://doi.org/10.1007/BFb0080310).
+  Only the publisher's [two-page preview](https://page-one.springer.com/pdf/preview/10.1007/BFb0080310)
+  was inspected: pp.151–152 use quotients by lower Krull dimension and describe
+  a cyclic submodule leaving a lower-dimensional quotient, yielding a
+  dimension-dependent generator bound. Pages 153–172 remain uninspected.
+  The full chapter's strongest lifting statements have neither been credited
+  nor excluded. Publisher metadata misidentifies the author as R. C. Robson;
+  the paper heading reads J. C. Robson. The finite-Krull candidate's originality
+  remains unresolved.
+- **Further ordinary-generator comparison.** R. M. Salem,
+  [*Skew Polynomial Rings Satisfying R-Bnd Property*](https://www.emis.de/ft/52793),
+  Portugaliae Mathematica 51 (1994), 63–69, defines ordinary torsion-generator
+  bounds on p.63. Preliminary results on p.64 and Proposition 3 on pp.66–67
+  retain dimension-dependent bounds for simple right Noetherian rings and
+  their Ore extensions; they do not state torsion cyclicity. Bellamy,
+  [arXiv:2510.19344v1, Section 2](https://arxiv.org/html/2510.19344v1#S2),
+  explicitly reproduces Stafford's 1976–77 dimension-dependent reductions.
+  This verifies that later author's account, not acquisition of the original
+  1976–77 texts. Neither comparison settles the candidate's priority.
+- **Weyl quantitative inputs.** Aschenbrenner–Leykin v5 Corollary 0.3 and
+  Proposition 5.13 bound every component of homogeneous syzygy generators by
+  3D(N,d). Together with this programme's unpublished Stafford38 fixed-source
+  theorem, two such Ore matches give the explicit
+  [affine degree baseline](../docs/affine-weyl-baseline.md). This is not a
+  separately verified published solution of the affine identity.
+  Dalbec–Sturmfels, [*Introduction to Chow Forms*](https://math.berkeley.edu/~bernd/chowforms.pdf),
+  Theorem 1.1 on p.38 and Corollary 2.1 on p.42, provide incidence and degree
+  properties used in [bounded normalization](../docs/effective-weyl-bounds.md).
+  These pages were inspected in the author-hosted scanned text. Applying the
+  Chow form to hyperplane rows gives degree deg(Y) in each row. The
+  characteristic-zero field extension and symplectic restriction are proved
+  in our argument rather than assumed from that source.
 
 These comparisons establish premises and limits. They do not establish
 originality of the central-finite, quantum or unified localization results.

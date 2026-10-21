@@ -5,6 +5,11 @@ $1=dU+(B+Ha)dV$, together with degree, coefficient and whole-presentation
 bounds. This note proves the finite algebraic reductions and exact formulas
 below. It does not yet construct bounded sources under the full hypotheses
 of the [structural theorem](proof.md).
+For ordinary Weyl algebras, [the chart algorithm](effective-weyl-algorithm.md)
+now supplies a terminating construction, while
+[the predecessor-based baseline](affine-weyl-baseline.md) supplies explicit
+global degree bounds. The wider ring classes and improved quantitative
+guarantees remain open.
 
 ## 1. Primary-source audit
 
@@ -89,7 +94,11 @@ A safe bound for the fixed-source coefficient matrix in Proposition 3.2 is
 
 Take `r<=min(2S,M)` in Proposition 3.3. For rational d,ell clear the relevant denominators first. This is deliberately loose; it is an explicit checkable baseline for distinguishing better special-certificate bounds from generic membership.
 
-**What is not solved:** source choice, a practical runtime bound, a sharp height bound, and any useful bound independent of the actual effective presentation. The linear-system dimensions already expose why 'effective' need not mean useful.
+This fixed-source proposition alone does not select a source. The separate
+[affine Weyl baseline](affine-weyl-baseline.md) supplies that step using our
+unpublished Stafford38 theorem. A practical runtime guarantee and sharp
+height bounds remain open; the linear-system dimensions show why effective
+construction need not be useful computation.
 
 ## 4. Exact reduction of bounded affine source search to rank-one feasibility
 
@@ -234,7 +243,12 @@ A further question is whether an analogous low-degree certificate exists for d=f
 
 ## 9. First hard gap and proposed next proof experiment
 
-The fixed-source quantitative baseline is complete **conditional on the fixed-source existence premise and a supplied source**. The genuinely unresolved quantitative bridge is:
+The fixed-source quantitative baseline is complete **conditional on the fixed-source existence premise and a supplied source**. For Weyl algebras,
+[polarized normalization](effective-weyl-normalization.md) and
+[the chart algorithm](effective-weyl-algorithm.md) now give a separate source
+construction, with [chart bounds](effective-weyl-bounds.md). The shorter
+[Stafford38-based route](affine-weyl-baseline.md) already gives global degree
+bounds. The unresolved bridge for the broader structural classes is:
 
 > From the structural support-descent proof, construct a finite computable family of admissible H (or Weyl source ell), prove generic membership over its parameter field with explicit degrees, and clear all localization denominators into a valid original-ring certificate without increasing a measured obstruction.
 

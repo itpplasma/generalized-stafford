@@ -128,11 +128,37 @@ proved. The generic short-word lemma needs an explicit
 scalar-moving hypothesis, supplied after a counterexample. General top
 charts lack the separating coordinates these constructions use.
 
+For ordinary Weyl algebras over computable characteristic-zero fields,
+[polarized normalization](docs/effective-weyl-normalization.md) now supplies
+those coordinates for every finite test family. One chart detects the top
+Bernstein dimension of every subquotient of a normalized module. Its geometric
+proof and finite-model implementation were audited in separate scopes.
+[The effective Weyl algorithm](docs/effective-weyl-algorithm.md) composes this
+with source grids and two-call descent, using only PBW/Groebner and division-ring
+linear algebra. The composition audit supplied an explicit colon-dimension
+argument and corrected joint versus individual rank-test counts. The recursion
+has depth n and at most 2^(n+1)-1 nodes. This is a written algorithm and proof,
+not an executable implementation or a practical runtime result.
+
+[Quantitative normalization](docs/effective-weyl-bounds.md) identifies the
+localized rank with Bernstein multiplicity and bounds the coordinate search
+and rational coordinate heights. The search bound uses degrees of ALL reduced
+support components, with a computable Fitting-ideal majorant; leading
+multiplicity alone cannot control lower-dimensional components. Both numerical
+refinements passed separate mathematical audits. They do not bound all later
+Ore arithmetic or the final certificate's bit complexity.
+
 [Effective reductions](docs/effective-construction.md) include the existing
 Aschenbrenner–Leykin Weyl degree baseline, explicit height bounds, bounded
 rank-one feasibility, generic specialization, reconstruction and relation
 transfer. The power-coordinate family d=x^m has a sharp source-order lower
-bound and linear-degree explicit witnesses. The full effective target is open.
+bound and linear-degree explicit witnesses. A separate
+[affine Weyl baseline](docs/affine-weyl-baseline.md) derives explicit global
+degree bounds and three bounded linear systems from our unpublished
+Stafford38 prescribed-source theorem and published Aschenbrenner–Leykin bounds.
+Thus mere Weyl computability or existence of a degree bound is not a new
+contribution. The full effective target across the structural classes,
+substantially better bounds and useful presentation costs remain open.
 
 ## Gates
 
@@ -148,8 +174,10 @@ bound and linear-degree explicit witnesses. The full effective target is open.
 | Categorical localization theorem | WRITTEN; MODEL-REVIEWED | Gabriel-quotient form of the weighted theorem; nonzero-tail escape scope. |
 | Finite-Krull intrinsic candidate | WRITTEN; FORK-AUDITED; PRIORITY OPEN | Dimension producer and categorical consumer audited by sibling forks; human review and primary-source priority check first. |
 | Controlled differential/quantum chart sources | WRITTEN; MODEL-REVIEWED | Differential coefficient polynomials have degree <=m+r-1, with r the localized module dimension; Weyl source degree <=m+2r-2. Scalar-moving hypothesis retained; general top charts open. |
+| Constructive Weyl descent | WRITTEN; MODEL-REVIEWED | Polarized all-subquotient normalization, effective finite models, corrected source grids and adaptive recursion; no executable implementation. |
+| Weyl quantitative comparison | WRITTEN; MODEL-REVIEWED | Rank=multiplicity, bounded Cayley chart search/heights, and predecessor-plus-AL global degree baseline; improved bounds and practical usefulness open. |
 | Full quantum/crossed-product theorem | WRITTEN; MODEL-REVIEWED | Source-free actual coordinate charts for all simple D*Z^N; opposite producer and torsion cyclicity included. |
-| Effective construction and bounds | OPEN | Proved suffix and baseline bounds do not yet compute controlled sources in the full structural classes. |
+| Effective construction across structural classes | OPEN | Weyl algorithms and bounds are written; the full filtered/crossed-product classes lack a comparable constructive producer. |
 | Literature and contribution comparison | OPEN | Exact classical finite-length and dimension-one predecessors identified; no novelty conclusion for the stronger results. |
 | Renamed commutative Lean replay | PASSED | Native full verifier passed at d6a0eaba9dbef273a324fed8e0018728f92296db; subsequent affine-left patch also passed. Formal repository owns exact revision evidence. |
 | Written-to-Lean correspondence | CHECKED COMMUTATIVE BASELINE | Formal repository has 19 source-map cards, all 19 endpoints and checked declaration ownership. Broader written extensions are explicitly outside the map. |
@@ -164,18 +192,22 @@ Stafford38's controlled source belongs to a stronger layer. The weighted
 localization theorem supplies a noncircular S1 producer; the filtered and
 coordinate classes instantiate its actual localization hypotheses.
 
-The next gap is constructive source selection. The finite chart index set
-alone does not compute active charts, simple quotients, Schur-space escape
-witnesses or bounded original-ring sources. Seek an explicit bounded family
-and certified selection procedure, accounting for input tail complexity as
-well as localized module dimension. Exhaustive witness enumeration and
-existing generic membership bounds do not close this objective.
+The constructive Weyl gap now has a written solution through polarized charts
+and finite rank tests. For the broader structural classes, a finite chart index
+set alone still does not compute active charts, simple quotients, Schur-space
+escape witnesses or bounded original-ring sources. Seek a comparable effective
+producer, accounting for input tail complexity and whole-presentation costs.
+Compare any proposed improvement with the shorter predecessor-plus-AL Weyl
+baseline, rather than treating mere computability as the breakthrough.
 
 First settle the finite-Krull candidate: check the primary Stafford
 (1976–1983), Robson (1976) and McConnell–Robson stable-structure sources for
 the d-independent S1 statement or its two-generation consequence, then
 obtain human reading of the categorical and dimension documents. Until then
 the special-class producers keep their own status and are not reframed.
+The additional Salem (1994) and Bellamy comparisons retain dimension-dependent
+bounds. Robson's full pp.153–172 and the original stable-structure texts remain
+uninspected; the bounded search settles neither priority nor a counterexample.
 
 In parallel, compare exact fixed-divisor and cyclicity conclusions against
 the full crossed-product literature. Jaikin-Zapirain already proves controlled

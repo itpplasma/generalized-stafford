@@ -218,6 +218,18 @@ bounds in source descent do not yet bound the witnesses in the original input
 size. Existing Weyl membership bounds already give a quantitative baseline
 once an admissible source is fixed.
 
+For ordinary Weyl algebras, [polarized normalization](effective-weyl-normalization.md)
+now gives finite coordinate models detecting all top-dimensional subquotients.
+[The constructive descent](effective-weyl-algorithm.md) uses these models,
+bounded source grids and finite rank tests to return original-ring witnesses.
+[Quantitative chart bounds](effective-weyl-bounds.md) identify localized rank
+with Bernstein multiplicity and bound the normalizing coordinate search.
+The shorter [affine baseline](affine-weyl-baseline.md) instead composes the
+independent Stafford38 prescribed-source result with two bounded Ore matches.
+It already yields explicit global degree bounds from published membership
+bounds. Better estimates, computational performance and effective producers
+for the broader ring classes remain separate questions.
+
 The full twisted-symbol and intrinsic simple-Noetherian-domain statements are
 not consequences of Theorem 1. Noncommutative quantum tori have no nonnegative filtration
 with commutative domain symbols: their unit generators must all have degree
@@ -310,3 +322,10 @@ crossed-product class. The fixed-first-divisor identity and torsion cyclicity
 require comparison with that stronger prior literature before any novelty
 claim; see the [source ledger](../literature/SOURCES.md). These written
 extensions are outside the present Lean theorem's scope.
+
+The [categorical version](categorical-localization.md) replaces fraction-ring
+charts by exact Gabriel quotients. A proposed application to finite integer
+right Krull dimension is written in [the intrinsic candidate](intrinsic-finite-krull.md).
+Its model-audit, human-review and unresolved classical-source comparison
+boundaries are recorded in PLAN; it is not promoted here as an established
+replacement for the structural theorems above.

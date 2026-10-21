@@ -42,7 +42,7 @@ nodes:
     source: proof.md
   - id: gst-compression
     statement: S1 gives prescribed-tail torsion compression, cyclicity and ideal generation.
-    depends_on: [gst-affine]
+    depends_on: []
     source: proof.md
   - id: gst-rank
     statement: Rank bounds, integral functionals, splitting, stable freeness and cancellation.
@@ -88,3 +88,35 @@ nodes:
     statement: Weyl coordinate localizations for arbitrary characteristic-zero division coefficients.
     depends_on: [gst-weighted, gst-coordinate]
     source: coordinate-producer.md
+  - id: gst-categorical
+    statement: Exact Gabriel quotients, torsion-section escape and categorical pencils give weighted S1 descent.
+    depends_on: []
+    source: categorical-localization.md
+  - id: gst-finite-krull-producer
+    statement: Finite integer deviation dimension gives exact quotient strata and finite top length.
+    depends_on: []
+    source: intrinsic-finite-krull.md
+  - id: gst-finite-krull-candidate
+    statement: Candidate affine theorem for simple right Noetherian domains of finite integer right Krull dimension; see PLAN gates.
+    depends_on: [gst-categorical, gst-finite-krull-producer, gst-compression]
+    source: intrinsic-finite-krull.md
+  - id: gst-controlled-charts
+    statement: Original-ring differential and quantum sources from finite division-ring models and central grids.
+    depends_on: []
+    source: controlled-chart-sources.md
+  - id: gst-weyl-normalization
+    statement: Polarized Weyl normalization supplies effective finite models detecting all top-dimensional subquotients.
+    depends_on: [gst-coordinate]
+    source: effective-weyl-normalization.md
+  - id: gst-weyl-quantitative-charts
+    statement: Chart rank equals Bernstein multiplicity; Cayley grids bound coordinate search and rational heights.
+    depends_on: [gst-weyl-normalization, gst-controlled-charts]
+    source: effective-weyl-bounds.md
+  - id: gst-weyl-algorithm
+    statement: Adaptive two-call Weyl descent returns affine certificates by bounded source grids and PBW computations.
+    depends_on: [gst-weyl-normalization, gst-controlled-charts, gst-categorical]
+    source: effective-weyl-algorithm.md
+  - id: gst-affine-weyl-baseline
+    statement: Imported unpublished Stafford38 fixed sources plus published AL syzygy and membership bounds give explicit affine degree bounds.
+    depends_on: []
+    source: affine-weyl-baseline.md
