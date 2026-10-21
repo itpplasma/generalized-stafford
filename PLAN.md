@@ -456,6 +456,14 @@ than being worked around.
    cannot replace intrinsic Kdim, so depth N+1 with N=Kdim(R/dR) is not
    obtained this way; only a coarse polynomial source-degree majorant is
    derived, and the linear bound remains a hypothesis.
+   *Linear source degree (job 60, unaudited):* an Ore-sandwich construction
+   avoids recursive tail growth and, assuming Stafford38's fixed-source
+   theorem, gives deg H<=10*delta in A_1 and deg H<=16*delta in A_2 for
+   affine inputs of degree delta, i.e. the conjectured linear bound
+   D(delta)=O(delta) in these ranks; x^m now returns the optimal degree m.
+   The sharper target deg H<=deg d fails for general affine inputs. 19 earlier
+   and 14 random inputs pass, with 56 identities checked in Plural; that the
+   finite directional sampler always succeeds is a hypothesis.
 
 ## Applications
 
