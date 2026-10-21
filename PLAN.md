@@ -135,6 +135,16 @@ The purely infinite branch is proved with the absorbing scale {0,omega}
 (AGP Thm 1.6). Unrestricted generic-rank comparison over Dedekind domains
 is false even at strict surplus (residue-rank drops), so K is a scoped
 comparison conjecture, not a universal rank formula.
+*Strict surplus (job 50, unaudited):* m*rho(d)>1 implies mu_anch(d)<=m is
+proved in classes (ii) (from conditional U), (iii) (smooth torus, for
+arbitrary smooth elements, using Corollary 5.8 of arXiv:2107.13850 for
+the comparison input) and (iv) (marked-complement Steinitz splitting;
+regularity is necessary by a residue-rank counterexample), and in class
+(i) for simple Artinian rings and integral Morita partners of S1 Ore
+domains, hence for Kdim<=omega domain bases via fixed anchor. Unrestricted
+class (i) is open: Goldie localization does not supply the integral
+comparison step. With lemma L, K is thus proved in three of its four
+classes.
 
 **C3. Local-to-global obstruction and reconstruction.** Find an intrinsic
 unstable obstruction theory, grown from the Gabriel-quotient machinery,
