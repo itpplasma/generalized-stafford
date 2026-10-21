@@ -530,7 +530,14 @@ unbounded nu). What survives is coarser: Poisson simplicity controls
 homogeneous hbar-saturated two-sided ideals and proves Weyl simplicity,
 while pole order measures central-torsion thickness under a two-term
 factorization constraint. A unifying lemma would need a marked, filtered
-refinement of C1; none is established.
+refinement of C1; none is established. *Job 59 (unaudited):* uniting C1 and K
+fails as an exact formula (already for k[t], M=R, d=1). A common upper-bound
+conjecture for module generation and full von Neumann regular elements can
+be stated, but it is equivalent to universal C1, does not recover K's
+nonregular branch or sharp Dedekind values, and predicts nothing new for
+U(sl_2), Azumaya or BFN algebras. The substantive missing mechanism is
+constrained comparison on prime strata (nonregular factorization plus
+stratum fusion).
 
 Provenance is a publication obligation: some journals now require authors
 to describe AI contributions and their locations (Annals policy as
