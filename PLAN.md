@@ -310,6 +310,16 @@ than being worked around.
    flag valuations is not flat (explicit tensor kernel for I=(u,v)R).
    Neither witness refutes C1; all-module length-two C1 stays open, and a
    proof must treat each height-one stratum, not only one flag.
+   *All strata (job 44, unaudited):* fixing a generic generating tuple
+   leaves only finitely many exceptional divisors, and each height-one DVR
+   argument works separately (conditional on scalar S1). The first
+   unsupported step is gluing: Goldie torsion can survive on every height-one
+   stratum, and for N=R/x_1R each affine candidate fails at a different
+   divisor, so infinite-field avoidance does not give one simultaneous
+   choice (two candidates do generate N; C1 not refuted). The precise
+   missing statement is a one-extra-slot simultaneous gluing lemma across
+   finitely many exceptional divisors; its conditional consequence is
+   proved.
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
