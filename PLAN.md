@@ -87,7 +87,9 @@ criterion fails for polynomial families but holds in the global
 hbar-adic completion. Two smooth families with singular projective
 boundary have polynomial cost 1, while a smooth quartic with nonconstant
 units still fails cost 1, so units alone do not decide the boundary
-obstruction.
+obstruction. *Audit (job 41):* all these claims PASSED with independent
+exact code, and the unrestricted lower bound improves to nu(x^m)>=m+3 for
+m>=4; the 2m-1 equality is open for m>=5.
 
 | Setting | Generation | Overhead |
 | --- | --- | --- |
@@ -322,6 +324,15 @@ than being worked around.
    the target is parameter-controlled descent with image constraints.
    Canonical simplicity is proved for subfamilies (nilpotent covers,
    Kleinian, quiver cases; slice claims tentative) and open in general.
+   *Rank one (job 42, unaudited):* for rank-one quantized Coulomb branches
+   (generalized Weyl algebras), exact image constraints inside the localized
+   difference-operator ring give a parameter-controlled descent: S1 for every
+   nonzero input at the simple parameters (Bavula's criterion; repeated roots
+   allowed, nonzero integral root differences obstruct), with coefficients
+   reconstructed inside the branch and 43 exact certificates. Since these
+   algebras have Krull dimension one, S1 itself is also deducible from
+   Stafford 1977 Thm 2.2; the new content is the descent template, which
+   fails unchanged in higher rank (finite-length descent breaks).
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
