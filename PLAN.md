@@ -9,6 +9,31 @@ formally proved in Lean by Stafford38. This programme aims at the most
 general principle behind it. Everything below is a target, an instance,
 proof machinery or a test of the summit; nothing new here is yet proved.
 
+**Overarching vision: universal compression and reconstruction
+(research objective, not a theorem).** Determine, for a broad intrinsically
+characterized class of additive or exact categories, the minimal number of
+copies of a morphism needed to represent another by compositions and sums,
+including prescribed-source constraints; give a structural comparison-and-
+obstruction criterion for optimality; and construct exact certificates
+whenever effective data exist. For f:P->Q the framed width is the least m
+with id_Q=f b_0+sum_(i=1)^(m-1) a_i f b_i (b_i:Q->P, a_i:Q->Q); P=Q=R_R
+and f=left multiplication by d recover anchored width. The relative width
+W(g|f)=min{m: g=sum_(i<=m) a_i f b_i} needs no simplicity. The marked
+morphism is part of the data: unmarked Morita equivalence changes widths.
+Defining width is not the discovery; the target is one principle that
+computes or sharply bounds it across these settings. Omega and the
+anchoring conjecture below are the current concrete candidates.
+
+| Horizon | Target | Status and first test |
+| --- | --- | --- |
+| I | S1 for every simple right Ore domain, without Noetherianity, dimension, filtration or infinite centre | Conjecture. S1 passes to injective directed unions (A_infinity(k) is non-Noetherian and satisfies S1), so the question is an intrinsic mechanism. Test the infinite-field hypothesis on simple skew Laurent PIDs with finite centre, and non-Noetherian simple Ore domains that are not unions of known cases. |
+| II | Rank-sensitive anchored width <= floor(s/r)+1 for simple bilateral Noetherian R, Q(R)=M_s(D) | [Matrix anchored width](docs/matrix-anchored-width.md) proves ceil(n/r)+1 for all nonzero d in M_n(A), A a simple Noetherian hereditary S1 domain, so for M_n(A_1); model audit only; floor form open when r does not divide n. |
+| III | Universal framed comparison and lifting in additive/exact categories, recovering Cuntz comparison, Stafford compression, matrix rank, cancellation and prescribed sources | Programme. Compare with recent Cuntz-semigroup theory for rings (a 2025 Selecta paper and a 2026 Ara–Perera–Quingles preprint on stable-rank-one comparison and cancellation, both cited secondhand and not inspected). Derived settings add homotopy-coherent lifting obstructions. |
+| IV | Constructive compression with optimality, cost controlled by intrinsic obstruction complexity | Runs in parallel and constrains I–III; universal existence must be separated from effective realizations, which need decidable equality and membership. |
+
+New simplicity criteria remain a secondary goal: certificates for every
+nonzero d imply simplicity, but any producer must not assume it in disguise.
+
 **Summit, master principle Omega (conjecture).** Generation overhead is
 paid in two-sided dimension; one-sided dimension costs nothing. For a
 Noetherian ring R and finitely generated M,
