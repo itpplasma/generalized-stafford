@@ -355,6 +355,9 @@ simultaneous cancellation with the marked embedding and polynomial lattice
 retained, and it must contain a genuinely two-dimensional step. Work lives in
 [JC2](https://github.com/itpplasma/jc2) (intake and falsifier recorded
 there) and [DC2](https://github.com/itpplasma/dc2), under their own plans.
+The JC2 agent ran the proposed principal-part falsifier on 21 October: it
+was vacuous, since in a mixed frame v(X-F(Y))=v(X)<0 for every polynomial F,
+so there is no cancellation parameter; JC2 parked this transfer.
 
 ## Consolidated simple layer
 
