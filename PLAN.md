@@ -158,6 +158,25 @@ than being worked around.
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
 
+## Applications
+
+The programme's physics motivation is quantization itself: when passing
+from commuting classical observables to [x,p]=i hbar collapses nonstable
+algebraic obstructions. What collapses is the number of algebraic
+generators and stable-range overhead, not phase-space dimension, states or
+entanglement. Algebraic simplicity does not imply a unique vacuum or
+absence of superselection sectors, and identities of formal operators do
+not by themselves hold for unbounded Hilbert-space operators with domains.
+Supersymmetric field theories supply mathematical test families, not
+physical evidence or motivation.
+
+| Track | Relevance | Stage | First concrete target |
+| --- | --- | --- | --- |
+| Quantized Coulomb branches (BFN) | structural mathematics; 3d N=4 test family | 4 (C3) | abelianization embeds them in localized difference operators, a crossed product covered by our producer (embedding recalled, to verify); descend to the branch, starting with abelian/Kleinian cases; track the canonical parameter, since special parameters are not simple |
+| Smooth noncommutative torus A_theta^infinity | quantum Hall, magnetic translations; experimentally realized | 3 (C2), Horizon I | the algebraic quantum torus is a domain without idempotents, so Bloch-bundle projections live only in completions; seek a Stafford-type theorem for the simple non-Noetherian smooth torus and compare with Putnam's stable rank one; compression alone does not determine Hall conductance |
+| Linear plasma systems on D(algebraic torus) | computational physics | 5 (effective) | Fourier-truncated toroidal equilibria give Laurent coefficients, covered by Theorem 1; compute certified minimal gauge-free potential parametrizations (poloidal–toroidal as prototype) for a cold-plasma or linear MHD model and compare complexity; usefulness is a hypothesis |
+| Feynman-integral D-modules | particle-physics computation; secondary | 5 | holonomic cyclicity is classical and holonomic rank is unchanged; only controlled degree and coefficient bounds could add value (Henn–Pratt–Sattelberger–Zoia as entry point) |
+
 ## Scope and authority
 
 This file owns research status. The written dossier starts at
