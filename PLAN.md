@@ -190,6 +190,34 @@ physical evidence or motivation.
 | Certified Hofstadter gaps on the quantum torus | quantum Hall spectra; observable | 3, 5 | H=U+U*+V+V*: prove (H-E)^2-gamma^2 = sum a_i* a_i exactly in the algebraic torus, valid in every *-representation including the C* completion; archimedean noncommutative Positivstellensatz (Schmüdgen, Cimprič; recalled, to verify) suggests strict positivity suffices; SDP plus exact rational rounding at irrational flux. A positivity, not ideal-membership, certificate; the Chern number C(P_F) needs the analytic Fermi projection and is the next step |
 | Feynman-integral D-modules | particle-physics computation; secondary | 5 | holonomic cyclicity is classical and holonomic rank is unchanged; only controlled degree and coefficient bounds could add value (Henn–Pratt–Sattelberger–Zoia as entry point); compare with NeatIBP and Griffiths–Dwork/Macaulay-matrix methods, not naive Groebner elimination |
 
+## Paper map (tentative; not a release decision)
+
+Publication stays deferred under this repository's rules; venues are
+Chris's decision once theorem scope is stable. Planned split, if the
+results are obtained:
+
+| Paper | Content | Fed by |
+| --- | --- | --- |
+| I Foundation | Stafford's Conjecture 3.8 and the prescribed-source theorem, with the Lean development | Stafford38 (independent; submitted first) |
+| II Structure | dimension-independent generation in simple Noetherian rings: intrinsic S1, Conjecture U, C1 on simple strata | Stages 0–1, 2 |
+| III Summit | one mechanism with consequences beyond Stafford theory (C1 with C3, C2 only if made precise) | Stages 2–4 |
+| IV Construction | certified algorithms, quantitative bounds and demonstrations | Stage 5 |
+
+Physics results go separately to physics venues. Level of ambition: the
+realistic target is Paper II; Paper III requires a lemma or invariant that
+explains Stafford compression intrinsically AND has independent
+consequences outside Stafford theory, otherwise C1–C3 may be three
+theories. The leading candidate is the Rees-algebra pole-order mechanism
+(C1 semiclassical cost), linking classical Poisson strata to quantum
+spectra. C2 is the least mature summit after the M_2(A_1) refutation and
+stays last until a precise repaired statement exists.
+
+Provenance is a publication obligation: some journals now require authors
+to describe AI contributions and their locations (Annals policy as
+reported secondhand, to verify). Keep, per result, which job or agent
+proposed, proved and audited what, with report paths and revisions, plus
+the Lean development where one exists.
+
 ## Scope and authority
 
 This file owns research status. The written dossier starts at
