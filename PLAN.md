@@ -166,7 +166,19 @@ than being worked around.
    New relative to Robson 1976 and Stafford 1976–78 (wider literature
    unchecked): S1 for simple domains of finite Krull dimension >=2 and
    Kdim<=omega, the synchronized and fixed-anchor descent, and sharp
-   Conjecture U. C1 remains unresolved. C1 is partly prior: Warfield's fully bounded branch, Goodearl's
+   Conjecture U. C1 remains unresolved.
+   *Post-1978 search (job 21):* no inspected source gives S1, all-torsion
+   cyclicity or prescribed-first two-generation for simple Noetherian
+   domains of Kdim>=2. Stafford (1982) states S1 in dimension one;
+   Caro–Levcovitz (2010) prove unprescribed two-generation for
+   E_n=Frac(K[[x]])<d> and call general simple-Noetherian two-generation a
+   conjecture; Stafford (1978, §5) asserts two-generation for Shamsuddin's
+   simple ring of infinite Krull dimension; Warfield (1980, Thm 4.2) gives
+   stable range 2 in Krull dimension at most one; Bellamy (2026) lists Weyl
+   torsion cyclicity as open. Still unobtained: McConnell–Robson Ch. 11
+   body and notes, Warfield's generator originals (LNM 700, 734), Bavula
+   (1996, An. Şt. Univ. Ovidius Constanţa 4(2) 7–21) and Byun (1993, Comm.
+   Algebra 21, 991–998, DOI 10.1080/00927879308824602). C1 is partly prior: Warfield's fully bounded branch, Goodearl's
    conditional J-spectrum bound and the dimension-equality cases follow from
    published results; the universal replacement of one-sided by
    prime-chain dimension with the stated rounding remains the open claim
