@@ -383,6 +383,14 @@ than being worked around.
    exceptional divisors, so alternating repairs cycle. Enlarged explicit
    choices repair this example and all earlier test modules. C1 is not
    refuted; a proof must use non-generic (existential) selection.
+   *Candidate proof, unaudited (job 64):* by explicit non-generic selection
+   (retained closed generators, element-wise mergers, a curve-valuation
+   argument killing divisorial residual rank, product weights, nilpotent
+   lifting), every finitely generated module over A_2(Q)[u,v]_(u,v)
+   satisfies mu(M)<=max{r+2,z+1} (r generic, z closed-point rank),
+   conditional on scalar S1. This implies C1 here and is SHARPER at the
+   generic stratum (r+2 instead of C1's r+3), suggesting C1's dimension term
+   is not sharp. Audit (job 68) and a sharp-overhead study (job 69) run.
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
