@@ -100,7 +100,16 @@ survey does not discharge them.
   and ideals of simple Noetherian rings*, BLMS 8 (1976) 168–173, DOI
   10.1112/blms/8.2.168 (6 pp.); `literature/pdfs/nextcloud/stafford1977.pdf`,
   *Stable structure of noncommutative Noetherian rings*, J. Algebra 47
-  (1977) 244–267, DOI 10.1016/0021-8693(77)90224-1. Comparison pending.
+  (1977) 244–267, DOI 10.1016/0021-8693(77)90224-1. Full comparison in
+  `.lake/research/active/wave3-stafford7677.md`. S76 Thm 1.3 (completely
+  faithful Noetherian modules of Kdim n < Kdim R need n+1 generators),
+  Cor 1.5 (right ideals: n+1 with any essential prescribed generator).
+  S77 Prop 2.1 element-wise dimension reduction; Thm 2.2 shortening for
+  modules of Kdim n-1 (gives S1 when R/dR has finite length); Thms 2.4–2.6
+  ideal and unimodular shortening, sr<=Kdim+1 under ideal invariance;
+  Thm 4.1 prescribed-tail affine unimodularity; Thms 4.3, 4.5 splitting and
+  cancellation; Thm 6.5, Cor 6.6 five generators in A_n(D). Neither paper
+  states S1 in Kdim >=2.
 - **Robson 1976, full text inspected 21 October 2026** (local
   `literature/pdfs/nextcloud/robson1976.pdf`, ignored). Theorem 4.3 (p.166):
   simple Noetherian R of finite Kdim n; Noetherian modules of Kdim m<n have
