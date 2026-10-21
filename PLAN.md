@@ -258,9 +258,11 @@ than being worked around.
    over every simple bilateral Noetherian ring of right Krull dimension one,
    with no central-field hypothesis and no domain assumption, by integral
    uniform-column compression; this covers the characteristic-two Lorenz
-   ring. Certificates for n=2,r=1 and n=4,r=3 pass exact arithmetic. Its
-   relation to Stafford 1977's finite-length shortening needs checking for
-   priority. Higher-dimensional Lorenz cases need an explicit
+   ring. Certificates for n=2,r=1 and n=4,r=3 pass exact arithmetic.
+   Independent model audit (job 43) PASSED, and found that the existence
+   statement follows from Stafford 1977's finite-length theorem plus
+   standard algebra; only the rank-sensitive formulation and its sharp
+   count may be new. Higher-dimensional Lorenz cases need an explicit
    torsion-compression input.
    *Beyond omega (job 14, single worker, unaudited):* an explicit simple
    bilateral Noetherian domain with infinite central field and Kdim>=omega+2
