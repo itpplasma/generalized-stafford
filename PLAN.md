@@ -414,8 +414,19 @@ than being worked around.
    21 standard modules give five spherical formulas whose degrees (numerator
    <=15, denominator 18) force eM=0 for every finite-dimensional
    H_{1,c}(G_5)-module, so U_X has no finite-dimensional modules and, with
-   the leaf exclusions, is simple. Independent audit and priority check
-   are running; nothing is promoted until both report.
+   the leaf exclusions, is simple. *Independent model audit (job 53):
+   PASS,* with its own exact matrix, character, Molien and PBW code: the
+   canonical quantization is U=eH_{1,-1/2}(G_5)e, all 21 characters and
+   lowest weights (GGOR Euler shift) agree, degree 15<18 forces eM=0, and
+   the slice exclusions with Losev's total-asphericity criterion give
+   simplicity. *Priority (job 54):* the checked sources (LMM, Bellamy,
+   Losev, Losev–Shelley-Abrahamson, Griffeth–Juteau, Thiel/CHAMP) do not
+   settle this spherical t=1 case; LMM leaves exceptional groups as a
+   conjectural residual branch, LSA covers exceptional Coxeter groups,
+   Griffeth–Juteau treat the polynomial head and Thiel restricted t=0
+   algebras. Status: WRITTEN, MODEL-AUDITED; unresolved in the checked
+   sources but not certified new; human review open. One case of Losev's
+   conjecture, not C3 in general.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
