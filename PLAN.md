@@ -336,6 +336,15 @@ than being worked around.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
+   *Fixed-anchor algorithm (job 40, unaudited):* an explicit PBW/Groebner
+   implementation of fixed-anchor gluing for A_n using GK dimension, depth
+   at most n, d unchanged, with a finite full-source-family fallback;
+   prototypes for A_1 and A_2 produced 21 exact certificates, each checked
+   independently in Singular/Plural (powers, x^2+D, random and affine
+   inputs). For x^m it returns deg H=2m versus the optimal m. GK dimension
+   cannot replace intrinsic Kdim, so depth N+1 with N=Kdim(R/dR) is not
+   obtained this way; only a coarse polynomial source-degree majorant is
+   derived, and the linear bound remains a hypothesis.
 
 ## Applications
 
