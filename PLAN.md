@@ -516,7 +516,8 @@ than being worked around.
    Losev–Shelley-Abrahamson's Coxeter groups: canonical simplicity holds for
    (h+h*)/W for EVERY exceptional complex reflection group W (model-audited;
    novelty not certified). Open within this class: G(m,p,n) with p>1
-   (job 72 running).
+   (job 72 running). Dossier: [exceptional higher-rank
+   simplicity](docs/exceptional-higher-rank-simplicity.md).
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.

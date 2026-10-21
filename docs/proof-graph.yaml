@@ -148,3 +148,7 @@ nodes:
     statement: The canonical quantization of (h+h*)/W is simple for every rank-two exceptional complex reflection group W=G_4..G_22, by a spherical degree obstruction, cyclic slices and Losev's total-asphericity criterion; S1 and the module package follow.
     depends_on: [gst-fixed-anchor]
     source: exceptional-rank-two-simplicity.md
+  - id: gst-exceptional-higher-rank
+    statement: The canonical quantization of (h+h*)/W is simple for the nine non-Coxeter exceptional groups of rank at least three, by the repaired degree obstruction and essential-slice induction from lower rank; with the rank-two theorem and prior Coxeter results, for every exceptional complex reflection group.
+    depends_on: [gst-exceptional-rank-two]
+    source: exceptional-higher-rank-simplicity.md
