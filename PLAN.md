@@ -479,6 +479,15 @@ than being worked around.
    review open; new in the checked sources for 17 groups (all except G_4,
    G_12), not certified new. Dossier: [exceptional rank-two
    simplicity](docs/exceptional-rank-two-simplicity.md).
+   *Higher-rank candidate, unaudited (job 67):* simplicity of
+   eH_{1,-1/2}(W)e for all nine non-Coxeter exceptional groups of rank >=3
+   (G_24, G_25, G_26, G_27, G_29, G_31, G_32, G_33, G_34): 525 spherical
+   standard characters pass the degree obstruction, all 70 proper parabolic
+   classes pass the essential-slice condition, with repairs for non-integral
+   Euler weights and parabolics of rank >2. It uses CHEVIE character data.
+   With the rank-two family and Losev–Shelley-Abrahamson's exceptional
+   Coxeter groups this would cover every exceptional complex reflection
+   group. Independent audit (job 70) and priority check (job 71) run.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
