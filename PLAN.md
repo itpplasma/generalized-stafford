@@ -488,7 +488,15 @@ than being worked around.
    Euler weights and parabolics of rank >2. It uses CHEVIE character data.
    With the rank-two family and Losev–Shelley-Abrahamson's exceptional
    Coxeter groups this would cover every exceptional complex reflection
-   group. Independent audit (job 70) and priority check (job 71) run.
+   group. *Priority (job 71):* no inspected source settles any of the nine;
+   all lie in LMM's conjectural exceptional residual branch; the published
+   GGJL tables (2017, absent from its arXiv version) leave half-integer
+   candidates and do not prove the invariant vanishing. For imprimitive
+   groups, G(m,1,n) is a prior affine-quiver consequence, while G(m,p,n)
+   with p>1 is described by LMM as anticipated, not proved. So, if the
+   audit passes, the remaining part of Losev's conjecture for (h+h*)/W over
+   complex reflection groups would be the imprimitive family G(m,p,n),
+   p>1. Independent audit (job 70) is running.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
