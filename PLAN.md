@@ -17,7 +17,9 @@ does not meet this objective. Minimum generator count can increase every
 other cost; useful algorithms must measure the whole presentation.
 
 The intrinsic horizon is the affine identity for every simple bilateral
-Noetherian domain over an infinite central field. It remains conjectural.
+Noetherian domain over an infinite central field. The finite right Krull
+dimension case is now a written, model-audited candidate (below); the
+general statement remains conjectural, and the candidate is not established.
 The cocycle-twisted-symbol target is also broader than the currently proved
 structural hypotheses. Neither is an established culmination of the programme.
 
@@ -92,6 +94,35 @@ crossed-product
 theorem supplies qualitative existence for arbitrary inputs; it does not
 supply these controlled sources or establish practical performance.
 
+The [categorical localization theorem](docs/categorical-localization.md)
+replaces fraction rings by exact Gabriel quotients. Local tests need finite
+length only at the largest surviving weight; source escape uses ordinary
+torsion of the uniform section modules, not their simplicity or
+projectivity of F(R). Its algebra passed an agent audit in the nonzero-tail
+scope (b!=0 is required in the escape lemma).
+
+The [finite-Krull candidate](docs/intrinsic-finite-krull.md) applies it to
+every simple right Noetherian domain with an infinite central field and
+finite right Krull dimension: S1, the full affine identity, torsion
+cyclicity and the prescribed-element ideal conclusion. The dimension
+producer kills the localizing class of modules whose finitely generated
+submodules have dimension below e, not the literal dimension condition.
+Dimension and categorical audits passed separately. If confirmed, the
+filtered, central-finite and crossed-product producers become corollaries
+of finite dimension. Not promoted: all audits so far are forks of one
+controller, no human has read it, and priority against Stafford, Robson and
+McConnell–Robson is unresolved. Robson (1976) uses the same
+dimension-quotient strategy with a dimension-dependent generator bound.
+A regular-d, arbitrary nonzero-a Goldie extension and its audit exist only
+as ignored scratch; d must be regular, as an M_3(k) example shows.
+
+[Controlled chart sources](docs/controlled-chart-sources.md) give explicit
+original-ring sources in differential charts: for r essential charts and a
+tail of order m, degree at most m+r-1 on the grid {0,...,r}, plus a quantum
+interpolation analogue. The generic short-word lemma needs an explicit
+scalar-moving hypothesis, supplied after a counterexample. General top
+charts lack the separating coordinates these constructions use.
+
 [Effective reductions](docs/effective-construction.md) include the existing
 Aschenbrenner–Leykin Weyl degree baseline, explicit height bounds, bounded
 rank-one feasibility, generic specialization, reconstruction and relation
@@ -109,6 +140,9 @@ bound and linear-degree explicit witnesses. The full effective target is open.
 | Concrete structural applications | WRITTEN; MODEL-REVIEWED | Application proofs; geometric Lean adapters remain absent; broad PBW source boundary retained. |
 | Rank and cancellation suffix | WRITTEN; MODEL-REVIEWED | Explicit functionals and shears; no Noetherianity needed here; opposite S1 retained where used. |
 | Common weighted-localization theorem | WRITTEN; MODEL-REVIEWED | Independently audited common induction, central-support composition and ordered-coordinate producer. |
+| Categorical localization theorem | WRITTEN; MODEL-REVIEWED | Gabriel-quotient form of the weighted theorem; nonzero-tail escape scope. |
+| Finite-Krull intrinsic candidate | WRITTEN; FORK-AUDITED; PRIORITY OPEN | Dimension producer and categorical consumer audited by sibling forks; human review and primary-source priority check first. |
+| Controlled differential/quantum chart sources | WRITTEN; MODEL-REVIEWED | Explicit degree m+r-1 sources with scalar-moving hypothesis; general top charts open. |
 | Full quantum/crossed-product theorem | WRITTEN; MODEL-REVIEWED | Source-free actual coordinate charts for all simple D*Z^N; opposite producer and torsion cyclicity included. |
 | Effective construction and bounds | OPEN | Proved suffix and baseline bounds do not yet compute controlled sources in the full structural classes. |
 | Literature and contribution comparison | OPEN | Exact classical finite-length and dimension-one predecessors identified; no novelty conclusion for the stronger results. |
@@ -132,6 +166,12 @@ and certified selection procedure, accounting for input tail complexity as
 well as localized module dimension. Exhaustive witness enumeration and
 existing generic membership bounds do not close this objective.
 
+First settle the finite-Krull candidate: check the primary Stafford
+(1976–1983), Robson (1976) and McConnell–Robson stable-structure sources for
+the d-independent S1 statement or its two-generation consequence, then
+obtain human reading of the categorical and dimension documents. Until then
+the special-class producers keep their own status and are not reframed.
+
 In parallel, compare exact fixed-divisor and cyclicity conclusions against
 the full crossed-product literature. Jaikin-Zapirain already proves controlled
 stable TWO-generation throughout the simple D*Z^N class, and affine corrections
@@ -139,8 +179,8 @@ chosen in the original ring for localized targets. Neither two-generation nor
 localization-based lifting is a new contribution of this programme. The
 precise stronger output and proof comparison remain open.
 
-The intrinsic simple-Noetherian-domain conjecture and arbitrary twisted-symbol
-producer remain open. Ordinary coefficient-point complements are not Ore even
+The intrinsic conjecture beyond finite Krull dimension and the arbitrary
+twisted-symbol producer remain open. Ordinary coefficient-point complements are not Ore even
 in one quantum pair; the explicit obstruction defeats that localization route,
 not quantum geometry. Clearing a division-localized certificate cannot turn
 a nonzero coefficient into 1. The established coordinate descent avoids that

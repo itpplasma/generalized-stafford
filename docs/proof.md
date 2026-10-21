@@ -113,6 +113,14 @@ $$
 \quad\text{for some }H,u,v\in R.
 $$
 
+Equivalently, for every nonzero $d$, a single commutator suffices:
+$dR+[H,d]R=R$. Indeed $Hd=dH+[H,d]$, so
+$dR+HdR=dR+[H,d]R$ in every ring. Simplicity already gives
+$1=\sum_i h_i d v_i$ and therefore
+$dR+\sum_i[h_i,d]R=R$. The additional content of (S1) is the choice of
+one $H$. The commutator image is generally not a right ideal, so the finite
+family cannot be absorbed into one commutator merely by taking its sum.
+
 A right-module element is torsion if it has a nonzero right annihilator.
 The Ore condition makes torsion elements a submodule: annihilators have
 nonzero common right multiples, and $rs=bt\ne0$ transfers an annihilator
