@@ -320,6 +320,15 @@ than being worked around.
    missing statement is a one-extra-slot simultaneous gluing lemma across
    finitely many exceptional divisors; its conditional consequence is
    proved.
+   *Architecture (job 45, unaudited):* Stafford 1981 pays one generator per
+   one-sided dimension in its residual critical-module descent (Prop 3.4 to
+   Thm 3.1, pp.321–327); patch continuity is §4. Numerical propagation along
+   proper prime specializations is proved, and fixed-anchor nesting replaces
+   repeated slot spending in the simple-domain setting, but no integral
+   relative prime-stratum lemma follows. Open dependencies of a general C1
+   proof: generic small-rank compression (first gap; includes unresolved
+   simple-ring cases), preservation of finite tests, and boundary fusion
+   (the job 44 gluing lemma; the Weyl–cusp tensor kernel is its test).
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
