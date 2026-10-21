@@ -23,6 +23,9 @@ The proof constructs the quotient categories required by the
 [categorical localization theorem](categorical-localization.md). It supplies
 the dimension input independently of that theorem's source-selection and
 colon arguments.
+Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
+content is dimension-independent affine S1, torsion cyclicity and prescribed-first
+two-generation beyond dimension one; later literature remains unchecked.
 
 ## 1. Finite dimension and exact sequences
 
@@ -56,6 +59,10 @@ Serre subcategory: it is closed under subobjects, quotients and extensions.
 Define a class of arbitrary modules by
 
     T_<e={M : every finitely generated submodule of M has Kdim<e}.
+
+This is the classical localizing kernel C_alpha (Robson 1976, p.162,
+applied in Theorem 4.3, p.166), based on Gordon–Robson
+(1974, *The Gabriel dimension of a module*, as cited there).
 
 This definition extends S_<e to a localizing subcategory of Mod-R.
 Submodules preserve its defining property. For a quotient, lift a finite
@@ -124,6 +131,9 @@ F_e. For an e-critical factor C, F_e(C) is nonzero. Every nonzero submodule
 L of C has `Kdim(C/L)<e`, so `F_e(L)=F_e(C)`. Subobject lifting now shows
 that F_e(C) is simple. Exactness applied to the finite critical filtration
 therefore proves that F_e(M) has finite length.
+This finite-top mechanism is classical (Robson 1976, Theorem 4.3, p.166,
+citing Gordon–Robson 1974); lifting exact sequences is credited there to
+Gordon–Robson (1974, Lemma 1.1; Robson 1976, p.153).
 
 For a finitely generated M,
 
@@ -216,7 +226,11 @@ Division rings have dimension zero and satisfy the identity directly.
 Simple right Noetherian domains of right Krull dimension at most one are
 the first nontrivial intrinsic instances; the
 [finite-top argument](intrinsic-finite-top.md#5-intrinsic-dimension-one-checkpoint-and-local-ring-formulation)
-also proves that case directly. Polynomial Weyl algebras A_n(k) in
+also proves that case directly. S1 for finite-length R/dR, hence for
+Krull-dimension-one domains, is already deducible from Stafford (1977,
+Theorem 2.2, p.249); prescribed essential first generators occur in
+Stafford (1976, Corollary 1.5, p.170) and Robson (1976, Theorem 4.3, p.166).
+Polynomial Weyl algebras A_n(k) in
 characteristic zero have Krull dimension n, as recorded in Bellamy,
 [*Module structure of Weyl algebras*](https://doi.org/10.1112/jlms.70373),
 §3 immediately after Theorem 3.1, citing McConnell–Robson Theorem 6.6.15.

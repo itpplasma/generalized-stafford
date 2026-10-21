@@ -34,6 +34,9 @@ parts given in full in the linked sections. The current review, application,
 formal replay and correspondence states are recorded separately in
 [PLAN.md](../PLAN.md). This is the research proof dossier; a publication
 manuscript has not been prepared.
+Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
+content is the filtered-class affine identity with a fixed first divisor
+and repeated right divisor; later literature remains unchecked.
 
 ## 1. Proof of the affine identity
 
@@ -67,6 +70,9 @@ module offsets and nonzero prescribed right tails, one can choose a source
 in $B+Ua$ that generates every test. The proof uses finite density over
 Schur division rings and finite exceptional-scalar pencils. It uses no
 finite-dimensionality over $k$.
+Prescribed-right-tail affine unimodularity already occurs under different
+hypotheses in Stafford (1977, Theorem 4.1, pp.254–255), and element-wise
+dimension reduction in Proposition 2.1 (pp.247–249).
 
 Set $I_d(F)=dU+FdU$ and let
 $\delta(I)=\dim(G/J(I))$, with $\delta(I)=-\infty$ when $J(I)=G$.
@@ -154,6 +160,14 @@ finitely generated. If $R$ is not assumed Noetherian, apply the finite-list
 argument to every finitely generated ideal; the unrestricted ideal assertion
 requires right Noetherianity. Under Theorem 1 that hypothesis was proved in
 Fact 1. Lift a generator of $I/aR$ to obtain $I=aR+bR$. $\square$
+
+Finite-length cyclicity over simple non-Artinian rings is prior
+(Eisenbud–Robson 1970, Lemma 3.1, as cited by Robson 1976, p.151;
+Robson 1976, Theorem 4.4, pp.166–167). The dimension-dependent bound
+with a prescribed essential first generator is Stafford (1976,
+Corollary 1.5, p.170), reproved by Robson (1976, Theorem 4.3, p.166).
+S1 when $R/dR$ has finite length, hence in Krull dimension one, is
+already deducible from Stafford (1977, Theorem 2.2, p.249).
 
 **Corollary 4.** For right Ore domains, (S1) is equivalent to the affine
 identity in Theorem 1 and to prescribed-tail compression
@@ -271,6 +285,9 @@ For G commutative choose the central subring G itself, recovering Theorem 1.
 For noncommutative G the stronger theorem is a written result; it is not
 asserted to be present in the current Lean library. The intrinsic and arbitrary
 twisted-symbol statements in PLAN remain open.
+Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
+content is the affine identity for centrally finite domain symbols via
+central-support gluing; later literature remains unchecked.
 
 ## 6. One localization theorem
 
@@ -292,6 +309,9 @@ source lemma and colon identity as Theorem 1. It synchronizes the two
 recursive calls at a common weight and removes all active charts at that
 weight. Only the two stated localization properties enter the induction.
 There is no cyclicity or generation assumption in them.
+Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
+content is constrained-source, synchronized one-slot gluing for the stated
+weighted charts; later literature remains unchecked.
 
 For centrally finite symbols, take charts at primes $\mathfrak p$ of the
 full graded center and weights $\dim Z/\mathfrak p$. Maximum-weight active
@@ -322,6 +342,9 @@ crossed-product class. The fixed-first-divisor identity and torsion cyclicity
 require comparison with that stronger prior literature before any novelty
 claim; see the [source ledger](../literature/SOURCES.md). These written
 extensions are outside the present Lean theorem's scope.
+Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
+content is the crossed-product fixed-first-divisor identity and all-torsion
+cyclicity; later literature remains unchecked.
 
 The [categorical version](categorical-localization.md) replaces fraction-ring
 charts by exact Gabriel quotients. A proposed application to finite integer

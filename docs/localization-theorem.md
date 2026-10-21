@@ -50,6 +50,9 @@ some F=B+Ha satisfies them all. It is a ring-theoretic theorem proved from
 finite interpolation and
 [central pencils](proof-source-descent.md#1-finite-pencils-including-quantitative-versions).
 It does not assume the localization hypotheses or the Stafford identity.
+Element-wise dimension reduction and prescribed-right-tail affine
+unimodularity are prior (Stafford 1977, Proposition 2.1, pp.247–249,
+and Theorem 4.1, pp.254–255), with their separate hypotheses.
 
 We also use two consequences of the pencil argument. If v generates a
 finite-length module, v+alpha u generates it outside finitely many alpha in k.
@@ -177,6 +180,9 @@ the second step was already included in its finite test list. No nesting
 theorem for minimal primes is used. The opposite identity follows by
 applying the theorem to the opposite ring when it has the corresponding
 localization family.
+Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
+content is constrained affine source selection and synchronized one-slot
+gluing across weighted fraction rings; later literature remains unchecked.
 
 ## 5. Centrally finite symbols supply the hypotheses
 

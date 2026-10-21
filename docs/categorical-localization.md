@@ -35,6 +35,9 @@ Indeed a proper image has a nonzero finite-length cokernel and hence a
 simple quotient. Only the finitely many simple composition types of V need
 be tested. The section S(Q) need not be simple as an R-module, and A is
 not assumed projective.
+Robson (1976, Propositions 4.1–4.2, pp.165–166) already supplies
+cyclic-top lifting; his Definition 1.4 (p.154) requires cyclicity uniformly
+over ordinary inverse images, not just an abstract epimorphism from A.
 
 ## 2. Torsion section modules and escape
 
@@ -69,6 +72,10 @@ because the actions commute. But Ann_R(U) is a two-sided ideal since U is
 R-stable. Its nonzero element contradicts simplicity and U!=0. QED.
 
 ## 3. Linear pencils and a source with prescribed tail
+
+Element-wise dimension reduction is prior (Stafford 1977, Proposition 2.1,
+pp.247–249), as is prescribed-right-tail affine unimodularity under its
+rank and Noetherian hypotheses (Theorem 4.1, pp.254–255).
 
 We use an elementary division-space fact. If P:D->W is injective and
 E-linear, D has finite dimension n, and Q_0:D->W is E-linear, then
@@ -217,6 +224,10 @@ The inclusions J contained in dR+f'dR prevent survival above weight e;
 the generating pencils kill every active weight-e quotient. Thus P_(h+1)
 holds. After N+1 steps no quotient survives. The first hypothesis gives the
 actual ideal dR+f'dR=R, yielding U,V in R and the affine identity. QED.
+
+Relative to Robson (1976) and Stafford (1976, 1977), the proposed additional
+content is simultaneous constrained-source selection and synchronized
+one-slot gluing; later literature remains unchecked.
 
 ## 7. Concrete quotient families
 

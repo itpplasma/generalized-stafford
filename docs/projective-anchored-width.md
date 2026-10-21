@@ -28,6 +28,10 @@ the proof needs only that specialization.
 
 ## 1. Prescribed-tail generation
 
+Prescribed-right-tail affine unimodularity is prior (Stafford 1977,
+Theorem 4.1, pp.254–255; Theorem 6.2, p.262); those rank hypotheses
+and conclusions differ from the conditional scalar-S1 compression below.
+
 For torsion elements xi,eta in a right A-module and t!=0, right Ore
 provides alpha,q!=0 with xi alpha=eta q=0 and q=t alpha. Indeed take a
 common right multiple of t alpha_0 and beta_0, where
@@ -83,6 +87,10 @@ the theorem in End_A(P). Denominators were cleared before H_i was formed;
 no rational section was asserted to be integral.
 
 ## 3. Integral Morita transfer
+
+Projective lifting and Morita methods are prior (Stafford 1976, Lemma 2.1
+and Theorem 2.2, p.172; Stafford 1977, §4.6, pp.256–257); the former
+ideal-summation theorem permits rational coefficients.
 
 Let R=End_A(G) for a finite projective generator G of K-rank s.
 The integral equivalence P |-> P tensor_R G preserves projectivity,
@@ -209,6 +217,8 @@ human-reviewed or formally verified. Its general domain conclusion remains
 conditional on scalar S1. Unrestricted Conjecture U for simple bilateral
 Noetherian rings remains open: rational matrix units do not supply an
 integral projective generator with domain endomorphism ring and scalar S1.
-No originality claim is made. The [proof dossier](proof.md) and
+No originality claim is made. Relative to Robson (1976) and Stafford (1976, 1977),
+the proposed additional content is the conditional integral affine bound
+floor(n/r)+1 and its marked-image equality criteria; later literature remains unchecked. The [proof dossier](proof.md) and
 [live plan](../PLAN.md) retain separate application, attribution, semantic
 correspondence, formal-verification and human-review gates.

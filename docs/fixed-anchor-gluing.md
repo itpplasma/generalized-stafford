@@ -53,6 +53,8 @@ and subobject lifting in the [intrinsic
 proof](intrinsic-finite-krull.md#2-the-localizing-kernel-on-all-modules) give exact
 Gabriel quotients F_alpha with the same properties; their sections need only be left
 exact.
+These ordinal kernels C_alpha are classical (Robson 1976, p.162;
+Theorem 4.3, p.166, using Gordon–Robson 1974).
 
 Every nonzero ordinal-dimensional Noetherian M has a critical submodule. Choose the
 least dimension beta of a nonzero submodule C. If C is not beta-critical, choose C'!=0
@@ -70,6 +72,9 @@ subobject lifting accounts for all subobjects in the quotient category. Conseque
 The vanishing equivalence holds for every finitely generated ordinal-dimensional M. This
 extends the [finite critical-filtration
 argument](intrinsic-finite-krull.md#3-subobjects-finite-critical-filtrations-and-top-length).
+Finite top length is already used by Robson (1976, Theorem 4.3, p.166,
+citing Gordon–Robson 1974), with cyclic-top lifting in Propositions 4.1–4.2
+(pp.165–166).
 
 For a right Noetherian domain with `Kdim R=alpha` and nonzero nonunit d,
 
@@ -81,6 +86,8 @@ a right inverse of d, hence an inverse in a domain. Monotonicity bounds the fact
 dimension by alpha, and deviation along this chain forces strict inequality. For
 alpha<=omega each nonzero principal quotient therefore has finite integer dimension,
 proving the corollary once the theorem is established.
+When R/dR has finite length, S1 is already deducible from Stafford (1977,
+Theorem 2.2, p.249), hence is prior in Krull dimension one.
 
 ## 2. The mixed-anchor colon lemma
 
@@ -116,6 +123,9 @@ argument](categorical-localization.md#5-colon-support-union-by-exactness) with Q
 anchored at d, rather than dL.
 
 ## 3. Induction with the anchor fixed
+
+Keeping a regular principal generator fixed during shortening is prior
+(Stafford 1977, Theorem 2.6, p.251), with dimension-many residual slots.
 
 Every X containing dR has `Kdim(R/X)<=N`, so delta(X)=Kdim(R/X). In particular
 delta(X)=-infinity exactly when X=R, since F_0 is the identity. At the largest surviving
@@ -201,7 +211,11 @@ measure; they do not exclude choosing a better f or refute S1. Here already
 ## 5. Status and ordinal boundary
 
 This proof is written and independently model-audited in a separate context. It is not
-human-reviewed or formally verified. No originality claim is made. The arbitrary-ordinal
+human-reviewed or formally verified. No originality claim is made. Relative to Robson
+(1976) and Stafford (1976, 1977), the proposed additional content is affine
+one-slot descent with a fixed d and carried tests under a finite
+principal-quotient bound; later literature remains unchecked.
+The arbitrary-ordinal
 assertion remains open. For fixed d with infinite Kdim(R/dR), finite top length supplies
 no uniform smaller ceiling for the second affine input adTa with its added tests.
 Different inputs may descend cofinally below a limit; neither N-h nor N+1 termination
