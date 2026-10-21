@@ -173,7 +173,8 @@ than being worked around.
    integer; since Kdim(R/dR)<Kdim R for nonunits, S1 holds for all simple
    right Noetherian domains with infinite central field and Kdim R<=omega.
    I checked the colon lemma and the affine bookkeeping against the
-   written proof; the pencil step reuses the audited categorical lemma.
+   written proof; a separate-context model audit then passed all of B–D,
+   including the pencil step with nonzero cokernels.
    Beyond omega remains open; low-dimensional denominator selection and
    the naive (weight,length) measure fail in A_2(Q). (iii) Finite centre:
    S1 with affine form holds for simple skew Laurent PIDs, including
@@ -456,7 +457,7 @@ substantially better bounds and useful presentation costs remain open.
 | Common weighted-localization theorem | WRITTEN; MODEL-REVIEWED | Independently audited common induction, central-support composition and ordered-coordinate producer. |
 | Categorical localization theorem | WRITTEN; MODEL-REVIEWED | Gabriel-quotient form of the weighted theorem; nonzero-tail escape scope. |
 | Finite-Krull intrinsic candidate | WRITTEN; FRESH-CONTEXT AUDIT PASSED; PRIORITY OPEN | Sibling-fork audits plus one fresh-context model audit (Wave 1) passed; human review and Robson/Stafford 1976–77 originals outstanding. |
-| Fixed-anchor extension to Kdim R<=omega | WORKER REPORT; UNAUDITED | Wave 1 gluing report; to be written into docs and independently audited. |
+| Fixed-anchor extension to Kdim R<=omega | WORKER PROOF; INDEPENDENT MODEL AUDIT PASSED | Wave 1 gluing report §2 B–D passed a separate-context audit (wave2-gluing-audit.md); dossier document, human review and priority outstanding; arbitrary ordinals open. |
 | Controlled differential/quantum chart sources | WRITTEN; MODEL-REVIEWED | Differential coefficient polynomials have degree <=m+r-1, with r the localized module dimension; Weyl source degree <=m+2r-2. Scalar-moving hypothesis retained; general top charts open. |
 | Constructive Weyl descent | WRITTEN; MODEL-REVIEWED | Polarized all-subquotient normalization, effective finite models, corrected source grids and adaptive recursion; no executable implementation. |
 | Weyl quantitative comparison | WRITTEN; MODEL-REVIEWED | Rank=multiplicity, bounded Cayley chart search/heights, and predecessor-plus-AL global degree baseline; improved bounds and practical usefulness open. |
