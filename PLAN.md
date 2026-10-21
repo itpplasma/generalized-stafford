@@ -34,12 +34,25 @@ never through definitions; every conjecture below is unproved.
 ranges are paid in two-sided dimension; one-sided dimension costs nothing.
 For Noetherian R and finitely generated M,
 
-    mu(M) <= max over primes P of [ g_P(M) + clKdim(R/P) ],
+    mu(M) <= sup over primes P of [ lambda_P(M) + clKdim(R/P) ],
 
-with g_P the strict rank-excess count in Q(R/P) (one unit of integral
-slack; over a simple ring, torsion counts 1 and rank r counts r+1) and
-clKdim the length of chains of two-sided primes; fixing g_P exactly is part
-of the problem. The [precise local-count comparison](docs/two-sided-dimension-frontier.md)
+    lambda_P = ceil(rho_P)      if Kdim(R/P) = clKdim(R/P),
+    lambda_P = floor(rho_P)+1   if Kdim(R/P) > clKdim(R/P),
+
+with rho_P the normalized rank of M in Q(R/P)=M_(s_P)(D_P), Kdim
+one-sided Gabriel–Rentschler dimension and clKdim the length of chains of
+two-sided primes. In words: two-sided dimension costs what it costs, and
+any excess of one-sided over two-sided dimension costs at most one
+generator. Checks: commutative and fully bounded rings have Kdim=clKdim,
+recovering Forster–Swan and Warfield's bound (up to Jdim<=clKdim); simple
+non-Artinian strata give torsion cyclic (Conjecture 3.8's module form) and
+rank r -> r+1 (Stafford's Theorem 3.9); Artinian strata give the matrix
+count. The exact predecessor is Stafford (1981, Generating modules
+efficiently, Theorem 3.1, inspected in the corpus text): over every
+Noetherian ring mu(M) <= max_P [ g(M,P) + Kdim(R/P) ] with Warfield's local
+count and ONE-SIDED Kdim, including a prescribed-generator
+(Eisenbud–Evans) form. C1's whole claim is replacing Kdim(R/P) by
+clKdim(R/P) plus at most one. The [precise local-count comparison](docs/two-sided-dimension-frontier.md)
 records the strict formula, the existing Warfield fully bounded branch,
 and the unresolved torsion-absorption step. Analogous bounds are sought for stable range, Serre
 splitting, cancellation and K_1 stability. For quantizations the
@@ -106,11 +119,24 @@ than being worked around.
    Warfield and Coutinho; inspect the bridge literature (Bass, Vaserstein,
    Rieffel, Putnam, Rørdam, Toms–Winter, algebraic Cuntz semigroups,
    Goodearl, Losev). *Decision:* which simple-ring results are new.
-1. **Complete the simple layer.** Theorem A for every nonzero d in simple
-   Noetherian rings: floor(s/r)+1 width and the full module
-   package, ideally no dimension or field-size hypothesis. *Decision:*
-   rank-2 d in M_3(A_1); finite-centre skew Laurent PIDs; a well-founded
-   consumer for ordinal Krull dimension.
+1. **Complete the simple layer.** Precise target, Conjecture U: for simple
+   bilateral Noetherian R with an infinite central field, Q(R)=M_s(D),
+   finite projective P, V=P tensor Q(R) of length n, nonzero
+   d in End(P) with image length r, injective a and arbitrary B_i, there
+   are H_i,U_i in End(P) with
+   id_P = dU_0 + sum_(i=1)^(m-1) (B_i+H_i a) d U_i,  m=floor(n/r)+1,
+   all in the original endomorphism ring. Domains give S1 with affine
+   offset; the fixed Weyl source ell^(deg d) stays a separate refinement.
+   Named mechanism problem (Conjecture T): a source-preserving gluing
+   lemma that survives Kdim(R/dLR)=max(Kdim(R/dR),Kdim(R/LR)), so that
+   well-ordered families of Gabriel quotients with detection, a highest
+   active level and finite top length give the affine identity without a
+   global finite height; it would cover ordinal Krull dimension and
+   suitable non-Noetherian categories. *Decision:* rank-2
+   d=diag(d_1,d_2,0) in M_3(A_1), where the third row of (U) with m=2 is
+   exactly Stafford's Theorem 3.1, 1=h_1d_1v_1+h_2d_2v_2, and rows 1–2 add
+   a compatibility condition; finite-centre skew Laurent PIDs before
+   dropping the field hypothesis; the gluing lemma itself.
 2. **Leave simplicity: prove C1.** Noetherian induction on the two-sided
    spectrum, with the existing one-slot nesting inside each stratum.
    *Decision:* U(sl_2), an Azumaya algebra over a surface, a quantum group;
@@ -119,9 +145,15 @@ than being worked around.
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
    finiteness. Retain the projective-complement obstruction in any repair.
-4. **Local-to-global: C3.** Canonical quantizations of conical symplectic
-   singularities, starting with Kleinian and Slodowy cases; an obstruction
-   whose vanishing yields simplicity, then module generation by Stages 1–2.
+4. **Local-to-global: C3.** Statement (Q): for every complex affine
+   conical symplectic singularity X with canonical quantization U_X, every
+   nonzero d has 1=du+hdv. (Q) implies simplicity, hence Losev's
+   conjecture; given simplicity the filtered theorem supplies (Q), so the
+   independent content is a geometric criterion. gr sends two-sided ideals
+   to Poisson ideals; for singular X the task is to rule out proper leaf
+   closures as characteristic supports of two-sided ideals by a computable
+   obstruction, then derive the package. Start with Kleinian and Slodowy
+   cases.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
