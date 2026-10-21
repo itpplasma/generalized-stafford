@@ -376,6 +376,13 @@ than being worked around.
    (M_n needs exactly n generators; a two-column certificate repairs N).
    The remaining step is selecting the retained tuple and the affine slot
    together so that closed-fiber Goldie rank is preserved.
+   *Joint selection (job 56, unaudited):* generic choice is fundamentally
+   the wrong tool here: exact divisorial generation can have a nonempty
+   good locus with empty Zariski interior, and an explicit module with full
+   closed Goldie rank for every parameter has disjoint good loci at its two
+   exceptional divisors, so alternating repairs cycle. Enlarged explicit
+   choices repair this example and all earlier test modules. C1 is not
+   refuted; a proof must use non-generic (existential) selection.
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
