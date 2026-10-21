@@ -95,6 +95,12 @@ survey does not discharge them.
   finite-length cyclic compression. These do not by their stated hypotheses
   cover all torsion modules. The full Brookes–Groves I/II texts and the
   published Jaikin comparison remain outstanding source checks.
+- **Stafford 1976 and 1977 acquired 21 October 2026** (local, ignored):
+  `literature/pdfs/nextcloud/stafford1976.pdf`, *Completely faithful modules
+  and ideals of simple Noetherian rings*, BLMS 8 (1976) 168–173, DOI
+  10.1112/blms/8.2.168 (6 pp.); `literature/pdfs/nextcloud/stafford1977.pdf`,
+  *Stable structure of noncommutative Noetherian rings*, J. Algebra 47
+  (1977) 244–267, DOI 10.1016/0021-8693(77)90224-1. Comparison pending.
 - **Robson 1976, full text inspected 21 October 2026** (local
   `literature/pdfs/nextcloud/robson1976.pdf`, ignored). Theorem 4.3 (p.166):
   simple Noetherian R of finite Kdim n; Noetherian modules of Kdim m<n have
