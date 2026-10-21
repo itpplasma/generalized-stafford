@@ -253,6 +253,16 @@ than being worked around.
    characteristic p follow from the fully bounded branch (central ideals of
    char-p A_1 need unboundedly many generators, as C1 predicts). These are
    classical consequences, not evidence for general C1.
+   *First new case (job 22, single worker, exact PBW checks, audit pending):*
+   C1 holds for every finitely generated right module over
+   R=A_2(Q)[t] localized at the central prime (t): a prime, nonsimple, not
+   fully bounded Noetherian domain with prime chain 0 < tR and R/tR simple
+   non-Artinian. With r=rho_0(M), s=rho_tR(M): mu(M)<=max{r+2,s+1}, exactly
+   the sharpened C1 count (lambda_0=floor(r)+1 plus clKdim 1, lambda_tR=
+   floor(s)+1). Mechanism: keep t-power torsion in an intermediate discrete
+   valuation localization, then fuse a closed-stratum column xi+eta t with
+   a generic cyclic generator. Unrestricted prescribed-tail gluing fails
+   explicitly when the tail is t. Arbitrary prime chains open.
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
