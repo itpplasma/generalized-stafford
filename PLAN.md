@@ -31,7 +31,7 @@ never through definitions; every conjecture below is unproved.
 ## Summit conjectures
 
 **C1. Dimension collapse.** Generation overhead and the other nonstable
-ranges are paid in two-sided dimension; one-sided dimension costs nothing.
+ranges are paid in two-sided dimension; one-sided excess costs at most one.
 For Noetherian R and finitely generated M,
 
     mu(M) <= sup over primes P of [ lambda_P(M) + clKdim(R/P) ],
