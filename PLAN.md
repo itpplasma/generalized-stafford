@@ -2,171 +2,142 @@
 
 Updated: 21 October 2026. Private repository; work on `main`.
 
-## The mathematical programme
+## Vision
 
-Stafford's Conjecture 3.8 (1978; listed open in Bellamy's 2026 survey) is
-formally proved in Lean by Stafford38. This programme aims at the most
-general principle behind it. Everything below is a target, an instance,
-proof machinery or a test of the summit; nothing new here is yet proved.
+Stafford's Conjecture 3.8, 1=dR+FdS in every Weyl algebra, is formally
+proved in Lean by Stafford38. It is the sharpest known instance of a
+phenomenon we aim to identify as a structural principle of noncommutative
+mathematics: **quantization collapses dimension in nonstable structure.**
 
-**Overarching vision: universal compression and reconstruction
-(research objective, not a theorem).** Determine, for a broad intrinsically
-characterized class of additive or exact categories, the minimal number of
-copies of a morphism needed to represent another by compositions and sums,
-including prescribed-source constraints; give a structural comparison-and-
-obstruction criterion for optimality; and construct exact certificates
-whenever effective data exist. For f:P->Q the framed width is the least m
-with id_Q=f b_0+sum_(i=1)^(m-1) a_i f b_i (b_i:Q->P, a_i:Q->Q); P=Q=R_R
-and f=left multiplication by d recover anchored width. The relative width
-W(g|f)=min{m: g=sum_(i<=m) a_i f b_i} needs no simplicity. The marked
-morphism is part of the data: unmarked Morita equivalence changes widths.
-Defining width is not the discovery; the target is one principle that
-computes or sharply bounds it across these settings. Omega and the
-anchoring conjecture below are the current concrete candidates.
+Commutative k[x_1,...,x_2n] has stable range 2n+1 and generation overhead
+about its dimension (Bass, Serre, Forster–Swan). Its quantization A_n has
+stable range 2 and S1 in every dimension (Stafford; Conjecture 3.8). The
+same collapse was found independently for C*-algebras: C(X) has
+topological stable rank floor(dim X/2)+1 (Rieffel), irrational rotation
+algebras have stable rank 1 (Putnam), and simple Z-stable algebras are
+either stably finite of stable rank 1 or purely infinite (Rørdam), within
+the Toms–Winter regularity programme. These traditions do not cite each
+other. The programme's thesis is that they study one principle, with
+noncommutative tori as common ground and Stafford38 as its algebraic
+cornerstone. (Classical values above are recalled, not yet re-inspected.)
 
-| Horizon | Target | Status and first test |
-| --- | --- | --- |
-| I | S1 for every simple right Ore domain, without Noetherianity, dimension, filtration or infinite centre | Conjecture. S1 passes to injective directed unions (A_infinity(k) is non-Noetherian and satisfies S1), so the question is an intrinsic mechanism. Test the infinite-field hypothesis on simple skew Laurent PIDs with finite centre, and non-Noetherian simple Ore domains that are not unions of known cases. |
-| II | Rank-sensitive anchored width <= floor(s/r)+1 for simple bilateral Noetherian R, Q(R)=M_s(D) | [Matrix anchored width](docs/matrix-anchored-width.md) proves ceil(n/r)+1 for all nonzero d in M_n(A), A a simple Noetherian hereditary S1 domain, so for M_n(A_1); model audit only; floor form open when r does not divide n. |
-| III | Universal framed comparison and lifting in additive/exact categories, recovering Cuntz comparison, Stafford compression, matrix rank, cancellation and prescribed sources | Programme. Compare with recent Cuntz-semigroup theory for rings (a 2025 Selecta paper and a 2026 Ara–Perera–Quingles preprint on stable-rank-one comparison and cancellation, both cited secondhand and not inspected). Derived settings add homotopy-coherent lifting obstructions. |
-| IV | Constructive compression with optimality, cost controlled by intrinsic obstruction complexity | Runs in parallel and constrains I–III; universal existence must be separated from effective realizations, which need decidable equality and membership. |
+The goal is a theorem of that scope: an intrinsic obstruction theory that
+computes nonstable structure (generation, stable range, splitting,
+cancellation, anchored identities) from two-sided or Poisson data, proves
+when local information forces exact global algebraic solutions, and yields
+certified witnesses. Generality is pursued only through stronger theorems,
+never through definitions; every conjecture below is unproved.
 
-New simplicity criteria remain a secondary goal: certificates for every
-nonzero d imply simplicity, but any producer must not assume it in disguise.
+## Summit conjectures
 
-**Summit, master principle Omega (conjecture).** Generation overhead is
-paid in two-sided dimension; one-sided dimension costs nothing. For a
-Noetherian ring R and finitely generated M,
+**C1. Dimension collapse.** Generation overhead and the other nonstable
+ranges are paid in two-sided dimension; one-sided dimension costs nothing.
+For Noetherian R and finitely generated M,
 
     mu(M) <= max over primes P of [ g_P(M) + clKdim(R/P) ],
 
-where g_P(M) is the strict rank-excess count of M in the Goldie quotient
-Q(R/P) (the ceil/floor rank count with one unit of slack, normalized so
-that over a simple ring torsion modules count 1 and rank-r torsion-free
-modules count r+1), and clKdim is classical Krull dimension: length of
-chains of two-sided primes. Fixing g_P exactly is part of the problem.
-Omega has anchored element and categorical forms.
+with g_P the strict rank-excess count in Q(R/P) (one unit of integral
+slack; over a simple ring, torsion counts 1 and rank r counts r+1) and
+clKdim the length of chains of two-sided primes; fixing g_P exactly is part
+of the problem. Analogous bounds are sought for stable range, Serre
+splitting, cancellation and K_1 stability. For quantizations the
+two-sided spectrum is compared with the Poisson spectrum of the symbol
+algebra (Goodearl-type correspondences): zero bracket recovers Bass and
+Forster–Swan, symplectic leaves collapse to Stafford. Canonical
+quantizations of conical symplectic singularities show the quantum
+spectrum can be smaller than the Poisson one; that gap is C3's benchmark.
 
 | Setting | Generation | Overhead |
 | --- | --- | --- |
-| Commutative Noetherian (Forster–Swan) | local + Kdim | dim Spec R |
-| Simple Noetherian, e.g. A_n of Kdim n (Stafford; Conj. 3.8) | torsion cyclic, rank r needs r+1 | 1 in every dimension |
-| M_n(k) | ceil(n/rank d) | 0 |
-| Purely infinite simple rings | xdy=1 | at most 1 |
-| Azumaya over Z (prediction) | matrix rank count | dim Z |
+| Commutative Noetherian | local + Kdim | dim Spec R |
+| Simple Noetherian, e.g. A_n of Kdim n | torsion cyclic, rank r needs r+1 | 1 in every dimension |
+| M_n(k), rank r | ceil(n/r) | 0 |
+| Purely infinite simple | xdy=1 | at most 1 |
+| U(g), quantum groups, Azumaya over Z | predicted from two-sided spectrum | open |
 
-Omega would contain Forster–Swan, Stafford's generation theorems,
-Conjecture 3.8, the matrix-rank formula and Azumaya algebras, and predict
-new bounds for U(g), quantum groups, polycyclic group algebras and
-D-modules on singular varieties.
+**C2. Comparison and anchoring (algebraic Rørdam dichotomy).** For any
+ring, mu(d)=min{m: 1=sum_(i<=m) a_i d b_i} is algebraic Cuntz comparison,
+1 <~ m[d], via 1=X diag(d,...,d) Y; mu_anch(d) fixes the first left
+multiplier to 1, and mu<=mu_anch<=mu+1. In A_n, mu<=2 is Stafford's Theorem
+3.1, so the content of Conjecture 3.8 is that anchoring is free. Gap 0 in
+M_n(k) and A_n, gap 1 in purely infinite rings. Conjecture: in stably
+finite simple rings anchoring is free, and for simple Noetherian R with
+Q(R)=M_s(D) and d of rank r, mu_anch(d)<=floor(s/r)+1=min{m: mr>s}.
+Algebraic Toms–Winter target: dimension collapse, strict algebraic
+comparison and an algebraic regularity property playing the role of
+Z-stability coincide, with the anchoring gap detecting the
+stably-finite/purely-infinite fork.
 
-**Second summit: comparison and anchoring.** For any unital ring R and
-d in R let mu(d)=min{m: 1=sum_(i<=m) a_i d b_i} and
-mu_anch(d)=min{m: 1=d b_1+sum_(2<=i<=m) a_i d b_i}. Then R is simple iff
-mu<infinity for all d!=0, and mu<=mu_anch<=mu+1. Also mu(d)<=m iff
-1=X diag(d,...,d) Y, so mu(d)=min{m: 1 <~ m[d]} is algebraic Cuntz
-comparison; that comparison theory is prior and must be cited from primary
-sources. In A_n, mu(d)<=2 is Stafford's Theorem 3.1 with d_1=d_2=d, and
-mu(d)=2 for nonunits (adb=1 forces a scalar). Hence the entire content of
-Conjecture 3.8 is that anchoring is free: mu_anch=mu.
+**C3. Local-to-global obstruction and reconstruction.** Find an intrinsic
+unstable obstruction theory, grown from the Gabriel-quotient machinery,
+whose vanishing forces exact global solutions: Stafford identities,
+simplicity certificates, and reconstruction maps. Benchmark: Losev's
+conjecture that canonical quantizations of conical symplectic singularities
+are simple (Bellamy 2026, Conjecture 7.5). Proving it through a computed
+quantum spectrum would, with Symplectic Stafford, give the full
+dimension-collapse package for that class. Stable K-theory is too coarse;
+not every local equivalence algebraizes, so the prize is the exact
+obstruction. Stafford's identity does not by itself imply simplicity
+criteria; that implication must be proved, not assumed.
 
-| Ring | mu | mu_anch | gap |
-| --- | --- | --- | --- |
-| M_n(k), rank r | ceil(n/r) | ceil(n/r) | 0 |
-| A_n (Thm 3.1 + Conj. 3.8) | 2 | 2 | 0 |
-| Purely infinite simple, d not right invertible | 1 | 2 | 1 |
+**Cross-cutting: effective realization.** Every theorem should have an
+oracle form whose oracles are computable in effective classes, giving
+witnesses checked by multiplication, sharp lower bounds and the source
+degree target deg H <= C_R delta, with Stafford38's ell^(deg d) as the
+Weyl model. Exhaustive enumeration does not count, and algorithms must
+measure the whole presentation, not only the generator count.
 
-*Anchoring conjecture (hypothesis).* In a stably finite simple ring
-(XY=1 implies YX=1 for square matrices; e.g. Noetherian), anchoring is
-free: mu_anch(d)=mu(d). The gap would detect infiniteness. The theory thus
-splits into two layers: comparison (how many terms; rank, integral slack,
-two-sided dimension as in Omega; Cuntz-semigroup theory) and anchoring
-(whether the first multiplier can be 1; Stafford-specific, invisible to
-ordinary comparison). Anchored comparison is generation of R/dR by the
-image of Rd, i.e. relative comparison over R/dR, the setting of the
-existing proof machinery. Omega concerns modules and mu elements; they meet
-at M=R/dR and are stated as two layers, not merged. Check anchored or
-relative comparison against Ara, Goodearl, Pardo and Perera (stable rank,
-exchange and purely infinite rings) before claiming it.
+## Roadmap
 
-**Proof template.** Noetherian induction on the two-sided spectrum. Inside
-one prime stratum, the existing Gabriel-localization and dimension descent
-in Q(R/P) nest all corrections into one slot through nonzero tails, because
-every nonzero tail generates the unit two-sided ideal there. Each step up a
-chain of two-sided primes loses that absorption and costs one new slot, as
-in Forster–Swan.
+Each stage has a decision test; failure reshapes the conjectures rather
+than being worked around.
 
-**Three targets under the summit.**
-1. *Structural classification:* rings and elements admitting compressed
-   simplicity certificates, in checkable invariants. Candidate: anchored
-   width w(d)<=floor(s/r)+1=min{m: mr>s} for d of reduced rank r in
-   simple Goldie R with Q(R)=M_s(D) (strict rank excess, strict comparison).
-2. *Universal mechanism:* a categorical, source-preserving generation
-   theorem; the basic-element essence (nested corrections in one slot).
-3. *Effective realization:* optimal certificates from computable
-   presentations; oracle form, effective classes, deg H <= C_R delta.
+0. **Certify the base.** Human reading of the finite-Krull and categorical
+   documents; priority against Robson (1976, pp.153–172), Stafford (1981),
+   Warfield and Coutinho; inspect the bridge literature (Bass, Vaserstein,
+   Rieffel, Putnam, Rørdam, Toms–Winter, algebraic Cuntz semigroups,
+   Goodearl, Losev). *Decision:* which simple-ring results are new.
+1. **Complete the simple layer.** Theorem A for every nonzero d in simple
+   Noetherian rings: floor(s/r)+1 width, free anchoring, the full module
+   package, ideally no dimension or field-size hypothesis. *Decision:*
+   rank-2 d in M_3(A_1); finite-centre skew Laurent PIDs; a well-founded
+   consumer for ordinal Krull dimension.
+2. **Leave simplicity: prove C1.** Noetherian induction on the two-sided
+   spectrum, with the existing one-slot nesting inside each stratum.
+   *Decision:* U(sl_2), an Azumaya algebra over a surface, a quantum group;
+   compare measured stable range and overhead with the prediction.
+3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
+   side; Leavitt and purely infinite rings; the anchoring gap versus
+   stable finiteness. *Decision:* a ring where gap and finiteness disagree
+   refutes C2.
+4. **Local-to-global: C3.** Canonical quantizations of conical symplectic
+   singularities, starting with Kleinian and Slodowy cases; an obstruction
+   whose vanishing yields simplicity, then module generation by Stages 1–2.
+5. **Effective realization, throughout.** Oracle form, certified Weyl and
+   D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
+   source-degree bounds with matching lower bounds.
 
-Below these sit Theorem A (simple Noetherian, all dimensions), the finite-
-Krull candidate, the structural classes, and Conjecture 3.8 as the sharp
-Weyl instance with fixed source ell^(deg d).
-
-**Outer horizons (speculative).** Simple bimodules (M=mB+hmB: Morita
-contexts, D-module transfer bimodules, quantized Lagrangians, Hilbert
-C*-bimodules); sheaves of algebras on schemes and stacks (D_X on projective
-varieties, sheaf quantizations), with overhead the dimension of two-sided
-ideal-sheaf supports; strict comparison in simple C*-algebras; triangulated
-categories, where Rouquier generation time >= dim X in commutative geometry
-suggests a derived Omega governed by the Balmer spectrum.
-
-**Decisive next actions.** (1) Robson 1976 pp.153–172 and Stafford 1981
-noncommutative Forster–Swan, Warfield stable range and Coutinho basic
-elements, asking exactly whether overhead by two-sided rather than one-sided
-dimension is known. (2) Falsification tests: U(sl_2) (clKdim 1, predicted
-overhead 2), an Azumaya algebra over a surface, rank-one d in M_3(A_1).
-(3) Human reading of the finite-Krull and categorical documents.
-If Omega survives (1)–(2), it heads the paper programme.
-
-## Objective and scope
-
-Develop one structural proof of Stafford identities that contains the main
-Weyl, Global and Symplectic results and reaches further classes. Preserve
-Stafford38 as a separate first paper. Its controlled Weyl source is stronger
-than the qualitative identity and remains an additional theorem.
-
-Containment is exact at the level of the main identities. Stafford38 is
-Stafford's Conjecture 3.8, 1=dR+FdS in A_n(k), char k=0. A_n(k) is both D(A^n)
-and a filtered algebra with polynomial symbols, so Global and Symplectic
-each contain it, and Theorem 1 contains both. Only the fixed-source
-refinement F=ell^(deg d) is recovered by none of them; it is the Weyl
-benchmark for the constructive layer, not a gap in the generalization.
-Global's proof consumes Stafford38 on charts; the D(X) adapter here uses
-PBW and simplicity only, so Theorem 1 gives an independent proof. Theorem 1
-is Symplectic Target A without F_0=k and finite-dimensional pieces; novelty
-relative to Symplectic lies beyond commutative affine symbols.
-
-Explicit computability is a central objective. The eventual construction must
-return witnesses in the original algebra, exact reconstruction maps and
-independently checkable certificates. Seek degree, coefficient, sparsity and
-presentation bounds. Qualitative existence or exhaustive witness enumeration
-does not meet this objective. Minimum generator count can increase every
-other cost; useful algorithms must measure the whole presentation.
-
-The intrinsic horizon is the affine identity for every simple bilateral
-Noetherian domain over an infinite central field. The finite right Krull
-dimension case is now a written, model-audited candidate (below); the
-general statement remains conjectural, and the candidate is not established.
-The cocycle-twisted-symbol target is also broader than the currently proved
-structural hypotheses. Neither is an established culmination of the programme.
+## Scope and authority
 
 This file owns research status. The written dossier starts at
 [docs/proof.md](docs/proof.md), with dependencies in
 [docs/proof-graph.yaml](docs/proof-graph.yaml). Model audits, human review,
-formal verification, correspondence and originality are separate obligations.
-Audits by forks of one controller share model and context; they are useful
-bug finders but count as correlated, not independent, review.
-No journal level or priority is established by a proof or an audit alone.
+formal verification, correspondence and originality are separate
+obligations. Audits by forks of one controller share model and context;
+they are bug finders, not independent review. No journal level or priority
+is established by a proof or an audit alone. Stafford38 stays a separate
+first paper; its fixed source F=ell^(deg d) is recovered by no other
+programme and is the constructive benchmark.
 
-## Established written results
+Containment of the main identities: A_n(k) is both D(A^n) and a filtered
+algebra with polynomial symbols, so Global and Symplectic each contain
+Conjecture 3.8, and Theorem 1 contains both. Global's proof consumes
+Stafford38 on charts; the D(X) adapter here uses PBW and simplicity only.
+Theorem 1 is Symplectic Target A without F_0=k and finite-dimensional
+pieces, so novelty relative to Symplectic lies beyond commutative affine
+symbols.
+
+## Foundations: established written results
 
 The complete commutative-symbol proof is in
 [filtered localization](docs/proof-filtered.md) and
@@ -222,6 +193,15 @@ version over any simple non-Artinian ring: ad!=0 and finite semisimple top of
 P/dP suffice. The Weyl A2 example shows why finite top cannot be assumed for
 all torsion cokernels. All rank, splitting and cancellation suffixes are
 written in [rank consequences](docs/rank-consequences.md), with precise sides.
+
+[Matrix anchored width](docs/matrix-anchored-width.md) proves, conditional on
+base S1, w(d)<=ceil(n/r)+1 for every nonzero rank-r matrix over a simple
+bilateral Noetherian right hereditary domain. The proof preserves the anchor
+and lifts actual integral maps through an essential ideal, rather than
+assuming rational sections are integral. It passed a separate model audit.
+The bound is sharp on diag(x I_r,0) for nonunit x when r divides n. For
+nondivisible ranks it is still one term above the new strict-rank target;
+that gap and the full intrinsic/Omega targets remain open.
 
 [Quantum finite-return certificates](docs/quantum-finite-return.md) give the
 affine identity for coefficient inputs d,a and arbitrary B, with exact
@@ -288,8 +268,14 @@ Ore arithmetic or the final certificate's bit complexity.
 [Effective reductions](docs/effective-construction.md) include the existing
 Aschenbrenner–Leykin Weyl degree baseline, explicit height bounds, bounded
 rank-one feasibility, generic specialization, reconstruction and relation
-transfer. The power-coordinate family d=x^m has a sharp source-order lower
-bound and linear-degree explicit witnesses. A separate
+transfer. The [univariate source theorem](docs/sharp-univariate-sources.md) gives the
+exact minimum selected derivative order and Bernstein degree of H for
+d=f(x), a=g(x) and polynomial B: the maximum multiplicity of fg at a root
+of f. The source is partial^r; a bounded coefficient system constructs its
+recovery witnesses without factoring f. For d=x^m and a=x^s the minimum
+is m+s, with explicit linear recovery-degree and factorial denominator bounds.
+These family results passed model audit and exact PBW checks; neither
+optimal recovery cost nor novelty is claimed. A separate
 [affine Weyl baseline](docs/affine-weyl-baseline.md) derives explicit global
 degree bounds and three bounded linear systems from our unpublished
 Stafford38 prescribed-source theorem and published Aschenbrenner–Leykin bounds.
@@ -314,150 +300,70 @@ substantially better bounds and useful presentation costs remain open.
 | Constructive Weyl descent | WRITTEN; MODEL-REVIEWED | Polarized all-subquotient normalization, effective finite models, corrected source grids and adaptive recursion; no executable implementation. |
 | Weyl quantitative comparison | WRITTEN; MODEL-REVIEWED | Rank=multiplicity, bounded Cayley chart search/heights, and predecessor-plus-AL global degree baseline; improved bounds and practical usefulness open. |
 | Full quantum/crossed-product theorem | WRITTEN; MODEL-REVIEWED | Source-free actual coordinate charts for all simple D*Z^N; opposite producer and torsion cyclicity included. |
+| Rank-sensitive matrix checkpoint | WRITTEN; MODEL-REVIEWED | Conditional hereditary-base bound ceil(n/r)+1; sharp divisible-rank examples. Nondivisible strict target and general simple Goldie rings remain open. |
 | Effective construction across structural classes | OPEN | Weyl algorithms and bounds are written; the full filtered/crossed-product classes lack a comparable constructive producer. |
 | Literature and contribution comparison | OPEN | Exact classical finite-length and dimension-one predecessors identified; no novelty conclusion for the stronger results. |
 | Renamed commutative Lean replay | PASSED | Native full verifier passed at d6a0eaba9dbef273a324fed8e0018728f92296db; subsequent affine-left patch also passed. Formal repository owns exact revision evidence. |
 | Written-to-Lean correspondence | CHECKED COMMUTATIVE BASELINE | Formal repository has 19 source-map cards, all 19 endpoints and checked declaration ownership. Broader written extensions are explicitly outside the map. |
 | Publication/Palomar | DEFERRED | Stable theorem scope, completed correspondence and human release decisions first; no submission performed. |
 
-## Target architecture
+## Technical targets and mechanism
 
-The two goals, maximal generality and algebraic constructibility, are served
-by one proof stated in three layers plus examples. This is a planning
-proposal; none of its new claims is proved.
+These refine Stages 1 and 5; none of the new claims is proved.
 
-- **Star target (speculative): inner comparison with overhead one.**
-  Let c(d)=min{m: R_R is a direct summand of (dR)^m}. A comparison uses
-  arbitrary maps dR->R; S1-type theorems realize it by inner maps
-  dx->h_j dx. Conjecture, for simple rings with a suitable comparison or
-  dimension theory: w(d)<=c(d)+1, with no extra term in the Artinian case.
-  Instances: division rings (w=1); regular d in simple Noetherian domains
-  (c=1, w<=2, Stafford); M_n(k) (c=w=ceil(n/rank d)); purely infinite
-  simple rings, where xdy=1 gives w<=2 at once (Ara–Goodearl–Pardo
-  characterization, recalled, not inspected). So the boundary of S1 is
-  comparison, not Noetherianity. The statement covers every nonzero d, is
-  Morita invariant where S1 is not, and lives in the categorical layer.
-  Commutative Forster–Swan pays overhead about Kdim; the claimed phenomenon
-  is that simplicity reduces it to one in every dimension. First tests:
-  rank-one d in M_3(A_1), the AGP characterization, and a simple ring that
-  is neither Noetherian nor purely infinite. Stafford's 1981 module-level
-  generation bounds must be compared; the candidate new content is the
-  inner, anchored, dimension-free form and its effective realization.
-- **Theorem A (general).** For simple right Noetherian R with large centre,
-  every regular d, nonzero a and arbitrary B satisfy the affine identity,
-  with the full module package. Three widenings of the finite-Krull
-  candidate, in decreasing confidence: regular d in simple Noetherian rings
-  (scratch Goldie extension; M_3(k) shows regularity is needed in the ring
-  form); ordinal Krull dimension (maximum formula, critical filtrations and
-  top finite length appear ordinal-valid and weights only descend, so first
-  locate where the categorical theorem uses finitely many weights; if
-  inessential, this is the full intrinsic conjecture); and a field-size
-  bound |k| > local length instead of an infinite centre.
-  Rank-graded width should replace "regular d". With anchored width
-  w(d)=min{m: 1=dv_0+sum_(j<m) h_j d v_j}, simplicity is w<infinity and S1
-  is w<=2. In M_n(k), w(d)=ceil(n/rank d) exactly, which is the M_3(k)
-  failure. Conjecture: for simple Noetherian R with quotient M_n(D) and d of
-  reduced rank r, w(d)<=floor(n/r)+1=min{m: mr>n} (strict rank excess;
-  sharper than ceil(n/r)+1 when r does not divide n). The lower bound ceil(n/r) holds by
-  subadditivity of reduced rank; r=n is S1. Test first in M_3(A_1).
-- **Theorem B (oracle form).** Write the induction with named oracles:
-  O1 active charts or quotient categories with finite-length data,
-  O2 simple composition types and Hom-spaces, O3 finite exceptional
-  lambda-sets for each escape, O4 lifting through colon and recursive calls.
-  Given oracles, witnesses follow in finitely many calls, and if every
-  source choice is "all lambda outside a finite set" then generic H works.
-  The good-H set is constructible but not automatically open
-  ((u,v)->(u,hu) hits (1,0) only at h=0), so genericity must come from O3,
-  not from one good specialization.
-  Candidate O3 construction: an effective two-sided certificate
-  1=sum a_i d b_i gives h(t)=a_1+t a_2+...+t^(m-1) a_m. If R/dR (or the
-  top-weight test object) had s maximal obstructions, at most s(m-1)
-  scalars fail. At real tests the obstruction set is a finite union of
-  Schur spaces Hom(V,Q) of dimension >1, where the certificate makes each
-  functional nonzero for some t but not the evaluation injective at one t.
-  The repair needs a determinant-degree argument and enough parameters;
-  it bounds scalar trials, not deg u,v.
-- **Theorem C (effective classes).** In Groebner/normal-form classes with
-  centre k (Weyl, D(X), A_n(D), quantum tori, Laurent-Euler, simple affine-gr
-  quotients), O1-O4 are computable. For fixed H the identity is linear in
-  (u,v); random H plus one linear solve is a Las Vegas algorithm whose output
-  is checked by multiplication, with Schwartz-Zippel failure bounds.
-  This needs a proved finite sampling space; A_n(D) is effective only for D
-  with computable arithmetic and equality; a degree bound alone does not
-  make a solver efficient, since coefficient growth and membership costs
-  may dominate. Sketch,
-  unverified: given Theorem B over all extensions K, Chevalley
-  constructibility and Noetherian induction on the input space give
-  computable uniform bounds D(delta), E(delta) for H and u,v.
-- **Conjecture.** D(delta)=O(delta). The x^m and product(x_i-1) lower
-  bounds, controlled charts m+r-1 and Stafford38's F=ell^(deg d) make it
-  natural and sharp; E is governed by membership bounds (doubly
-  exponential for AL Weyl).
-- **Examples** run the meta-algorithm with exact integral witnesses,
-  machine-checked identities and measured source count and degree:
-  A_1/A_n, D(X) for a smooth affine curve, k_q[Z^N], A_n(H),
-  Laurent-Euler, and M_n(A_1) or End(P) with regular d.
+**Mechanism.** Put N=R/dR and W=image of Rd in N. Simplicity at d says W
+has no base point; S1 says W contains a generator, since dR+hdR=R iff
+hd+dR generates N. Stafford is thus a dimension-free basic-element theorem:
+obstructions filter by dimension, each layer is finite at its top after
+localization (finitely many Schur spaces, avoided over infinite k by a
+determinant-degree argument), and the prescribed-tail form nests later
+corrections into one slot, H=H_0+H_1a_1+H_2a_2a_1+..., because every
+nonzero tail is nondegenerate in a simple ring. Commutative basic-element
+theory (Eisenbud–Evans, Forster–Swan) lacks this and pays one generator per
+layer. The categorical form is the framed width of f:P->Q, least m with
+id_Q=f b_0+sum a_i f b_i; the marked morphism is data, since unmarked
+Morita equivalence changes widths.
 
-Exposition: introduce S1 by width and simultaneous avoidance. Since
-dR+hdR=R iff hd lies in no maximal right ideal containing dR, simplicity
-gives one correction per obstruction and S1 one correction for all. With
-finitely many maximal obstructions, avoiding finitely many proper subspaces
-over infinite k already proves S1. This explains the mechanism; the
-finite-test escape lemma strictly generalizes it, and "finite-obstruction
-compression" is the existing weighted-localization theorem, not a new
-programme. Producing S1 without assuming simplicity would prove simplicity
-first, so a new simplicity criterion is deprioritized.
+**Theorem A details.** Widenings of the finite-Krull candidate, in
+decreasing confidence: regular d in simple Noetherian rings (scratch Goldie
+extension; M_3(k) shows regularity is needed for S1 itself); all nonzero d
+via rank-sensitive width ([matrix anchored width](docs/matrix-anchored-width.md)
+proves ceil(n/r)+1 in M_n(A) for simple Noetherian hereditary S1 domains A,
+hence M_n(A_1), model audit only; floor(n/r)+1 open when r does not divide
+n); ordinal Krull dimension (the localization producer extends, but the
+synchronized divisor dL can raise principal-quotient dimension,
+Kdim(R/dLR)=max(Kdim(R/dR),Kdim(R/LR)); no well-founded consumer exists,
+and simple Noetherian domains of infinite Krull dimension exist; see the
+ledger); a field-size bound |k| > local length. S1 passes to injective
+directed unions (A_infinity(k) is non-Noetherian with S1), so beyond
+Noetherianity the question is an intrinsic mechanism.
 
-Usefulness beyond unification: Theorem A would close the stable-structure
-line for simple Noetherian rings if new; the constructive layer extends
-effective Stafford, used for bases of free modules and flat outputs of
-linear time-varying systems over Weyl algebras, to D(X), difference and
-quantum settings.
+**Oracle form.** O1 active charts or quotient categories with finite-length
+data; O2 simple composition types and Hom-spaces; O3 finite exceptional
+lambda-sets for each escape; O4 lifting through colon and recursive calls.
+With every source choice "all lambda outside a finite set", generic H
+works. The good-H set is constructible but not automatically open
+((u,v)->(u,hu) hits (1,0) only at h=0), so genericity must come from O3.
+Candidate O3: a two-sided certificate 1=sum a_i d b_i gives
+h(t)=a_1+t a_2+...+t^(m-1)a_m; with s maximal obstructions at most s(m-1)
+scalars fail, but Schur spaces of dimension >1 need a determinant-degree
+repair and more parameters, and this bounds trials, not deg u,v.
 
-## Abstract essence (working formulation)
-
-This is an interpretive lens, not a theorem. Its value is measured only by
-new statements, correct failure predictions and algorithms it yields.
-
-1. **Base-point-free linear systems.** Put N=R/dR and W=image of Rd in N,
-   a k-subspace. Then WR=N iff RdR=R, so simplicity at d says W has no base
-   point: no maximal submodule contains W. S1 says W contains a single
-   generator of N, since dR+hdR=R iff hd+dR generates N. Stafford is
-   therefore a basic-element (Bertini-type) statement: a base-point-free
-   linear system of corrections has one member avoiding every obstruction.
-2. **Obstruction dimension.** A generic member avoids an obstruction stratum
-   when that stratum is small relative to W. Over an infinite field,
-   finitely many Schur spaces at the top weight are avoided by a
-   determinant-degree argument. Commutative basic-element theory
-   (Eisenbud–Evans, Forster–Swan) pays one generator per dimension layer.
-3. **Nested corrections in one slot.** Stafford's dimension-free overhead
-   comes from the prescribed-tail affine form: later layers correct
-   H inside B+Ha, H=H_0+H_1a_1+H_2a_2a_1+..., with tails a_i chosen to
-   annihilate earlier progress. Simplicity makes every nonzero tail
-   nondegenerate, so layers compose without new terms. This is the step
-   commutative rings lack, and it matches the nested denominators of the
-   crossed-product producer.
-4. **Categorical form.** For an object G with subobject U whose
-   endomorphism translates sum to G, define translational width as the
-   least number of translates, one of them the identity, summing to G.
-   Rings are G=R, U=dR; projective transport is G=P. The inner-comparison
-   conjecture reads width(U)<=c(U)+1, with c the comparison number of G
-   against U. Inputs: an exact dimension filtration with finite length at
-   the top layer, enough central scalars, and fullness for nonzero tails.
-
-One-line form: **Stafford is a dimension-free basic-element theorem. In a
-simple setting, obstructions filter by dimension, each layer is finite at
-its top after localization, and simplicity nests every later correction into
-one slot through nonzero tails.**
-
-Further horizons, each needing its own test, not promoted: other dimension
-theories (Gabriel dimension, poset deviation) beyond Noetherian rings;
-sheaves of simple algebras on non-affine bases (local S1 plus gluing);
-C*-algebraic comparison (Cuntz semigroup), where openness of invertibles
-makes density arguments exact. Purely set-theoretic covering analogues lose
-linear genericity and give width equal to the covering number, as in the
-Artinian case. Priority must be checked against Eisenbud–Evans, Stafford
-(1981) and Coutinho's noncommutative basic-element theorem.
+**Effective classes.** In Groebner/normal-form classes with centre k
+(Weyl, D(X), quantum tori, Laurent–Euler, simple affine-gr quotients; A_n(D)
+only for D with computable arithmetic and equality), O1–O4 are computable.
+For fixed H the identity is linear in (u,v): random H plus one linear solve
+is Las Vegas with multiplication-checked output, given a proved finite
+sampling space. Sketch, unverified: Chevalley constructibility and
+Noetherian induction on the input space give computable uniform bounds
+D(delta), E(delta). Conjecture D(delta)=O(delta), natural given the x^m and
+product(x_i-1) lower bounds, controlled charts m+r-1 and ell^(deg d); E is
+governed by membership bounds, and a degree bound alone does not make a
+solver efficient. Examples: A_1/A_n, D(X) for a smooth affine curve,
+k_q[Z^N], A_n(H), Laurent–Euler and M_n(A_1), with measured source count
+and degree. Applications include free-module bases and flat outputs of
+linear time-varying systems, extended to D(X), difference and quantum
+settings.
 
 ## Active mathematical frontier
 
@@ -517,7 +423,14 @@ For the constructive layer, Leykin (2004), Hillebrand–Schmale (2001),
 Quadrat–Robertz (2007, 2014; Stafford/OreModules), Stafford's 1981
 Forster–Swan theory and Coutinho's basic-element papers are already in the
 ledger but not yet compared. Compare Leykin's algorithm and primitives first,
-before any constructive novelty claim.
+before any constructive novelty claim. The inspected Leykin preprint
+(arXiv:math/0204303v2, 2002) already constructs finite-length cyclic vectors,
+effective escape and polynomial-Weyl two-generator reductions without
+computing irreducible submodules. Quadrat–Robertz also supplies explicit
+presentation and cancellation transformations. The present algorithm must be
+compared by its stronger affine same-divisor output and quantified source
+spaces, not by calling these earlier tasks constructive for the first time.
+The full 2004 Leykin journal version remains uninspected.
 
 Stafford's finite-length prescribed-tail methods and dimension-one results
 are prior inputs. Generic Weyl membership bounds, constructive generation
