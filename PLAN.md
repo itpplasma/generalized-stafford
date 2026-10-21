@@ -451,12 +451,6 @@ than being worked around.
    characters; cyclic slices of orders 2–5 pass; G_4 matches the published
    control; no counterexample). Independent audit (job 61) and family
    priority check (job 62) are running; nothing is promoted yet.
-   *Family candidate, unaudited (job 55):* the same degree obstruction
-   gives simplicity of the canonical quantization eH_{1,-1/2}(W)e for all 19
-   rank-two exceptional groups W=G_4..G_22 (1,011 exact standard
-   characters; cyclic slices of orders 2–5 pass; G_4 matches the published
-   control; no counterexample). Independent audit (job 61) and family
-   priority check (job 62) are running; nothing is promoted yet.
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
    D(X) algorithms, comparison with Leykin and Quadrat–Robertz, linear
    source-degree bounds with matching lower bounds.
