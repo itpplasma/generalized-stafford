@@ -192,6 +192,15 @@ than being worked around.
    exact checks. Combined with S1 for Kdim<=omega, U holds for M_n(A) over
    all such domains A. Open: simple Noetherian rings not integrally Morita
    equivalent to a domain (Goldie localization does not supply that).
+   *Beyond omega (job 14, single worker, unaudited):* an explicit simple
+   bilateral Noetherian domain with infinite central field and Kdim>=omega+2
+   has d,f with Kdim(R/(dR+fdR))=omega and top Gabriel image of length one,
+   every admissible Ore denominator there having quotient dimension
+   >omega. So "the top surviving weight is a successor" is false, and the
+   successor-only repair fails; one-level elimination works at any ordinal
+   ceiling, but uniform selection below limit ceilings is the open step.
+   This obstructs proof repairs, not S1 (the example has an elementary S1
+   certificate).
 2. **Leave simplicity: prove C1.** Noetherian induction on the two-sided
    spectrum, with the existing one-slot nesting inside each stratum.
    *Decision:* U(sl_2), an Azumaya algebra over a surface, a quantum group;
