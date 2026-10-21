@@ -1,0 +1,50 @@
+schema_version: 1
+title: Generalized Stafford candidate dependency tree
+terminal_claim: gst-affine
+status_authority: ../PLAN.md
+purpose: Dependency map only; node labels do not promote live research status.
+nodes:
+  - id: gst-interface
+    statement: Exact unital filtration and actual associated-graded interface.
+    depends_on: []
+    source: proof.md
+  - id: gst-filtered-engine
+    statement: Leading-symbol lifting, good filtrations and Artin-Rees under the weaker hypotheses.
+    depends_on: [gst-interface]
+    source: general-filtered-theorem.md
+  - id: gst-localization
+    statement: Actual symbol Ore fractions, survival and finite-length support tests.
+    depends_on: [gst-filtered-engine]
+    source: general-filtered-theorem.md
+  - id: gst-source
+    statement: Simultaneous affine source selection over an infinite central field.
+    depends_on: [gst-localization]
+    source: general-filtered-theorem.md
+  - id: gst-descent
+    statement: Strengthened two-call support-dimension induction with carried tests.
+    depends_on: [gst-source, gst-filtered-engine]
+    source: general-filtered-theorem.md
+  - id: gst-affine
+    statement: "For d,a nonzero and arbitrary B, there exist H,R,S with 1=dR+(B+Ha)dS."
+    depends_on: [gst-descent, gst-interface]
+    source: proof.md
+  - id: gst-opposite-consequences
+    statement: Opposite-handed identity and module consequences at their exact hypotheses.
+    depends_on: [gst-affine]
+    source: proof.md
+  - id: gst-weyl-symplectic-inputs
+    statement: Explicit structural instances and comparison with the stronger Weyl source theorem.
+    depends_on: []
+    source: proof.md
+  - id: gst-global-inputs
+    statement: Smooth PBW, graded domain and dimension, and differential-operator simplicity.
+    depends_on: []
+    source: general-filtered-theorem.md
+  - id: gst-euler-inputs
+    statement: Laurent-Euler simplicity, graded structure and separation from the older classes.
+    depends_on: []
+    source: general-filtered-theorem.md
+  - id: gst-applications
+    statement: Exact specializations to the intended concrete algebras.
+    depends_on: [gst-affine, gst-weyl-symplectic-inputs, gst-global-inputs, gst-euler-inputs]
+    source: proof.md
