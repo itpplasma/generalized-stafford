@@ -62,6 +62,18 @@ Forster–Swan, symplectic leaves collapse to Stafford. Canonical
 quantizations of conical symplectic singularities show the quantum
 spectrum can be smaller than the Poisson one; that gap is C3's benchmark.
 
+*Semiclassical cost (hypothesis).* In A_hbar with [p,x]=hbar,
+1=x(-p/hbar)+px(1/hbar) is an anchored certificate with a simple pole; at
+hbar=0 the ideal (x) is proper. Let nu(d) be the least pole order in hbar
+over certificates 1=du+hdv. Since dR+hdR=dR+[h,d]R and
+[h,d]=hbar{h,d_0}+O(hbar^2), order one needs {h,d_0} nonzero on
+{d_0=0}, i.e. the Hamiltonian field of d_0 without zeros there. Conjecture:
+nu(d)=1 iff d is of real principal type (Hörmander), and higher nu is
+governed by the singularity of the characteristic set (x^m suggests nu=m).
+In the Rees algebra the hbar=0 stratum carries the classical Poisson
+spectrum, so nu is C1's overhead seen semiclassically, linking Stafford
+certificates to microlocal analysis.
+
 | Setting | Generation | Overhead |
 | --- | --- | --- |
 | Commutative Noetherian | local + Kdim | dim Spec R |
@@ -175,7 +187,8 @@ physical evidence or motivation.
 | Quantized Coulomb branches (BFN) | structural mathematics; 3d N=4 test family | 4 (C3) | abelianization embeds them in localized difference operators, a crossed product covered by our producer (embedding recalled, to verify); descend to the branch, starting with abelian/Kleinian cases; track the canonical parameter, since special parameters are not simple |
 | Smooth noncommutative torus A_theta^infinity | quantum Hall, magnetic translations; experimentally realized | 3 (C2), Horizon I | the algebraic quantum torus is a domain without idempotents, so Bloch-bundle projections live only in completions; seek a Stafford-type theorem for the simple non-Noetherian smooth torus and compare with Putnam's stable rank one; compression alone does not determine Hall conductance |
 | Linear plasma systems on D(algebraic torus) | computational physics | 5 (effective) | Fourier-truncated toroidal equilibria give Laurent coefficients, covered by Theorem 1; compute certified minimal gauge-free potential parametrizations (poloidal–toroidal as prototype) for a cold-plasma or linear MHD model and compare complexity; usefulness is a hypothesis |
-| Feynman-integral D-modules | particle-physics computation; secondary | 5 | holonomic cyclicity is classical and holonomic rank is unchanged; only controlled degree and coefficient bounds could add value (Henn–Pratt–Sattelberger–Zoia as entry point) |
+| Certified Hofstadter gaps on the quantum torus | quantum Hall spectra; observable | 3, 5 | H=U+U*+V+V*: prove (H-E)^2-gamma^2 = sum a_i* a_i exactly in the algebraic torus, valid in every *-representation including the C* completion; archimedean noncommutative Positivstellensatz (Schmüdgen, Cimprič; recalled, to verify) suggests strict positivity suffices; SDP plus exact rational rounding at irrational flux. A positivity, not ideal-membership, certificate; the Chern number C(P_F) needs the analytic Fermi projection and is the next step |
+| Feynman-integral D-modules | particle-physics computation; secondary | 5 | holonomic cyclicity is classical and holonomic rank is unchanged; only controlled degree and coefficient bounds could add value (Henn–Pratt–Sattelberger–Zoia as entry point); compare with NeatIBP and Griffiths–Dwork/Macaulay-matrix methods, not naive Groebner elimination |
 
 ## Scope and authority
 
