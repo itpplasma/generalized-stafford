@@ -136,3 +136,11 @@ nodes:
     statement: Stable finite simple M2(A1) has an idempotent with ordinary width two and anchored width three.
     depends_on: []
     source: anchoring-obstruction.md
+  - id: gst-fixed-anchor
+    statement: Mixed-anchor colon gluing keeps d fixed; affine S1 for every d with finite integer Kdim(R/dR), hence simple right Noetherian domains with Kdim R at most omega.
+    depends_on: [gst-categorical, gst-finite-krull-producer, gst-source]
+    source: fixed-anchor-gluing.md
+  - id: gst-projective-width
+    statement: Over a bilateral Ore domain with scalar S1, every finite projective has anchored width floor(n/r)+1, sharp, ceil(n/r) when r does not divide n, with integral Morita transfer.
+    depends_on: [gst-compression]
+    source: projective-anchored-width.md
