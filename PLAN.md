@@ -253,7 +253,8 @@ than being worked around.
    characteristic p follow from the fully bounded branch (central ideals of
    char-p A_1 need unboundedly many generators, as C1 predicts). These are
    classical consequences, not evidence for general C1.
-   *First new case (job 22, single worker, exact PBW checks, audit pending):*
+   *First new case (job 22; independent model audit, job 25, PASSED with
+   re-computation; conditional on the stated scalar-S1 inputs):*
    C1 holds for every finitely generated right module over
    R=A_2(Q)[t] localized at the central prime (t): a prime, nonsimple, not
    fully bounded Noetherian domain with prime chain 0 < tR and R/tR simple

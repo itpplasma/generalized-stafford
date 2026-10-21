@@ -191,7 +191,7 @@ and I=dR+fdR=x_1R+x_2R. The allowed denominators satisfy
 In PBW order x_1,x_2,partial_1,partial_2, reduction modulo x_1R gives fdL=x_2L.
 Multiplication by x_2 is injective on the remaining PBW basis, proving the equality for
 all L. The quotient R/I is the simple polynomial right module Q[partial_1,partial_2]:
-x_i acts by negative differentiation and partial_i by multiplication. Thus the current
+x_i acts by differentiation and partial_i by multiplication. Thus the current
 top is e=0. But R/x_1R has the strictly descending chain (x_1R+x_2^jR)/x_1R. Every
 nonzero allowed L gives a surjection R/LR->R/x_1R, so `Kdim(R/LR)>=1>e`. Even
 denominator dimension at most e is impossible here.
