@@ -361,7 +361,7 @@ than being worked around.
    proof: generic small-rank compression (first gap; includes unresolved
    simple-ring cases), preservation of finite tests, and boundary fusion
    (the job 44 gluing lemma; the Weyl–cusp tensor kernel is its test).
-   *Generic compression (job 58, unaudited):* stated precisely and proved
+   *Generic compression (job 58; PASSED independent audit, job 63):* stated precisely and proved
    from regular S1 in the central-localization domain case, for integral
    Morita partners and fractional normalized ranks, keeping affine tails
    and correction ideals; residuals have a central annihilator.
@@ -474,7 +474,7 @@ than being worked around.
    cannot replace intrinsic Kdim, so depth N+1 with N=Kdim(R/dR) is not
    obtained this way; only a coarse polynomial source-degree majorant is
    derived, and the linear bound remains a hypothesis.
-   *Linear source degree (job 60, unaudited):* an Ore-sandwich construction
+   *Linear source degree (job 60; PASSED independent audit, job 63, conditional on Stafford38's fixed-source theorem; the exact correspondence to its Lean statement is still to be checked):* an Ore-sandwich construction
    avoids recursive tail growth and, assuming Stafford38's fixed-source
    theorem, gives deg H<=10*delta in A_1 and deg H<=16*delta in A_2 for
    affine inputs of degree delta, i.e. the conjectured linear bound
