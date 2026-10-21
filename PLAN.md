@@ -62,17 +62,23 @@ Forster–Swan, symplectic leaves collapse to Stafford. Canonical
 quantizations of conical symplectic singularities show the quantum
 spectrum can be smaller than the Poisson one; that gap is C3's benchmark.
 
-*Semiclassical cost (hypothesis).* In A_hbar with [p,x]=hbar,
-1=x(-p/hbar)+px(1/hbar) is an anchored certificate with a simple pole; at
-hbar=0 the ideal (x) is proper. Let nu(d) be the least pole order in hbar
-over certificates 1=du+hdv. Since dR+hdR=dR+[h,d]R and
-[h,d]=hbar{h,d_0}+O(hbar^2), order one needs {h,d_0} nonzero on
-{d_0=0}, i.e. the Hamiltonian field of d_0 without zeros there. Conjecture:
-nu(d)=1 iff d is of real principal type (Hörmander), and higher nu is
-governed by the singularity of the characteristic set (x^m suggests nu=m).
-In the Rees algebra the hbar=0 stratum carries the classical Poisson
-spectrum, so nu is C1's overhead seen semiclassically, linking Stafford
-certificates to microlocal analysis.
+*Semiclassical cost (job 10, single worker, exact checks; unaudited).* In
+A_hbar with [p,x]=hbar, 1=x(-p/hbar)+px(1/hbar) has a simple pole; at
+hbar=0 the ideal (x) is proper. Let nu(d) be the least pole order over
+certificates 1=du+hdv. Exact criterion: for nonconstant d_0, nu(d)=1 iff some
+H gives dR+cR=R with c=[H,d]/hbar; hence d_0A_0+{H_0,d_0}V_0=1 is necessary,
+so the Hamilton derivative of one global H must be a unit on the
+characteristic hypersurface. The proposed equivalence with real principal
+type is REFUTED globally: f=x^2+p^3-1 is smooth, but its affine curve has only
+constant units (one point at infinity), so nu_C(f)!=1; real closed orbits
+give a further obstruction (circle: cost 1 over C, 2 over R). Locally, in
+the hbar-completed algebra with local phase coefficients, nu=1 iff
+d d_0!=0 at the point. Values: nu(x^m)=2m-1 for m<=4 (all m open),
+nu(xp)=2, cusp x^2-p^3 cost 4; hbar-dependent terms change costs
+(nu(x^m+hbar)=2). So nu(global) minus nu(local) measures a global
+obstruction at infinity on the characteristic variety, a local-to-global
+phenomenon of C3 type; no formula in classical singularity data alone can
+hold.
 
 | Setting | Generation | Overhead |
 | --- | --- | --- |
