@@ -540,7 +540,16 @@ than being worked around.
    standards in six new cases with fresh code. Status: WRITTEN,
    MODEL-AUDITED, human review open. Consequence (model-audited, novelty
    not certified): the canonical quantization of (h+h*)/W is simple for
-   EVERY complex reflection group W. Priority check (job 76) running.
+   EVERY complex reflection group W. *Priority (job 76, twenty primary
+   PDFs):* no complete uniform canonical theorem for G(m,p,n), p>1, and no
+   all-reflection-group theorem was located; LMM v4 (§5.5, Examples
+   5.17–5.18) anticipates the p>1 extension by prior methods and in context
+   presents these as known cases, and substantial Clifford and support
+   descent machinery is prior (descent needs a different ambient
+   parameter). Honest verdict: the imprimitive case is expected by experts
+   and its machinery is prior; the explicit uniform proof and the complete
+   reflection-group statement are not established in the checked
+   literature; the 26 exceptional groups are the more clearly new part.
    Dossier: [exceptional higher-rank
    simplicity](docs/exceptional-higher-rank-simplicity.md).
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
