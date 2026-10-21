@@ -243,7 +243,10 @@ than being worked around.
    successor-only repair fails; one-level elimination works at any ordinal
    ceiling, but uniform selection below limit ceilings is the open step.
    This obstructs proof repairs, not S1 (the example has an elementary S1
-   certificate).
+   certificate). *Job 27:* further obstructions at omega: colon top length
+   can rise from one to three, a finite quotient dimension can rebound to
+   omega, dimension-nonincreasing anchor changes preserve alpha, and finite
+   scalar avoidance supplies no compactness. All-ordinal S1 remains open.
 2. **Leave simplicity: prove C1.** Noetherian induction on the two-sided
    spectrum, with the existing one-slot nesting inside each stratum.
    *Decision:* U(sl_2), an Azumaya algebra over a surface, a quantum group;
@@ -264,6 +267,13 @@ than being worked around.
    valuation localization, then fuse a closed-stratum column xi+eta t with
    a generic cyclic generator. Unrestricted prescribed-tail gluing fails
    explicitly when the tail is t. Arbitrary prime chains open.
+   *Length-one chains (job 26, unaudited):* universal length-one C1 stays
+   open; a two-prime Weyl–cusp ring defeats the lattice inference
+   (torsion-free ideal of generic rank one, closed rank two; normalization
+   loses a tensor kernel). Conditional absorption extends to skew-polynomial
+   normal parameters and, by CRT, to finitely many central primes.
+   U(sl_2) has classical Krull dimension two, outside this class; its
+   primitive quotients satisfy C1 by classical bounds.
 3. **Build the bridge: C2.** Algebraic and C*-noncommutative tori side by
    side; Leavitt and purely infinite rings; exact relative cancellation.
    *Decision already reached:* M_2(A_1) refutes free anchoring from stable
@@ -308,9 +318,9 @@ physical evidence or motivation.
 | Track | Relevance | Stage | First concrete target |
 | --- | --- | --- | --- |
 | Quantized Coulomb branches (BFN) | structural mathematics; 3d N=4 test family | 4 (C3) | abelianization embeds them in localized difference operators, a crossed product covered by our producer (embedding recalled, to verify); descend to the branch, starting with abelian/Kleinian cases; track the canonical parameter, since special parameters are not simple |
-| Smooth noncommutative torus A_theta^infinity | quantum Hall, magnetic translations; experimentally realized | 3 (C2), Horizon I | the algebraic quantum torus is a domain without idempotents, so Bloch-bundle projections live only in completions; seek a Stafford-type theorem for the simple non-Noetherian smooth torus and compare with Putnam's stable rank one; compression alone does not determine Hall conductance |
-| Linear plasma systems on D(algebraic torus) | computational physics | 5 (effective) | Fourier-truncated toroidal equilibria give Laurent coefficients, covered by Theorem 1; compute certified minimal gauge-free potential parametrizations (poloidal–toroidal as prototype) for a cold-plasma or linear MHD model and compare complexity; usefulness is a hypothesis |
-| Certified Hofstadter gaps on the quantum torus | quantum Hall spectra; observable | 3, 5 | H=U+U*+V+V*: prove (H-E)^2-gamma^2 = sum a_i* a_i exactly in the algebraic torus, valid in every *-representation including the C* completion; archimedean noncommutative Positivstellensatz (Schmüdgen, Cimprič; recalled, to verify) suggests strict positivity suffices; SDP plus exact rational rounding at irrational flux. A positivity, not ideal-membership, certificate; the Chern number C(P_F) needs the analytic Fermi projection and is the next step. *Wave 2 result:* the archimedean strict Positivstellensatz (arXiv:1011.4931v2) applies to every algebraic unitary quantum torus; exact 13-square degree-two certificates with E=4/3, gamma=1/2 prove the spectral gap (5/6,11/6) at theta=1/3 and at the irrational theta=arctan(97/56)/pi (q in Q(i)), in every *-representation. I reran the independent exact oracle (regular action, Fraction arithmetic): zero residual for both. Consistent with the known theta=1/3 gap (sqrt3-1,2). Chern number not yet computed; no novelty claim |
+| Smooth noncommutative torus A_theta^infinity | quantum Hall, magnetic translations; experimentally realized | 3 (C2), Horizon I | the algebraic quantum torus is a domain without idempotents, so Bloch-bundle projections live only in completions; seek a Stafford-type theorem for the simple non-Noetherian smooth torus and compare with Putnam's stable rank one; compression alone does not determine Hall conductance. *Job 33 (unaudited):* S1 FAILS on A_theta^infinity for every irrational theta, even for two-sided regular elements; ordinary and anchored widths are unbounded although every nonzero element is algebraically full; Bass stable range is 1 on both sides; for nontrivial projections both widths equal ceil(1/tau(p)), the trace playing the role of rank. Supports comparison by trace, not S1, as the right invariant beyond Noetherian rings |
+| Linear plasma systems on D(algebraic torus) | computational physics | 5 (effective) | Fourier-truncated toroidal equilibria give Laurent coefficients, covered by Theorem 1; compute certified minimal gauge-free potential parametrizations (poloidal–toroidal as prototype) for a cold-plasma or linear MHD model and compare complexity; usefulness is a hypothesis. *Job 31 (unaudited):* for a Laurent-coefficient divergence-free model the system module has rank two, is torsion-free and reflexive but not projective (nonzero Ext), so Stafford freeness gives no basis; curl potentials give an exact parametrization with gauge, two potentials suffice on nonzero Fourier modes, periodic fields need separate mean and flux terms. Benefit for plasma dynamics unestablished |
+| Certified Hofstadter gaps on the quantum torus | quantum Hall spectra; observable | 3, 5 | H=U+U*+V+V*: prove (H-E)^2-gamma^2 = sum a_i* a_i exactly in the algebraic torus, valid in every *-representation including the C* completion; archimedean noncommutative Positivstellensatz (Schmüdgen, Cimprič; recalled, to verify) suggests strict positivity suffices; SDP plus exact rational rounding at irrational flux. A positivity, not ideal-membership, certificate; the Chern number C(P_F) needs the analytic Fermi projection and is the next step. *Wave 2 result:* the archimedean strict Positivstellensatz (arXiv:1011.4931v2) applies to every algebraic unitary quantum torus; exact 13-square degree-two certificates with E=4/3, gamma=1/2 prove the spectral gap (5/6,11/6) at theta=1/3 and at the irrational theta=arctan(97/56)/pi (q in Q(i)), in every *-representation. I reran the independent exact oracle (regular action, Fraction arithmetic): zero residual for both. Consistent with the known theta=1/3 gap (sqrt3-1,2). Chern number not yet computed; no novelty claim. *Job 29 (unaudited):* occupied Chern number -1 at theta=1/3 by exact eigenline winding (matches TKNN), and -1 at the irrational theta via a uniform gap and explicit polynomial and derivative bounds; Streda gives density 1-theta |
 | Feynman-integral D-modules | particle-physics computation; secondary | 5 | holonomic cyclicity is classical and holonomic rank is unchanged; only controlled degree and coefficient bounds could add value (Henn–Pratt–Sattelberger–Zoia as entry point); compare with NeatIBP and Griffiths–Dwork/Macaulay-matrix methods, not naive Groebner elimination |
 
 ## Transfer to inversion problems
@@ -329,6 +339,20 @@ simultaneous cancellation with the marked embedding and polynomial lattice
 retained, and it must contain a genuinely two-dimensional step. Work lives in
 [JC2](https://github.com/itpplasma/jc2) (intake and falsifier recorded
 there) and [DC2](https://github.com/itpplasma/dc2), under their own plans.
+
+## Consolidated simple layer
+
+A single 745-line consolidated proof of the simple-ring layer (affine S1 for
+finite principal quotients and Kdim<=omega, consequences with explicit side
+hypotheses, conditional sharp U) exists for human review as the ignored
+`.lake/research/active/consolidated-simple-layer.md` (job 32). Its 16
+recorded findings are wording, notation and scope issues, none
+invalidating a proof: stale status lines; I's N=Kdim R versus F's
+N=Kdim(R/dR); C's changed divisor dLR+gdLR versus F's mixed anchor dR+gdLR,
+which must not be combined; per-d versus universal quantifiers;
+opposite/left Ore inputs needed for cancellation and projective transport
+beyond right Ore; notation clashes (A, Q, E, r); units outside the
+finite-quotient hypothesis.
 
 ## Paper map (tentative; not a release decision)
 
@@ -548,7 +572,7 @@ substantially better bounds and useful presentation costs remain open.
 | Common weighted-localization theorem | WRITTEN; MODEL-REVIEWED | Independently audited common induction, central-support composition and ordered-coordinate producer. |
 | Categorical localization theorem | WRITTEN; MODEL-REVIEWED | Gabriel-quotient form of the weighted theorem; nonzero-tail escape scope. |
 | Finite-Krull intrinsic candidate | WRITTEN; FRESH-CONTEXT AUDIT PASSED; PRIORITY OPEN | Sibling-fork audits plus one fresh-context model audit (Wave 1) passed; human review and Robson/Stafford 1976–77 originals outstanding. |
-| Conjecture U over S1 Ore domains (conditional) | WRITTEN; INDEPENDENT MODEL AUDIT PASSED | [Projective anchored width](docs/projective-anchored-width.md), superseding the ceil(n/r)+1 bound; unrestricted simple-Noetherian U open. |
+| Conjecture U over S1 Ore domains (conditional) | WRITTEN; INDEPENDENT MODEL AUDIT PASSED; LEAN VERIFIED (formal 46d9c6f, left Ore + scalar S1 hypotheses) | [Projective anchored width](docs/projective-anchored-width.md), superseding the ceil(n/r)+1 bound; unrestricted simple-Noetherian U open. |
 | Fixed-anchor extension to Kdim R<=omega | WRITTEN; INDEPENDENT MODEL AUDIT PASSED | [Fixed-anchor gluing](docs/fixed-anchor-gluing.md), from the Wave 1 proof, passed a separate-context audit; human review and priority outstanding; arbitrary ordinals open. |
 | Controlled differential/quantum chart sources | WRITTEN; MODEL-REVIEWED | Differential coefficient polynomials have degree <=m+r-1, with r the localized module dimension; Weyl source degree <=m+2r-2. Scalar-moving hypothesis retained; general top charts open. |
 | Constructive Weyl descent | WRITTEN; MODEL-REVIEWED | Polarized all-subquotient normalization, effective finite models, corrected source grids and adaptive recursion; no executable implementation. |
