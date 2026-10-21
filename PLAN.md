@@ -181,6 +181,17 @@ than being worked around.
    K=F_p(x_i), sigma(x_i)=x_(i+1), centre exactly F_p; infinite Schur rank,
    not central scalars, drives escape, and finite central pencils fail.
    The field hypothesis in higher dimension stays open.
+   *Wave 2 (job 13, single worker, audit pending):* conditional on scalar
+   S1, Conjecture U holds for every nonzero finite projective over a
+   bilateral Ore domain, hence for every ring integrally Morita equivalent
+   to one; no heredity, Noetherianity, central field or split image is
+   needed. Sharp count: ceil(n/r) is the universal lower bound and is
+   attained for every input when r does not divide n; when r divides n one
+   extra term can be necessary, with an exact marked-image criterion, so
+   floor(n/r)+1 is the optimal uniform bound. Ten Weyl certificates passed
+   exact checks. Combined with S1 for Kdim<=omega, U holds for M_n(A) over
+   all such domains A. Open: simple Noetherian rings not integrally Morita
+   equivalent to a domain (Goldie localization does not supply that).
 2. **Leave simplicity: prove C1.** Noetherian induction on the two-sided
    spectrum, with the existing one-slot nesting inside each stratum.
    *Decision:* U(sl_2), an Azumaya algebra over a surface, a quantum group;
