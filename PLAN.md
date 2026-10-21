@@ -79,6 +79,15 @@ nu(xp)=2, cusp x^2-p^3 cost 4; hbar-dependent terms change costs
 obstruction at infinity on the characteristic variety, a local-to-global
 phenomenon of C3 type; no formula in classical singularity data alone can
 hold.
+*Job 30 (single worker, exact checks, unaudited):* nu(x^m)<=2m-1 for all m
+by explicit certificates, with a sharp lower bound for homogeneous
+certificates (unrestricted lower bound open); A_k curves closed:
+nu(x^2-p^(k+1))=2 for k=1 and 4 for k>=2, over R and C. The classical
+criterion fails for polynomial families but holds in the global
+hbar-adic completion. Two smooth families with singular projective
+boundary have polynomial cost 1, while a smooth quartic with nonconstant
+units still fails cost 1, so units alone do not decide the boundary
+obstruction.
 
 | Setting | Generation | Overhead |
 | --- | --- | --- |
