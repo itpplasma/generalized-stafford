@@ -532,7 +532,15 @@ than being worked around.
    G(4,2,3) 13<18, G(3,3,3) 8<12, G(4,4,3) 21/2<15, D_4 control 11<16;
    47 groups and 2,268 standards). With G(m,1,n) prior and the exceptional
    results this would give Losev's conjecture for (h+h*)/W for all complex
-   reflection groups W. Audit (job 75) and priority (job 76) run.
+   reflection groups W. *Independent model audit (job 75): PASS for the
+   uniform family,* auditing the general argument (canonical parameter via
+   Losev's period map, Clifford characters including split constituents and
+   p=m, the uniform numerator-degree inequality, all essential parabolic
+   types, Losev's criterion with every quantifier) and recomputing 259
+   standards in six new cases with fresh code. Status: WRITTEN,
+   MODEL-AUDITED, human review open. Consequence (model-audited, novelty
+   not certified): the canonical quantization of (h+h*)/W is simple for
+   EVERY complex reflection group W. Priority check (job 76) running.
    Dossier: [exceptional higher-rank
    simplicity](docs/exceptional-higher-rank-simplicity.md).
 5. **Effective realization, throughout.** Oracle form, certified Weyl and
