@@ -260,6 +260,23 @@ physical evidence or motivation.
 | Certified Hofstadter gaps on the quantum torus | quantum Hall spectra; observable | 3, 5 | H=U+U*+V+V*: prove (H-E)^2-gamma^2 = sum a_i* a_i exactly in the algebraic torus, valid in every *-representation including the C* completion; archimedean noncommutative Positivstellensatz (Schmüdgen, Cimprič; recalled, to verify) suggests strict positivity suffices; SDP plus exact rational rounding at irrational flux. A positivity, not ideal-membership, certificate; the Chern number C(P_F) needs the analytic Fermi projection and is the next step. *Wave 2 result:* the archimedean strict Positivstellensatz (arXiv:1011.4931v2) applies to every algebraic unitary quantum torus; exact 13-square degree-two certificates with E=4/3, gamma=1/2 prove the spectral gap (5/6,11/6) at theta=1/3 and at the irrational theta=arctan(97/56)/pi (q in Q(i)), in every *-representation. I reran the independent exact oracle (regular action, Fraction arithmetic): zero residual for both. Consistent with the known theta=1/3 gap (sqrt3-1,2). Chern number not yet computed; no novelty claim |
 | Feynman-integral D-modules | particle-physics computation; secondary | 5 | holonomic cyclicity is classical and holonomic rank is unchanged; only controlled degree and coefficient bounds could add value (Henn–Pratt–Sattelberger–Zoia as entry point); compare with NeatIBP and Griffiths–Dwork/Macaulay-matrix methods, not naive Groebner elimination |
 
+## Transfer to inversion problems
+
+The Jacobian conjecture fails in three variables (Alpöge, July 2026;
+Isabelle/HOL check reported), so DC_n fails for n>=3 since DC_n implies
+JC_n, while JC_2 and DC_2 remain open. S1 holds in A_3 (Stafford38), so
+Stafford compression cannot imply Weyl-algebra rigidity. Sharper: for a
+Keller pair, 1=P(-D_P)+D_P P with D_P=Q_y d_x-Q_x d_y is a certificate inside
+the image algebra, isomorphic to A_2, for every Keller pair, so image-internal
+Stafford arguments never detect surjectivity. Stafford source selection
+avoids finitely many scalars (open condition); boundary elimination in JC2
+must hit prescribed ones simultaneously at several divisors (closed
+condition). The transferable ingredient is fixed-anchor gluing, adapted to
+simultaneous cancellation with the marked embedding and polynomial lattice
+retained, and it must contain a genuinely two-dimensional step. Work lives in
+[JC2](https://github.com/itpplasma/jc2) (intake and falsifier recorded
+there) and [DC2](https://github.com/itpplasma/dc2), under their own plans.
+
 ## Paper map (tentative; not a release decision)
 
 Publication stays deferred under this repository's rules; venues are
