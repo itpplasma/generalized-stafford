@@ -235,6 +235,13 @@ than being worked around.
    exact checks. Combined with S1 for Kdim<=omega, U holds for M_n(A) over
    all such domains A. Open: simple Noetherian rings not integrally Morita
    equivalent to a domain (Goldie localization does not supply that).
+   *Non-domain case (job 28, unaudited):* simple Noetherian rings with
+   infinite central fields that are not Morita equivalent to a domain exist
+   (Lorenz 1984, projective-rank divisibility); their uniform endomorphism
+   domain fails scalar S1, so the conditional proof does not apply. A
+   natural nilpotent there has width exactly three, attaining floor(n/r)+1,
+   and invertible affine inputs follow; arbitrary injective noninvertible
+   affine inputs remain open.
    *Beyond omega (job 14, single worker, unaudited):* an explicit simple
    bilateral Noetherian domain with infinite central field and Kdim>=omega+2
    has d,f with Kdim(R/(dR+fdR))=omega and top Gabriel image of length one,
