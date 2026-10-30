@@ -819,10 +819,23 @@ It credits Neumann's earlier *Groups covered by permutable subsets*,
 result (4.4); that earlier original result was not inspected. The current
 proof includes an elementary proof of the needed abelian-group case.
 
-The source-selection lemma needs right Noetherianity, regular full right
-Ore denominators and finite integer Gabriel test levels. It does not need
-finite dimensions of all selected principal quotients. In the finite-length
-case, the stratum-zero argument works for an arbitrary unital ring: if
+The structural source-selection lemma uses regular full right Ore
+denominators and finitely many ordered exact Gabriel localizations of
+the torsion category. Sections remain in that category, and higher
+localizations kill lower simple sections. Its consumer needs no field,
+dimension or Noetherianity. For right Noetherian ordinal Krull strata,
+at each ordinal level beta, every nonzero finitely generated submodule
+of a simple section has dimension beta, even at limit beta; this proves
+the cross-layer condition from the classical quotient machinery, without
+an integer cutoff or a uniform ordinal-attainment claim. No finite
+dimension of the selected principal quotients is needed. Direct controlled
+lifting under finite length of F_(e+1)(R/dR), with current residual dimension e,
+is therefore field-free and can retain additional tests on f+g; the
+subsequent activated descent remains a separate step. These abstractions
+do not change the Robson attribution or establish historical priority.
+
+In the finite-length case, the stratum-zero argument works for an
+arbitrary unital ring: if
 R/dR has finite length, it gives the fixed-anchor identity without a field
 or Noetherianity. If every selected R/sR has finite length, elementary
 lifting gives prescribed-slot right torsion compression, cyclicity and the

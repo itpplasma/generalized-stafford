@@ -199,22 +199,40 @@ nodes:
     depends_on: [gst-exceptional-rank-two]
     source: exceptional-higher-rank-simplicity.md
   - id: gst-relative-strata
-    statement: For right Noetherian R, a regular right Ore set defines the torsion category; its internal Gabriel quotients have finite-length tops at finite integer Krull dimension.
+    statement: >-
+      For right Noetherian R, a regular right Ore set defines the torsion
+      category. Under the stated ordinal quotient machinery, its exact
+      internal Gabriel quotients have finite-length tops for finitely
+      generated ordinal-dimensional modules at their own dimension level.
     depends_on: []
     source: relative-full-ore-2026-10-30.md
   - id: gst-relative-source
     statement: Full denominators and an infinite central field give relative escape, epic-germ source selection and finite epic pencils inside the Ore-torsion category.
     depends_on: [gst-relative-strata]
     source: relative-full-ore-2026-10-30.md
+  - id: gst-ordered-localization-source
+    statement: >-
+      For any unital R and regular full right Ore S, finite epic-germ
+      source selection in B+Ra, for B in R and a in S, holds in finitely
+      many ordered exact Gabriel localizations of the S-torsion category
+      if their sections land there
+      and each higher localization kills all lower simple sections.
+      No field, dimension or Noetherianity is needed by this consumer.
+      Annihilator separation, full-denominator escape and additive coset
+      avoidance preserve all earlier input germs exactly.
+    depends_on: []
+    source: relative-full-ore-2026-10-30.md
   - id: gst-field-free-relative-source
     statement: >-
       For right Noetherian R and regular full right Ore S, without a central
       field or characteristic assumption, every finite list of epic-germ tests at
-      nonnegative integer Gabriel strata and every B in R, a in S admit
+      ordinal Gabriel strata and every B in R, a in S admit
       H in R such that B+Ha passes all tests.
-      Annihilator separation in simple section objects, ascending-stratum
-      processing and avoidance of finitely many infinite-index additive
-      subgroup cosets preserve all prior input germs exactly.
+      Every nonzero finitely generated submodule of a simple beta-section
+      has dimension beta, including at limit beta; higher strata therefore
+      kill lower simple sections and supply the ordered-localization input.
+      The stated ordinal quotient machinery is used, without any
+      arbitrary-ordinal compression or uniform-attainment conclusion.
       No selected principal-quotient dimension is needed for this lemma.
       For arbitrary unital R and regular full right Ore S, finite-length
       R/dR gives the fixed-anchor identity without a field or Noetherianity.
@@ -225,7 +243,7 @@ nodes:
       Higher-dimensional activated descent still requires an infinite
       central field; an exact
       all-scalars-bad linear-algebra pencil is not a full-Ore ring counterexample.
-    depends_on: [gst-relative-strata]
+    depends_on: [gst-relative-strata, gst-ordered-localization-source]
     source: relative-full-ore-2026-10-30.md
   - id: gst-relative-colon
     statement: The mixed-anchor colon subquotient bounds the intermediate quotient's Krull dimension by the maximum of the two input quotient dimensions.
@@ -306,8 +324,14 @@ nodes:
     depends_on: [gst-primitive-quantum-structure, gst-quantum-finite-dimension, gst-tensor-global-generation]
     source: quantum-centre-generation.md
   - id: gst-controlled-lifting-partial
-    statement: Finite length of the higher Gabriel quotient of R/dR gives direct controlled lifting and retained-test descent; the ordinal version additionally assumes the exact ordinal quotient and finite-top machinery stated in the note.
-    depends_on: [gst-relative-source, gst-relative-colon]
+    statement: >-
+      Under the stated ordinal quotient and finite-top machinery, finite
+      length of F_(e+1)(R/dR) gives direct controlled lifting without a
+      central field, including any finite additional tests for f+g.
+      Subsequent colon and retained-test activated descent still require
+      an infinite central field. Non-Artinian lifting and unrestricted
+      ordinal compression remain open.
+    depends_on: [gst-field-free-relative-source, gst-relative-source, gst-relative-colon]
     source: controlled-lifting-frontier.md
   - id: gst-controlled-lifting-boundary
     statement: An explicit third-Weyl-algebra example has simple residual quotient but a non-Artinian higher Gabriel quotient, refuting automatic finite higher length.

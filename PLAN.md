@@ -63,12 +63,19 @@ category; its section objects are not obtained by applying the quotient
 functor to the usually nontorsion module R.
 
 [Finite source selection](docs/relative-full-ore-2026-10-30.md#31-finite-source-selection-over-any-central-field)
-now requires no central field or characteristic assumption. Let R be right
-Noetherian and S regular, full and right Ore. For finitely many epic-germ
-tests at nonnegative integer Gabriel strata, every prescribed affine
-source B+Ra, with B in R and a in S, contains a source passing all tests.
-No finite dimension of the selected principal quotients is needed for
-this selection lemma.
+works in finitely many ordered exact Gabriel localizations of the category
+of S-torsion modules over any unital R, with S regular, full and right Ore.
+Their section functors must land in that torsion category, and each higher
+localization must kill every simple section from a lower layer. Under
+these conditions every prescribed affine source B+Ra, with B in R and
+a in S, contains a source passing any finite list of epic-germ tests.
+The consumer needs no field, dimension or Noetherianity hypothesis.
+Right Noetherian rings supply these conditions for ordinal Krull strata:
+at each ordinal level beta, every nonzero finitely generated submodule
+of a simple section has dimension beta, so every higher stratum kills
+that section. Only finitely many ordinal test levels are processed.
+This source-selection lemma imposes no finite dimension on the selected
+principal quotients.
 Annihilator separation in simple section objects lets each correction
 kill all earlier input germs exactly. Each forbidden correction set is
 a coset of an infinite-index additive subgroup; the classical finite
@@ -496,7 +503,10 @@ The remaining generality questions are selected non-FBN prime factors
 with infinite-dimensional regular principal quotients, arbitrary ordinal
 heights and higher-dimensional compression without an infinite central
 field. Full-Ore finite source selection now requires no central field;
-the finite-length principal-quotient case also needs no Noetherianity.
+its ordered-localization formulation also needs no Noetherianity, and
+right Noetherian ordinal Krull strata supply its compatibility condition.
+The finite-length principal-quotient compression case likewise needs no
+Noetherianity.
 For principal quotients of arbitrary finite integer Krull dimension,
 the remaining full-Ore step is activated descent after constructing
 the colon ideal, which depends on the correction already chosen.
@@ -511,7 +521,11 @@ the full-coset theorem used above.
 the second recursive call when F_(e+1)(R/dR) has finite length, where
 f is the current affine source and e=Kdim(R/(dR+fdR)). The functor
 F_alpha kills dimensions below alpha. This holds when Kdim(R/dR)<=e+1 and works
-with the stated ordinal quotient machinery. The A_3 example has simple
+with the stated ordinal quotient machinery. The construction requires no
+central field and can retain any finite test list on f+g. The later
+activated descent and uniform-bound argument still require an infinite
+central field; selecting such a lift does not itself prove that f+g lowers
+the residual dimension. The A_3 example has simple
 residual but non-Artinian F_1(R/dR), disproving automatic finite higher
 length. The first gap is a direct correction with the same affine tail,
 low-dimensional cokernel and retained tests in that non-Artinian quotient.

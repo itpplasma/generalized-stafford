@@ -103,10 +103,15 @@ and patch continuity closes the global bound under the main theorem's
 hypotheses. Unrestricted C1 remains open.
 
 Selecting a source to meet finitely many tests in full-Ore torsion
-quotients requires no central field. If the selected principal quotients
-have finite length, relative compression also needs no Noetherianity.
+quotients needs only finitely many ordered exact localizations whose
+higher layers kill lower simple sections; this abstract statement requires
+no field, dimension or Noetherianity. Right Noetherian ordinal Krull strata
+supply that condition. Direct controlled lifting is also field-free when
+the stated higher quotient has finite length. If the selected principal
+quotients have finite length, relative compression needs no Noetherianity.
 The higher-dimensional descent still requires an infinite central field;
-the full theorem retains that hypothesis.
+the full theorem retains that hypothesis, and unrestricted ordinal
+compression remains open.
 
 The underlying Stafford identity, for prescribed nonzero elements d,a
 and an arbitrary element B of a ring R, asks for H,u,v in R with

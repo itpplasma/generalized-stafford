@@ -6,14 +6,17 @@ under control. In the [relative proof, Section 5](relative-full-ore-2026-10-30.m
 a second recursive Stafford call performs this task. The construction here
 replaces that call when the part of the principal quotient above the
 residual dimension has finite length in the relevant Gabriel quotient.
-This condition holds when the principal quotient is at most one dimension
-level above the residual. An explicit example in the third Weyl algebra
-shows why it cannot be assumed at every step.
+The lifting construction needs no central field, and its tests may lie
+at arbitrary ordinal Krull strata. Its later descent step still uses an
+infinite central field. The finite-length condition holds when the
+principal quotient is at most one dimension level above the residual.
+An explicit example in the third Weyl algebra shows why it cannot be
+assumed at every step.
 
 ## 1. Conventions and the direct lifting lemma
 
-All modules are right modules. Let R be a right Noetherian ring containing
-an infinite central field k. Let S be a right Ore denominator set of
+All modules are right modules. Let R be a right Noetherian ring, with no
+central-field assumption. Let S be a right Ore denominator set of
 regular, full elements: each s in S is a non-zero-divisor on both sides
 and generates the two-sided ideal R s R=R. Write Kdim for right
 Gabriel--Rentschler Krull dimension, with Kdim(0)=-infinity.
@@ -37,15 +40,16 @@ its cyclic submodule becomes all of F_alpha(X) after applying F_alpha.
 Products q_I r mean ordinary right multiplication in the section module;
 they do not require the usually undefined object F_alpha(R).
 
-We use [finite source selection and epic pencils](relative-full-ore-2026-10-30.md#3-epic-germs-and-finite-source-selection).
+We use [source selection over ordered localizations](relative-full-ore-2026-10-30.md#31-finite-source-selection-without-a-central-field),
+including its ordinal Krull specialization.
 An admissible test is a tuple (alpha,V,q,z,b): alpha is its quotient
 stratum, V a finite-length object there, q an epic germ, z any germ in
 the same section module, and b in S. A source t in R satisfies the test
 when z+q t b is epic. Given B in R and a in S, finite source selection
 chooses H in R so that t=B+Ha satisfies any finite list of such tests.
-An ordinary epic pencil says that a test
-already satisfied by f remains satisfied by f+lambda g outside finitely
-many central scalars lambda, for any fixed g in R.
+When R contains an infinite central field k, ordinary epic pencils also
+show that a test already satisfied by f remains satisfied by f+lambda g
+outside finitely many lambda in k, for any fixed g in R.
 
 **Lemma (direct controlled lifting).** Fix d,a in S and f in B+Ra, with
 B in R. Suppose I=dR+fdR is proper and e=Kdim(R/I) is an ordinal. Assume
@@ -59,7 +63,9 @@ Then there are g in Ra and L in S such that
 
 Condition (H) holds, in particular, if Kdim(R/dR)<=e+1. The lemma assumes
 only the stated ordinal quotient machinery; it does not assume an
-arbitrary-ordinal Stafford compression theorem.
+arbitrary-ordinal Stafford compression theorem or a separate ordinal
+dimension for R/dR when (H) is known. Arbitrary additional finite tests
+on f+g may be prescribed simultaneously.
 
 **Proof.** The right Ore condition supplies L in S and C in R such that
 fdL=dC. Put X=R/dR and Y=R/I. Both modules belong to T_S. The objects
@@ -80,14 +86,21 @@ cokernel of the first germ image with
 Its vanishing gives Kdim R/(dR+gdLR)<e+1, equivalently dimension at most
 e. The second test gives the last assertion of (1). This uses finite
 source selection, rather than the relative Stafford compression theorem.
-The source-selection argument itself uses finite-length targets, relative
-escape and finite scalar pencils; it does not require finite integer
-indices for these two strata. QED.
+The source-selection argument uses finite-length targets, annihilator
+separation, full-denominator escape and additive coset avoidance. It
+requires neither a field nor finite integer indices.
+
+For an additional test (alpha,V',q,z,b) on f+g, include the test
+(alpha,V',q,z+qfb,b) on the zero-offset source g. Its value is
+(z+qfb)+qgb=z+q(f+g)b. Finitely many such tests are therefore retained
+without changing the argument. This does not assert that f+g itself
+already lowers the residual dimension. QED.
 
 ## 2. The correction has the required descent property
 
-The lemma supplies precisely the input needed by the existing colon and
-pencil argument. Set
+For this section assume additionally that R contains an infinite central
+field k. The field-free lift supplies precisely the input needed by the
+existing colon and pencil argument. Set
 
     Q=dR+gdLR,    K={s in R:gd s belongs to dR},
     J=dR+fdK.
@@ -186,7 +199,8 @@ an arbitrarily low-dimensional cokernel required here.
 
 ## 5. The limit-ordinal obstruction to uniform minimality
 
-The finite [uniform-bound argument](bounded-torsion-compression.md#4-compression-by-a-least-uniform-integer-bound)
+In this section retain an infinite central field k for the activated
+pencil step. The finite [uniform-bound argument](bounded-torsion-compression.md#4-compression-by-a-least-uniform-integer-bound)
 needs more than well-foundedness: some affine datum must attain the least
 bound valid for all data. At a limit ordinal, individual minimum values
 may be cofinal below their supremum without attaining it. Finite critical

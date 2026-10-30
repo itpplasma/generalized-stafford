@@ -189,29 +189,41 @@ scalars. This does not lift a generator through an epimorphism.
 
 ### 3.1. Finite source selection without a central field
 
-For this subsection only, let R be any unital right Noetherian ring,
-without a central-field assumption, and retain the regular full right Ore
-set S. The torsion category, integer-stratum quotients and epic-germ
-criterion above are unchanged. The preceding rank-maximization and
-source-pencil argument remains an alternative under the standing
-infinite-field hypothesis.
+The source-selection argument only needs finitely many ordered
+localizations of the torsion category. For this subsection, let R be any
+unital ring and S a regular full right Ore denominator set, without a
+field, dimension or Noetherianity assumption. Let T_S denote the category
+of right S-torsion modules. At finitely many ordered indices e, take
+exact Gabriel quotients F_e:T_S -> C_e with fully faithful right adjoints
+G_e:C_e -> T_S. Assume
 
-**Lemma.** For every finite list of admissible tests
-(e_i,V_i,q_i,z_i,b_i), every a in S and every B in R, there is H in R
-such that z_i+q_i(B+Ha)b_i is epic for every i.
+    F_e(G_c(Q))=0 for c<e and every simple Q in C_c.       (L)
+
+Thus each higher localization kills the simple section objects of lower
+layers. The ordinal Krull strata satisfy (L) when R is right Noetherian,
+as proved below. The preceding source-pencil argument remains an
+alternative under the standing infinite-field hypothesis.
+
+**Lemma (source selection over ordered localizations).** For every finite
+list of admissible tests (e_i,V_i,q_i,z_i,b_i), every a in S and every
+B in R, there is H in R such that z_i+q_i(B+Ha)b_i is epic for every i.
+Here V_i has finite length in C_(e_i), q_i is an epic germ in
+G_(e_i)(V_i), z_i is another germ there, and b_i belongs to S.
+
+The epic-germ criterion (3.1) uses only exactness and the quotient-section
+adjunction, so applies in this setting. For each simple Q in C_e, its
+Hom spaces have finite left dimension over E=End_Ce(Q): a composition
+series of V shows
+
+    dim_E Hom_Ce(V,Q)<=length(V),
+
+since each simple factor contributes zero or one. No Noetherianity is
+used in that criterion.
 
 **Annihilator separation.** Let Q be simple in C_e, put W=G_e(Q) and
-E=End_Ce(Q), acting on the left. Every nonzero finitely generated
-submodule X of W has Kdim X=e. Indeed W has no nonzero L_e-submodule,
-so every nonzero X' contained in X has F_e(X')=Q=F_e(X). Hence
-F_e(X/X')=0 and Kdim(X/X')<e. In every descending chain of nonzero
-submodules all consecutive quotients therefore have dimension below e;
-a chain reaching zero has at most one further interval. The deviation
-definition gives Kdim X<=e, and F_e(X)!=0 excludes Kdim X<e.
-Consequently a simple section module from a lower stratum is killed by F_e.
-
-Take finitely many vectors w_j in simple section modules at strata at
-most e, and v in W. Identify isomorphic simple types at the same stratum.
+E=End_Ce(Q), acting on the left. Take finitely many vectors w_j in simple
+section modules at indices at most e, and v in W. Identify isomorphic
+simple types at the same index by fixed isomorphisms.
 Suppose v is outside the E-span of the w_j of this Q-type, and set
 
     K={r in R:w_j r=0 for every j}.
@@ -219,8 +231,8 @@ Suppose v is outside the E-span of the w_j of this Q-type, and set
 Then vK!=0. Otherwise the assignment (w_1,...,w_n)r |-> vr defines
 an R-linear map from the cyclic tuple submodule L to W. This is an
 S-torsion module, so F_e applies to it. Exactness embeds F_e(L) into
-the finite semisimple sum of the same-stratum simple types; the lower
-strata vanish. Extend F_e of this map over that semisimple sum using
+the finite semisimple sum of the same-index simple types; lower
+indices vanish by (L). Extend F_e of this map over that semisimple sum using
 a complement. Maps between distinct simple types vanish, and maps from
 Q to Q have coefficients in E. Adjunction and naturality of the section
 unit then identify the original map on L with that E-linear combination
@@ -256,7 +268,7 @@ misses F or maps into one fibre of Q -> Q_i, containing at most
 |Q|/(n+1) elements. The n forbidden fibres cannot cover Q; lift a point
 outside them to F. The empty family imposes no condition.
 
-**Construction of H.** For every simple type Q at a stratum e occurring
+**Construction of H.** For every simple type Q at an index e occurring
 in the tests, put E_Q=End_Ce(Q), W_Q=G_e(Q), and
 H_iQ=Hom_Ce(V_i,Q) for the tests at e. The maps
 
@@ -270,7 +282,7 @@ their images and let
 
 Each Z_iQ is a finite-dimensional E_Q-space. Choose an E_Q-basis of
 each U_Q and process these finitely many basis vectors in increasing
-order of stratum, with arbitrary type order within a stratum. Start H=0.
+order of index, with arbitrary type order within an index. Start H=0.
 
 For the current basis vector v of type Q, let K be the common right
 annihilator of all previously processed basis vectors. Annihilator
@@ -293,6 +305,31 @@ For nonzero h in H_iQ, P_iQ(h) is nonzero and P_iQ(h)Ht_i is nonzero
 modulo Z_iQ, whereas G_e(h)(z_i+q_i B b_i) lies in Z_iQ. Their sum
 cannot vanish. Criterion (3.1) proves all the required epic tests. QED.
 
+**Ordinal Krull strata.** Now let R be right Noetherian. For each ordinal
+alpha, use the exact quotient F_alpha by S-torsion modules locally of
+dimension below alpha, with section G_alpha taking values in T_S. The
+ordinal dimension, localizing-kernel and finite-top-length facts are those
+of [fixed-anchor gluing, Section 1](fixed-anchor-gluing.md#1-ordinal-strata-and-finite-top-length),
+restricted to T_S as in Section 2. These inputs require no central field.
+
+If Q is simple in C_beta, its section W=G_beta(Q) has no nonzero
+kernel-layer submodule. Every nonzero finitely generated submodule X of
+W therefore has F_beta(X)=Q, as does every nonzero X' contained in X.
+Exactness gives F_beta(X/X')=0, so Kdim(X/X')<beta. In a descending chain
+in X that never reaches zero, each consecutive quotient embeds in
+X/X_(n+1) and has dimension below beta. A chain reaching zero has a zero
+tail. The deviation definition yields Kdim X<=beta; its nonzero
+localization excludes dimension below beta. Thus every such X has
+dimension exactly beta. If beta<alpha, this places W in the kernel of
+F_alpha and proves (L).
+
+This proof works at limit ordinals: it needs no common bound below beta
+on the dimensions of the consecutive quotients. A finite list of ordinal
+indices can be sorted, so the source construction still has only
+finitely many steps. Consequently the lemma applies to finite test lists
+at arbitrary ordinal Krull strata. It does not prove arbitrary-ordinal
+compression or activated descent without an infinite central field.
+
 **Corollary (finite-length principal quotients).** Let R be an arbitrary
 unital ring and S a regular full right Ore denominator set. If d in S
 has R/dR of finite length, then for every a in S and B in R,
@@ -311,8 +348,9 @@ stratum-zero tests without a Krull quotient framework.
 In particular, X=R/dR has finite length and q=1+dR is epic. The single
 test (0,X,q,0,d), together with any retained stratum-zero tests, gives
 q(B+Ha)d generating X, hence the identity. Unit d is immediate.
-No activated pencil or dimension descent is needed; higher-stratum tests
-still require the right-Noetherian framework above.
+No activated pencil or dimension descent is needed. Krull-stratum tests
+use the right-Noetherian ordinal framework above; the abstract lemma
+needs only its stated localization hypotheses.
 
 If every selected quotient R/sR has finite length, Corollary B and
 prescribed-offset torsion compression hold without a field or Noetherianity.
