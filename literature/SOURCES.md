@@ -258,3 +258,28 @@ the cited cancellation paper.
   pA_p in their Jacobson radicals for p in J-Spec(C). Weyl algebras and
   their primitive localization cannot simply be assumed to satisfy that
   condition. The global proof instead uses Goodearl's verified hypotheses.
+
+
+## Quantum-torus transport: additional input inspected 30 October 2026
+
+Goodearl--Lenagan, [*Krull dimension of skew-Laurent extensions*, Pacific
+J. Math. 114 (1984)](https://msp.org/pjm/1984/114-1/pjm-v114-n1-p06-s.pdf),
+pp.109--110 (Introduction and opening of Part A) and preliminaries on p.112, supplies the
+needed dimension step. If A is right Noetherian of finite integer right
+Krull dimension n, then A[theta^(+-1);alpha], for an automorphism alpha,
+has right Krull dimension n or n+1. Iterating this statement for the
+scalar quantum torus over a commutative Noetherian coefficient algebra C of finite Krull dimension
+gives Kdim(C^sigma[Z^d])<=dim C+d. This verifies finite dimension of the
+principal denominator quotients required by relative compression.
+
+The [quantum-centre proof](../docs/quantum-centre-generation.md) supplies
+coefficient extraction, simple domain fibres, support separation and the
+global primitive denominator set directly. It uses Ardakov--Brown's
+polycentral localization and the precise Warfield--Goodearl generator
+estimate recorded above. Gupta's special finite-length/cyclicity classes
+are not an imported all-module cyclicity theorem for this argument.
+The scalar cocycle is fixed over the base field and its commutator
+bicharacter has zero radical; parameter specializations into roots of
+unity and degenerate fibres are outside the claim. These source checks
+and the independent adapter audit imply no historical originality or
+formal verification claim.

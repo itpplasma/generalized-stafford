@@ -136,8 +136,46 @@ D_p=Frac(A_n(Frac(C/p))), and the empty supremum is zero.
 If all maximal-fibre ranks vanish, M is cyclic, even for a nonlocal centre.
 The n=0 case retains the sharper classical bound above.
 
-**Universal C1 remains open.** This result handles arbitrary central
-geometry in the stated Weyl class; it does not establish noncentral
+### Global-centre quantum-torus generation
+
+[Global generation for quantum tori over a Noetherian centre](docs/quantum-centre-generation.md)
+transports the same mechanism to a second family. Let k be any infinite
+field, C a nonzero commutative Noetherian k-algebra, and
+R=C^sigma[Z^d] for finite d>0. Here sigma is a fixed normalized scalar
+2-cocycle with values in k*, and its commutator bicharacter
+beta(a,b)=sigma(a,b)/sigma(b,a) is nondegenerate: if beta(a,b)=1 for all
+b, then a=0. The cocycle values do not vary over Spec(C).
+
+For any such C, primitive elements (those whose monomial coefficients
+generate C) form a regular full Ore set, without a finite Krull-dimension
+assumption. For the generator theorem assume dim C is finite and put
+
+    D_p=Frac(Frac(C/p)^sigma[Z^d]),
+    z_p(M)=dim_(D_p)(M tensor_R D_p),
+    j=dim MaxSpec(C).
+
+For every maximal ideal m of C, z_m is the corresponding closed-fibre
+rank. Every finitely generated right M satisfies
+
+    max_m z_m(M) <= mu_R(M) <= max_m z_m(M)+j+1,
+    mu_R(M) <= 1 + sup_{p in J-Spec(C), z_p(M)>0}
+                         [z_p(M)+Jdim(C/p)].
+
+The empty supremum is zero. Vanishing of all maximal-fibre ranks makes
+M cyclic. Semilocal C gives the sharp interval from max_m z_m to that
+number plus one, including every nonnegative rank. No central flatness
+is assumed, and the result includes positive characteristic.
+
+The written adapter has an independent mathematical model audit.
+Diagonal conjugation extracts coefficients; right monomial translation
+separates finite supports. The remaining localization and classical
+Warfield--Goodearl generation steps are the same as for Weyl algebras,
+with relative compression supplying one reconstruction generator.
+This does not cover parameters varying into roots of unity or degenerate
+bicharacters, where the simple domain fibres used here can disappear.
+
+**Universal C1 remains open.** The two families handle arbitrary central
+geometry under their stated hypotheses; neither establishes noncentral
 prime-stratum compatibility, all-ordinal descent or marked comparison.
 
 ## 2. Evidence and completion gates
@@ -147,6 +185,7 @@ prime-stratum compatibility, all-ordinal descent or marked comparison.
 | Relative full-Ore core, Sections 2--6 | INDEPENDENTLY MODEL-AUDITED WRITTEN PROOF | Human review, Lean implementation, semantic correspondence and priority remain open; the concrete adapter has separate evidence. |
 | Primitive Weyl localization | INDEPENDENTLY MODEL-AUDITED WRITTEN PROOF | Classical polycentral localization is an attributed input; no Lean, human-review or novelty claim. |
 | Local/semilocal and global-centre Weyl generation | INDEPENDENTLY MODEL-AUDITED CONSEQUENCES OF A | The relative core and these applications have distinct model audits; formal verification, human review and priority remain separate. |
+| Fixed-parameter quantum-torus localization and global generation | INDEPENDENTLY MODEL-AUDITED WRITTEN PROOF | Any infinite base field; retain fixed scalar nondegenerate cocycle. Human review, Lean, semantic correspondence and priority remain separate. |
 | Direct controlled lifting with finite higher quotient | INDEPENDENTLY MODEL-AUDITED PARTIAL RESULT | Construct the correction when the higher quotient is non-Artinian. |
 | Exact finite regressions | PASSED: 1,052 assertions | These check identities and examples, not abstract categories or universal correctness. |
 | New Lean implementation | NOT STARTED | The core written audit now permits scoped implementation in generalized-stafford-formal; existing formal statements do not cover nonsimple relative R. |
@@ -162,10 +201,10 @@ extraction, certificates, module recovery, independent PBW multiplication,
 colon subquotients and activated pencils. A matrix negative control has
 quotient lengths 1,1,2: the colon maximum concerns Krull dimension, not length.
 
-## 3. Active frontier after global Weyl generation
+## 3. Active frontier after central-family generation
 
-The global Weyl benchmark is now a written consequence of the accepted
-relative theorem. The remaining simplification problem requires a direct
+The global Weyl benchmark and its fixed-parameter quantum-torus transport
+are now written consequences of relative compression. The remaining simplification problem requires a direct
 improvement step that does not hide that theorem in an assumption.
 
 ### Direct controlled lifting
@@ -204,7 +243,7 @@ maximum bound, and finite top tests detecting strict descent, including
 at limit levels. Well-foundedness alone supplies none of these; composition
 length does not satisfy the needed maximum bound.
 
-### Transport the mechanism beyond central Weyl strata
+### Transport the mechanism beyond these central families
 
 The former semilocal and global-centre benchmark is closed by the
 localization in Section 1, not by assuming local tuples glue. It preserves
@@ -217,11 +256,15 @@ set with principal quotients of finite integer Krull dimension, and a localized 
 with Artinian primitive factors, generic regularity on its J-primes and
 a controlled J-dimension. Verify these conditions in structural classes
 rather than treating the desired generator bound as a hypothesis.
-A quantum-torus adapter is being investigated; it is not promoted here.
+The fixed-parameter quantum-torus adapter now verifies these conditions
+in a second family, using the same content, extraction and support-shift
+mechanism. Generalizing the conclusion requires checking these structural
+conditions, not merely listing more simple fibres.
 
 Next, test a genuinely noncentral prime spectrum and determine which
 compatibility condition lets this localization mechanism survive, or
-produce a counterexample repairing C1. Marked free sources and projective
+produce a counterexample repairing C1. A test using Lorenz's simple-ring
+constructions is in progress; no outcome is part of the written result yet. Marked free sources and projective
 complements remain separate data; ordinary generator counts do not settle
 anchored comparison. The Weyl--cusp kernel, nonflat specialization and
 disjoint successful parameter sets remain falsifiers for proposed stronger
@@ -238,7 +281,8 @@ The relative core audit is complete; do not repeat it without changed
 premises. Preserve its Sections 2--6 scope alongside the independent
 localization, global-composition and partial-lifting audits. Next checks
 concern new structural adapters and faithful integration, followed by
-scoped formal implementation and its separate semantic correspondence. The supplied Warfield original has been read: its stronger standing
+scoped formal implementation and its separate semantic correspondence.
+The supplied Warfield original has been read: its stronger standing
 hypotheses cannot replace Goodearl's explicit extension. Imported
 localization, generation and filtered-dimension arguments retain their
 attribution.
@@ -288,8 +332,8 @@ prime data rather than automatically by one-sided Krull dimension. The
 strict-count and sharper rounding variants, their classical fully bounded
 branches and the Goldie-torsion counterchecks are preserved in
 [the frontier note](docs/two-sided-dimension-frontier.md) and the history.
-The global-centre Weyl theorem is a nonsimple central-spectrum case, not
-a proof of universal C1.
+The global-centre Weyl and fixed-parameter quantum-torus theorems are
+nonsimple central-spectrum cases, not a proof of universal C1.
 
 U asks for sharp affine anchored comparison over arbitrary simple
 bilateral Noetherian rings, beyond integral Morita partners of S1 domains.
@@ -314,13 +358,14 @@ The candidate principle is:
 
 > Full-denominator torsion costs one generator to reconstruct. A suitable
 > full Ore localization exposes a separate classical geometric generation
-> problem. In Weyl families, the geometric cost is the maximal central
-> spectrum's dimension, and the reconstruction cost is sharp semilocally.
+> problem. In Weyl and fixed-parameter quantum-torus families, the
+> geometric cost is the maximal central spectrum's dimension, and the
+> reconstruction cost is sharp semilocally.
 
 The current synthesis composes relative compression with classical
 Warfield--Goodearl generation after an explicit primitive localization.
-It recovers the sharp semilocal result and the global Weyl benchmark in
-one mechanism. Simplifying compression itself and extending the mechanism
+It recovers sharp semilocal results and global Weyl and quantum-torus
+bounds in one mechanism. Simplifying compression itself and extending the mechanism
 to noncentral strata remain mathematical tasks. Human review, formal
 verification with semantic correspondence and a primary-source priority
 audit remain necessary for an established new principle; no landmark or
