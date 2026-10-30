@@ -634,13 +634,15 @@ selected prime. Its existing orthogonal fractional columns can be
 multiplied by the right factor while their test columns are changed in
 the inverse order. Finite-prime fusion preserves earlier elements
 exactly. No new infinite-parameter genericity input is used.
-[Global Weyl comparison](../docs/global-projective-comparison.md) uses
+[Global comparison](../docs/global-projective-comparison.md) uses
 repeated exact-kernel projections and support separation to construct
-several separated dual columns. Common left-denominator clearing is
-justified by the content-preserving Weyl anti-involution. Separated
-central-adic layers prove the closed-to-generic rank comparison. These
-inputs yield the stated capacity-sensitive affine bound; they do not
-remove its central-dimension term or prove a varying-profile optimum.
+several separated dual columns. The general tensor statement explicitly
+requires left Ore for common left-denominator clearing; left Noetherianity
+suffices by the opposite-ring tensor theorem. In the Weyl case the
+content-preserving anti-involution supplies it as well. Separated
+central-adic layers still prove the closed-to-generic Weyl rank comparison
+and the older stratified bound. The stronger dimension-independent bound
+below does not use that specialization argument or prime-height descent.
 The classical local-global precedents above remain relevant to its
 historical comparison. No independent originality, human-review or
 formal-verification gate is closed by this composition.
@@ -670,7 +672,39 @@ right-sided specialization of the classical central-ideal method
 recorded by [Ardakov--Brown, Section 3.6, pp.11--12](https://arxiv.org/abs/math/0412401v1),
 with its side-specific premise proved in the note. No completion is
 used. Two-sided regularity still follows separately from residue domains
-and separated coefficient layers. This weakening concerns ordinary
-generation; left denominator clearing for marked comparison remains
-separate. Exact historical novelty, human review and formal verification
-remain open.
+and separated coefficient layers. This weakening concerns ordinary and
+prescribed-affine module generation; left denominator clearing for projective
+comparison remains an explicit separate assumption. Exact historical
+novelty, human review and formal verification remain open.
+
+## Unit approximation and affine generation inspected 30 October 2026
+
+[Relative affine generation](../docs/relative-affine-generation.md)
+separates two assumptions on a regular right Ore localization: every
+localized scalar becomes a unit after an integral correction with a
+prescribed right denominator, and every finitely generated torsion
+quotient is generated in a prescribed affine slot. Elementary Schur
+elimination extends scalar unit approximation to integral diagonal
+corrections of square matrices. Choosing localized generators and then
+absorbing their integral torsion quotient proves the affine generator
+bound with one additional slot. This abstract consumer assumes neither
+Noetherianity, a field nor dimension separately from those two properties.
+
+In the tensor class, finite free left polynomial coordinates for a fixed
+transcendental element tau prove unit approximation with the actual
+correction tau^N: for b=r u^(-1), support separation makes
+r+tau^N s u primitive. The prescribed-coset full-source
+torsion theorem supplies the second property under its finite integer
+principal-quotient hypothesis. Combined with exact integral dual columns,
+this gives ceil((kappa+1)/t) affine blocks in global projective comparison,
+where kappa is maximum closed-fiber cokernel rank and t the positive
+minimum closed-fiber rank of ad. No central-dimension term remains.
+
+The separated-support input retains Ferrand's Kronecker-method
+attribution above. Estes--Guralnick's generator and retained-generator
+results remain direct prior comparison targets, with their local-global
+base and module-finite-limit hypotheses checked rather than silently
+removed. The elementary matrix and torsion argument establishes the
+applicability needed here; it does not establish historical priority or
+a varying-profile optimum, and it does not replace arbitrary noncentral
+prime-stratum compatibility by a rank-only rule.

@@ -693,16 +693,73 @@ nodes:
       M s_i is not treated as a submodule.
     depends_on: [gst-intrinsic-spectrum-generation, gst-right-only-affine-operations]
     source: stratified-generation.md
+  - id: gst-unit-diagonal-approximation
+    statement: >-
+      For a regular right Ore localization T=RS^(-1), assume every b in T
+      and s in S admit an integral a with b+as a unit of T. Elementary
+      noncommutative Schur elimination then makes every square matrix over
+      T invertible by integral diagonal corrections a_i s_i, retaining
+      arbitrary prescribed right factors s_i in S.
+    depends_on: []
+    source: relative-affine-generation.md
+  - id: gst-abstract-relative-affine-generation
+    statement: >-
+      In addition to scalar unit approximation, assume each finitely
+      generated S-torsion C is generated in any prescribed slot beta+ys
+      with s in S. Then any q at least mu_T(M tensor_R T)+1 prescribed
+      offsets and regular right factors admit integral generators of every
+      finitely generated M. No field, Noetherianity or dimension assumption
+      is needed beyond these two hypotheses. The first localized generator
+      slots are fixed before the final torsion slot is filled.
+    depends_on: [gst-unit-diagonal-approximation]
+    source: relative-affine-generation.md
+  - id: gst-tensor-unit-approximation
+    statement: >-
+      Under the right-Noetherian tensor primitive-localization hypotheses,
+      every b=r u^(-1) in T and s in S admit an actual correction tau^N
+      with b+tau^N s a unit. Finite free left k[tau]-coordinates separate
+      the supports of r and tau^N s u, making their sum primitive.
+      Neither left Noetherianity nor finite coefficient dimension is used.
+    depends_on: [gst-tensor-support-separation, gst-tensor-primitive-ore]
+    source: relative-affine-generation.md
+  - id: gst-tensor-affine-generation
+    statement: >-
+      Under the tensor generation hypotheses, any q at least maximum closed
+      division-fibre rank plus one, arbitrary offsets beta_i and primitive
+      right factors s_i admit M=sum_i(beta_i+y_i s_i)R. Polynomial unit
+      approximation and full-source prescribed-coset torsion compression
+      supply the abstract hypotheses. Finite selected principal-quotient
+      dimension is retained; no separate finite central dimension is used.
+    depends_on: [gst-abstract-relative-affine-generation, gst-tensor-unit-approximation, gst-relative-source-coset-absorption, gst-tensor-generator-equality]
+    source: relative-affine-generation.md
+  - id: gst-relative-affine-column-packing
+    statement: >-
+      Under scalar unit approximation and prescribed-slot relative torsion
+      compression, exact actual x_i in dP and Z_i:P to R satisfying
+      Z_i a x_l=c_i delta_il with regular c_i in S pack t prescribed
+      generator slots into each affine endomorphism. For finite projective
+      P, ceil((mu_T((P/dP) tensor_R T)+1)/t) affine blocks suffice.
+      Neither projectivity of dP nor localized freeness is assumed.
+    depends_on: [gst-abstract-relative-affine-generation]
+    source: relative-affine-generation.md
+  - id: gst-global-tensor-exact-dual-frame
+    statement: >-
+      Under the tensor primitive-localization hypotheses, positive minimum
+      closed division-fibre rank t of ad on a finite projective P gives t
+      actual columns x_i in dP with separated localized duals. Repeated
+      exact-kernel projection and matrix support separation prove residue
+      capacity without flat reduction. If S is also left Ore, a common
+      left denominator gives integral Z_i a x_l=c delta_il. Left
+      Noetherianity of R suffices by applying the tensor theorem to R^op.
+    depends_on: [gst-tensor-matrix-pivot, gst-tensor-localization-structure]
+    source: global-projective-comparison.md
   - id: gst-global-weyl-exact-dual-frame
     statement: >-
-      For a finite projective module over a Weyl algebra of positive rank
-      over any commutative Noetherian Q-algebra, positive minimum closed
-      division-fibre rank t of ad gives t integral columns x_i in dP
-      with separated localized duals. Repeated exact-kernel projection and
-      support separation prove the residue capacity without flat reduction.
-      The content-preserving Weyl anti-involution supplies left Ore, so one
-      common left denominator gives integral Z_i with Z_i a x_l=c delta_il.
-    depends_on: [gst-primitive-weyl-matrix-pivot, gst-primitive-weyl-structure]
+      Over Weyl algebras of positive rank with arbitrary commutative
+      Noetherian Q-coefficients, the general tensor exact dual-frame
+      construction applies. The content-preserving Weyl anti-involution
+      also supplies the left Ore condition required for integral duals.
+    depends_on: [gst-global-tensor-exact-dual-frame, gst-primitive-weyl-ore, gst-primitive-weyl-structure]
     source: global-projective-comparison.md
   - id: gst-weyl-closed-rank-specialization
     statement: >-
@@ -713,16 +770,33 @@ nodes:
       E and 1-E give n_p=n_m, hence n_p-r_p at most n_m-r_m.
     depends_on: []
     source: global-projective-comparison.md
+  - id: gst-global-tensor-affine-comparison
+    statement: >-
+      Under the tensor generation hypotheses and the additional left Ore
+      condition on S, let P be finite projective, kappa its maximum closed
+      division-fibre cokernel rank for d and t the minimum positive closed
+      rank of ad. Any prescribed offset tuple of length ceil((kappa+1)/t)
+      admits the integral affine anchored identity. No central-dimension
+      term, injectivity, projectivity of dP or localized freeness is needed.
+      A sharp optimum for every varying profile is not asserted.
+    depends_on: [gst-tensor-affine-generation, gst-global-tensor-exact-dual-frame, gst-relative-affine-column-packing]
+    source: global-projective-comparison.md
   - id: gst-global-weyl-affine-comparison
     statement: >-
       Over Weyl algebras of positive rank with commutative Noetherian
-      Q-coefficients of finite Krull dimension j, let P be finite projective,
-      k the maximum closed-fibre rank of P/dP and t the minimum positive
-      closed-fibre rank of ad. Every prescribed offset tuple admits an
-      integral affine identity with ceil((k+j+1)/t) affine blocks and the
-      original d block. The sharper count ceil(b_X(P/dP)/t) also holds.
-      Exact dual columns pack t prescribed-tail generators per block.
-      Nonlocal, singular and nonreduced coefficients are allowed; no
-      injectivity, projectivity of dP or localized freeness is assumed.
+      Q-coefficients of finite Krull dimension, the tensor comparison gives
+      ceil((kappa+1)/t) affine blocks together with the original d block.
+      Nonlocal, singular and nonreduced coefficients are allowed. Finite
+      coefficient dimension supplies principal-quotient finiteness and
+      contributes no term to the bound.
+    depends_on: [gst-global-tensor-affine-comparison, gst-primitive-weyl-ore, gst-primitive-weyl-structure, gst-weyl-finite-dimension]
+    source: global-projective-comparison.md
+  - id: gst-global-weyl-stratified-comparison
+    statement: >-
+      In the finite-dimensional Weyl coefficient class, the stratified
+      prescribed-right-tail theorem also gives ceil(b_X(P/dP)/t) affine
+      blocks, hence ceil((kappa+j+1)/t), with j=dim C. Cost zero means d
+      alone splits onto P. Closed-to-generic rank specialization proves
+      this older bound; it is not used by tensor affine comparison.
     depends_on: [gst-stratified-prescribed-right-tails, gst-global-weyl-exact-dual-frame, gst-weyl-closed-rank-specialization, gst-weyl-finite-dimension]
     source: global-projective-comparison.md

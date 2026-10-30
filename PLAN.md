@@ -20,10 +20,13 @@ Finite integer right module Krull dimension is sufficient. A separate
 gives the sharp uniform strict rank bound over simple bilateral
 Noetherian rings under the same field and regular-principal-quotient
 conditions, without assuming that the image is projective or split.
-For Weyl algebras of positive Weyl rank over commutative Noetherian Q-algebras of finite Krull
-dimension, a separate short matrix-pivot argument now gives the sharp
-global bound: maximum closed-fiber Goldie rank plus one, with no cost
-depending on central dimension or semilocality.
+For the stated scalar extensions of simple domains, a short matrix-pivot
+argument gives maximum closed-fiber Goldie rank plus one globally, with
+no central-dimension or semilocality cost. A new abstract affine theorem
+retains arbitrary offsets and regular right factors using only unit
+approximation and prescribed-coset torsion compression. Exact dual columns
+then give dimension-independent marked comparison when the primitive
+denominators are also left Ore.
 Unrestricted C1 and comparison beyond these hypotheses, human review
 and formal verification remain open.
 
@@ -145,6 +148,37 @@ No central flatness of M is needed. Vanishing of all maximal-fiber
 ranks makes M cyclic. When A has a nonzero nonunit a, the modules
 R^z direct_sum R/aR attain z+1 generators at q=z globally, without
 semilocality. Such a sharpness claim is not made for every division A.
+
+### Prescribed affine generators
+
+[Relative affine generation](docs/relative-affine-generation.md) isolates
+a shorter abstract consumer. Let R embed in a regular right Ore
+localization T=RS^(-1). Assume
+
+- for every b in T and s in S, some a in R makes b+as a unit of T;
+- every finitely generated S-torsion C, prescribed beta in C and s in S
+  admit y with C=(beta+ys)R.
+
+For every finitely generated M, any q>=mu_T(M tensor_R T)+1, arbitrary
+beta_i in M and s_i in S, there are y_i in M with
+
+    M=sum_i (beta_i+y_i s_i)R.
+
+This abstract consumer requires neither Noetherianity, a field nor a
+dimension hypothesis beyond the two displayed assumptions. Finite Schur
+elimination makes a square generator matrix invertible by integral diagonal
+corrections. The remaining integral quotient is torsion and is absorbed in
+one final prescribed slot, with the earlier slots unchanged. The additive
+set M s_i is not assumed to be a submodule.
+
+The tensor hypotheses above supply unit approximation directly: for
+b=r u^(-1), separated left polynomial supports make
+r+t^N s u primitive for sufficiently large N, so b+t^N s is a unit.
+The full-source prescribed-coset theorem supplies torsion compression
+under the selected principal-quotient finiteness hypothesis. Thus q(M)+1
+slots retain arbitrary affine constraints globally. No left Noetherianity
+or left Ore assumption is needed for this module-generation conclusion.
+Producing integral projective duals is a separate step below.
 
 The earlier classical comparison remains valid. If j is finite it gives
 mu_R(M)<=q(M)+j+1. For a J-prime p of C put
@@ -342,7 +376,7 @@ field satisfies the theorem, including nonsimple noncentral examples.
 The theorem recovers the commutative Forster--Swan formula and the strict
 simple-ring count. Earlier bilateral comparison theorems remain valid at
 their stronger hypotheses; the separate tensor-localization proof retains
-its own bilateral and fibre hypotheses. The new theorem asserts ordinary
+its own fibre and principal-quotient hypotheses. The new theorem asserts ordinary
 generation, without Stafford38's prescribed-power restrictions or a
 marked projective complement.
 
@@ -516,37 +550,45 @@ rank selection; the earlier single-local consumer keeps its field-free
 abstract statement. Removing the common-idempotent hypothesis for
 general semilocal localizations remains open beyond the stated theorems.
 
-[Global Weyl comparison](docs/global-projective-comparison.md) now handles
-arbitrary commutative Noetherian coefficient Q-algebras C of finite Krull dimension
-j, including nonlocal, singular and nonreduced C. Put R=A_w(C), w>=1.
-Let P be finite
-projective and d,a its endomorphisms. At each closed Weyl division fiber
-put n_m=rank(P_m), r_m=rank(d_m), t_m=rank(a_m d_m). Suppose
-t=min_m t_m>0, and put k=max_m(n_m-r_m). Every prescribed offset tuple
-of length ell admits the same integral affine identity above when
+[Global affine comparison](docs/global-projective-comparison.md) now applies
+to the tensor class in Section 2, additionally assuming that S is left Ore.
+Left Noetherianity of R is sufficient: apply the right-sided tensor
+localization theorem to the opposite ring. No separate finiteness of dim C
+is needed beyond the selected principal-quotient hypothesis. Let P be finite
+projective and d,a its endomorphisms. At each closed division fiber put
+n_m=rank(P_m), r_m=rank(d_m), t_m=rank(a_m d_m). Suppose
+t=min_m t_m>0, and put kappa=max_m(n_m-r_m). Every prescribed offset
+tuple of length ell admits the integral affine identity above when
 
-    ell=ceil((k+j+1)/t).
+    ell=ceil((kappa+1)/t).
 
-More precisely, ell=ceil(b_X(P/dP)/t) suffices for the faithful-fiber cost
-of the intrinsic spectrum theorem with X=Spec_2(R); cost zero means
-that d alone splits onto P. No injectivity, projectivity of dP or
-localized freeness is assumed. The intrinsic theorem now retains
-prescribed offsets beta_i and right factors s_i regular modulo every
-selected prime: q>=b_X(M) elements beta_i+y_i s_i can generate M.
-Tail-adapted orthogonal columns and finite-prime fusion prove this
-without treating the additive set M s_i as a submodule.
+Repeated support separation inside exact kernels constructs t actual
+columns x_i in dP with separated localized duals. A common left denominator
+makes these duals integral: Z_i a x_l=c delta_il with c in S. Each affine
+endomorphism realizes t prescribed generator choices. The abstract affine
+theorem fills ell*t slots, using mu_T((P/dP) tensor_R T)=kappa, and a
+section of the resulting epimorphism gives the identity. No injectivity,
+projectivity of dP or localized freeness is assumed. Weyl, quantum and
+filtered tensor adapters inherit this result under their stated hypotheses.
 
-For Weyl algebras, repeated support separation inside exact kernels
-constructs t actual columns in dP with separated localized duals.
-A common left denominator makes these duals integral. Each affine
-endomorphism then realizes t of the prescribed generator choices.
-Separated central-adic layers prove that closed-fiber cokernel ranks
-bound the generic ranks, giving the displayed bound. The semilocal
-theorem can be sharper because it retains varying component capacities.
-Removing j from this marked bound, a sharp varying-profile global
-formula, and unrestricted noncentral marked gluing remain open.
-The dimension-independent ordinary generator bound does not by itself
-preserve these affine constraints.
+For the Weyl class over coefficients of finite Krull dimension j, the
+older bound ell=ceil(b_X(P/dP)/t), hence ell=ceil((kappa+j+1)/t), remains
+valid. Here b_X is the faithful-fiber cost for X=Spec_2(R) in the intrinsic
+spectrum theorem; cost zero means that d alone splits onto P. That theorem
+independently retains prescribed offsets beta_i and right factors s_i
+regular modulo every selected prime. Tail-adapted orthogonal columns and
+finite-prime fusion prove its broader prime-stratified conclusion.
+Separated central-adic layers still prove closed-to-generic Weyl rank
+comparison, but neither that comparison nor prime-height induction is
+needed for the new tensor bound.
+
+The central-dimension term has therefore been removed from marked tensor
+comparison as well as ordinary generation. A sharp varying-profile global
+formula and unrestricted noncentral marked comparison remain open. The
+semilocal matrix theorem can be sharper because it retains separate
+component capacities. Ordinary generator counts alone do not imply the
+new affine theorem; unit approximation and prescribed-coset torsion
+compression supply the additional constraints.
 
 These are closed-residue ranks. The old Goldie marked-image equality
 criteria do not extend to them: over Q[epsilon]/(epsilon^2), the map
@@ -567,7 +609,8 @@ simultaneous semilocal comparison,
 the primitive matrix pivot and dimension-independent global Weyl bound,
 prescribed-right-tail spectrum generation and global Weyl comparison,
 the two-sided polynomial matrix pivot and right-Noetherian tensor localization,
-the source-class extension, the Lorenz width example,
+unit approximation, the abstract affine consumer and dimension-independent
+tensor comparison, the source-class extension, the Lorenz width example,
 prime-boundary compression, noncentral localization boundary,
 concrete Weyl/quantum applications, filtered adapters and partial lifting have
 independent mathematical model audits at their stated scopes.

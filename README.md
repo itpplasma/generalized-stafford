@@ -32,6 +32,14 @@ only right Noetherianity and the stated finite principal-quotient
 dimensions. Sharp examples include the Weyl and quantum families over
 nonlocal, singular and nonreduced coefficients.
 
+An abstract affine theorem explains why the same bound can preserve
+arbitrary offsets and regular right factors. Integral scalar corrections
+make a localized generator matrix invertible; one final prescribed slot
+absorbs its torsion quotient. The abstract consumer requires only these
+two properties, without its own Noetherian, field or dimension hypothesis.
+The scalar extensions above supply both properties under their stated
+principal-quotient hypotheses.
+
 A separate affine comparison theorem gives floor(n/r)+1 terms for every
 nonzero endomorphism of a finite projective module of quotient length n
 whose image has quotient length r. It preserves an injective affine tail
@@ -57,14 +65,16 @@ the column's defining idempotent and the required torsion absorption are
 explicit hypotheses. This includes Weyl algebras over arbitrary
 Noetherian semilocal coefficient Q-algebras and their matrix rings.
 
-Over a commutative Noetherian coefficient Q-algebra of finite Krull
-dimension, global Weyl comparison also preserves arbitrary affine offsets. For a
-finite projective module P and its endomorphisms d,a, let k be the maximum
-closed-fiber rank of P/dP, t the minimum positive rank of ad, and j the
-central Krull dimension. Then ceil((k+j+1)/t) affine blocks
-suffice, together with the original d block. Exact global dual columns
-pack several generator choices into each block. This marked bound
-retains a geometric term; the ordinary generator bound above does not.
+The scalar-extension class also admits global marked comparison when
+its primitive denominators are left Ore; left Noetherianity is sufficient.
+For a finite projective module P and its endomorphisms d,a, let kappa be
+the maximum closed-fiber rank of P/dP and t the minimum positive rank of
+ad. Then ceil((kappa+1)/t) affine blocks suffice, together with the
+original d block. Exact global dual columns pack several prescribed
+generator choices into each block. Neither the ordinary nor the marked
+bound has a central-dimension term. Weyl, quantum and filtered tensor
+applications retain their exact structural and finiteness hypotheses.
+A sharp formula for every varying rank profile remains open.
 
 For prime right Noetherian rings with an infinite central field, regular
 affine tails give compression to a quotient with nonzero ordinary
@@ -100,6 +110,7 @@ open constructive and intrinsic targets.
 - [Affine projective comparison, singular images and exact marked criteria](docs/affine-projective-comparison.md)
 - [Common matrix-local comparison and separate anchor and correction ranks](docs/relative-local-projective-comparison.md)
 - [Simultaneous semilocal comparison through one retained correction](docs/semilocal-projective-comparison.md)
+- [Relative generation with prescribed affine constraints](docs/relative-affine-generation.md)
 - [Global affine projective comparison](docs/global-projective-comparison.md)
 - [Prime affine generation and finite-prime fusion](docs/prime-affine-generation.md)
 - [Common compression theorem for regular and singular source classes](docs/bounded-torsion-compression.md)
