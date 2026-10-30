@@ -1,10 +1,20 @@
 # Generalized Stafford
 
-Private research dossier for a common proof of Stafford identities:
+Private research dossier on relative Stafford compression and module
+generation. Global generation bounds now cover Weyl algebras and scalar
+quantum tori over commutative Noetherian coefficient rings of finite Krull
+dimension, including nonsimple rings. Primitive denominators separate the
+one-generator cost of recovering torsion from the classical geometric cost
+of global generation. The notes below state the exact field and parameter
+hypotheses.
+
+The underlying Stafford identity, for prescribed nonzero elements d,a
+and an arbitrary element B of a ring R, asks for H,u,v in R with
 
     1 = d u + (B + H a) d v,     d != 0, a != 0.
 
-The weighted-localization theorem gives one proof for two structural classes:
+The earlier weighted-localization theorem gives one proof for two structural
+classes:
 simple crossed products D*Z^N over division rings, and simple algebras with
 an exhaustive unital nonnegative filtration whose actual symbol domain is
 finite over a graded commutative Noetherian central algebra of finite Krull
@@ -12,13 +22,16 @@ dimension. An infinite central field is assumed. Commutative symbols are a
 special case. Connectedness and finite-dimensional filtration pieces are
 unnecessary.
 
-The proof, its structural applications, projective transport and module
-consequences are written and model-reviewed. Human review, originality,
-formal correspondence and the full constructive theorem remain separate
-obligations. [PLAN.md](PLAN.md) gives exact status, including the open
-constructive and intrinsic targets.
+The written arguments have scoped mathematical model review. Human review,
+originality, formal correspondence and the full constructive theorem remain
+separate obligations. [PLAN.md](PLAN.md) gives exact status, including the
+open constructive and intrinsic targets.
 
-- [Theorem and written proof](docs/proof.md)
+- [Relative compression through full Ore denominators](docs/relative-full-ore-2026-10-30.md)
+- [Primitive Weyl localization and global generation](docs/primitive-ore-generation.md)
+- [Global generation for quantum tori over a Noetherian centre](docs/quantum-centre-generation.md)
+- [Direct controlled lifting and its finite-length boundary](docs/controlled-lifting-frontier.md)
+- [Earlier filtered theorem and written proof](docs/proof.md)
 - [Common S1 localization mechanism](docs/localization-theorem.md)
 - [Coordinate producer and division-coefficient Weyl algebras](docs/coordinate-producer.md)
 - [Simple crossed products and quantum tori](docs/crossed-products.md)
