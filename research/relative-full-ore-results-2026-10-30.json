@@ -1,0 +1,25 @@
+{
+  "assertions": 1052,
+  "categories": {
+    "activated_pencils": 38,
+    "affine_certificates": 16,
+    "coefficient_extraction": 148,
+    "colon_subquotient": 660,
+    "module_recovery": 108,
+    "negative_controls": 17,
+    "pbw_relations": 5,
+    "power_certificates": 12,
+    "representation_crosscheck": 48
+  },
+  "command": "python3 research/check_relative_full_ore.py",
+  "date": "2026-10-30",
+  "files_sha256": {
+    "docs/relative-full-ore-2026-10-30.md": "ac5944b164d5abda5743d084989a78825bbbb139d878fd4917a943a53313d8a6",
+    "research/check_relative_full_ore.py": "70894aee5a7755e304947e08d34f332f558074efda9c8e063e02882ebb5c14b9"
+  },
+  "proof_status": "written candidate; self-audited only; no independent audit, human review, Lean verification or priority claim",
+  "python": "3.13.5",
+  "scope": "finite exact regressions, not a proof or independent audit",
+  "seed": 20261030,
+  "status": "passed"
+}
