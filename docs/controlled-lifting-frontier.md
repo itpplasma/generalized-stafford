@@ -197,6 +197,37 @@ monoform replacement removes Krull dimension from a rank-continuity
 argument. Those results do not supply the prescribed-tail correction with
 an arbitrarily low-dimensional cokernel required here.
 
+### 4.1. The coefficient cannot always be chosen afterwards
+
+Replacing scalar coefficients by all operators preserving the anchor
+ideal does not by itself solve activation. Define its left idealizer by
+
+    I_d={h in R:h dR is contained in dR}.
+
+For every h in I_d, the colon ideal J from Section 2 satisfies
+J subset dR+(f+hg)dR: if r belongs to K, then
+
+    fd r=(f+hg)d r-h(gd r),
+
+and the last term belongs to dR. Thus these operators retain the anchor
+inclusion. They need not include an activating coefficient for the
+particular g already chosen.
+
+The [explicit counterexample](anchor-idealizer-boundary.md) is a simple
+bilateral Noetherian principal ideal domain R over the two-element field,
+with R/sR of finite length for every nonzero s in R. It supplies valid
+controlled-lifting data with e=0 and L=Td, the ordered denominator of the
+fixed-anchor induction. Its colon quotient is a sum of two isomorphic
+simple modules. Every endomorphism of the anchor quotient acts there
+by zero or the identity; each resulting corrected germ has one zero
+coordinate and fails to generate. Thus no h in I_d activates this fixed g.
+
+Relative compression already holds in this finite-length example. The
+obstruction does not exclude another auxiliary correction, a joint
+construction of the correction and coefficient, or a different descent
+mechanism. The non-Artinian lifting problem and higher-dimensional
+compression without an infinite central field remain open.
+
 ## 5. The limit-ordinal obstruction to uniform minimality
 
 In this section retain an infinite central field k for the activated

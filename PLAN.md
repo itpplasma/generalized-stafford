@@ -517,6 +517,17 @@ theorem. Positive-rank
 deletion using only a specified last source remains open, separately from
 the full-coset theorem used above.
 
+[Anchor-preserving operators](docs/anchor-idealizer-boundary.md) do not
+automatically activate a fixed valid auxiliary correction. An explicit
+simple bilateral Noetherian principal ideal domain R over the two-element
+field has R/sR of finite length for every nonzero s in R and valid
+controlled-lifting data, yet every endomorphism of its anchor quotient
+fails the activation test on the resulting colon quotient. The anchor
+inclusion remains valid, and relative compression already holds for this
+ring. A joint choice of
+the auxiliary correction and its coefficient remains open; the example
+refutes only choosing the coefficient after an arbitrary valid correction.
+
 [Direct controlled lifting](docs/controlled-lifting-frontier.md) avoids
 the second recursive call when F_(e+1)(R/dR) has finite length, where
 f is the current affine source and e=Kdim(R/(dR+fdR)). The functor
