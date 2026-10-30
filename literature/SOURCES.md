@@ -528,3 +528,39 @@ When the localization radical is nonzero, the residue functor need not
 be exact and the Goldie marked-image equality criteria do not transfer.
 The note gives an exact dual-number counterexample. Historical priority,
 human review and formal verification remain separate.
+
+## Simultaneous semilocal marked comparison inspected 30 October 2026
+
+[Semilocal projective comparison](../docs/semilocal-projective-comparison.md)
+uses one reserved column and its exact dual kernel. A projective lift of
+a residue functional gives the dual before clearing a left denominator.
+The resulting projection establishes the required kernel image after
+residue reduction; exactness of the residue tensor functor is not assumed.
+A maximum of finitely many residue ranks and central scalar pencils then
+select the integral endomorphisms simultaneously. The final torsion
+correction preserves the previously generated integral submodule exactly.
+The proof does not claim that successful full corrections form an open
+parameter set, nor that residue idempotents lift. Projective lifting,
+Nakayama and finite-dimensional central-pencil arguments remain classical
+inputs. Priority for this composition and its precise affine conclusion
+has not been established.
+
+The Weyl application uses the same full primitive denominator set as
+the earlier semilocal generator theorem. For finitely many maximal
+coefficient ideals m_i, the ideal (intersection_i m_i)R is polycentral
+and semiprime, and the quotient is a product of Weyl domains. The
+polycentral semiprime localization result in
+[Ardakov--Brown, Section 3.6, pp.11--12](https://arxiv.org/abs/math/0412401v1),
+supplies right Ore localization; the Weyl anti-isomorphism supplies left
+Ore. Coefficient extraction proves fullness and separated radical layers
+prove regularity. The finitely many Noetherian maximal ideals have finite
+heights, so the coefficient ring has finite Krull dimension; the filtered
+bound supplies principal-quotient finiteness. These checks allow singular
+and nonreduced coefficient rings.
+
+The new consumer retains the infinite central field for simultaneous
+rank selection. The earlier single-local abstract consumer did not need
+that field once its torsion hypothesis was supplied. The maximum of the
+local profile bounds is an existence bound; optimality for every profile
+and marked gluing over arbitrary positive-dimensional central spectra are
+not asserted. Human review and formal verification remain separate.

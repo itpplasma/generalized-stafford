@@ -443,6 +443,53 @@ nodes:
       not extend to residue-rank equality over a nonzero localization radical.
     depends_on: []
     source: relative-local-projective-comparison.md
+  - id: gst-semilocal-retained-kernel
+    statement: >-
+      For bilateral regular Ore localization T with finitely many division-ring
+      residue components, a finite projective P and endomorphisms a,d whose
+      residue products ad are nonzero everywhere admit x in dP and an integral
+      dual Z with Zax=c in S. The exact localized projection onto dP intersect
+      ker(Za) proves that its residue image is im(d_i) intersect ker(Z_i a_i),
+      without assuming residue tensoring preserves kernels. Its adjustable
+      rank is rank(a_i d_i) minus one in every component.
+    depends_on: []
+    source: semilocal-projective-comparison.md
+  - id: gst-semilocal-integral-rank-selection
+    statement: >-
+      Over an infinite central field, finite residue rank tests on arbitrary
+      endomorphisms of a finite projective can be satisfied simultaneously
+      whenever the controllable domain dimensions suffice. Maximizing the
+      finite sum of ranks and perturbing through an integral projective frame
+      gives a central pencil that raises a deficient rank while preserving
+      all others. No free module, lifted test subspaces or openness of full
+      integral generation is assumed.
+    depends_on: []
+    source: semilocal-projective-comparison.md
+  - id: gst-semilocal-affine-profile-comparison
+    statement: >-
+      Let R contain an infinite central field and S be bilateral regular Ore,
+      with T/Jac(T) a finite product of division rings. Assume every finitely
+      generated S-torsion C, prescribed b and s in S admit y with C=(b+ys)R.
+      For every finite projective P, let n_i be its residue dimensions, r_i
+      the ranks of d_i and t_i the ranks of a_i d_i, all t_i positive.
+      Every prescribed offset tuple admits an integral affine anchored identity
+      with max_i ceil((n_i-r_i+1)/t_i)+1 terms. Localized freeness and constant
+      residue ranks are unnecessary. One reserved column absorbs torsion
+      while its exact dual kernel retains prior integral generation. If all
+      t_i=r_i and max_i(n_i/r_i) is nonintegral, the rank lower bound is attained.
+    depends_on: [gst-semilocal-retained-kernel, gst-semilocal-integral-rank-selection, gst-relative-generation]
+    source: semilocal-projective-comparison.md
+  - id: gst-semilocal-weyl-marked-comparison
+    statement: >-
+      Weyl algebras of positive Weyl rank over commutative Noetherian semilocal
+      Q-algebras satisfy the semilocal affine profile theorem using denominators
+      outside all maximal coefficient primes. These are full, regular and
+      bilateral Ore, the residue is the product of the closed Weyl fraction
+      division rings, and all selected principal quotients have finite integer
+      dimension. Singular and nonreduced coefficients and varying residue
+      profiles are allowed. No cost per residue component is added.
+    depends_on: [gst-semilocal-affine-profile-comparison, gst-primitive-weyl-ore, gst-primitive-weyl-structure, gst-weyl-finite-dimension]
+    source: semilocal-projective-comparison.md
   - id: gst-prime-singular-compression
     statement: >-
       For prime right Noetherian R with an infinite central field and fixed
