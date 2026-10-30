@@ -492,9 +492,40 @@ the bound is floor(q)+1 terms and is exact at nonintegral q by the
 residue lower bound. Optimality for every possible profile is not
 asserted. This consumer uses the infinite central field for simultaneous
 rank selection; the earlier single-local consumer keeps its field-free
-abstract statement. Marked gluing over arbitrary positive-dimensional
-central spectra, and removing the common-idempotent hypothesis for
-general semilocal localizations, remain open beyond the stated theorems.
+abstract statement. Removing the common-idempotent hypothesis for
+general semilocal localizations remains open beyond the stated theorems.
+
+[Global Weyl comparison](docs/global-projective-comparison.md) now handles
+arbitrary commutative Noetherian coefficient Q-algebras C of finite Krull dimension
+j, including nonlocal, singular and nonreduced C. Put R=A_w(C), w>=1.
+Let P be finite
+projective and d,a its endomorphisms. At each closed Weyl division fiber
+put n_m=rank(P_m), r_m=rank(d_m), t_m=rank(a_m d_m). Suppose
+t=min_m t_m>0, and put k=max_m(n_m-r_m). Every prescribed offset tuple
+of length ell admits the same integral affine identity above when
+
+    ell=ceil((k+j+1)/t).
+
+More precisely, ell=ceil(b_X(P/dP)/t) suffices for the faithful-fiber cost
+of the intrinsic spectrum theorem with X=Spec_2(R); cost zero means
+that d alone splits onto P. No injectivity, projectivity of dP or
+localized freeness is assumed. The intrinsic theorem now retains
+prescribed offsets beta_i and right factors s_i regular modulo every
+selected prime: q>=b_X(M) elements beta_i+y_i s_i can generate M.
+Tail-adapted orthogonal columns and finite-prime fusion prove this
+without treating the additive set M s_i as a submodule.
+
+For Weyl algebras, repeated support separation inside exact kernels
+constructs t actual columns in dP with separated localized duals.
+A common left denominator makes these duals integral. Each affine
+endomorphism then realizes t of the prescribed generator choices.
+Separated central-adic layers prove that closed-fiber cokernel ranks
+bound the generic ranks, giving the displayed bound. The semilocal
+theorem can be sharper because it retains varying component capacities.
+Removing j from this marked bound, a sharp varying-profile global
+formula, and unrestricted noncentral marked gluing remain open.
+The dimension-independent ordinary generator bound does not by itself
+preserve these affine constraints.
 
 These are closed-residue ranks. The old Goldie marked-image equality
 criteria do not extend to them: over Q[epsilon]/(epsilon^2), the map
@@ -513,6 +544,7 @@ bounded Ore-torsion compression, prime affine generation, stratified
 generation, affine projective comparison, matrix-local comparison,
 simultaneous semilocal comparison,
 the primitive matrix pivot and dimension-independent global Weyl bound,
+prescribed-right-tail spectrum generation and global Weyl comparison,
 the source-class extension, the Lorenz width example,
 prime-boundary compression, noncentral localization boundary,
 concrete Weyl/quantum applications, filtered adapters and partial lifting have

@@ -244,6 +244,21 @@ above gives the Weyl matrix pivot directly; no commutative local-global
 theorem is applied to the noncommutative ring T. Exact historical priority
 for this Weyl conclusion remains open.
 
+The direct earlier antecedent is Ferrand,
+[*Trivialisation des modules projectifs. La méthode de Kronecker*,
+Theorem 3.1, pp.262--263](https://doi.org/10.1016/0022-4049(82)90043-3).
+Kronecker-separated powers construct an element and a dual with primitive
+pairing, then split a free summand. The pairing above is a Weyl analogue
+of that method. Estes--Guralnick,
+[*Module equivalences: Local to global when primitive polynomials represent
+units*, Corollary 2.7, p.142](https://doi.org/10.1016/0021-8693(82)90282-4),
+already proves generator equality and retained-generator extension over
+a commutative local-global base for direct limits of module-finite
+algebras. Those hypotheses do not cover primitive Weyl localization over
+arbitrary C: C need not be local-global, and the Weyl coordinate is not
+integral over C. Both complete texts were inspected; the exact scope
+comparison is recorded in [the source notes](../literature/SOURCES.md).
+
 ## 3. Relative generation over a centre of finite Krull dimension
 
 Suppose in addition that C has finite Krull dimension. The Bernstein

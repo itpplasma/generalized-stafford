@@ -55,6 +55,15 @@ the column's defining idempotent and the required torsion absorption are
 explicit hypotheses. This includes Weyl algebras over arbitrary
 Noetherian semilocal coefficient Q-algebras and their matrix rings.
 
+Over a commutative Noetherian coefficient Q-algebra of finite Krull
+dimension, global Weyl comparison also preserves arbitrary affine offsets. For a
+finite projective module P and its endomorphisms d,a, let k be the maximum
+closed-fiber rank of P/dP, t the minimum positive rank of ad, and j the
+central Krull dimension. Then ceil((k+j+1)/t) affine blocks
+suffice, together with the original d block. Exact global dual columns
+pack several generator choices into each block. This marked bound
+retains a geometric term; the ordinary generator bound above does not.
+
 For prime right Noetherian rings with an infinite central field, regular
 affine tails give compression to a quotient with nonzero ordinary
 annihilator when the fixed regular principal quotient has finite integer
@@ -89,6 +98,7 @@ open constructive and intrinsic targets.
 - [Affine projective comparison, singular images and exact marked criteria](docs/affine-projective-comparison.md)
 - [Common matrix-local comparison and separate anchor and correction ranks](docs/relative-local-projective-comparison.md)
 - [Simultaneous semilocal comparison through one retained correction](docs/semilocal-projective-comparison.md)
+- [Global affine projective comparison](docs/global-projective-comparison.md)
 - [Prime affine generation and finite-prime fusion](docs/prime-affine-generation.md)
 - [Common compression theorem for regular and singular source classes](docs/bounded-torsion-compression.md)
 - [Content localization, scalar extension and the strict spectrum bound](docs/tensor-content-generation.md)

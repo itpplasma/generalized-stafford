@@ -603,9 +603,44 @@ freeness in that commutative setting to McDonald--Waterhouse, *Projective
 modules over rings with many units*, Proc. Amer. Math. Soc. 83 (1981),
 455--458, DOI [10.2307/2044095](https://doi.org/10.2307/2044095).
 These sources do not establish the stated Weyl matrix conclusion.
-The exact comparison with Estes--Guralnick, DOI
+The complete user-supplied texts of Estes--Guralnick, DOI
 [10.1016/0021-8693(82)90282-4](https://doi.org/10.1016/0021-8693(82)90282-4),
 and Ferrand, DOI
 [10.1016/0022-4049(82)90043-3](https://doi.org/10.1016/0022-4049(82)90043-3),
-remains to be completed from their full texts. Historical novelty, human
+were subsequently inspected. Ferrand, Theorem 3.1, pp.262--263, is the
+direct commutative antecedent: Kronecker-separated powers give an element
+and a dual with primitive pairing, then split a free summand. The Weyl
+construction should be attributed as an analogue of that method.
+Estes--Guralnick, Corollary 2.7, p.142, already proves generator equality
+and extension of prescribed generators over a commutative local-global
+(LG) base, for algebras that are direct limits of module-finite algebras
+over that base. Their Proposition 2.2 and Theorem 2.6 retain those
+hypotheses even for noncommuting polynomial variables. An arbitrary C
+is not assumed LG, and primitive Weyl localization is not such a direct
+limit over C: all its elements would be integral over C, whereas a Weyl
+coordinate has independent PBW powers. Corollary 2.7 also counts
+generators after central localization, rather than the stated division
+fibers. Thus those sources do not directly supply the Weyl conclusion;
+the matrix argument proves its own applicability bridge. Ferrand,
+Section 2.5, also warns that primitive-polynomial localization need not
+commute with arbitrary central localization. Historical novelty, human
 review and new formal verification remain open.
+
+## Prescribed right factors and global comparison inspected 30 October 2026
+
+The [stratified theorem](../docs/stratified-generation.md#prescribed-offsets-and-regular-right-tails)
+retains arbitrary prescribed offsets and right factors regular at every
+selected prime. Its existing orthogonal fractional columns can be
+multiplied by the right factor while their test columns are changed in
+the inverse order. Finite-prime fusion preserves earlier elements
+exactly. No new infinite-parameter genericity input is used.
+[Global Weyl comparison](../docs/global-projective-comparison.md) uses
+repeated exact-kernel projections and support separation to construct
+several separated dual columns. Common left-denominator clearing is
+justified by the content-preserving Weyl anti-involution. Separated
+central-adic layers prove the closed-to-generic rank comparison. These
+inputs yield the stated capacity-sensitive affine bound; they do not
+remove its central-dimension term or prove a varying-profile optimum.
+The classical local-global precedents above remain relevant to its
+historical comparison. No independent originality, human-review or
+formal-verification gate is closed by this composition.

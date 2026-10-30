@@ -556,6 +556,80 @@ $b_X(M)-1$ elements by induction, lift them, and adjoin $x$.
 Every quotient is finitely generated, and all preceding arguments
 apply with the same ring and spectrum. This proves (5). ∎
 
+### Prescribed offsets and regular right tails
+
+The same bound permits prescribed offsets and right factors. Retain all
+hypotheses of Section 1, let $q\geq b_X(M)$, and prescribe
+$\beta_1,\ldots,\beta_q\in M$ and $s_1,\ldots,s_q\in R$ whose
+images are regular in every $R/P$ with $P\in X$. Then there are
+$y_1,\ldots,y_q\in M$ such that
+
+$$
+                 M=\sum_{j=1}^q(\beta_j+y_js_j)R.                 \tag{T1}
+$$
+
+For $q=0$ the assertion is $M=0$. The additive set $Ms_j$ need not
+be an $R$-submodule. We prove the stronger one-step assertion that, if
+$b_X(M)>0$, every $\beta\in M$ and such $s$ admit
+
+$$
+ x\in\beta+Ms,\qquad b_X(M/xR)\leq b_X(M)-1.                       \tag{T2}
+$$
+
+Only the local selection and finite fusion in Section 5 change.
+Use the notation $A,Q,N,V$ of Section 2, a nonzero ideal $J$ of $A$,
+a regular $j\in J$, and the image $s$ of the prescribed factor.
+The maximal localized cyclic length in (9) can be selected in every
+additive coset $\beta+(NJ)s$: if $v=nc^{-1}$ generates the chosen
+maximal cyclic summand, use $u=njs$. Its localized span is still
+$uQ=vQ$, since $c,j,s$ are units in $Q$. The same finite central
+pencil therefore selects the required cyclic length without leaving
+$\beta+(NJ)s$.
+
+For a non-FBN factor with $0<t=\operatorname{length}_QV<s_Q$,
+write $Q=M_{s_Q}(D)$ and choose orthogonal primitive idempotents
+$E_1,\ldots,E_{s_Q}$. Choose a regular $c$ with $E_ic\in A$ for
+every $i$, and set
+
+$$
+ f_i=jE_ics\in Js.
+$$
+
+For each $l$, right-clear $s^{-1}c^{-1}E_l$ to obtain a regular
+$u_l$ with
+
+$$
+ r_l=s^{-1}c^{-1}E_lu_l\in A,\qquad
+ e_l=f_lr_l=jE_lu_l\in A.
+$$
+
+Then $f_ir_l=0$ for $i\ne l$ and $f_lr_l=e_l$; both $r_lQ$ and
+$e_lQ$ are nonzero simple modules. The construction leading to (8)
+now chooses $m_1,\ldots,m_t$ so that
+$(\beta+m_lf_l)r_l$ have independent spans filling $V$. With
+$p=\beta+\sum_{l=1}^tm_lf_l$ and
+$L=\sum_{l=1}^tpr_lA$, the quotient $N/L$ is Goldie-torsion.
+Apply (6) to $pr_{t+1}+L$ with the nonzero tail $e_{t+1}$, lift its
+correction to $z\in N$, and put $x=p+zf_{t+1}$.
+Orthogonality preserves every earlier $pr_l$ and realizes the final
+torsion correction. Thus $N/xA$ is unfaithful, while
+$x\in\beta+(NJ)s$ because every $f_l\in Js$. If $t=0$, apply (6)
+directly with the regular tail $js$. This uses only right denominator
+clearing, in the displayed multiplication order. At FBN factors,
+maximal cyclic length leaves an unfaithful torsion quotient when rank
+is at most one, as before. These constructions supply all local
+operations of Section 5 with the right factor retained.
+
+For fusion, order the finite maximum-cost primes as in Section 5 and
+start with $z_0=\beta$. At stage $h$ select the local correction as
+$z_h=z_{h-1}+v_hs$, with $v_h\in MJ_h$. For $j<h$, two-sidedness
+gives $v_hs\in MP_j$, so the actual earlier fibre elements remain
+unchanged. Hence the final element lies in $\beta+Ms$ and performs
+all maximum-cost operations. Equations (18)--(20) prove (T2).
+Applying it successively in the quotients, with the images of the
+prescribed $\beta_j$ and their respective $s_j$, proves (T1).
+After the quotient becomes zero, additional slots are arbitrary.
+
 ## 6. All primes and right Jacobson primes
 
 The **classical dimension** $\operatorname{cldim}R$ is the supremum
