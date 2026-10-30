@@ -1,7 +1,17 @@
 # Generalized Stafford
 
-Private research dossier on relative Stafford compression and module
-generation. A content-localization theorem gives global generator bounds
+Private research dossier on Stafford compression and module generation.
+The main theorem bounds generators by normalized Goldie rank and
+two-sided prime-chain dimension for left and right Noetherian rings
+with an infinite central field, finite classical dimension and finite
+integer module Krull dimension of every nonzero regular principal quotient in
+every prime factor. Its local count is the ceiling at right fully bounded
+Noetherian factors and the least integer strictly above rank elsewhere.
+Finite integer right module Krull dimension of the ring is sufficient.
+Applications include enveloping algebras of all finite-dimensional Lie
+algebras in characteristic zero; simplicity is unnecessary.
+
+A content-localization theorem gives global generator bounds
 and a strict two-sided-spectrum bound for a class of scalar extensions of
 simple algebras. Jacobson density extracts coefficients, and one
 transcendental element separates supports; Weyl or quantum coordinates are
@@ -23,8 +33,10 @@ affine tails give compression to a quotient with nonzero ordinary
 annihilator when the fixed regular principal quotient has finite integer
 Krull dimension. Full denominators are unnecessary. A separate
 enveloping-algebra obstruction shows why full Ore localization cannot
-universally supply the classical generic regularity hypothesis. Compatibility
-between prime strata and their torsion boundaries remains open.
+universally supply the classical generic regularity hypothesis. Prime affine
+generation now supplies finite-prime compatibility in full module cosets,
+and patch continuity closes the global bound under the main theorem's
+hypotheses. Unrestricted C1 remains open.
 
 The underlying Stafford identity, for prescribed nonzero elements d,a
 and an arbitrary element B of a ring R, asks for H,u,v in R with
@@ -45,6 +57,9 @@ originality, formal correspondence and the full constructive theorem remain
 separate obligations. [PLAN.md](PLAN.md) gives exact status, including the
 open constructive and intrinsic targets.
 
+- [Main theorem: generation from the two-sided prime spectrum](docs/stratified-generation.md)
+- [Prime affine generation and finite-prime fusion](docs/prime-affine-generation.md)
+- [Bounded compression for arbitrary regular Ore denominators](docs/bounded-torsion-compression.md)
 - [Content localization, scalar extension and the strict spectrum bound](docs/tensor-content-generation.md)
 - [Filtered scalar extensions, differential operators and symplectic applications](docs/filtered-tensor-applications.md)
 - [Singular source tails and strict simple-ring generation](docs/singular-tail-comparison.md)

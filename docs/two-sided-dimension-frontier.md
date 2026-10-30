@@ -1,7 +1,7 @@
 # Two-sided dimension: precise candidate and known obstructions
 
-This records the exact open claim and its source boundary. It does not prove
-or refute the strict-count conjecture.
+This records the unrestricted claim, its proved finite-dimensional branch
+and its source boundary. [PLAN.md](../PLAN.md) gives the current status.
 
 ## 1. Fixing the local count
 
@@ -71,11 +71,30 @@ semilattice, not classical two-sided prime-chain dimension. These invariants
 cannot be renamed clKdim. Stable generator number also cannot be silently
 identified with the minimum number of some generating list.
 
-## 4. Remaining obligation
+## 4. Proved branch and remaining generality
 
-A proof needs uniform integral torsion absorption in non-Artinian prime
-strata and compatibility with induction on the two-sided spectrum. Neither
-the strict rounding convention nor patch continuity supplies this step.
-The candidate remains open here; the classical fully bounded branch and
-the stronger simple-domain case must be compared separately. Original
-Warfield generation papers and the full Robson chapter remain source gaps.
+[Stratified generation](stratified-generation.md) proves the displayed
+strict-count bound when R is left and right Noetherian with an infinite
+central field, finite classical dimension and finite integer right
+Gabriel--Rentschler dimension for every nonzero regular principal quotient
+of every prime factor. Finite integer right module dimension of R is
+sufficient. The stronger theorem restricts to faithful fibres and uses
+the ceiling count at right fully bounded Noetherian factors. It recovers
+commutative Forster--Swan and the strict simple non-Artinian count.
+
+The proof combines [prime affine generation](prime-affine-generation.md)
+in full module cosets, finite-prime fusion and the classical patch-cover
+argument. Continuity supplies a strict-count margin; the ceiling branch
+uses local constancy over the fully bounded factor. Generic regularity
+of the full spectrum is unnecessary, so the
+[enveloping-algebra obstruction](noncentral-localization-boundary.md)
+does not prevent this proof.
+
+The unrestricted right-Noetherian claim remains open beyond those field
+and dimension hypotheses. A ceiling branch from numerical equality of
+module and classical dimensions alone remains unproved outside the fully
+bounded setting. Neither fixed-last-source deletion at positive rank nor
+a marked projective comparison follows from the theorem. The complete
+Robson chapter and original Warfield generator theorem have now been
+inspected at the scopes recorded in [the source ledger](../literature/SOURCES.md);
+those comparisons establish neither originality nor formal verification.

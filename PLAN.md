@@ -10,9 +10,11 @@ frontiers. Commit and push completed mathematical checkpoints regularly.
 
 The objective is a simpler, more general theory explaining Stafford
 compression and its interaction with global module generation. The present
-written results establish a tensor-extension case of the strict two-sided
-spectrum bound and a strict generator theorem for simple rings without a
-Morita-to-domain assumption. Universal C1 and marked comparison remain open.
+written results establish a two-sided-spectrum generator bound for bilateral
+Noetherian rings with an infinite central field, finite classical dimension
+and finite-dimensional regular principal quotients in every prime factor.
+Finite integer right module Krull dimension is sufficient. Unrestricted C1,
+marked comparison, human review and formal verification remain open.
 
 ## 1. Relative compression: the common input
 
@@ -44,6 +46,22 @@ by members of S. The proof does not assume ambient simplicity or a
 domain. It retains finite admissible source tests inside the S-torsion
 category; its section objects are not obtained by applying the quotient
 functor to the usually nontorsion module R.
+
+[Bounded Ore-torsion compression](docs/bounded-torsion-compression.md)
+now treats every regular right Ore denominator set S in a right Noetherian
+ring with an infinite central field, without primality or fullness. For
+fixed d in S with finite integer Kdim(R/dR), every a in S and B admit H
+such that
+
+    Ann_R(R/[dR+(B+Ha)dR]) intersects S.
+
+Here Ann_R is the ordinary two-sided annihilator. The residual is
+annihilated by one denominator; it need not vanish or be cyclic. Finite
+admissible tests with right tails in S are retained. Full S recovers the
+relative identity, while all regular denominators in a prime ring recover
+the ordinary-unfaithful endpoint. A least uniform integer bound shortens
+the finite proof but still needs a second uniform optimization. It supplies
+neither independent controlled lifting nor an arbitrary-ordinal extension.
 
 ## 2. Tensor-content localization and global generation
 
@@ -192,11 +210,61 @@ fractional Goldie capacity. Left denominator clearing is used in this
 comparison, not in the right-Noetherian affine and torsion statements.
 These are ordinary generator results, not marked comparison theorems.
 
-## 4. The remaining mathematical frontier
+## 4. Generation from the two-sided prime spectrum
 
-The global Weyl benchmark and its tensor-class generalization are closed
-within the stated hypotheses. Two further written results narrow the
-noncentral frontier without establishing universal C1.
+[Stratified generation](docs/stratified-generation.md) has a complete
+written argument and an independent mathematical model audit. Let R be
+left and right Noetherian with an infinite central field. Assume its
+classical dimension cldim R, the largest length of a chain of strict
+two-sided prime inclusions, is finite. For every prime P, require every
+nonzero regular principal quotient of A_P=R/P to have finite integer
+right Gabriel--Rentschler dimension.
+
+For a finitely generated right module M set N_P=M/MP. Write
+Q_P=Q(A_P)=M_(s_P)(D_P), its Goldie quotient, with D_P a division ring,
+and define
+
+    rho_P(M)=length_(Q_P)(N_P tensor_(A_P) Q_P)/s_P,
+    Sigma(M)={P:Ann_(A_P)(N_P)=0}.
+
+The faithful-fibre spectrum Sigma includes faithful rank-zero fibres;
+it is not just positive-rank support or simple-quotient support.
+A ring is right fully bounded Noetherian (right FBN) if it is right
+Noetherian and every essential right ideal of each prime factor contains
+a nonzero two-sided ideal. Essential means meeting every nonzero right
+ideal nontrivially. Put lambda_P=ceil(rho_P) when A_P is right FBN and
+lambda_P=floor(rho_P)+1 otherwise. Then, with empty supremum zero,
+
+    mu_R(M) <= sup_{P in Sigma(M)} [lambda_P(M)+cldim(R/P)].
+
+In particular, the strict count floor(rho_P)+1 gives an upper bound over
+all two-sided primes under these hypotheses. The ceiling branch is
+structural: numerical equality of module and classical dimensions alone
+does not establish it for a factor that is not right FBN.
+
+[Prime affine generation](docs/prime-affine-generation.md) supplies
+ordinary-unfaithful quotients in every prescribed coset x+MJ whenever
+the normalized rank is below one and J is a nonzero ideal. Its torsion
+input permits singular nonzero affine tails. Finite-prime fusion in full
+module cosets preserves earlier fibre elements exactly. The global proof
+uses classical patch continuity and FBN local constancy to reduce only
+finitely many maximum-cost primes at each step. Thus primewise compatibility
+with the torsion boundary is closed at this scope; fixed-last-source
+deletion at positive rank is not required.
+
+Finite integer Kdim R is a sufficient hypothesis for the theorem.
+An exhaustive nonnegative filtration with commutative Noetherian symbols
+of finite integer dimension supplies it. In particular, every enveloping
+algebra U(g) of a finite-dimensional Lie algebra g over a characteristic-zero
+field satisfies the theorem, including nonsimple noncentral examples.
+The theorem recovers the commutative Forster--Swan formula and the strict
+simple-ring count. It asserts ordinary generation, without Stafford38's
+prescribed-power restrictions or a marked projective complement.
+
+## 5. The remaining mathematical frontier
+
+The global Weyl benchmark, tensor-class theorem and the stratified bound
+are closed within their stated hypotheses. Unrestricted C1 remains open.
 
 [Prime-boundary compression](docs/prime-boundary-compression.md) applies
 to a prime right Noetherian ring R with an infinite central field. For
@@ -209,8 +277,9 @@ ideal contains a nonzero two-sided ideal. The proof retains finite
 admissible tests. Joining the dimension kernels with locally unfaithful
 torsion modules makes surviving cyclic section modules faithful, so
 denominator fullness is unnecessary. The finite descent still uses two
-recursive calls. It gives neither the identity with 1 for a general
-prime ring nor singular prime tails or global compatibility.
+recursive calls. Its regular-tail statement is now complemented by
+singular prime tails and full-coset finite fusion in the prime affine
+note. It does not give the identity with 1 for a general prime ring.
 
 [The noncentral localization boundary](docs/noncentral-localization-boundary.md)
 shows that no full right Ore localization of U(sl_2(k)), the enveloping
@@ -219,16 +288,18 @@ characteristic-zero field k, can satisfy Goodearl's generic regularity
 condition on its J-spectrum. Full Ore localization preserves all simple
 Artinian matrix factors. The separating even-highest-weight family has
 odd dimensions and keeps the Cartan generator h regular at zero but
-singular at every member. This blocks a universal full-localization route to the classical generator
-bound; it is not a counterexample to C1 or relative compression.
+singular at every member. This blocks a universal full-localization route
+to the classical generator bound. The stratified proof uses patch
+continuity instead; the obstruction refutes neither C1 nor relative
+compression.
 
-The first active gap is primewise affine basic-element compatibility with
-the torsion boundary, including simultaneous requirements at several
-primes. Generic module-coset constructions remain discovery candidates,
-not a proved compatibility theorem. Test the hypotheses on non-Morita
-simple-ring examples and linked nonsimple strata. The supplied Lorenz
-paper is a primary source for those tests, not a new published theorem
-of this programme.
+The remaining generality questions are right Noetherian rings without
+left Noetherianity, prime factors with infinite-dimensional regular
+principal quotients, arbitrary ordinal dimensions and finite central
+fields. The historical ceiling branch based only on numerical equality
+Kdim(R/P)=cldim(R/P), without right FBN, remains unproved. No J-spectrum
+refinement is claimed. Positive-rank deletion using only a specified last
+source remains open, separately from the full-coset theorem used above.
 
 [Direct controlled lifting](docs/controlled-lifting-frontier.md) avoids
 the second recursive call when F_(e+1)(R/dR) has finite length, where
@@ -239,7 +310,8 @@ residual but non-Artinian F_1(R/dR), disproving automatic finite higher
 length. The first gap is a direct correction with the same affine tail,
 low-dimensional cokernel and retained tests in that non-Artinian quotient.
 Well-founded minimality alone does not supply it or an all-ordinal proof.
-The complete relative proof still uses its two-call finite induction.
+The complete relative proof retains its two-call finite induction; the
+bounded-torsion extremal proof still needs a second uniform optimization.
 
 Marked comparison remains separate. Conditional projective width for a
 rank-r endomorphism, r>0, of a rank-n projective over an Ore domain with
@@ -249,13 +321,14 @@ The original free-anchoring C2 is refuted in M_2(A_1(Q)); its repaired
 comparison problem remains open. The C3 reconstruction, semiclassical
 pole-order and quantization-simplicity tracks retain their historical
 scope and evidence levels. Their unresolved parts are not prerequisites
-for the two generator theorems above.
+for the generator theorems above.
 
-## 5. Evidence, formal scope and next checks
+## 6. Evidence, formal scope and next checks
 
 The relative core, tensor-content theorem, singular-tail theorem,
-prime-boundary compression, noncentral localization boundary, concrete
-Weyl/quantum applications, filtered adapters and partial lifting have
+bounded Ore-torsion compression, prime affine generation, stratified
+generation, prime-boundary compression, noncentral localization boundary,
+concrete Weyl/quantum applications, filtered adapters and partial lifting have
 independent mathematical model audits at their stated scopes.
 Human review, new Lean verification, semantic correspondence and
 originality remain open. Imported density, localization and
@@ -266,7 +339,8 @@ The [formal repository PLAN](https://github.com/itpplasma/generalized-stafford-f
 remains the authority for executable verification. Its existing
 commutative-symbol, finite-deviation/at-most-omega fixed-anchor and
 conditional projective-width results are not verification of these new
-nonsimple tensor or singular-tail theorems. Lean belongs only there;
+nonsimple tensor, singular-tail, bounded-torsion or stratified theorems.
+Lean belongs only there;
 implement audited lemmas with a separate semantic correspondence check.
 [docs/proof.md](docs/proof.md) and [docs/proof-graph.yaml](docs/proof-graph.yaml)
 retain their baseline scope. Stafford38's prescribed-source refinement

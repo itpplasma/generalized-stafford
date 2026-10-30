@@ -365,3 +365,36 @@ formal verification claim.
   hypotheses; it refutes neither C1 nor patch continuity of normalized
   ranks in Theorem 1.4, p.88. No novelty, human-review or formal gate is
   closed by these comparisons.
+
+## Stratified generation: classical inputs inspected 30 October 2026
+
+[Goodearl, *Patch-continuity of normalized ranks of modules over one-sided
+Noetherian rings*](https://msp.org/pjm/1986/122-1/pjm-v122-n1-p07-p.pdf)
+supplies the spectral ingredients in
+[stratified generation](../docs/stratified-generation.md). The patch
+topology and compactness are described on pp.84--85; Theorem 1.4, p.88,
+gives continuity of normalized ranks for finitely generated modules over
+right Noetherian rings. These ranks need not be locally constant on an
+arbitrary prime spectrum. For the strict count, their continuity and the
+positive margin between rank and the next strictly larger integer suffice.
+
+Goodearl's fully bounded generic-regularity assertion on p.90 and
+Theorem 2.3, p.91, give local constancy on the prime spectrum of a right
+fully bounded Noetherian ring. The ceiling branch applies these results
+to the factor R/P itself, whose further prime factors remain fully
+bounded. It does not infer generic regularity of the ambient spectrum,
+or infer fully boundedness from equality of module and classical
+dimensions. Section 3(a), pp.92--93, describes Warfield's classical
+finite-cover generator argument; neither that mechanism nor its
+two-sided-spectrum organization is claimed as new.
+
+The written theorem combines these imported inputs with
+[ordinary-annihilator prime affine generation and full-coset finite
+fusion](../docs/prime-affine-generation.md). Its local count uses the
+ceiling only at fully bounded factors and the strict normalized count
+elsewhere. [Bounded Ore-torsion compression](../docs/bounded-torsion-compression.md)
+retains the Robson--Gordon dimension quotients and the preceding germ,
+pencil and colon arguments; its finite extremal formulation still uses
+a second uniform optimization. These compositions and their scoped model
+audits establish no historical originality, human-review approval, formal
+verification or correspondence with Stafford38's prescribed-power result.

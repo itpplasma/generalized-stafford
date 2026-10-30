@@ -331,3 +331,75 @@ nodes:
       full-localization route, without refuting the strict spectrum conjecture C1.
     depends_on: [gst-full-ore-artinian-capacity]
     source: noncentral-localization-boundary.md
+  - id: gst-bounded-ore-torsion-compression
+    statement: >-
+      For right Noetherian R with an infinite central field and any regular
+      right Ore denominator set S, fixed d in S with finite integer right
+      Krull dimension of R/dR gives, for every a in S and B in R, an H in R
+      for which the ordinary annihilator of R/[dR+(B+Ha)dR] meets S, retaining
+      finite admissible tests with right tails in S; unit d is immediate.
+      Neither primality nor fullness is required. The finite extremal proof
+      still uses a second uniform optimization.
+    depends_on: [gst-relative-colon]
+    source: bounded-torsion-compression.md
+  - id: gst-prime-singular-compression
+    statement: >-
+      For prime right Noetherian R with an infinite central field and fixed
+      regular d with finite integer right Krull dimension of R/dR, every
+      nonzero a, including singular a, and every B admit H such that
+      dR+(B+Ha)dR contains a nonzero ideal, retaining finite admissible tests
+      with regular right tails; unit d is immediate.
+    depends_on: [gst-prime-joined-strata, gst-prime-boundary-source, gst-relative-colon]
+    source: prime-affine-generation.md
+  - id: gst-prime-affine-cosets
+    statement: >-
+      For prime left and right Noetherian R with an infinite central field
+      and finite integer dimension of every nonzero regular principal quotient,
+      every finitely generated M, positive integer q exceeding its normalized
+      Goldie rank, prescribed x_1,...,x_q in M and nonzero ideal J admit
+      y_i in x_i+MJ whose generated submodule has ordinary-unfaithful quotient.
+      In the Goldie-torsion case, one element can have the form x+he for any
+      prescribed nonzero e, including singular e, with only right Noetherianity.
+    depends_on: [gst-prime-singular-compression]
+    source: prime-affine-generation.md
+  - id: gst-finite-prime-fusion
+    statement: >-
+      Finite primewise affine requirements in full module cosets can be fused
+      by reverse-containment ordering and corrections in module products with
+      intersections of earlier primes; these corrections preserve earlier fibre
+      elements exactly. No comaximality or fixed-last-source restriction is used.
+    depends_on: [gst-prime-affine-cosets]
+    source: prime-affine-generation.md
+  - id: gst-classical-patch-generator-cover
+    statement: >-
+      Imported Goodearl patch compactness and continuity of normalized Goldie
+      ranks give strict-count local margins. Right fully bounded Noetherian
+      factors have generic regularity and locally constant ranks. Together
+      with finite classical prime-chain dimension, these are the classical
+      Warfield finite-cover ingredients used to isolate maximum-cost primes.
+    depends_on: []
+    source: stratified-generation.md
+  - id: gst-stratified-generation
+    statement: >-
+      For left and right Noetherian R with an infinite central field, finite
+      classical prime-chain dimension cldim R, and finite integer right module
+      dimension of every nonzero regular principal quotient in each prime factor,
+      every finitely generated M satisfies mu_R(M) at most the supremum over
+      primes P with faithful fibre M/MP of lambda_P(M)+cldim(R/P), with empty
+      supremum zero. Here rho_P is normalized Goldie rank; lambda_P is its
+      ceiling when R/P is right fully bounded Noetherian and floor(rho_P)+1
+      otherwise. Fully bounded means every essential right ideal of each prime
+      factor contains a nonzero two-sided ideal. The weaker strict count over
+      all primes follows; numerical dimension equality alone gives no ceiling branch.
+    depends_on: [gst-prime-affine-cosets, gst-finite-prime-fusion, gst-classical-patch-generator-cover]
+    source: stratified-generation.md
+  - id: gst-stratified-finite-module-dimension
+    statement: >-
+      Finite integer right Gabriel--Rentschler dimension of a bilateral
+      Noetherian ring supplies the stratified theorem's classical-dimension and
+      prime-factor principal-quotient hypotheses. Exhaustive nonnegative filtrations
+      with commutative Noetherian symbols of finite integer dimension suffice;
+      PBW therefore gives the theorem for U(g) of every finite-dimensional Lie
+      algebra g over a characteristic-zero field. Simplicity is unnecessary.
+    depends_on: [gst-stratified-generation, gst-finite-krull-producer]
+    source: stratified-generation.md
