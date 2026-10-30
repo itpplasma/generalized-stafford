@@ -1,12 +1,22 @@
 # Generalized Stafford
 
 Private research dossier on relative Stafford compression and module
-generation. Global generation bounds now cover Weyl algebras and scalar
-quantum tori over commutative Noetherian coefficient rings of finite Krull
-dimension, including nonsimple rings. Primitive denominators separate the
-one-generator cost of recovering torsion from the classical geometric cost
-of global generation. The notes below state the exact field and parameter
-hypotheses.
+generation. A content-localization theorem gives global generator bounds
+and a strict two-sided-spectrum bound for a class of scalar extensions of
+simple algebras. Jacobson density extracts coefficients, and one
+transcendental element separates supports; Weyl or quantum coordinates are
+unnecessary. Applications include Weyl algebras, scalar quantum tori,
+differential operators on smooth geometrically integral affine varieties,
+and suitable simple filtered quantizations over nonsimple coefficient
+rings. The notes state the exact structural and field hypotheses.
+
+A separate simple-ring theorem permits nonzero singular source tails while
+keeping the anchor regular. Under finite Krull-dimension hypotheses on
+regular principal quotients, it yields the strict ordinary generator count
+from normalized Goldie rank over bilateral Noetherian rings, without
+assuming Morita equivalence to a domain. This does not prescribe a
+projective complement or establish the two-sided-spectrum bound for
+arbitrary Noetherian rings.
 
 The underlying Stafford identity, for prescribed nonzero elements d,a
 and an arbitrary element B of a ring R, asks for H,u,v in R with
@@ -27,6 +37,9 @@ originality, formal correspondence and the full constructive theorem remain
 separate obligations. [PLAN.md](PLAN.md) gives exact status, including the
 open constructive and intrinsic targets.
 
+- [Content localization, scalar extension and the strict spectrum bound](docs/tensor-content-generation.md)
+- [Filtered scalar extensions, differential operators and symplectic applications](docs/filtered-tensor-applications.md)
+- [Singular source tails and strict simple-ring generation](docs/singular-tail-comparison.md)
 - [Relative compression through full Ore denominators](docs/relative-full-ore-2026-10-30.md)
 - [Primitive Weyl localization and global generation](docs/primitive-ore-generation.md)
 - [Global generation for quantum tori over a Noetherian centre](docs/quantum-centre-generation.md)

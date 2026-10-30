@@ -283,3 +283,37 @@ bicharacter has zero radical; parameter specializations into roots of
 unity and degenerate fibres are outside the claim. These source checks
 and the independent adapter audit imply no historical originality or
 formal verification claim.
+
+## Tensor-content and singular-tail inputs inspected 30 October 2026
+
+- **Density extracts content.** Putman,
+  [*The Jacobson density theorem*, Theorem A](https://academicweb.nd.edu/~andyp/notes/JacobsonDensity.pdf),
+  supplies interpolation on finitely many vectors independent over the
+  endomorphism division ring. For A acting on itself as an A-bimodule,
+  that endomorphism ring is Z(A)=k, so finite elementary operators
+  x |-> sum_j u_j x v_j extract the coefficients of a tensor in A tensor C.
+  This is a classical density input, also traced to
+  [Jacobson's original paper](https://doi.org/10.1090/S0002-9947-1945-0011680-8),
+  not a new coefficient-extraction theorem. The polynomial support
+  separation and the exact tensor-localization consumers are proved in
+  [the tensor-content note](../docs/tensor-content-generation.md).
+- **Finite-length singular tails are prior.** Stafford,
+  [*Generating modules efficiently over noncommutative rings*, Proposition
+  1.3, printed p.74 (1982)](https://doi.org/10.1007/BFb0092926),
+  gives prescribed nonzero-tail generation for finite-length modules over
+  simple Noetherian non-Artinian rings. The
+  [singular-tail note](../docs/singular-tail-comparison.md) retains this
+  predecessor explicitly. Its extension to the stated finite
+  regular-principal-quotient hypotheses and strict fractional-rank
+  comparison requires its written separator, colon and reconstruction
+  arguments; it is not imported from the finite-length proposition.
+- **Non-Morita test source acquired.** M. Lorenz,
+  [*K_0 of skew group rings and simple Noetherian rings without
+  idempotents*, J. London Math. Soc. (2) 32 (1985), 41--50](https://doi.org/10.1112/jlms/s2-32.1.41).
+  The supplied publisher PDF is local and ignored at
+  `literature/pdfs/nextcloud/lorenz1985-skew-group-k0.pdf`; its title page
+  and abstract identify characteristic-p simple Noetherian examples not
+  Morita equivalent to domains. Tests against the new hypotheses are in
+  progress. Acquisition does not establish that every such example meets
+  the infinite-central-field and principal-quotient conditions, and no
+  result of those tests is claimed as a new published theorem.
