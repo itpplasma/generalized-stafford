@@ -63,23 +63,30 @@ category; its section objects are not obtained by applying the quotient
 functor to the usually nontorsion module R.
 
 [Finite source selection](docs/relative-full-ore-2026-10-30.md#31-finite-source-selection-over-any-central-field)
-now works over any central field, including finite fields. Let R be right
+now requires no central field or characteristic assumption. Let R be right
 Noetherian and S regular, full and right Ore. For finitely many epic-germ
 tests at nonnegative integer Gabriel strata, every prescribed affine
 source B+Ra, with B in R and a in S, contains a source passing all tests.
 No finite dimension of the selected principal quotients is needed for
 this selection lemma.
 Annihilator separation in simple section objects lets each correction
-kill all earlier input germs exactly. Finite affine avoidance then chooses
-the next correction; over a finite field a counting argument replaces
-the scalar pencil. Section objects need not be simple as ordinary
-R-modules, and no unrestricted Jacobson density is assumed.
+kill all earlier input germs exactly. Each forbidden correction set is
+a coset of an infinite-index additive subgroup; the classical finite
+coset-covering lemma supplies a correction outside their union. Section
+objects need not be simple as ordinary R-modules, and no unrestricted
+Jacobson density is assumed.
 
-If R/dR has finite length, one stratum-zero test already gives the
-fixed-anchor identity over any central field. If every selected R/sR has
-finite length, the elementary lifting argument also gives cyclicity of
-finitely generated S-torsion modules, prescribed-slot torsion compression
-and the one-additional-generator bound over any central field.
+For an arbitrary unital R with regular full right Ore S, if R/dR has
+finite length, one stratum-zero test already gives the fixed-anchor
+identity, without a field or Noetherianity. If every selected R/sR has
+finite length, elementary lifting gives cyclicity of finitely generated
+S-torsion modules, prescribed-slot right torsion compression and the
+one-additional-generator bound under these same weaker hypotheses.
+If S is bilateral and all selected left quotients R/(R s) also have
+finite length, the opposite argument supplies left torsion compression;
+the bilateral affine theorem then gives arbitrary prescribed affine
+slots for every q at least mu_T(M tensor_R T)+1, still without a field
+or Noetherianity.
 
 This does not remove the infinite-field hypothesis for principal quotients
 of arbitrary finite integer Krull dimension. Their later activated descent
@@ -487,10 +494,11 @@ compression.
 
 The remaining generality questions are selected non-FBN prime factors
 with infinite-dimensional regular principal quotients, arbitrary ordinal
-heights and rings without an infinite central field, including finite
-central fields. Full-Ore finite source selection and the finite-length
-principal-quotient case are closed for those fields; the remaining
-full-Ore step is activated descent after constructing
+heights and higher-dimensional compression without an infinite central
+field. Full-Ore finite source selection now requires no central field;
+the finite-length principal-quotient case also needs no Noetherianity.
+For principal quotients of arbitrary finite integer Krull dimension,
+the remaining full-Ore step is activated descent after constructing
 the colon ideal, which depends on the correction already chosen.
 The current selection theorem does not simultaneously preserve that colon
 inclusion and the auxiliary quotient-dimension bound. Neither finite ambient
@@ -705,7 +713,8 @@ for the generator theorems above.
 ## 6. Evidence, formal scope and next checks
 
 The relative core, tensor-content theorem, singular-tail theorem,
-finite source selection over any central field, bounded Ore-torsion
+source selection without a central field and finite-length compression
+without Noetherianity, bounded Ore-torsion
 compression, prime affine generation, stratified
 generation, affine projective comparison, matrix-local comparison,
 simultaneous semilocal comparison with weighted column costs and its

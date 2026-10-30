@@ -790,30 +790,51 @@ historical priority is asserted for the bilateral formulation. It does
 not establish the same affine theorem from right torsion compression
 alone or constrained comparison at varying fiber capacities.
 
-## Finite source selection over finite central fields inspected 31 October 2026
+## Source selection without a central field inspected 31 October 2026
 
 [Relative full-Ore source selection](../docs/relative-full-ore-2026-10-30.md#31-finite-source-selection-over-any-central-field)
-now admits a proof over any central field. The restricted Gabriel
+now admits a proof without a central field or characteristic assumption.
+The restricted Gabriel
 quotients and critical section objects retain their classical framework.
 If a common annihilator of earlier germs also killed a new independent
 germ, adjunction would extend the resulting map across a finite
 semisimple object and express that germ in the earlier endomorphism-ring
 span. This contradiction gives annihilator separation. Full-denominator
-escape and finite affine avoidance then choose a correction while killing
-all earlier inputs exactly; over finite fields, finite-dimensional counting
-supplies the avoidance step. Ordinary simplicity of the section modules
+escape shows that each forbidden correction fibre is a coset of an
+infinite-index additive subgroup. Finite coset avoidance then chooses a
+correction while killing all earlier inputs exactly. The quotient by an
+endomorphism-ring span is used only as an additive quotient; that span
+need not be an R-submodule. Ordinary simplicity of the section modules
 and unrestricted Jacobson density are not asserted.
 
-The lemma needs right Noetherianity, a central field, regular full right
-Ore denominators and the finite integer Gabriel test levels. It does not
-need finite dimensions of all selected principal quotients. If R/dR has
-finite length, the single stratum-zero test gives the fixed-anchor identity
-over any central field directly. If every selected R/sR has finite length,
-the elementary lifting argument also gives prescribed-slot torsion
-compression, cyclicity and the one-additional-generator bound. The case of
-arbitrary finite integer Krull dimension still retains the infinite central
-field. Activated descent uses a colon ideal depending on the correction, and a finite-field
-linear-algebra example makes its old scalar pencil fail at every scalar.
-That example is not a ring counterexample. The Robson quotient-category
-and critical-module precedents retain their attribution above; historical
-priority for this selection formulation is not established.
+The coset lemma is classical: B. H. Neumann, *Groups covered by finitely
+many cosets*, Publicationes Mathematicae Debrecen 3 (1954), 227–242,
+[DOI 10.5486/PMD.1954.3.3-4.07](https://doi.org/10.5486/PMD.1954.3.3-4.07).
+The [publisher's primary text](https://publi.math.unideb.hu/paper/2620)
+was inspected at §§1–2, printed pages 227–228, and the bibliography on
+page 242. Section 2 states that every member of an irredundant finite
+coset cover has finite index, which gives the avoidance used here.
+It credits Neumann's earlier *Groups covered by permutable subsets*,
+[DOI 10.1112/jlms/s1-29.2.236](https://doi.org/10.1112/jlms/s1-29.2.236),
+result (4.4); that earlier original result was not inspected. The current
+proof includes an elementary proof of the needed abelian-group case.
+
+The source-selection lemma needs right Noetherianity, regular full right
+Ore denominators and finite integer Gabriel test levels. It does not need
+finite dimensions of all selected principal quotients. In the finite-length
+case, the stratum-zero argument works for an arbitrary unital ring: if
+R/dR has finite length, it gives the fixed-anchor identity without a field
+or Noetherianity. If every selected R/sR has finite length, elementary
+lifting gives prescribed-slot right torsion compression, cyclicity and the
+one-additional-generator bound under these weaker hypotheses. Bilateral
+Ore localization and finite length of all selected left quotients R/(R s)
+also give left torsion compression; the bilateral affine theorem then
+applies for every number of slots at least mu_T(M_T)+1.
+
+The case of arbitrary finite integer Krull dimension still retains the
+infinite central field. Activated descent uses a colon ideal depending on
+the correction, and a finite-field linear-algebra example makes its old
+scalar pencil fail at every scalar. That example is not a ring
+counterexample. The Robson quotient-category and critical-module
+precedents retain their attribution above; historical priority for this
+selection formulation is not established.

@@ -208,20 +208,22 @@ nodes:
     source: relative-full-ore-2026-10-30.md
   - id: gst-field-free-relative-source
     statement: >-
-      For right Noetherian R containing a central field of any cardinality
-      and regular full right Ore S, every finite list of epic-germ tests at
+      For right Noetherian R and regular full right Ore S, without a central
+      field or characteristic assumption, every finite list of epic-germ tests at
       nonnegative integer Gabriel strata and every B in R, a in S admit
       H in R such that B+Ha passes all tests.
       Annihilator separation in simple section objects, ascending-stratum
-      processing and finite affine avoidance preserve all prior input germs
-      exactly. Finite-field counting replaces source-selection pencils.
+      processing and avoidance of finitely many infinite-index additive
+      subgroup cosets preserve all prior input germs exactly.
       No selected principal-quotient dimension is needed for this lemma.
-      For finite-length R/dR, one stratum-zero test gives the fixed-anchor
-      identity over any central field. If all selected principal quotients
-      have finite length, elementary torsion lifting gives prescribed-slot
-      compression, cyclicity and the one-additional-generator bound there.
-      Higher-dimensional activated descent remains open over finite central
-      fields; an exact
+      For arbitrary unital R and regular full right Ore S, finite-length
+      R/dR gives the fixed-anchor identity without a field or Noetherianity.
+      If every selected right principal quotient has finite length,
+      elementary torsion lifting gives prescribed-slot right compression,
+      cyclicity and the one-additional-generator bound under these weaker
+      hypotheses.
+      Higher-dimensional activated descent still requires an infinite
+      central field; an exact
       all-scalars-bad linear-algebra pencil is not a full-Ore ring counterexample.
     depends_on: [gst-relative-strata]
     source: relative-full-ore-2026-10-30.md
