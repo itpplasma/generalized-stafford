@@ -347,6 +347,33 @@ the applicability bridge; the [source comparison](../literature/SOURCES.md)
 records the exact classical scope. Historical novelty, human review and
 formal verification remain separate.
 
+### 3.2. Stable range one
+
+The localization T has right Bass stable range one: if aT+bT=T, some
+x in T makes a+bx a unit. This needs only the localization hypotheses,
+without finite principal-quotient dimensions or finite dim C.
+
+Choose a common right denominator u in S, writing a=r u^(-1) and
+b=v u^(-1) with r,v in R. Their collective content is C: otherwise
+both residues vanish in some D_m, contradicting unimodularity. In the
+finite free right k[t]-coordinates of Section 2, choose N above all
+degrees of r. The supports of r and vt^N are disjoint, so
+
+    c(r+vt^N)=c(r)+c(v)=C.
+
+Thus w=r+vt^N belongs to S. Taking x=ut^N u^(-1) gives
+
+    a+bx=w u^(-1),     (a+bx)^(-1)=u w^(-1).
+
+If S is also left Ore, a common left denominator gives a=s^(-1)r,
+b=s^(-1)v. The same content argument and right support separation then
+make a+bt^N=s^(-1)(r+vt^N) a unit. In this case the correction t^N
+is an actual element of R.
+
+This scalar statement does not supply constrained matrix completion for
+varying fibre capacities in [global comparison](global-projective-comparison.md).
+The matrix-pivot proof of generator equality above remains independent.
+
 ## 4. J-primes and dimension
 
 For a J-prime p of C, R/pR is a domain. Otherwise choose nonzero r,s

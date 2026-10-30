@@ -32,6 +32,9 @@ only right Noetherianity and the stated finite principal-quotient
 dimensions. Sharp examples include the Weyl and quantum families over
 nonlocal, singular and nonreduced coefficients.
 
+The content localization also has Bass stable range one: a pair generating
+the unit right ideal admits a linear combination that is a unit.
+
 An abstract affine theorem explains why the same bound can preserve
 arbitrary offsets and regular right factors. Integral scalar corrections
 make a localized generator matrix invertible; one final prescribed slot

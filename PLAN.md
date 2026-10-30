@@ -136,6 +136,12 @@ explicit free complement. Thus every finitely generated T-module N has
 
     mu_T(N)=max_m dim_(D_m)(N tensor_T D_m).
 
+The localization also has right Bass stable range one: aT+bT=T implies
+that a+bx is a unit for some x in T. Right polynomial support separation
+proves this with no principal-quotient dimension hypothesis. If S is also
+left Ore, the correction x can be chosen as an actual power of t in R.
+This scalar property is separate from the matrix-pivot proof above.
+
 For generation over R, additionally assume every nonzero R/sR with s
 in S has finite integer Kdim. Put q(M)=max_m z_m(M). Relative
 compression gives, for every finitely generated right R-module M,
@@ -609,12 +615,19 @@ comparison, but neither that comparison nor prime-height induction is
 needed for the new tensor bound.
 
 The central-dimension term has therefore been removed from marked tensor
-comparison as well as ordinary generation. A sharp varying-profile global
-formula and unrestricted noncentral marked comparison remain open. The
-semilocal matrix theorem can be sharper because it retains separate
-component capacities. Ordinary generator counts alone do not imply the
-new affine theorem; unit approximation and prescribed-coset torsion
-compression supply the additional constraints.
+comparison as well as ordinary generation. The next varying-profile target is
+
+    ell=max_m ceil((n_m-r_m+1)/t_m).
+
+It agrees with the current bound when n_m is constant and t_m=r_m.
+For singular a, the separate extrema can occur on different fibers; the
+missing step is constrained matrix completion using each fiber's own
+capacity. Scalar stable range one does not supply that step. The semilocal
+matrix theorem can be sharper because it retains separate component
+capacities. This target and unrestricted noncentral marked comparison
+remain open. Ordinary generator counts alone do not imply the new affine
+theorem; unit approximation and prescribed-coset torsion compression
+supply the additional constraints.
 
 These are closed-residue ranks. The old Goldie marked-image equality
 criteria do not extend to them: over Q[epsilon]/(epsilon^2), the map

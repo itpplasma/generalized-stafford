@@ -345,6 +345,17 @@ nodes:
     statement: Under the tensor generation hypotheses and finite Krull dimension of C, the full two-sided-prime correspondence proves the strict bound using floor of normalized Goldie rank plus one plus two-sided prime dimension, without the conjectural sharper ceiling branch.
     depends_on: [gst-tensor-density, gst-tensor-localization-structure, gst-tensor-global-generation]
     source: tensor-content-generation.md
+  - id: gst-tensor-stable-range-one
+    statement: >-
+      The tensor content localization T has right Bass stable range one:
+      aT+bT=T admits x in T with a+bx a unit. Common right denominator
+      clearing and right polynomial support separation give such an x.
+      If S is also left Ore, common left denominator clearing gives an
+      actual correction x=t^N in R. No principal-quotient dimension or
+      finite coefficient dimension is required. Constrained matrix
+      completion for varying fibre capacities is not a consequence asserted here.
+    depends_on: [gst-tensor-primitive-ore, gst-tensor-support-separation, gst-tensor-localization-structure]
+    source: tensor-content-generation.md
   - id: gst-filtered-tensor-adapter
     statement: For simple A with centre an infinite field k and actual finite-type geometrically integral commutative filtered symbols, scalar extension by any commutative Noetherian k-algebra is bilateral Noetherian with domain maximal fibres; A different from k supplies a transcendental element, and finite coefficient Krull dimension gives finite principal-quotient dimension.
     depends_on: []

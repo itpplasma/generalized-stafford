@@ -686,6 +686,16 @@ inherit this bound, retaining their structural hypotheses and exclusions.
 The support-pairing method keeps the Ferrand attribution above; no
 commutative module-finite local-global theorem is applied implicitly.
 
+The same right support separation proves Bass stable range one for the
+content localization: after clearing a common right denominator, a pair
+generating the unit right ideal has collective content C, and separated
+powers give a primitive linear combination. With left Ore, common left
+clearing makes the correction an actual polynomial power in R. This uses
+only the structural localization hypotheses, not principal-quotient
+dimension. The support argument retains the attribution above; it does
+not establish historical priority or constrained matrix completion at
+varying fibre capacities.
+
 Only right Noetherianity of the tensor ring is needed. A complete
 right-sided central-ideal Ore proof replaces the unqualified Noetherian
 localization input: the central Rees ring gives right Artin--Rees,
