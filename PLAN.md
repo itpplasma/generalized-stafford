@@ -180,6 +180,16 @@ slots retain arbitrary affine constraints globally. No left Noetherianity
 or left Ore assumption is needed for this module-generation conclusion.
 Producing integral projective duals is a separate step below.
 
+Unit approximation is additional to torsion compression. For the first
+Weyl algebra R=A_1(k) in characteristic zero, write x,D for generators
+with Dx-xD=1 and take S={x^n:n>=0}. The full-Ore torsion theorem applies
+since R/x^nR has length n for n>0. Nevertheless D+ax is never a unit
+in T=k[x,x^(-1)][D;d/dx], for any a in R: it has positive D-order,
+whereas every unit has order zero. This refutes automatic unit
+approximation, not the conditional affine theorem or the same affine
+count under torsion compression alone. A simultaneous
+prescribed-slot argument without unit approximation remains open.
+
 The earlier classical comparison remains valid. If j is finite it gives
 mu_R(M)<=q(M)+j+1. For a J-prime p of C put
 D_p=Frac(A tensor_k Frac(C/p)) and z_p(M)=dim_(D_p)(M tensor_R D_p).
@@ -506,49 +516,65 @@ handles several residue components without paying for their number.
 Let R contain an infinite central field and let S be bilateral regular
 Ore denominators. Assume T=R[S^(-1)] is semilocal with residue
 T/Jac(T)=product_i A_i for finitely many simple Artinian rings A_i.
-Require one actual idempotent f in T whose image is primitive in every
-A_i. For every finitely generated S-torsion C, prescribed b in C and
-integral e=cfs with c,s in S, require C=(b+ye)R for some y in C.
-For a finite projective P put n_i=length_(A_i)(P tensor_R A_i),
-r_i=length_(A_i)(im d_i), and t_i=length_(A_i)(im(a_i d_i))>0,
-where subscripts denote residue maps. Every prescribed offset tuple admits
+Choose an actual idempotent f in T whose image f_i is nonzero in every
+A_i, and put c_i=length_(A_i)(f_i A_i). For every finitely generated
+S-torsion C, prescribed b in C and integral e=cfs with c,s in S,
+require C=(b+ye)R for some y in C. For a finite projective P put
+n_i=length_(A_i)(P tensor_R A_i), r_i=length_(A_i)(im d_i), and
+t_i=length_(A_i)(im(a_i d_i)), where subscripts denote residue maps.
+If t_i>=c_i for every i, every prescribed offset tuple admits
 
     id_P=dU_0+sum_(j=1)^ell (B_j+H_j a)dU_j,
-    ell=max_i ceil((n_i-r_i+1)/t_i).
+    ell=max_i ceil((n_i-r_i+c_i)/t_i).
 
 Neither localized freeness nor constant n_i is assumed. One localized
 column y_0 supported by f admits a dual F with F a y_0=f. Clearing
 denominators gives an integral dual Z and column x with Zax=cfs.
 This element may be singular and is never inverted. Last-block inputs
-are retained inside the exact kernel of Za. The projection onto that
-kernel proves its residue capacity is t_i-1 without flat residue
-reduction. Integral frame perturbations and finite central pencils fill
-all residue quotients simultaneously, even when a nonzero frame
-coordinate is singular. Changing only the reserved column absorbs the
-torsion quotient without altering the integral submodule already
-generated. No global openness of successful corrections is assumed.
+are retained inside the exact kernel of Za. Its projection proves
+adjustable residue length t_i-c_i without flat residue reduction.
+Integral frame perturbations and finite central pencils fill all residue
+quotients simultaneously, even when a nonzero frame coordinate is
+singular. Changing only the reserved column absorbs the torsion quotient
+without altering the integral submodule already generated. No openness
+of successful corrections is assumed.
 
-The common idempotent is an explicit hypothesis, not a consequence of
-semilocality. A sufficient producer of the torsion property is that R is
-right Noetherian, all selected nonzero R/sR have finite integer Krull
-dimension, and every element outside the finitely many primes
-ker(R -> A_i) is full. Finite central pencils verify the source-class
+The choice f=1 is always available, with c_i the matrix sizes of A_i,
+but requires the corresponding larger capacities t_i>=c_i. In this
+case the torsion property needs only regular right factors in S. When
+f_i is primitive in every component, c_i=1 recovers the earlier sharper
+formula requiring only t_i>0. A finite order over the two-point
+localization of Q[z], with residue Q times Q times M_2(Q), has no such
+common primitive choice: primitiveness in the first two factors forces
+an idempotent to be 1, which is not primitive in the last. Thus
+semilocality alone does not supply the least column cost.
+
+A sufficient producer of the torsion property is that R is right
+Noetherian, all selected nonzero R/sR have finite integer Krull
+dimension, and every element outside the finitely many residue-kernel
+primes ker(R -> A_i) is full. Finite central pencils verify source-class
 closure, so prescribed-coset compression applies to the singular cfs.
-For division-ring residues take f=1; this recovers the earlier regular-tail
-semilocal theorem. For T=M_s(L), L local, take f=E_11.
+For division-ring residues f=1 already has c_i=1. For T=M_s(L), L local,
+take f=E_11; the earlier single-local consumer retains its separate
+field-free conditional statement.
 
 Weyl algebras of positive Weyl rank over arbitrary commutative
 Noetherian semilocal Q-algebras satisfy these hypotheses through their
-primitive full Ore set. Their matrix rings satisfy the same theorem
-using scalar primitive denominators and f=E_11. Their finitely many
-closed fibers may have different profiles. When t_i=r_i for every i
-and q=max_i(n_i/r_i),
-the bound is floor(q)+1 terms and is exact at nonintegral q by the
-residue lower bound. Optimality for every possible profile is not
-asserted. This consumer uses the infinite central field for simultaneous
-rank selection; the earlier single-local consumer keeps its field-free
-abstract statement. Removing the common-idempotent hypothesis for
-general semilocal localizations remains open beyond the stated theorems.
+primitive full Ore set. Their matrix rings use scalar primitive
+denominators and f=E_11. Here c_i=1, and the finitely many closed fibers
+may have different profiles. If t_i=r_i for every i and
+q=max_i(n_i/r_i), the bound is floor(q)+1 terms and is exact at
+nonintegral q by the residue lower bound. Optimality for every profile
+is not asserted.
+
+When R=T is already semilocal, a separate direct residue construction
+and Nakayama give the stronger ell=max_i ceil((n_i-r_i)/t_i) for all
+t_i>0, without a field, common idempotent or torsion hypothesis. This
+does not provide torsion absorption over a proper Ore subring R of T.
+The remaining questions concern the least realizable column costs and
+comparison at capacities below those costs, as well as unrestricted
+matrix and noncentral gluing. The finite-order example obstructs one
+primitive-column construction, not comparison itself.
 
 [Global affine comparison](docs/global-projective-comparison.md) now applies
 to the tensor class in Section 2, additionally assuming that S is left Ore.
@@ -605,8 +631,9 @@ for the generator theorems above.
 The relative core, tensor-content theorem, singular-tail theorem,
 bounded Ore-torsion compression, prime affine generation, stratified
 generation, affine projective comparison, matrix-local comparison,
-simultaneous semilocal comparison,
-the primitive matrix pivot and dimension-independent global Weyl bound,
+simultaneous semilocal comparison with weighted column costs and its
+primitive-lifting boundary, the primitive matrix pivot and
+dimension-independent global Weyl bound,
 prescribed-right-tail spectrum generation and global Weyl comparison,
 the two-sided polynomial matrix pivot and right-Noetherian tensor localization,
 unit approximation, the abstract affine consumer and dimension-independent

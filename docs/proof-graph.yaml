@@ -497,13 +497,14 @@ nodes:
   - id: gst-semilocal-retained-kernel
     statement: >-
       For bilateral regular Ore localization T with finitely many simple
-      Artinian residue components, assume an actual idempotent f in T is
-      primitive in each component. A finite projective P and endomorphisms
-      a,d whose residue products ad are nonzero everywhere admit x in dP
-      and an integral dual Z with Zax=cfs for c,s in S. The singular cfs
-      is never inverted. A localized projection onto dP intersect ker(Za)
-      proves its precise residue image without flat residue reduction.
-      Its adjustable composition length is length(im(a_i d_i)) minus one.
+      Artinian residue components, take an actual idempotent f in T with
+      nonzero residues f_i of lengths c_i=length(f_i A_i). For a finite
+      projective P and endomorphisms a,d, require length(im(a_i d_i)) at
+      least c_i. Then an actual x in dP and integral dual Z satisfy
+      Zax=cfs for c,s in S. The possibly singular cfs is never inverted.
+      A localized projection onto dP intersect ker(Za) proves its residue
+      image without flat reduction; its adjustable image length is
+      length(im(a_i d_i)) minus c_i. The corners need not be division rings.
     depends_on: []
     source: semilocal-projective-comparison.md
   - id: gst-semilocal-integral-rank-selection
@@ -523,17 +524,30 @@ nodes:
     statement: >-
       Let R contain an infinite central field and S be bilateral regular Ore,
       with T/Jac(T) a finite product of simple Artinian rings and an actual
-      idempotent f in T primitive in every factor. Assume every finitely
-      generated S-torsion C, prescribed b and integral e=cfs for c,s in S
-      admit y with C=(b+ye)R. For every finite projective P let n_i be its
-      residue composition lengths, r_i the image lengths of d_i and t_i
-      the image lengths of a_i d_i, all t_i positive.
-      Every prescribed offset tuple admits an integral affine anchored identity
-      with max_i ceil((n_i-r_i+1)/t_i)+1 terms. Localized freeness and constant
-      residue ranks are unnecessary. One reserved column absorbs torsion
-      while its exact dual kernel retains prior integral generation. If all
-      t_i=r_i and max_i(n_i/r_i) is nonintegral, the rank lower bound is attained.
+      idempotent f in T nonzero in every factor. Put c_i=length(f_i A_i).
+      Assume every finitely generated S-torsion C, prescribed b and integral
+      e=cfs for c,s in S admit y with C=(b+ye)R. For finite projective P
+      let n_i, r_i, t_i be the residue lengths of P, im d and im(ad), and
+      require t_i at least c_i. Every prescribed offset tuple admits the
+      integral affine anchored identity with max_i ceil((n_i-r_i+c_i)/t_i)
+      affine blocks plus the original d block. The exact dual kernel
+      retains prior integral generation while one supported column absorbs
+      torsion. Primitive residues c_i=1 recover the earlier formula and
+      its nonintegral-ratio sharpness; f=1 gives the matrix-size costs.
+      Localized freeness and constant residue lengths are unnecessary.
     depends_on: [gst-semilocal-retained-kernel, gst-semilocal-integral-rank-selection]
+    source: semilocal-projective-comparison.md
+  - id: gst-semilocal-column-cost-boundary
+    statement: >-
+      The order of matrices over the two-point localization of Q[z] with
+      off-diagonal entries divisible by z has radical z(z-1)M_2(B) and
+      residue Q times Q times M_2(Q). No actual idempotent is primitive
+      in every residue component; f=1 has costs (1,1,2). This obstructs
+      automatic primitive lifting, not comparison. If R=T is already
+      semilocal, direct residue endomorphism lifting and Nakayama give
+      max_i ceil((n_i-r_i)/t_i) affine blocks for all t_i positive, with
+      no field, common idempotent or torsion assumption.
+    depends_on: []
     source: semilocal-projective-comparison.md
   - id: gst-semilocal-full-complement-torsion
     statement: >-
@@ -710,7 +724,11 @@ nodes:
       offsets and regular right factors admit integral generators of every
       finitely generated M. No field, Noetherianity or dimension assumption
       is needed beyond these two hypotheses. The first localized generator
-      slots are fixed before the final torsion slot is filled.
+      slots are fixed before the final torsion slot is filled. Unit
+      approximation is additional: the characteristic-zero first Weyl
+      algebra localized only at powers of x satisfies the torsion hypothesis,
+      but D+ax is never a unit for integral a. This does not refute the
+      affine count under torsion compression alone.
     depends_on: [gst-unit-diagonal-approximation]
     source: relative-affine-generation.md
   - id: gst-tensor-unit-approximation

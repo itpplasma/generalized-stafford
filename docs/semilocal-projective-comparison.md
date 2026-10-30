@@ -5,8 +5,9 @@ many simple Artinian residue components. The other inputs in its block
 lie in an exact dual kernel and are preserved by that correction. This
 gives the maximum of the componentwise comparison bounds, even when
 residue multiplicities vary and the projective module does not become
-free after localization. The required column is supplied by one explicitly
-assumed idempotent, primitive in every residue component.
+free after localization. Its cost is the composition length of one
+explicitly chosen idempotent column in each component. Primitive columns
+cost one; a larger column gives the same proof with its actual cost.
 
 All modules are right modules, rings are unital, and products of maps mean
 composition. An element is *regular* if multiplication by it is injective
@@ -26,9 +27,14 @@ $$
 
 where \(h\geq1\) is finite and each \(A_i\) is simple Artinian. Thus
 \(T\) is semilocal with the displayed residue ring. Assume there is an
-idempotent \(f\in T\) whose image \(f_i\) is nonzero and primitive
-in every \(A_i\), and put \(D_i=f_iA_if_i\), a division ring. For
-an \(R\)-module \(X\), write \(X_T=X\otimes_R T\),
+idempotent \(f\in T\) whose image \(f_i\) is nonzero in every
+\(A_i\), and put
+
+$$
+ c_i=\operatorname{length}_{A_i}(f_iA_i)>0.
+$$
+
+For an \(R\)-module \(X\), write \(X_T=X\otimes_R T\),
 \(X_A=X\otimes_R A\) and \(X_i=X\otimes_R A_i\). Ore localization
 is exact; residue tensoring need only be right exact. Define
 
@@ -58,11 +64,11 @@ $$
  t_i=\operatorname{length}_{A_i}(\operatorname{im}(a_i d_i)).
 $$
 
-Suppose \(t_i>0\) for every \(i\), and set
+Suppose \(t_i\geq c_i\) for every \(i\), and set
 
 $$
  \ell=\max_{1\leq i\leq h}
-       \left\lceil\frac{n_i-r_i+1}{t_i}\right\rceil.
+       \left\lceil\frac{n_i-r_i+c_i}{t_i}\right\rceil.
  \tag{1}
 $$
 
@@ -81,20 +87,34 @@ No Noetherianity, simplicity or semiprimality of \(R\) is used once
 the localization and \(\mathrm{(RTC}_f\mathrm{)}\) are supplied.
 The infinite central field is used in the simultaneous rank selection.
 
-Existence of \(f\) is a genuine structural hypothesis; it does not follow
-merely from semilocality. Since each \(f_i\) is full in \(A_i\),
-\(TfT+J=T\). Thus \(TfT\) contains a unit in \(1+J\), and \(f\)
-is full in \(T\). The full corner has
+The choice of \(f\) records the column reserved for torsion absorption.
+Taking \(f=1\) is always possible, but then its lengths \(c_i\) are the
+matrix sizes of the \(A_i\), and the hypothesis requires \(t_i\geq c_i\).
+A choice primitive in every component has \(c_i=1\); existence of that
+sharper choice does not follow merely from semilocality. Since each
+nonzero \(f_i\) is full in \(A_i\), \(TfT+J=T\). Thus \(TfT\)
+contains a unit in \(1+J\), and \(f\) is full in \(T\). The full
+corner has
 
 $$
  \operatorname{Jac}(fTf)=fJf,\qquad
- fTf/fJf\cong\prod_i D_i.
+ fTf/fJf\cong\prod_i f_iA_if_i.
 $$
 
 The radical identity follows directly from quasi-regularity of \(fJf\)
 and the semisimple corner quotient, or from the usual full-corner Morita
-identity. No other idempotents are lifted in the proof.
+identity. The corner factors can be matrix rings; no division-ring
+hypothesis on this corner is used. No other idempotents are lifted.
 
+If each \(f_i\) is primitive, formula (1) becomes
+
+$$
+ \ell=\max_i\left\lceil\frac{n_i-r_i+1}{t_i}\right\rceil,
+$$
+
+requiring only \(t_i>0\). If \(f=1\), the torsion directions are
+\(\mathcal E_f=S\), so the ordinary prescribed regular-tail torsion
+property suffices, subject to the stated larger capacity requirement.
 If all \(A_i\) are division rings, take \(f=1\); then
 \(\mathcal E_f=S\), and the torsion hypothesis is the usual prescribed
 regular-tail property. If \(T=M_s(L)\) for a local ring \(L\), take
@@ -150,15 +170,19 @@ ring \(A_i\); it is never inverted.
 ## 3. One supported column with an exact integral dual
 
 Regularity embeds \(P\) into its finite projective localization \(P_T\).
-Since \(f_i\) is full, \(P_i=(P_if_i)A_i\). The nonzero map
-\(a_i d_i\) therefore has a nonzero value on \(P_if_i\). Choose
-one such vector in each component, combine them in \(P_Af\), and
-lift to \(v\in P_Tf\). Put \(y_0=d_Tv\), so \(y_0=y_0f\).
-The residue of \(a_Ty_0\) is nonzero in every \(P_if_i\).
+The inequality \(t_i\geq c_i\) supplies an injection
+\(\beta_i:f_iA_i\to\operatorname{im}(a_i d_i)\), since finite
+semisimple modules over the simple Artinian ring \(A_i\) are compared
+by composition length. Projectivity of \(f_iA_i\) lifts this injection
+through the surjection \(a_i d_i:P_i\to\operatorname{im}(a_i d_i)\)
+to a map \(\alpha_i:f_iA_i\to P_i\). Set
+\(v_i=\alpha_i(f_i)\); then \(v_i=v_if_i\) and
+\(a_i d_i v_i=\beta_i(f_i)\). Combine these vectors in \(P_Af\),
+lift to \(v\in P_Tf\), and put \(y_0=d_Tv\), so \(y_0=y_0f\).
 
-The map \(fA\to P_A\) sending \(f\) to that residue is injective:
-in every component it is a nonzero map from the simple module
-\(f_iA_i\). Semisimplicity supplies an \(A\)-linear retraction
+The map \(fA\to P_A\) sending \(f\) to the residue of \(a_Ty_0\)
+has components \(\beta_i\), so it is injective. Semisimplicity supplies
+an \(A\)-linear retraction
 \(\bar F:P_A\to fA\), with \(\bar F(a_Ty_0)=f\) modulo \(J\).
 Projectivity of \(P_T\) lifts it through \(fT\to fA\) to
 \(F_0:P_T\to fT\). The element
@@ -231,13 +255,13 @@ $$
 
 The restriction \(\bar F_i:a_iV_i\to f_iA_i\) is onto, since it takes
 \(a_i y_0\) to \(f_i\). Therefore
-\(\operatorname{length}_{A_i}(a_iK_i)=t_i-1\). By splitting the relevant
+\(\operatorname{length}_{A_i}(a_iK_i)=t_i-c_i\). By splitting the relevant
 kernels over \(A_i\), choose semisimple submodules
 
 $$
  \begin{gathered}
  W_i\subseteq V_i,\quad\operatorname{length}_{A_i}W_i=t_i,\\
- W'_i\subseteq K_i,\quad\operatorname{length}_{A_i}W'_i=t_i-1,
+ W'_i\subseteq K_i,\quad\operatorname{length}_{A_i}W'_i=t_i-c_i,
  \end{gathered}
 $$
 
@@ -259,13 +283,18 @@ $$
  \end{aligned}                                       \tag{7}
 $$
 
-Its domain has length \(\ell t_i-1\geq k_i\). Some integral tuple
+Its domain has length \(\ell t_i-c_i\geq k_i\). Some integral tuple
 makes all these maps onto.
 
-To prove this, maximize the finite integer sum of the image lengths
-of \(\Psi_i(H)\) over integral tuples. If component \(i\) has deficient
-image \(Q_i\), its kernel contains a nonzero simple submodule. Choose
-a nonzero \(v=(v_j)\) in its \(f_i\)-part. Some \(a_i v_j\ne0\),
+Choose a primitive idempotent \(\varepsilon_i\in A_i\), and put
+\(D_i=\varepsilon_iA_i\varepsilon_i\), a division ring. These
+idempotents are used only in the residue rings and need not lift to
+\(T\). They are independent of the possibly nonprimitive \(f_i\).
+
+Maximize the finite integer sum of the image lengths of \(\Psi_i(H)\)
+over integral tuples. If component \(i\) has deficient image \(Q_i\),
+its kernel contains a nonzero simple submodule. Choose a nonzero
+\(v=(v_j)\) in its \(\varepsilon_i\)-part. Some \(a_i v_j\ne0\),
 since the chosen restrictions of \(a_i\) are injective.
 
 Use the projective frame \(\iota,p_0\) from Section 3. Some coordinate
@@ -283,15 +312,16 @@ sends \(a_i v_j\), after applying \(\pi_i\), outside \(Q_i\).
 Here \(E_{\alpha\beta}(r)\) is the matrix with entry \(r\) in that
 position and all other entries zero. Vary only \(H_j\) by \(Y\),
 and write \(G_i\) for the resulting variation in (7). Then
-\(G_i(v)\notin Q_i\). Both \(v=vf_i\) and \(G_i(v)\) belong to
-their \(f_i\)-parts, so the new nonzero quotient class generates a
-simple submodule.
+\(G_i(v)\notin Q_i\). Both \(v=v\varepsilon_i\) and \(G_i(v)\)
+belong to their \(\varepsilon_i\)-parts, so the new nonzero quotient
+class generates a simple submodule.
 
-Apply the exact Morita functor \((- )f_i\), whose scalar division ring
-is \(D_i\); composition lengths become dimensions over \(D_i\).
+Apply the exact Morita functor \((- )\varepsilon_i\), whose scalar
+division ring is \(D_i\); composition lengths become dimensions over
+\(D_i\).
 If \(\Psi_i(H)\) has image length \(b\), choose
-\(w_1,\ldots,w_b\) in its \(f_i\)-domain whose images form a basis
-of \(Q_if_i\). The columns
+\(w_1,\ldots,w_b\) in its \(\varepsilon_i\)-domain whose images form
+a basis of \(Q_i\varepsilon_i\). The columns
 
 $$
  \Psi_i(H)w_j+\lambda G_iw_j\ (1\leq j\leq b),\qquad G_iv
@@ -299,7 +329,7 @@ $$
 
 are independent at \(\lambda=0\). They remain independent outside
 finitely many central scalars. For \(\lambda\ne0\), their span lies
-in \(\operatorname{im}(\Psi_i(H)+\lambda G_i)f_i\), since
+in \(\operatorname{im}(\Psi_i(H)+\lambda G_i)\varepsilon_i\), since
 \((\Psi_i(H)+\lambda G_i)v=\lambda G_iv\). Thus its image length
 increases. For every other component, restrict to preimages of a basis
 of its current image; its length cannot decrease outside a finite set.
@@ -385,8 +415,9 @@ possibly singular tails.
 ## 8. Bounds and the avoided lifting obstruction
 
 Any identity with \(m\) terms gives \(n_i\leq mr_i\) for every \(i\).
-With zero offsets it also gives \(n_i\leq r_i+(m-1)t_i\). If every
-\(t_i=r_i\), put \(q=\max_i n_i/r_i\). The theorem gives
+With zero offsets it also gives \(n_i\leq r_i+(m-1)t_i\). In the
+primitive-column case \(c_i=1\), if every \(t_i=r_i\), put
+\(q=\max_i n_i/r_i\). The theorem gives
 \(\lfloor q\rfloor+1\) terms; when \(q\) is nonintegral, this equals
 the matching lower bound \(\lceil q\rceil\). At integer \(q\), an
 additional term may be necessary. The bound is not asserted minimal
@@ -394,10 +425,12 @@ for every individual profile or affine datum. Integer equality criteria
 for classical Goldie quotients are not transferred through a nonzero
 localization radical.
 
-Using only \(t_{\min}=\min_i t_i\) and
-\(k_{\max}=\max_i(n_i-r_i)\) would instead give
-\(\lceil(k_{\max}+1)/t_{\min}\rceil+1\) terms, sometimes a larger
-bound. The proof retains the separate capacities in (1).
+Using only \(t_{\min}=\min_i t_i\),
+\(k_{\max}=\max_i(n_i-r_i)\) and \(c_{\max}=\max_i c_i\) gives
+the coarser bound \(\lceil(k_{\max}+c_{\max})/t_{\min}\rceil+1\)
+terms. For primitive columns this is
+\(\lceil(k_{\max}+1)/t_{\min}\rceil+1\), sometimes a larger bound.
+Formula (1) retains the separate capacities and costs.
 
 It also avoids lifting projective columns with variable residue support.
 For the connected semilocal domain obtained from \(\mathbb Q[z]\) at
@@ -406,6 +439,69 @@ to the ring. Finite projective modules there have constant rank, so a
 projective column with ranks \((1,0)\) is unavailable. Here only one
 column, supplied by the stated \(f\), splits over \(T\); all the other
 submodules are used as residue tests inside an actual integral kernel.
+
+The following finite order shows that a common primitive choice can
+fail even though a larger column exists. Let \(B\) be the localization
+of \(\mathbb Q[z]\) outside \((z)\cup(z-1)\), and put
+
+$$
+ T_*=
+ \left\{\begin{pmatrix}a&zb\\zc&d\end{pmatrix}:a,b,c,d\in B\right\},
+ \qquad p=z(z-1).
+$$
+
+This ring is finite free over the central Noetherian domain \(B\), so
+is left and right Noetherian. Evaluation gives a surjection
+
+$$
+ \rho:T_*\longrightarrow\mathbb Q\times\mathbb Q\times M_2(\mathbb Q),
+ \qquad \rho(t)=(t_{11}(0),t_{22}(0),t(1)),
+$$
+
+with kernel \(pM_2(B)\). For surjectivity, the preimage of
+\((\alpha,\delta,\left(\begin{smallmatrix}u&v\\w&x\end{smallmatrix}\right))\)
+is \(\left(\begin{smallmatrix}
+\alpha+(u-\alpha)z&zv\\zw&\delta+(x-\delta)z
+\end{smallmatrix}\right)\).
+If \(j\) belongs to that kernel and \(t\in T_*\), then \(1-tj\)
+evaluates to \(I_2\) at both points. Its determinant is a unit of
+\(B\), and its adjugate still lies in \(T_*\). Thus \(1-tj\) is a
+unit of \(T_*\), proving \(pM_2(B)\subseteq\operatorname{Jac}(T_*)\).
+The semisimple quotient gives the reverse inclusion. Consequently
+
+$$
+ \operatorname{Jac}(T_*)=pM_2(B),\qquad
+ T_*/\operatorname{Jac}(T_*)
+   \cong\mathbb Q\times\mathbb Q\times M_2(\mathbb Q).
+$$
+
+If an idempotent \(f\in T_*\) were primitive and nonzero in all three
+factors, then \(f(0)=I_2\). The element \(\det f\) is an idempotent
+of the domain \(B\), so its value at zero forces \(\det f=1\).
+Hence \(f\) is invertible and \(f^2=f\) gives \(f=I_2\), whose last
+residue is not primitive. There is no common primitive choice. The
+choice \(f=1\), with lengths \((1,1,2)\), remains available under the
+corresponding capacity requirements.
+
+This example obstructs automatic primitive lifting, not affine
+comparison itself. In fact, when \(R=T\) is already semilocal, no torsion
+remains and a stronger direct bound holds:
+
+$$
+ \ell=\max_i\left\lceil\frac{n_i-r_i}{t_i}\right\rceil,
+ \qquad t_i>0.
+$$
+
+To see this, choose a complement \(W_i\) to the kernel of \(a_i\) on
+\(\operatorname{im}d_i\). Maps from \(\ell\) copies of \(W_i\) onto
+\(\operatorname{coker}d_i\) can be realized by residue endomorphisms
+\(H_j\): subtract the fixed \(B_j\) maps, lift through \(P_i\) onto
+the cokernel, and extend along the injection \(a_iW_i\to P_i\).
+Projectivity lifts those endomorphisms to \(R\), Nakayama makes the
+resulting integral map onto, and projectivity supplies its section.
+This argument needs neither an infinite field nor a common idempotent;
+\(\ell=0\) is allowed when every residue cokernel vanishes. It does
+not supply the torsion correction for a proper Ore subring \(R\subset T\).
 
 ## 9. Semilocal Weyl coefficients
 
@@ -420,7 +516,7 @@ $$
 $$
 
 The [primitive denominator structure](primitive-ore-generation.md#1-primitive-denominators)
-and [semilocal residue calculation](primitive-ore-generation.md#4-sharp-semilocal-generation)
+and [semilocal residue calculation](primitive-ore-generation.md#4-sharp-global-generation)
 give full regular right Ore denominators with
 \(T/\operatorname{Jac}(T)=\prod_iD_i\). Equivalently, the denominator
 set is the regular set modulo \((\operatorname{Jac}C)R\). This ideal
@@ -443,10 +539,10 @@ These checks allow singular and nonreduced coefficient rings. The
 [tensor-content argument](tensor-content-generation.md) provides the
 corresponding structural interpretation for more general scalar extensions.
 
-The theorem therefore applies to every finite projective \(A_w(C)\)-module
-whose adjustable rank is positive in every closed fiber. Compute its
-ranks by reducing to each closed Weyl fiber and then tensoring with
-that fiber's quotient division ring.
+Here \(c_i=1\). The theorem therefore applies to every finite projective
+\(A_w(C)\)-module whose adjustable rank is positive in every closed
+fiber. Compute its ranks by reducing to each closed Weyl fiber and then
+tensoring with that fiber's quotient division ring.
 
 For an exact two-point example, take \(C\) to be the localization of
 \(\mathbb Q[z]\) outside \((z)\cup(z-1)\), and \(P=R^4\). Set
@@ -465,7 +561,6 @@ are \((2,2)\) and \((3,1)\). Formula (1) gives three terms, whereas
 the common-capacity bound gives four; this particular datum even admits
 the displayed two-term certificate.
 
-
 The same comparison holds for finite projective modules over
 \(R=M_b(A_w(C))\), for any \(b\geq1\). To check the hypotheses, write
 \(R_0=A_w(C)\), let \(S_0\) be its primitive denominator set above,
@@ -479,13 +574,14 @@ $$
 Regularity follows entrywise. The finite Ore equations for the entries
 of a matrix admit a common right denominator in \(S_0\), and likewise
 on the left; hence this is the stated matrix localization. Its residue
-ring is \(\prod_i M_b(D_i)\), and \(f_i\) is primitive in every factor.
+ring is \(\prod_i M_b(D_i)\), and \(f_i\) is primitive in every factor,
+so again \(c_i=1\).
 The residue-kernel primes are \(M_b(\mathfrak m_iR_0)\).
 
 For a matrix outside their union, the collective Poincare–Birkhoff–Witt
-(PBW) coefficients of all its entries generate \(C\): their ideal lies in none of the
-finitely many maximal ideals. Matrix units extract its entries into
-the generated two-sided ideal, and the Weyl coefficient-extraction
+(PBW) coefficients of all its entries generate \(C\): their ideal lies in
+none of the finitely many maximal ideals. Matrix units extract its entries
+into the generated two-sided ideal, and the Weyl coefficient-extraction
 argument extracts all those coefficients. The matrix is therefore full.
 Right Noetherianity and finite integer dimensions of the selected
 principal quotients pass through matrix Morita equivalence from the
@@ -496,9 +592,11 @@ applying \((- )E_{11}\); no freeness of the localized projective module
 is required.
 
 The comparison proof handles finitely many simple Artinian residue
-components with one common lifted primitive idempotent. It does not
-construct that idempotent in an arbitrary semilocal ring, establish
-marked gluing over nonsemilocal centers, or give independent ordinal
-controlled lifting. Bilateral Ore and the infinite central field are
-retained. Historical priority, human review and formal verification
-remain separate, as recorded in [the live plan](../PLAN.md).
+components using the actual capacity of one chosen idempotent column.
+It does not produce a primitive column in every semilocal ring, remove
+the condition \(t_i\geq c_i\), or give independent ordinal controlled
+lifting. General matrix residues over nonsemilocal centers remain outside
+this proof; the separate [global tensor theorem](global-projective-comparison.md)
+treats its stated division-fibre class. Bilateral Ore and the infinite
+central field are retained. Historical priority, human review and formal
+verification remain separate, as recorded in [the live plan](../PLAN.md).

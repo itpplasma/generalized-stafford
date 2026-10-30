@@ -38,7 +38,9 @@ make a localized generator matrix invertible; one final prescribed slot
 absorbs its torsion quotient. The abstract consumer requires only these
 two properties, without its own Noetherian, field or dimension hypothesis.
 The scalar extensions above supply both properties under their stated
-principal-quotient hypotheses.
+principal-quotient hypotheses. Unit approximation is an additional
+assumption: torsion compression alone does not imply it, as an explicit
+Weyl localization at powers of a coordinate shows.
 
 A separate affine comparison theorem gives floor(n/r)+1 terms for every
 nonzero endomorphism of a finite projective module of quotient length n
@@ -60,10 +62,14 @@ criteria differ.
 
 For a semilocal localization, one common projective column gives
 simultaneous comparison at the maximum of the local rank bounds.
-The residue factors may be matrix rings, with different rank profiles;
-the column's defining idempotent and the required torsion absorption are
-explicit hypotheses. This includes Weyl algebras over arbitrary
-Noetherian semilocal coefficient Q-algebras and their matrix rings.
+Its cost is its composition length in each matrix residue component;
+primitive columns cost one. The identity column is always available
+when its larger capacity requirements are met. A finite-order example
+shows that a common primitive column need not exist. The required
+torsion absorption remains explicit. Weyl algebras over arbitrary
+Noetherian semilocal coefficient Q-algebras and their matrix rings
+supply columns of cost one. Rings already semilocal admit a stronger
+direct bound without a column or torsion hypothesis.
 
 The scalar-extension class also admits global marked comparison when
 its primitive denominators are left Ore; left Noetherianity is sufficient.

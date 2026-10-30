@@ -253,3 +253,38 @@ compression and integral dual-column construction. It does not assert
 that arbitrary local generating maps glue, that ranks determine marked
 projective complements, or that finite principal-quotient descent extends
 to arbitrary ordinals. These are additional mathematical questions.
+
+### Unit approximation is an additional hypothesis
+
+Property (U) does not follow from (RTC). Let $k$ have characteristic
+zero, let $R=A_1(k)$ have generators $x,\partial$ with
+$\partial x-x\partial=1$, and take $S=\{x^n:n\ge0\}$. The Bernstein
+filtration makes $R$ a Noetherian domain. Iterating the commutator with
+$\partial$ sends $x^n$ to $n!$, so each denominator is full.
+Leibniz's formula gives $rx^m\in x^nR$ when $m$ exceeds $n$ by at
+least the $\partial$-order of $r$. This proves right Ore; the
+anti-involution fixing $x$ and negating $\partial$ gives left Ore.
+The right module $R/xR$ is $k[\partial]$, with right multiplication
+by $x$ acting as differentiation, and is simple. Its copies
+$x^iR/x^{i+1}R$ give $R/x^nR$ length $n$. Hence the established
+full-Ore theorem supplies (RTC).
+
+Nevertheless,
+
+\[
+T=R[x^{-1}]=k[x,x^{-1}][\partial;d/dx]
+\]
+
+has additive $\partial$-order on nonzero products, so every unit has
+order zero. For every $a\in R$, the element $\partial+ax$ has positive
+order: if $a$ has order one with leading coefficient $f_1(x)$, the
+sum has coefficient $1+xf_1(x)\ne0$; higher orders survive, and
+$a\in k[x]$ cannot cancel $\partial$. Thus (U) fails for
+$b=\partial$ and $s=x$.
+
+This obstructs the proof's requirement that the first $m$ admissible
+slots generate after localization, not the affine conclusion itself.
+For $C=k$, the tensor construction uses the larger denominator set
+$R\setminus\{0\}$ and is unaffected. A simultaneous two-slot argument
+under (RTC) alone remains open; the example does not prove (U) necessary
+for the theorem's conclusion.

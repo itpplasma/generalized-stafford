@@ -533,10 +533,17 @@ human review and formal verification remain separate.
 
 [Semilocal projective comparison](../docs/semilocal-projective-comparison.md)
 uses one reserved projective column and its exact dual kernel. The residue
-may be a finite product of simple Artinian rings. An actual idempotent in
-the localization, primitive in every residue component, is an explicit
-hypothesis. A projective lift of a residue functional gives the dual
-before clearing a left denominator.
+may be a finite product of simple Artinian rings. An actual idempotent f
+in the localization must be nonzero in every residue component, but need
+not be primitive. Its component composition lengths c_i are the costs
+of reserving this column. Provided the adjustable image lengths t_i are
+at least c_i, the number of affine blocks is the maximum of
+ceil((n_i-r_i+c_i)/t_i), where n_i and r_i are the component lengths
+of the projective module and the anchor image. Primitive columns have
+c_i=1 and recover the earlier bound. A projective lift of a residue
+retraction gives the dual before clearing a left denominator; its
+normalization takes place in a full corner whose residue factors may
+be matrix rings.
 The resulting projection establishes the required kernel image after
 residue reduction; exactness of the residue tensor functor is not assumed.
 A maximum of finitely many residue ranks and central scalar pencils then
@@ -573,12 +580,28 @@ extraction proves fullness outside all residue-kernel primes. Finite
 central pencils verify source-class closure for that complement, and
 prescribed-coset compression supplies the required singular torsion tails.
 
-The new consumer retains the infinite central field for simultaneous
+The consumer retains the infinite central field for simultaneous
 rank selection. The earlier single-local abstract consumer did not need
 that field once its torsion hypothesis was supplied. The maximum of the
 local profile bounds is an existence bound; optimality for every profile
-and marked gluing over arbitrary positive-dimensional central spectra are
-not asserted. Human review and formal verification remain separate.
+and unrestricted noncentral matrix comparison are not asserted. Human
+review and formal verification remain separate.
+
+The choice f=1 always exists, at costs equal to the residue matrix sizes,
+and then only the ordinary prescribed regular-tail torsion property is
+needed. A smaller common primitive choice is not automatic. The explicit
+finite order of two-by-two matrices over the two-point localization of
+Q[z], with off-diagonal entries divisible by z, has radical
+z(z-1)M_2(B) and residue Q times Q times M_2(Q), where B is that
+localization. Primitiveness in the two scalar factors forces an actual
+idempotent to be 1, which is not primitive in the matrix factor.
+This exact calculation obstructs that choice of column, not the
+comparison identity. When the original ring is already semilocal,
+residue endomorphism lifting, Nakayama and projectivity give the stronger
+maximum ceil((n_i-r_i)/t_i) affine blocks for positive t_i, with no field,
+common idempotent or torsion hypothesis. Proper Ore subrings still
+require integral torsion absorption. No historical priority is claimed
+for the weighted composition or its explicit boundary.
 
 ## Primitive matrix pivots and global Weyl generation inspected 30 October 2026
 
@@ -708,3 +731,16 @@ removed. The elementary matrix and torsion argument establishes the
 applicability needed here; it does not establish historical priority or
 a varying-profile optimum, and it does not replace arbitrary noncentral
 prime-stratum compatibility by a rank-only rule.
+
+Unit approximation is not a consequence of the torsion input. Let k be a
+characteristic-zero field and R=A_1(k), with Weyl generators x,D satisfying
+Dx-xD=1. Take denominators S={x^n:n>=0}. These are regular full bilateral
+Ore denominators, and R/x^nR has length n for n>0, so the established
+full-Ore theorem supplies prescribed-coset torsion compression. Its
+localization is k[x,x^(-1)][D;d/dx]. Every unit has differential order
+zero, but D+ax has positive order for every integral a in R. Thus the
+scalar unit-approximation hypothesis fails for this smaller denominator
+set, even though it holds for the full content denominator set in the
+tensor theorem. This refutes an automatic applicability inference; it
+does not refute the conditional affine theorem or the possibility of a
+simultaneous affine-slot theorem from torsion compression alone.
