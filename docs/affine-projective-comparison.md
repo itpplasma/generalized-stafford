@@ -51,6 +51,12 @@ Thus $\lfloor n/r\rfloor+1$ terms suffice, with the first copy of $d$
 retained. Neither $dP$ nor its saturation is assumed projective or split.
 There is no hypothesis that $R$ is Morita equivalent to a domain.
 
+This is the semisimple-localization case of the
+[common matrix-local comparison theorem](relative-local-projective-comparison.md).
+That theorem also treats nonsimple rings and arbitrary affine maps with
+positive adjustable residue capacity. The integer equality criteria
+below concern Goldie quotient lengths and retain their stated hypotheses.
+
 **Noetherian specialization.** The theorem applies if $R$ is simple,
 left and right Noetherian, contains an infinite central field, and every
 nonzero principal quotient $R/bR$, with $b$ regular, has finite integer

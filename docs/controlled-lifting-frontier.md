@@ -183,3 +183,80 @@ faithful homogeneous modules of ordinal dimension, and Jategaonkar's
 monoform replacement removes Krull dimension from a rank-continuity
 argument. Those results do not supply the prescribed-tail correction with
 an arbitrarily low-dimensional cokernel required here.
+
+## 5. The limit-ordinal obstruction to uniform minimality
+
+The finite [uniform-bound argument](bounded-torsion-compression.md#4-compression-by-a-least-uniform-integer-bound)
+needs more than well-foundedness: some affine datum must attain the least
+bound valid for all data. At a limit ordinal, individual minimum values
+may be cofinal below their supremum without attaining it. Finite critical
+filtrations do not by themselves exclude this phenomenon.
+
+**Lemma.** Let C have ordinal right Gabriel–Rentschler dimension. If
+Kdim(C/N)<=beta for every nonzero submodule N of C, where beta is an
+ordinal, then Kdim C<=beta+1. Consequently, if lambda is a nonzero limit
+ordinal and C is lambda-critical, the dimensions of its nonzero proper
+quotients are cofinal below lambda. Here lambda-critical means
+Kdim C=lambda and Kdim(C/N)<lambda for every nonzero submodule N.
+
+**Proof.** In a descending chain C_0>=C_1>=..., either the chain reaches
+zero and stabilizes, or every C_(i+1) is nonzero. In the latter case
+C_i/C_(i+1) embeds in C/C_(i+1), so its dimension is at most beta and
+hence below beta+1. The descending-chain characterization of Krull
+dimension gives the first assertion. If the proper quotient dimensions
+of a lambda-critical C had a bound beta<lambda, it would give
+Kdim C<=beta+1<lambda, a contradiction. QED.
+
+Thus even a single limit-critical factor, if one occurs, has proper
+quotients with no common dimension bound below its own dimension. This
+is a conditional structural obstruction, not a construction of such a
+factor in a particular ring. The residuals permitted by an affine
+constraint may form a smaller family; their cofinality is not asserted.
+
+There is a precise sufficient condition for extending the uniform
+argument. Use the full-denominator setting and admissible germ tests of
+[Section 1](#1-conventions-and-the-direct-lifting-lemma), and fix d in S
+with ordinal Kdim(R/dR). An affine datum D consists of a tail a in S,
+an offset B in R and a finite list of admissible tests. A source for D
+is an f=B+Ha satisfying that list. Put delta(X)=Kdim X, with
+delta(0)=-infinity, and define
+
+    m(D)=min {delta(R/(dR+fdR)) : f is a source for D},
+    e=sup_D m(D).
+
+Source selection makes every minimum nonempty and attained; the fixed
+dimension of R/dR bounds all these minima. Suppose, additionally, that
+some datum attains the uniform supremum e. Then e=-infinity, and every
+datum admits a source f with R=dR+fdR.
+
+Indeed, if e is an ordinal, choose an attaining datum and source f, and
+put I=dR+fdR. Every datum has a source with residual dimension at most e.
+Choose t in S and c in R with fdt=dc. Set L=tad and a'=adta, so
+fdL belongs to dR. Apply this uniform bound to offset zero, tail a',
+and the single e-stratum test requiring q_I f_2 d to be epic. The
+resulting f_2=H_2a' has residual dimension at most e. With g=H_2a,
+
+    f_2d=gdL,    Kdim R/(dR+gdLR)<=e.
+
+These are exactly the inputs to the colon and pencil argument of
+Section 2. It gives a corrected source f+lambda g satisfying the
+original affine constraint and tests, with residual dimension below e,
+contradicting the chosen minimum. No predecessor of e is used after
+choosing the attaining datum. This conditional argument still uses a
+second uniform optimization; it is not an independent controlled lift.
+
+A compact topology on the family of affine data, with every superlevel
+set {D:m(D)>=beta} closed, would suffice for attainment. If e is a
+nonzero limit, these sets for beta<e are nonempty, nested closed sets;
+compactness yields a datum in their intersection, whose minimum is e.
+Successor suprema are attained directly, and e=0 is attained whenever
+some minimum is nonnegative. If all minima are -infinity, generation
+already holds.
+
+Neither attainment nor such a compact topology has been established for
+the actual affine data. Patch compactness of the prime spectrum concerns
+a different family and does not supply this property. The remaining
+routes are to prove attainment for an appropriate family closed under
+the auxiliary construction, or to construct the controlled lift without
+that uniform optimization. No all-ordinal compression theorem follows
+from the conditional reduction alone.

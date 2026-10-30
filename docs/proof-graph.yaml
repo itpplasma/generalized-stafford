@@ -316,7 +316,7 @@ nodes:
     source: singular-tail-comparison.md
   - id: gst-singular-affine
     statement: For simple right Noetherian R with an infinite central field, a fixed regular d with finite integer Kdim(R/dR), or zero quotient, gives the affine fixed-anchor identity for every nonzero tail a and every B, with the stated retained tests.
-    depends_on: [gst-relative-strata, gst-singular-separators, gst-singular-source-colon]
+    depends_on: [gst-relative-strata, gst-singular-source-colon]
     source: singular-tail-comparison.md
   - id: gst-singular-torsion
     statement: If every nonzero regular principal quotient has finite integer right Krull dimension, each finitely generated Goldie-torsion module has the form y eR for every prescribed nonzero e, including singular e.
@@ -378,13 +378,71 @@ nodes:
     statement: >-
       For right Noetherian R with an infinite central field and any regular
       right Ore denominator set S, fixed d in S with finite integer right
-      Krull dimension of R/dR gives, for every a in S and B in R, an H in R
+      Krull dimension of R/dR gives, for every a in a nonempty source class
+      and B in R, an H in R
       for which the ordinary annihilator of R/[dR+(B+Ha)dR] meets S, retaining
       finite admissible tests with right tails in S; unit d is immediate.
-      Neither primality nor fullness is required. The finite extremal proof
-      still uses a second uniform optimization.
+      For every source a and denominator s, require R(as)R to meet S and
+      some separator r with asra again in the source class. Neither sources,
+      separators nor intermediate multipliers need be regular. The choice
+      of source class S recovers the earlier theorem. Neither primality nor
+      fullness is required. The finite extremal proof still uses a second
+      uniform optimization.
     depends_on: [gst-relative-colon]
     source: bounded-torsion-compression.md
+  - id: gst-relative-source-coset-absorption
+    statement: >-
+      Under the source-class compression hypotheses and finite integer
+      dimension of every nonzero R/sR for s in S, every finitely generated
+      S-torsion C, prescribed b in C and source e admit y such that the
+      ordinary annihilator of C/(b+ye)R meets S. If S consists of full
+      elements, C=(b+ye)R. Rings with full elements outside one prime
+      provide singular relative sources as well as the regular class S.
+    depends_on: [gst-bounded-ore-torsion-compression]
+    source: bounded-torsion-compression.md
+  - id: gst-ordinal-uniform-attainment-boundary
+    statement: >-
+      Proper quotient dimensions of a limit-critical module are cofinal below
+      its dimension. Thus a finite critical filtration cannot by itself give
+      attainment of a uniform obstruction bound. In the full-Ore setting the
+      extremal proof extends conditionally if all affine/test datum minima
+      attain their uniform supremum; compactness with closed superlevel sets
+      suffices, but is not established for actual correction data.
+    depends_on: [gst-relative-source, gst-relative-colon]
+    source: controlled-lifting-frontier.md
+  - id: gst-matrix-local-affine-comparison
+    statement: >-
+      Let S be bilateral regular Ore denominators with T=R[S^-1]=M_s(L),
+      where L is local, and fix f=E_11 in T. Assume every finitely generated
+      S-torsion C, prescribed b and e in R intersect S f S admit y with
+      C=(b+ye)R. For finite projective P let n be the composition length of
+      its residue module over T/Jac(T), r the residue image length of d,
+      and t the residue image length of ad. If t is positive, every prescribed
+      offset tuple admits id_P=dU_0+sum_i(B_i+H_i a)dU_i with
+      ceil((n-r+1)/t)+1 terms. The affine map need not be injective and dP
+      need not be projective or split. At t=r this is floor(n/r)+1, exact
+      for nonintegral n/r. The theorem contains both the simple Goldie and
+      scalar-local Ore comparison arguments.
+    depends_on: [gst-relative-source-coset-absorption]
+    source: relative-local-projective-comparison.md
+  - id: gst-local-weyl-affine-comparison
+    statement: >-
+      Weyl algebras of positive Weyl rank over Noetherian local Q-algebras
+      of finite Krull dimension satisfy the scalar-local comparison hypotheses:
+      denominators outside the maximal coefficient ideal are full, regular
+      and bilateral Ore; the localization is local with residue the fraction
+      division ring of the closed Weyl fibre. Singular and nonreduced
+      coefficients are allowed, and only residue capacity of ad must be positive.
+    depends_on: [gst-matrix-local-affine-comparison, gst-primitive-weyl-ore, gst-weyl-finite-dimension]
+    source: relative-local-projective-comparison.md
+  - id: gst-residue-rank-equality-boundary
+    statement: >-
+      Over Q[epsilon]/(epsilon^2), d=diag(1,epsilon) on R^2 has residue
+      image rank one and nonprojective nonsplit image, but admits a two-term
+      anchored identity. Goldie marked-image equality criteria therefore do
+      not extend to residue-rank equality over a nonzero localization radical.
+    depends_on: []
+    source: relative-local-projective-comparison.md
   - id: gst-prime-singular-compression
     statement: >-
       For prime right Noetherian R with an infinite central field and fixed

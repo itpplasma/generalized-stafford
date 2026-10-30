@@ -57,16 +57,29 @@ functor to the usually nontorsion module R.
 [Bounded Ore-torsion compression](docs/bounded-torsion-compression.md)
 now treats every regular right Ore denominator set S in a right Noetherian
 ring with an infinite central field, without primality or fullness. For
-fixed d in S with finite integer Kdim(R/dR), every a in S and B admit H
-such that
+fixed d in S with finite integer Kdim(R/dR), every B and every a in a
+nonempty source class A admit H such that
 
     Ann_R(R/[dR+(B+Ha)dR]) intersects S.
 
 Here Ann_R is the ordinary two-sided annihilator. The residual is
 annihilated by one denominator; it need not vanish or be cyclic. Finite
-admissible tests with right tails in S are retained. Full S recovers the
-relative identity, while all regular denominators in a prime ring recover
-the ordinary-unfaithful endpoint. A least uniform integer bound shortens
+admissible tests with right tails in S are retained. The exact source
+conditions, for every a in A and s in S, are
+
+    R(as)R intersects S,
+    some r in R has asra in A.
+
+Taking A=S recovers regular-source compression. Taking all nonzero
+sources in a prime ring and all regular denominators recovers the
+ordinary-unfaithful singular-source endpoint. Full S makes the residual
+zero. The same proof allows singular relative sources outside a prime P
+when every element outside P is full and S remains regular modulo P.
+The separator and the intermediate multiplier need not be regular.
+Under the all-denominator dimension hypothesis, every finitely generated
+S-torsion C and prescribed b in C, e in A admit y with
+Ann_R(C/(b+ye)R) intersecting S; for full S this is C=(b+ye)R.
+A least uniform integer bound shortens
 the finite proof but still needs a second uniform optimization. It supplies
 neither independent controlled lifting nor an arbitrary-ordinal extension.
 
@@ -339,6 +352,15 @@ low-dimensional cokernel and retained tests in that non-Artinian quotient.
 Well-founded minimality alone does not supply it or an all-ordinal proof.
 The complete relative proof retains its two-call finite induction; the
 bounded-torsion extremal proof still needs a second uniform optimization.
+At limit ordinal dimension, a finite critical filtration does not supply
+a common upper bound below that limit for proper quotient dimensions:
+a limit-critical module has
+proper quotient dimensions cofinal below its own dimension. The uniform
+argument does extend conditionally if the minimum residual dimensions
+over all affine/test data attain their supremum. Compactness with closed
+superlevel sets would ensure this, but no such property has been proved
+for the actual correction data. This isolates the missing attainment
+step without supplying the independent lift.
 
 Marked comparison now has a separate written theorem. Let R be simple
 bilateral Noetherian with an infinite central field and finite integer
@@ -371,8 +393,41 @@ characteristic-two quantum-torus crossed product gives a nonprojective
 square-zero image with exact ordinary and anchored width three.
 The original free-anchoring C2 remains refuted in M_2(A_1(Q)); a
 prescribed complement contains information invisible to ordinary rank.
-Comparison without the stated torsion or denominator hypotheses remains
-open. The C3 reconstruction, semiclassical
+Both comparison arguments are now instances of a single theorem through
+a [matrix-local Ore localization](docs/relative-local-projective-comparison.md).
+Let S be bilateral Ore regular denominators and T=R[S^(-1)]=M_s(L),
+where L is local. Fix f=E_11 in T and write A=T/Jac(T) for its simple
+Artinian residue ring. Assume every finitely generated S-torsion C,
+prescribed b in C and e in R intersect S f S admit y with C=(b+ye)R.
+For a finite projective P, put n=length_A(P tensor_R A),
+r=length_A(im d bar), and t=length_A(im(a bar d bar))>0. Then
+
+    id_P=dU_0+sum_(i=1)^ell (B_i+H_i a)dU_i,
+    ell=ceil((n-r+1)/t).
+
+Here bars denote the induced endomorphisms of P tensor_R A. Neither a
+nor d need be injective; dP need not split or be projective. When t=r,
+the bound is floor(n/r)+1 terms, attaining the residue rank lower bound
+at nonintegral n/r. For simple bilateral Goldie R with the prescribed
+singular-tail torsion property, take L a division ring and T=Q(R);
+this recovers the quotient-length comparison above. If s=1,
+the required torsion directions are exactly S. Full denominators and
+finite integer dimension of every nonzero R/sR then supply the torsion
+hypothesis over right Noetherian R with an infinite central field. For
+general s the source-class
+theorem supplies it when every element outside ker(R -> A) is full.
+
+The scalar-local specialization applies to Weyl algebras of positive Weyl rank
+over Noetherian local Q-algebras of finite Krull dimension, including
+singular and nonreduced coefficients. Left Ore follows from the opposite-ring
+Weyl symmetry, independently of the torsion compression argument.
+
+These are closed-residue ranks. The old Goldie marked-image equality
+criteria do not extend to them: over Q[epsilon]/(epsilon^2), the map
+diag(1,epsilon) on R^2 has a nonprojective nonsplit image but admits
+a two-term anchored identity at residue rank ratio two. Comparison
+without the stated torsion or denominator hypotheses remains open.
+The C3 reconstruction, semiclassical
 pole-order and quantization-simplicity tracks retain their historical
 scope and evidence levels. Their unresolved parts are not prerequisites
 for the generator theorems above.
@@ -381,7 +436,8 @@ for the generator theorems above.
 
 The relative core, tensor-content theorem, singular-tail theorem,
 bounded Ore-torsion compression, prime affine generation, stratified
-generation, affine projective comparison, the Lorenz width example,
+generation, affine projective comparison, matrix-local comparison,
+the source-class extension, the Lorenz width example,
 prime-boundary compression, noncentral localization boundary,
 concrete Weyl/quantum applications, filtered adapters and partial lifting have
 independent mathematical model audits at their stated scopes.

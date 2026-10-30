@@ -1,7 +1,7 @@
 # Singular affine tails and strict simple-ring generation
 
 Over a simple Noetherian ring, a nonzero source tail need not be regular.
-The fixed-anchor argument extends to such tails by inserting one regular
+The fixed-anchor argument extends to such tails by inserting one
 separator and allowing its intermediate multiplier to be singular. The
 resulting torsion-generation statement uses the unused fractional Goldie
 capacity of a module and yields the strict simple-ring generator bound.
@@ -87,7 +87,8 @@ Fullness of a gives r_0 with Ar_0a!=0. The pencil
 
 vanishes at at most one scalar, or at none when Aa=0. Avoid that scalar
 and the finitely many singular shifts from the lemma. The infinitude of k
-supplies the required regular r.
+supplies the required regular r. This stronger choice is optional in
+the compression proof below: primality already supplies a separator in R.
 
 ## 3. The regularity needed by source selection and the colon lemma
 
@@ -164,7 +165,7 @@ proves the initial assertion h=0.
 Suppose the assertion holds for h and put e=N-h>=0. Its first use gives
 f and I=dR+fdR. If Kdim(R/I)<e, the next assertion already holds.
 Otherwise Kdim(R/I)=e. Right Ore supplies T in S with fdT=dC_0.
-Since a dT!=0, the separator lemma supplies r in S with a dT r a!=0.
+Since a dT!=0, primality supplies r in R with a dT r a!=0.
 Set
 
     L=T r a d,    C_1=C_0 r a d,    a'=a dT r a.
@@ -198,7 +199,7 @@ Its dimension is at most e, so it is below e. Finally
 retains the original affine constraint. This proves the next assertion.
 After N+1 steps the quotient is zero. Membership of 1 gives (1).
 
-The inserted regular separator is necessary to this construction. For
+An inserted separator may be necessary; its regularity is not. For
 example, in R=M_2(A_1(Q)), write x,p for the Weyl pair with [p,x]=1,
 I_2 for the identity matrix, and e_ij for the matrix units. Take
 

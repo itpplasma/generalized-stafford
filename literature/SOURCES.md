@@ -487,3 +487,44 @@ hypotheses, and every prescribed regular affine tail and offsets have
 anchored width exactly three. This is a source-checked example under the
 stated theorem, not a claim about every Lorenz construction. Human review,
 formal verification and novelty remain unresolved.
+
+## Common source classes and matrix-local comparison inspected 30 October 2026
+
+[Source-class compression](../docs/bounded-torsion-compression.md) needs
+two explicit product conditions: R(as)R meets the denominator set S,
+and some separator r returns asra to the source class. They recover
+regular Ore sources and nonzero sources in prime rings in one proof.
+The separator itself need not be regular: primality supplies a suitable
+r in the prime case, and the intermediate multiplier is never inverted.
+The regular-separator lemma retained in the singular-tail note is valid
+but stronger than the compression proof requires. The new formulation
+retains the same dimension quotients, finite scalar pencils, module-level
+colon comparison and second uniform optimization; it does not supply
+independent controlled lifting or an arbitrary-ordinal theorem.
+
+[Matrix-local comparison](../docs/relative-local-projective-comparison.md)
+uses the same integral reconstruction over an Ore localization
+T=M_s(L) with L local. The image of R in T/Jac(T) is first shown to
+have that simple Artinian ring as its classical quotient. Goodearl,
+*Ring Theory: Nonsingular Rings and Modules* (1976), Corollary 3.36,
+printed p.100, and its converse proof were inspected for the equivalence
+with a prime Goldie order; Theorem 3.34 supplies the regular-element
+criterion for essential right ideals. The equivalent classical-quotient
+statement is also explicitly attributed before Theorem 4.10 in
+[*Indecomposable decomposition and couniserial dimension*](https://doi.org/10.1007/s13373-014-0062-6).
+This imported structure theorem is not inferred merely from an embedding
+into a simple Artinian ring.
+
+Supported primitive projective columns and separated integral duals give
+exact annihilator relations before and after residue reduction. These
+relations control one unit of residue capacity per column; finite
+Nakayama is used only over T. The prescribed-offset torsion hypothesis
+is needed only for integral elements c f s with c,s in S and f a fixed
+primitive matrix idempotent of T. For scalar-local T this is exactly S;
+for a simple Goldie quotient the earlier singular-tail torsion input
+supplies it. Thus the two comparison arguments are specializations of
+one consumer, rather than consequences of numerical rank bounds alone.
+When the localization radical is nonzero, the residue functor need not
+be exact and the Goldie marked-image equality criteria do not transfer.
+The note gives an exact dual-number counterexample. Historical priority,
+human review and formal verification remain separate.

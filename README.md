@@ -33,6 +33,14 @@ to a domain is unnecessary. Nonintegral rank ratios attain the rank lower
 bound. At integral ratios, marked complements and affine extension classes
 decide whether the additional term is needed.
 
+One comparison theorem over a matrix ring with local coefficients now
+contains the simple Goldie and nonsimple local-Ore arguments. Its bound
+separates the anchor rank from the rank retained by the affine correction;
+the affine map need not be injective. Weyl algebras over Noetherian local
+coefficient rings give concrete applications. The notes distinguish
+residue ranks from Goldie quotient lengths; their integer equality
+criteria differ.
+
 For prime right Noetherian rings with an infinite central field, regular
 affine tails give compression to a quotient with nonzero ordinary
 annihilator when the fixed regular principal quotient has finite integer
@@ -64,8 +72,9 @@ open constructive and intrinsic targets.
 
 - [Main theorem: generation on a primitive-detecting prime spectrum](docs/stratified-generation.md)
 - [Affine projective comparison, singular images and exact marked criteria](docs/affine-projective-comparison.md)
+- [Common matrix-local comparison and separate anchor and correction ranks](docs/relative-local-projective-comparison.md)
 - [Prime affine generation and finite-prime fusion](docs/prime-affine-generation.md)
-- [Bounded compression for arbitrary regular Ore denominators](docs/bounded-torsion-compression.md)
+- [Common compression theorem for regular and singular source classes](docs/bounded-torsion-compression.md)
 - [Content localization, scalar extension and the strict spectrum bound](docs/tensor-content-generation.md)
 - [Filtered scalar extensions, differential operators and symplectic applications](docs/filtered-tensor-applications.md)
 - [Singular source tails and strict simple-ring generation](docs/singular-tail-comparison.md)
