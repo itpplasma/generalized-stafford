@@ -644,3 +644,33 @@ remove its central-dimension term or prove a varying-profile optimum.
 The classical local-global precedents above remain relevant to its
 historical comparison. No independent originality, human-review or
 formal-verification gate is closed by this composition.
+
+## Polynomial-direction matrix pivots inspected 30 October 2026
+
+The [tensor-content theorem](../docs/tensor-content-generation.md)
+now proves maximum closed-division-fiber rank plus one globally under
+its selected principal-quotient finiteness hypothesis. The new matrix
+lemma uses the existing finite free right k[t]-coordinates to separate
+columns, then finite free left k[t]-coordinates to separate rows.
+The domain and transcendence assumptions make both modules torsion-free
+over the polynomial principal ideal domain. Basis-independent content
+is preserved exactly. The explicit free pivot and presentation reduction
+therefore apply without Weyl or lattice coordinates and without a finite
+central-spectrum dimension. The stated quantum and filtered adapters
+inherit this bound, retaining their structural hypotheses and exclusions.
+The support-pairing method keeps the Ferrand attribution above; no
+commutative module-finite local-global theorem is applied implicitly.
+
+Only right Noetherianity of the tensor ring is needed. A complete
+right-sided central-ideal Ore proof replaces the unqualified Noetherian
+localization input: the central Rees ring gives right Artin--Rees,
+finitely many quotient Ore equations give an approximation modulo a
+large ideal power, and Artin--Rees corrects it exactly. This is the
+right-sided specialization of the classical central-ideal method
+recorded by [Ardakov--Brown, Section 3.6, pp.11--12](https://arxiv.org/abs/math/0412401v1),
+with its side-specific premise proved in the note. No completion is
+used. Two-sided regularity still follows separately from residue domains
+and separated coefficient layers. This weakening concerns ordinary
+generation; left denominator clearing for marked comparison remains
+separate. Exact historical novelty, human review and formal verification
+remain open.

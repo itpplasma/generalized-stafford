@@ -4,9 +4,10 @@ One content-localization argument gives global generator bounds for scalar
 extensions of simple algebras. Coefficient extraction follows from Jacobson
 density, and one transcendental element separates finite supports. Neither
 step needs a Poincare--Birkhoff--Witt basis or quantum coordinates. The resulting
-localization has division-ring closed fibres and preserves the relevant prime
-dimension. Relative Stafford compression and classical Warfield generation
-then supply the bound and the strict two-sided-spectrum inequality below.
+localization has division-ring closed fibres. A matrix pivot removes excess
+generators there, and relative Stafford compression reconstructs the original
+module with at most one additional generator. The resulting global bound has
+no central-dimension term. Classical Warfield bounds remain valid comparisons.
 
 ## 1. Hypotheses and statements
 
@@ -17,7 +18,7 @@ Let C be a nonzero commutative Noetherian k-algebra and put
 
     R=A tensor_k C.
 
-Assume R is left and right Noetherian and that, for every maximal ideal m of C,
+Assume R is right Noetherian and that, for every maximal ideal m of C,
 
     A_m=A tensor_k (C/m)
 
@@ -35,8 +36,9 @@ Call these elements primitive. An element is *full* if the two-sided ideal
 it generates is R, and *regular* if multiplication on both sides is injective.
 
 **Theorem 1: localization.** S is a right Ore denominator set of regular,
-full elements. The map R -> T=RS^(-1) is injective. If D_m=Frac(A_m) denotes
-the classical quotient division ring of the Noetherian domain A_m, then
+full elements. The map R -> T=RS^(-1) is injective, and T is right
+Noetherian. If D_m=Frac(A_m) denotes the classical right quotient division
+ring of the right Noetherian domain A_m, then
 
     T/mT=D_m.
 
@@ -59,6 +61,7 @@ for the minimum number of generators of a finitely generated right module
 N over a ring B, and define
 
     z_m(M)=dim_(D_m)(M tensor_R D_m),
+    q(M)=max_m z_m(M),
     j=dim MaxSpec(C).
 
 **Theorem 2: generation.** Using the relative full-Ore generation theorem,
@@ -66,14 +69,28 @@ every finitely generated right R-module M satisfies
 
     mu_T(M tensor_R T) <= mu_R(M) <= mu_T(M tensor_R T)+1.
 
-If j is finite, then
+In fact every finitely generated T-module N satisfies
+
+    mu_T(N)=max_m dim_(D_m)(N tensor_T D_m),
+
+under the localization hypotheses alone. Consequently
+
+    q(M) <= mu_R(M) <= q(M)+1.
+
+The maxima exist and are finite: a finite generating tuple bounds these
+nonnegative integer dimensions, and C has a maximal ideal. No finiteness
+of dim C or j is required separately from the selected-principal-quotient
+hypothesis above. In particular the result does not assume semilocality.
+If every z_m(M) vanishes, M is cyclic.
+
+For comparison, the classical dimension-dependent estimate, valid when j
+is finite, is
 
     sup_m z_m(M) <= mu_R(M) <= sup_m z_m(M)+j+1.
 
-If every z_m(M) vanishes, M is cyclic, with no finiteness assumption on j.
-For semilocal C the interval is max_m z_m(M)<=mu_R(M)<=max_m z_m(M)+1.
-A positive-support refinement and the strict two-sided-spectrum bound are
-given in Sections 5 and 6.
+A classical positive-support estimate and the strict two-sided-spectrum
+bound are given in Sections 5 and 6. The sharper generator bound is proved
+without those classical estimates in Section 3.1.
 
 ## 2. Coefficients and a polynomial direction
 
@@ -130,7 +147,95 @@ so the degree blocks are disjoint and
 
 The sum belongs to K intersect S. The converse is immediate. QED.
 
+**Matrix support-separation lemma.** For every finite g-by-h matrix Q over R,
+with g,h>=1, there are a row u and a column v over A, viewed in R, such that
+
+    u_1=1,       c(uQv)=c(Q),
+
+where c(Q) is the sum of the contents of its entries.
+
+Proof. Choose a finite-dimensional k-space F containing the A-supports of
+all entries. As above, Fk[t] has a finite free right k[t]-basis. Expand
+every entry in its polynomial coordinates. For each column j choose a
+degree bound B_j, taking B_j=0 for a zero column. Set L_1=0 and choose
+L_(j+1)>L_j+B_j. With v_j=t^(L_j), each coordinate of z=Qv combines
+disjoint degree blocks. Thus c(z_i)=sum_j c(Q_ij).
+
+Now choose a finite-dimensional k-space G containing the supports of all
+z_i. The LEFT k[t]-module k[t]G is finitely generated and torsion-free:
+p(t)x=0 for nonzero p forces x=0 because A is a domain and t is
+transcendental. The structure theorem over the principal ideal domain
+k[t] gives a finite free left basis c_1,...,c_e. Its polynomial
+coordinates t^a c_l form a k-basis of k[t]G and extend to one of A.
+In these coordinates bound the degree of z_i by E_i, with E_i=0 for a
+zero row. Set M_1=0 and choose M_(i+1)>M_i+E_i. Then u_i=t^(M_i)
+separates the row supports on the left, so
+
+    c(uQv)=sum_i c(z_i)=c(Q),       u_1=1.
+
+Basis independence of content permits the different bases in the two
+steps. No element of A is commuted past t. Simplicity is not used in
+this packing lemma; two-sided torsion-freeness over k[t] suffices. QED.
+
 ## 3. Regularity, Ore localization and division residues
+
+**Central-ideal right Ore lemma.** Let B be a right Noetherian ring, let
+I be the two-sided ideal generated by finitely many central elements
+x_1,...,x_l, and assume B/I is a domain. Then
+
+    U={c in B:c+I is nonzero}
+
+satisfies the right Ore condition. This asserts Ore, not regularity of
+every element of U.
+
+Proof. First, for each right ideal E of B there is an n>=1 such that
+
+    E intersect I^n is contained in EI.                    (AR)
+
+The Rees ring B^*=direct_sum_(r>=0) I^r z^r, with z a central indeterminate,
+is a quotient of B[X_1,...,X_l] under X_j |-> x_j z. It is right
+Noetherian by the right Hilbert basis theorem. Its graded right ideal
+
+    E^*=direct_sum_(r>=0)(E intersect I^r)z^r
+
+has finitely many homogeneous generators, with degrees at most d. For
+n>d, each degree-n coefficient is a sum of products of a member of E
+with a member of I^(n-a), where a<=d. Thus it lies in EI, proving (AR).
+
+Fix r in B and c in U. For every n>=1 we construct c_n in U and r_n in B
+such that
+
+    r c_n-c r_n belongs to I^n.                            (E)
+
+At n=1 this is the right Ore condition in the right Noetherian domain
+B/I, supplied by Goldie's theorem. Suppose (E) holds at n, and write
+its error as sum_alpha x^alpha v_alpha, where alpha ranges over the
+multi-indices of total degree n. In the right quotient division ring
+of B/I, clear a common right denominator for the finitely many elements
+(c+I)^(-1)(v_alpha+I). There are d in U and w_alpha in B with
+
+    v_alpha d-c w_alpha belongs to I.
+
+Centrality then gives
+
+    r(c_n d)-c(r_n d+sum_alpha x^alpha w_alpha)
+        belongs to I^(n+1).
+
+Since c_n d has nonzero image in the domain B/I, this proves the
+induction. Finally apply (AR) to E=rB+cB and choose the corresponding n.
+The error in (E) lies in EI=rI+cI, so it equals ra+cb for some a,b in I.
+Hence
+
+    r(c_n-a)=c(r_n+b),       c_n-a in U.
+
+This is the exact right Ore equation. The argument requires neither a
+completion nor an infinite limiting operation. QED.
+
+This right-sided specialization of central-ideal lifting follows the
+Artin--Rees method of [Ardakov--Brown, Section 3.6,
+pp.11--12](https://arxiv.org/pdf/math/0412401v1). Their printed proposition
+assumes a Noetherian ring without a side qualifier; the proof above
+supplies the right-only statement needed here.
 
 Primitivity is equivalent to having nonzero image in every A_m. These
 algebras are domains, so S is multiplicative, contains 1 and excludes 0.
@@ -141,12 +246,12 @@ layer. Krull intersection in C_m transfers through each element's finite
 A-support and proves two-sided regularity in R_m. Vanishing in all C_m
 detects each coefficient, proving regularity in R, even for nonreduced C.
 
-The ideal mR_m is finitely centrally generated, and its quotient is the
-Noetherian domain A_m. Classical polycentral-prime localization makes
-R_m minus mR_m right Ore. Precisely, apply [Ardakov--Brown, Section 3.6,
-Proposition, pp.11--12](https://arxiv.org/pdf/math/0412401v1) with
-I=P=mR_m. Goldie's theorem supplies localization at the zero ideal of the
-quotient, whose localized Artin--Rees condition is trivial.
+Central localization preserves right Noetherianity. The ideal mR_m is
+finitely centrally generated because C_m is Noetherian, and its quotient
+is the right Noetherian domain A_m. The central-ideal right Ore lemma
+therefore makes R_m minus mR_m right Ore. Regularity of the primitive
+elements was proved separately on both sides by the coefficient layers;
+it does not require left Noetherianity.
 
 For r in R and s in S let K={u:ru in sR}. This is the kernel of the
 right R-linear map u |-> ru+sR. Exact central localization gives
@@ -157,6 +262,8 @@ The support-separation lemma gives u in K intersect S, so ru=sv for some
 v in R. This is the right Ore equation. Regularity supplies the denominator
 condition and injectivity R -> T. This argument also proves regularity of
 the images of S over every C/I, using the remaining maximal fibres.
+Right Ore localization preserves right Noetherianity, so T is right
+Noetherian.
 
 Fix m. The map T -> D_m has kernel mT by its fraction numerators. To prove
 surjectivity, lift a nonzero residue element to a in R. Some coefficient
@@ -177,6 +284,68 @@ They are two-sided, so all primitive factors of T are division rings.
 This also classifies its maximal two-sided ideals. A finite tuple in a
 finitely generated T-module generates if and only if it generates every
 D_m fibre: a nonzero finitely generated cokernel has a simple quotient.
+
+### 3.1. A free matrix pivot and generator equality
+
+Let Q be a finite g-by-h matrix over T, with g,h>=1, whose image over
+every D_m is nonzero. A common right denominator s_0 in S makes
+
+    Q'=Q diag(s_0,...,s_0)
+
+integral over R, without changing its image over T or any D_m. If c(Q')
+were proper, a maximal ideal containing it would make that matrix zero
+in its closed fibre. Thus c(Q')=C. The matrix lemma of Section 2 gives
+y=Q'v in im Q and a row u with u_1=1 and s=uy in S. Since s is a unit,
+
+    T^g=yT direct_sum ker u,
+    z=y s^(-1)u(z)+(z-y s^(-1)u(z)).
+
+The second summand belongs to ker u, and the intersection is zero because
+u(yt)=st. Moreover ker u has the explicit free basis
+
+    e_i-e_1u_i,       2<=i<=g,
+
+where e_i are standard basis columns. Its last g-1 coordinates are free,
+and its first is -sum_(i>=2)u_i z_i. All displayed maps are right T-linear.
+The pivot splits inside the ambient free module; no projectivity of
+im Q is assumed.
+
+Now let N be finitely generated over T, and put
+q=max_m dim_(D_m)(N tensor_T D_m). This maximum is finite as in Section 1.
+If q=0, the fibre criterion gives N=0. Otherwise choose an epimorphism
+pi:T^g -> N. Its kernel K is finitely generated because T is right
+Noetherian. If g>q, a matrix Q of generators of K has nonzero image in
+every closed fibre: right exactness of
+
+    K tensor_T D_m -> D_m^g -> N tensor_T D_m ->0
+
+gives image dimension g-dim_(D_m)(N tensor_T D_m)>=g-q>0.
+The pivot y belongs to the actual K. Hence the free complement ker u
+still surjects onto N, and g-1 generators suffice. Repeating this finite
+reduction proves mu_T(N)<=q. Tensoring any generating tuple with D_m gives
+the opposite inequality. This proves the generator equality in Theorem 2.
+It uses only right exactness of residue tensoring, not preservation of
+kernels, and it does not assume that projectives descend to R.
+All localization and presentation steps above use right Noetherianity
+only. They do not assert left Ore or a marked comparison theorem.
+
+Under the selected-principal-quotient finiteness of Section 1,
+[relative full-Ore generation, Corollary B](relative-full-ore-2026-10-30.md#1-statements)
+gives mu_R(M)<=mu_T(M tensor_R T)+1. Tensor associativity identifies the
+last minimum with q(M). Base change supplies the lower bound, proving
+Theorem 2 without a dimension estimate on C or its maximal spectrum.
+
+The support-pairing construction is a noncommutative analogue of Ferrand's
+Kronecker method, [Theorem 3.1, pp.262--263](https://doi.org/10.1016/0022-4049(82)90043-3).
+Estes--Guralnick, [Corollary 2.7, p.142](https://doi.org/10.1016/0021-8693(82)90282-4),
+already gives generator equality and retained-generator extension over
+a commutative local-global base for direct limits of module-finite
+algebras. Those hypotheses are not supplied here: C need not be
+local-global, and the transcendental element t remains nonintegral over C
+inside the regular Ore localization. The direct matrix proof supplies
+the applicability bridge; the [source comparison](../literature/SOURCES.md)
+records the exact classical scope. Historical novelty, human review and
+formal verification remain separate.
 
 ## 4. J-primes and dimension
 
@@ -211,6 +380,10 @@ not chains of maximal ideals.
 
 ## 5. Classical generation after relative compression
 
+The following classical estimates remain valid comparisons. The stronger
+q(M)+1 bound of Theorem 2 uses the matrix pivot instead of their
+J-dimension term.
+
 The right Noetherian ring T has Artinian primitive factors and completely
 prime J-primes. The latter satisfy generic regularity: regularity modulo
 a prime persists among the specified primes in a suitable patch
@@ -230,7 +403,8 @@ is needed beyond its fully bounded hypotheses.
 
 All hypotheses of [relative full-Ore generation, Corollary B](relative-full-ore-2026-10-30.md#1-statements)
 are now verified, including the assumed finite principal-quotient
-dimensions. It gives mu_R(M)<=mu_T(N)+1, proving Theorem 2 and
+dimensions. It gives mu_R(M)<=mu_T(N)+1, proving the classical bounds
+displayed in Section 1 and
 
     mu_R(M) <= 1 + sup_{p in J-Spec(C), z_p(M)>0}
                         [z_p(M)+Jdim(C/p)].                 (2)
@@ -245,9 +419,10 @@ If A has a nonzero nonunit a, R/aR=(A/aA) tensor_k C is nonzero and has
 zero localized fibres. For every integer z>=0, R^z direct_sum R/aR has exactly z+1 generators:
 a hypothetical z-generator surjection, composed with projection to R^z,
 would be a surjective endomorphism of the Noetherian module R^z and hence
-injective, leaving no preimage for the nonzero last summand. This proves
-semilocal sharpness under this additional hypothesis, not when A is a
-division algebra.
+injective, leaving no preimage for the nonzero last summand. Together
+with Theorem 2 this proves global sharpness under this additional
+hypothesis, without semilocality. When A is a division algebra no such
+nonunit a is promised, and this sharpness assertion is not made.
 
 ## 6. The strict two-sided-spectrum bound
 
@@ -265,17 +440,17 @@ the least integer strictly greater than rho_P(M):
     mu_R(M) <= sup_{P in Spec_2(R)}
                        [floor(rho_P(M))+1+clKdim(R/P)].
 
-Indeed Section 2 gives clKdim(R/pR)=dim(C/p). At each J-prime p,
-Section 4 gives rho_(pR)(M)=z_p(M). Every positive-support term of (2),
-after adding one, is bounded by the displayed C1 term at P=pR because
-Jdim(C/p)<=dim(C/p). If there are no positive-support terms, M is cyclic
-and the C1 right side is at least one, since R has a two-sided prime.
-The zero module also satisfies the bound.
+Indeed choose a maximal ideal m of C with z_m(M)=q(M). Section 2 shows
+that R/mR=A_m is simple, so clKdim(R/mR)=0. Its quotient division ring
+is D_m, and rho_(mR)(M)=z_m(M) is an integer. The term at P=mR is
+therefore q(M)+1. Theorem 2 gives mu_R(M)<=q(M)+1 and proves the
+displayed inequality, including when q(M)=0. The classical
+positive-support comparison (2) remains available independently.
 
 This proves the [strict-count two-sided-spectrum bound](two-sided-dimension-frontier.md)
 in this tensor class, without asserting it for arbitrary Noetherian rings.
-It also supplies no marked projective-comparison theorem or arbitrary-
-ordinal replacement for relative compression. The [Weyl](primitive-ore-generation.md)
+The ordinary generator count alone supplies no marked projective-comparison
+theorem or arbitrary-ordinal replacement for relative compression. The [Weyl](primitive-ore-generation.md)
 and [quantum-torus](quantum-centre-generation.md) notes give concrete
 coordinate proofs of instances of this mechanism. Further applications
 must verify their actual tensor-extension Noetherianity, maximal-fibre

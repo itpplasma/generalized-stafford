@@ -2,10 +2,10 @@
 
 The primitive-denominator mechanism for Weyl algebras also works for scalar
 quantum tori. Over an arbitrary Noetherian coefficient algebra of finite
-Krull dimension, it gives a generator bound independent of the number of
-quantum variables. The argument works over every infinite field, including
-positive characteristic. It combines elementary coefficient extraction and
-support translation with classical localization and generation theorems;
+Krull dimension, it gives a generator bound independent of both central
+dimension and the number of quantum variables. The argument works over every
+infinite field, including positive characteristic. Coefficient extraction,
+support translation and a matrix pivot supply localization and generation;
 [relative full-Ore compression](relative-full-ore-2026-10-30.md#1-statements)
 supplies the final additional generator.
 
@@ -66,6 +66,20 @@ irreducible closed subsets rather than chains of maximal ideals.
 **Generation theorem.** Using relative full-Ore compression, every such
 M satisfies
 
+    q(M) <= mu_R(M) <= q(M)+1,
+    q(M)=max_m z_m(M).
+
+The maximum exists and is finite, since a finite generating tuple bounds
+the nonnegative integer fibre ranks. There is no semilocality assumption
+or central-dimension term. Over the primitive localization itself, every
+finitely generated T-module N satisfies
+
+    mu_T(N)=max_m dim_(D_m)(N tensor_T D_m),
+
+without any finite Krull-dimension assumption on C.
+
+The weaker classical estimate remains valid:
+
     sup_m z_m(M) <= mu_R(M) <= sup_m z_m(M)+j+1.
 
 There is also the support-sensitive estimate
@@ -78,9 +92,10 @@ intersection of maximal two-sided ideals, J-Spec denotes their set,
 and Jdim is the supremum of the lengths of their strict chains.
 For commutative Noetherian C, Jdim(C)=j.
 
-If all closed-fibre ranks vanish, M is cyclic. When C is semilocal,
-j=0 and the interval max_m z_m(M)<=mu_R(M)<=max_m z_m(M)+1 is sharp
-at every nonnegative rank. The module M need not be flat over C.
+If all closed-fibre ranks vanish, M is cyclic. The bound q(M)+1 is sharp
+at every nonnegative rank, including for nonlocal C. When C is semilocal,
+j=0 and the classical estimate agrees with it. The module M need not be
+flat over C.
 
 ## 2. Coefficient extraction and support translation
 
@@ -185,7 +200,25 @@ A fixed finite tuple in a finitely generated T-module generates precisely
 when it generates every D_m fibre: a nonzero finitely generated cokernel
 has a simple quotient detected by one of these maximal right ideals.
 
-We now use the abstract composition principle in
+The stronger generator equality is an instance of the
+[tensor matrix pivot](tensor-content-generation.md#31-a-free-matrix-pivot-and-generator-equality).
+Indeed A=k^sigma[G] is a simple domain with centre k: coefficient
+extraction proves simplicity, nondegeneracy forces a central element to
+have only exponent zero, and the lattice order proves the domain property.
+The element U_(e1) is transcendental over k. The ring R is Noetherian,
+and every residue algebra A tensor_k (C/m) is a domain. Thus all
+tensor localization hypotheses hold, without finite dim C.
+
+The matrix packing also has a direct lattice description. Translate
+column supports on the right by sufficiently separated U_(L_j e1), then
+translate the resulting row supports on the left by U_(M_i e1), with
+M_1=0. Each translation scales coefficients only by units of k, so the
+resulting row u and column v satisfy u_1=1 and c(uQv)=c(Q) for every
+finite matrix Q. The free-pivot and presentation reduction in the tensor
+theorem then give the displayed equality for mu_T(N). No characteristic-
+zero or module-finite-over-the-centre assumption is used.
+
+For comparison, the classical bounds use the abstract composition principle in
 [Primitive Weyl localization and global generation, Section 6](primitive-ore-generation.md#6-the-reusable-principle-and-its-boundary).
 That principle applies to a right Noetherian ring containing an infinite
 central field and a right Ore set of regular full elements. It also
@@ -230,12 +263,13 @@ Noetherian coefficient rings is Goodearl--Lenagan,
 Part A](https://msp.org/pjm/1984/114-1/pjm-v114-n1-p06-s.pdf).
 Thus every principal S-quotient has finite right Krull dimension.
 Relative full-Ore compression now gives mu_R(M)<=mu_T(N)+1, proving
-both upper bounds. Base change gives the lower bound. If all z_m vanish,
+the sharper q(M)+1 bound by the generator equality, and the two classical
+upper bounds by their estimates. Base change gives the lower bound. If all z_m vanish,
 the fibre criterion gives N=0 and relative compression makes M cyclic.
 
 ## 5. Sharpness and scope
 
-When C is semilocal, the geometric term j is zero. For every z>=0 take
+The upper bound is sharp globally. For every z>=0 take
 
     M_z=R^z direct_sum R/(U_(e1)-1)R.
 
@@ -250,11 +284,12 @@ of a Noetherian module, hence an injective one. It could not also cover
 the nonzero additional summand. Hence mu_R(M_z)=z+1.
 
 The common mechanism is coefficient extraction, separation of finite
-supports by right multiplication, and classical localization at the simple
-Ore-domain fibres. These construct a global full denominator set; classical
-Warfield generation controls its geometric cost, while relative compression
-controls the reconstruction cost. No new arbitrary-spectrum gluing theorem
-is assumed in this argument.
+supports on both sides, and classical localization at the simple
+Ore-domain fibres. These construct a global full denominator set and a
+free matrix pivot. The pivot removes excess generators after localization;
+relative compression controls the single reconstruction generator.
+Warfield's geometric estimate remains a weaker comparison. No new
+arbitrary-spectrum gluing theorem is assumed in this argument.
 
 The fixed scalar hypothesis matters. Allowing parameters to specialize can
 destroy nondegeneracy, and root-of-unity specializations can produce matrix

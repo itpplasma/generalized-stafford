@@ -23,12 +23,14 @@ differential operators on smooth geometrically integral affine varieties,
 and suitable simple filtered quantizations over nonsimple coefficient
 rings. The notes state the exact structural and field hypotheses.
 
-For Weyl algebras of positive Weyl rank over any commutative Noetherian Q-algebra of finite
-Krull dimension, the global bound is sharper: maximum closed-fiber
-Goldie rank plus one, with no central-dimension term. A primitive matrix
-pivot removes excess generators after localization, and relative
-compression supplies the one reconstruction generator. The bound is
-sharp, including for nonlocal, singular and nonreduced coefficients.
+For these scalar extensions, maximum closed-fiber Goldie rank plus one
+bounds generation globally, with no central-dimension term. Left and
+right polynomial-coordinate separations give a primitive matrix pivot
+that removes excess generators after localization. Relative compression
+supplies the one reconstruction generator. The abstract theorem needs
+only right Noetherianity and the stated finite principal-quotient
+dimensions. Sharp examples include the Weyl and quantum families over
+nonlocal, singular and nonreduced coefficients.
 
 A separate affine comparison theorem gives floor(n/r)+1 terms for every
 nonzero endomorphism of a finite projective module of quotient length n

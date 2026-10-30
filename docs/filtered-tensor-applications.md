@@ -2,8 +2,9 @@
 
 Finite-type geometrically integral commutative symbols supply the structural
 hypotheses of the [tensor-content generation theorem](tensor-content-generation.md).
-Consequently its global generator bounds apply to scalar extensions of smooth
-affine differential-operator rings and suitable simple filtered quantizations.
+Consequently maximum closed-fibre rank plus one bounds generators globally
+for scalar extensions of smooth affine differential-operator rings and
+suitable simple filtered quantizations, without a central-dimension term.
 The coefficient ring may be singular or nonreduced. Simplicity and the centre
 of the original algebra remain explicit inputs.
 
@@ -39,17 +40,34 @@ finitely generated right module N over B. For m maximal in C put
 
     D_m=Frac(A tensor_k (C/m)),
     z_m(M)=dim_(D_m)(M tensor_R D_m),
+    q(M)=max_m z_m(M),
     j=dim MaxSpec(C).
 
 The division ring D_m is the classical quotient of the Noetherian residue
 domain, and MaxSpec(C) has the induced Zariski topology. If A is different
 from k and dim C is finite, every finitely generated right R-module M obeys
 
+    q(M) <= mu_R(M) <= q(M)+1.
+
+This is the global bound, with no semilocality assumption or cost depending
+on central dimension. The maximum exists because the fibre ranks are
+nonnegative integers bounded by a finite generating tuple. When A differs
+from k, the primitive localization T of the tensor theorem satisfies
+
+    mu_T(N)=max_m dim_(D_m)(N tensor_T D_m)
+
+for every finitely generated T-module N and every Noetherian C, even
+without finite dim C. The tensor matrix pivot proves
+this equality; finite dim C supplies the principal-quotient condition
+needed to reconstruct M over R.
+
+The weaker classical comparison is
+
     sup_m z_m(M) <= mu_R(M) <= sup_m z_m(M)+j+1.
 
-If every z_m(M) vanishes, M is cyclic. For semilocal C the stronger interval
-is max_m z_m(M)<=mu_R(M)<=max_m z_m(M)+1. The positive-support refinement
-is the one in Section 5 of the tensor-content theorem.
+If every z_m(M) vanishes, M is cyclic. For semilocal C the classical
+comparison agrees with q(M)+1. The classical positive-support estimate
+remains the one in Section 5 of the tensor-content theorem.
 
 The strict two-sided-spectrum bound also follows. Let Spec_2(R) be the set
 of two-sided prime ideals of R. For P in this set, write Q_P for the
@@ -160,7 +178,7 @@ of differentials. Thus d(P(1))=0 in Omega_(Frac(B)/k). In characteristic
 zero this makes P(1) algebraic over k. Geometric integrality makes k
 algebraically closed in Frac(B), so P(1) lies in k.
 
-Thus D_k(O(X)) tensor_k C has the asserted global bounds for every nonzero
+Thus D_k(O(X)) tensor_k C has the asserted global q(M)+1 bound for every nonzero
 commutative Noetherian k-algebra C of finite dimension, including singular
 and nonreduced C. If dim X=0, smooth geometric integrality gives B=k and
 D_k(B)=k, the classical endpoint. Geometric integrality is needed for this
