@@ -210,6 +210,13 @@ B in R, there is H in R such that z_i+q_i(B+Ha)b_i is epic for every i.
 Here V_i has finite length in C_(e_i), q_i is an epic germ in
 G_(e_i)(V_i), z_i is another germ there, and b_i belongs to S.
 
+More generally, the same conclusion holds when q_i need not be epic,
+provided z_i and q_i jointly generate V_i: the image of
+F_(e_i)(z_iR+q_iR) is all of V_i. This joint-germ completion includes
+the original admissible tests as a special case. Like the abstract lemma,
+it needs no field, dimension or Noetherianity hypothesis beyond the
+stated localization conditions.
+
 The epic-germ criterion (3.1) uses only exactness and the quotient-section
 adjunction, so applies in this setting. For each simple Q in C_e, its
 Hom spaces have finite left dimension over E=End_Ce(Q): a composition
@@ -274,8 +281,9 @@ H_iQ=Hom_Ce(V_i,Q) for the tests at e. The maps
 
     P_iQ:H_iQ -> W_Q,       h |-> G_e(h)(q_i)
 
-are injective by (3.1). Let U_Q be the finite E_Q-space spanned by
-their images and let
+have finite-dimensional images; they need not be injective in the
+joint-germ version. Let U_Q be the finite E_Q-space spanned by their
+images and let
 
     Z_iQ={G_e(h)(z_i+q_i B b_i):h in H_iQ},
     t_i=a b_i in S.
@@ -301,9 +309,13 @@ strata. The new image is independent of the earlier same-type images
 modulo each Z_iQ. Induction therefore makes right multiplication by
 Ht_i injective on U_Q modulo Z_iQ for every i,Q.
 
-For nonzero h in H_iQ, P_iQ(h) is nonzero and P_iQ(h)Ht_i is nonzero
-modulo Z_iQ, whereas G_e(h)(z_i+q_i B b_i) lies in Z_iQ. Their sum
-cannot vanish. Criterion (3.1) proves all the required epic tests. QED.
+For nonzero h in H_iQ with P_iQ(h)!=0, the value P_iQ(h)Ht_i is
+nonzero modulo Z_iQ, whereas G_e(h)(z_i+q_i B b_i) lies in Z_iQ.
+Their sum cannot vanish. If P_iQ(h)=0, joint generation makes
+G_e(h)(z_i)!=0: otherwise h would kill both germs and hence their
+localized joint image. In this case both terms involving q_i vanish,
+so the required evaluation is again nonzero. Criterion (3.1) proves
+all the required epic tests, including joint-germ completion. QED.
 
 **Ordinal Krull strata.** Now let R be right Noetherian. For each ordinal
 alpha, use the exact quotient F_alpha by S-torsion modules locally of

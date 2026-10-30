@@ -218,6 +218,9 @@ nodes:
       if their sections land there
       and each higher localization kills all lower simple sections.
       No field, dimension or Noetherianity is needed by this consumer.
+      More generally, if germs z and q jointly generate a finite-length
+      target, q need not be epic: one H makes z+q(B+Ha)b epic for every
+      test in a finite family, with prescribed tails b in S.
       Annihilator separation, full-denominator escape and additive coset
       avoidance preserve all earlier input germs exactly.
     depends_on: []
@@ -328,9 +331,14 @@ nodes:
       Under the stated ordinal quotient and finite-top machinery, finite
       length of F_(e+1)(R/dR) gives direct controlled lifting without a
       central field, including any finite additional tests for f+g.
-      Subsequent colon and retained-test activated descent still require
-      an infinite central field. Non-Artinian lifting and unrestricted
-      ordinal compression remain open.
+      Joint-germ completion gives F=f+gdLHa in the original affine class,
+      retaining all old tests; the same finite-higher-length hypothesis
+      gives Kdim(R/I_F)<=e for I_F=dR+FdR. Its activated test kills
+      F_e(R/(I_F+J)), where J is the colon ideal, not F_e(R/I_F).
+      The missing colon comparison still prevents strict field-free
+      descent. The existing descent proof requires an infinite central
+      field. Non-Artinian lifting and unrestricted ordinal compression
+      remain open.
     depends_on: [gst-field-free-relative-source, gst-relative-source, gst-relative-colon]
     source: controlled-lifting-frontier.md
   - id: gst-controlled-lifting-boundary

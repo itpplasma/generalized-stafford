@@ -228,6 +228,59 @@ construction of the correction and coefficient, or a different descent
 mechanism. The non-Artinian lifting problem and higher-dimensional
 compression without an infinite central field remain open.
 
+### 4.2. Joint-germ completion retains the affine source and old tests
+
+Return to the field-free hypotheses of Section 1, including (H), and
+choose g,L satisfying (1). Suppose f=B_0+H_0a already satisfies a finite
+list of admissible tests. Put
+
+    I=dR+fdR,    Q=dR+gdLR,
+    K={r in R:gd r belongs to dR},    J=dR+fdK.
+
+The mixed-anchor colon bound gives Kdim(R/J)<=e without a field
+assumption, so V=F_e(R/J) has finite length. In its section put
+v=q_Jfd and u=q_Jgd. As in Section 2, vL=0 and v,uL jointly generate V.
+The [joint-germ completion lemma](relative-full-ore-2026-10-30.md#31-finite-source-selection-without-a-central-field)
+requires only joint generation, so uL need not be epic on its own. Apply it
+to the pair (v,uL), with zero source offset, source tail a and right
+tail d. It supplies H in R such that q_JFd is epic, where
+
+    F=f+gdLHa=B_0+(H_0+gdLH)a.                         (4.1)
+
+Thus F lies in the original affine class B_0+Ra. For each old test
+(alpha,V_i,q_i,z_i,b_i), add to the same application the pair
+
+    v_i=z_i+q_i f b_i,    w_i=q_i gdL,
+
+with right tail b_i. Its first germ is already epic, so the pair jointly
+generates V_i. Its corrected value is z_i+q_i F b_i. Consequently one H
+in (4.1) preserves every old test as well as the affine source.
+
+The same choice can retain the dimension bound. Let q_X be the canonical
+germ of X=R/dR at stratum e+1. The object F_(e+1)(X) has finite length
+by (H), and the bound Kdim(R/Q)<=e in (1) makes q_XgdL epic there.
+Add the pair (0,q_XgdL) with right tail dL to the same application.
+Its output q_XgdLHa dL is epic.
+Since fdL belongs to dR, this is q_XFdL. Exactness therefore gives
+
+    F_(e+1)(R/(dR+FdLR))=0,
+    Kdim(R/I_F)<=e,    I_F=dR+FdR.                    (4.2)
+
+The dimension bound follows first for R/(dR+FdLR) from the quotient
+kernel, and then for its quotient R/I_F. All these selections use only
+finitely many ordinal layers and require no central field.
+
+What remains is the integral comparison. Epicity of q_JFd gives only
+
+    F_e(R/(J+I_F))=0.
+
+It does not imply F_e(R/I_F)=0, even with the separate bound (4.2).
+Unlike the scalar correction in Section 2, (4.1) has not been shown to
+satisfy J subset I_F. Strict descent still needs that inclusion or
+another proof that the remaining e-top vanishes. The fixed-g idealizer
+counterexample does not refute this different right-coefficient
+construction; it also does not provide the missing comparison.
+
 ## 5. The limit-ordinal obstruction to uniform minimality
 
 In this section retain an infinite central field k for the activated

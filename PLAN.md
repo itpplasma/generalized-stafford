@@ -70,6 +70,10 @@ localization must kill every simple section from a lower layer. Under
 these conditions every prescribed affine source B+Ra, with B in R and
 a in S, contains a source passing any finite list of epic-germ tests.
 The consumer needs no field, dimension or Noetherianity hypothesis.
+More generally, the correcting germ need not be epic itself. If germs z
+and q jointly generate a finite-length target, the same construction
+makes z+q(B+Ha)b epic, for a prescribed tail b in S. One H works for
+any finite family of these joint-generation tests.
 Right Noetherian rings supply these conditions for ordinal Krull strata:
 at each ordinal level beta, every nonzero finitely generated submodule
 of a simple section has dimension beta, so every higher stratum kills
@@ -510,12 +514,13 @@ Noetherianity.
 For principal quotients of arbitrary finite integer Krull dimension,
 the remaining full-Ore step is activated descent after constructing
 the colon ideal, which depends on the correction already chosen.
-The current selection theorem does not simultaneously preserve that colon
-inclusion and the auxiliary quotient-dimension bound. Neither finite ambient
-module dimension nor left Noetherianity remains a requirement of the new
-theorem. Positive-rank
-deletion using only a specified last source remains open, separately from
-the full-coset theorem used above.
+Joint-germ completion preserves the affine class and all old tests;
+under finite higher length it also preserves the residual dimension bound.
+It still does not supply the colon comparison needed for strict descent.
+Neither finite ambient module dimension nor left Noetherianity remains a
+requirement of the new theorem. Positive-rank deletion using only a
+specified last source remains open, separately from the full-coset theorem
+used above.
 
 [Anchor-preserving operators](docs/anchor-idealizer-boundary.md) do not
 automatically activate a fixed valid auxiliary correction. An explicit
@@ -536,9 +541,15 @@ with the stated ordinal quotient machinery. The construction requires no
 central field and can retain any finite test list on f+g. The later
 activated descent and uniform-bound argument still require an infinite
 central field; selecting such a lift does not itself prove that f+g lowers
-the residual dimension. The A_3 example has simple
-residual but non-Artinian F_1(R/dR), disproving automatic finite higher
-length. The first gap is a direct correction with the same affine tail,
+the residual dimension. Field-free joint-germ completion gives a corrected
+source F in the original affine class, retaining all old tests. Write
+I_F=dR+FdR and let J be the colon ideal of the chosen lift. Under finite
+higher length the construction gives Kdim(R/I_F)<=e and
+F_e(R/(I_F+J))=0. It does not give J contained in I_F or
+F_e(R/I_F)=0; even the dimension bound does not replace that missing
+comparison. The A_3 example has simple residual but non-Artinian F_1(R/dR),
+disproving automatic finite higher length. The first gap is a direct
+correction with the same affine tail,
 low-dimensional cokernel and retained tests in that non-Artinian quotient.
 Well-founded minimality alone does not supply it or an all-ordinal proof.
 The complete relative proof retains its two-call finite induction; the

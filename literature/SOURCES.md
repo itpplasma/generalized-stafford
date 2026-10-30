@@ -834,6 +834,31 @@ is therefore field-free and can retain additional tests on f+g; the
 subsequent activated descent remains a separate step. These abstractions
 do not change the Robson attribution or establish historical priority.
 
+The same finite-subspace argument completes jointly generating germs v,w
+to v+w(B+Ha)b, with prescribed B in R and a,b in S; w need not itself
+be epic. In the controlled-lifting application this retains the original
+affine source and all old tests. Finite higher length also bounds the new
+residual dimension. The remaining issue is comparison with the colon
+ideal: generation after adding that ideal does not prove vanishing of
+the new residual's top stratum.
+
+Stafford's [*Stable structure of noncommutative Noetherian rings*](https://doi.org/10.1016/0021-8693(77)90224-1),
+Proposition 2.1, pp.247--249, is a field-free predecessor for right-coefficient
+replacement. For a Noetherian module M of ordinal dimension r<Kdim R,
+two elements a,b generating modulo dimension below r can be replaced by
+a+bc with the same top-generation property, unless a specified ideal-factor
+obstruction occurs. That obstruction contains a nonzero subquotient R/T for a
+two-sided ideal T. For S-torsion M and full S it is impossible: R/T is
+S-torsion, so T contains some full s in S and would equal R. Those dimension
+hypotheses must be retained when invoking this proposition. Its right
+coefficient does not supply the integral colon inclusion. Theorem 2.2,
+p.249, retains the bound dimension(M)+1 for finitely generated M over a
+simple right Noetherian ring under its dimension hypotheses, rather than
+cyclicity in all dimensions. Both printed inequalities are non-strict,
+contrary to the OCR extraction. Printed pages 247 and 249 were visually checked, with
+pp.248,250--251 read in text. These precedents do not establish the missing
+comparison or historical priority for the present formulation.
+
 In the finite-length case, the stratum-zero argument works for an
 arbitrary unital ring: if
 R/dR has finite length, it gives the fixed-anchor identity without a field
