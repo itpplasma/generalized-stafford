@@ -1,19 +1,20 @@
 # Relative generation with prescribed affine constraints
 
-Two properties of an Ore localization suffice to retain arbitrary offsets
-and regular right factors in a generating tuple. One property makes each
-localized scalar invertible after an integral correction; the other
-absorbs a torsion quotient in one prescribed slot. Together they give a
-generator bound with one additional slot, independently of dimension.
-The same argument packs several corrections into each endomorphism of a
-projective module when exact integral dual columns are available.
+An Ore localization admits prescribed affine generators with one additional
+slot under either of two sets of assumptions. Unit approximation and
+right torsion compression give a one-sided argument. Alternatively, left
+torsion compression coordinates the prescribed slots, and right torsion
+compression fills their remaining quotient. The second argument needs no
+unit approximation. Both pack several corrections into each endomorphism
+of a projective module when exact integral dual columns are available.
 
 ## 1. The abstract generation theorem
 
 Let $R$ be a unital ring and $S$ a right Ore denominator set of regular
 elements, where regular means that multiplication on either side is
 injective. Identify $R$ with its image in the right localization
-$T=RS^{-1}$. All modules are right modules. For an $R$-module $X$, write
+$T=RS^{-1}$. Modules are right modules unless stated otherwise.
+For a right $R$-module $X$, write
 $X_T=X\otimes_R T$; call $X$ **$S$-torsion** if $X_T=0$.
 For a finitely generated module $N$ over a ring $B$, let $\mu_B(N)$ denote
 its minimum number of generators, with $\mu_B(0)=0$.
@@ -102,6 +103,109 @@ If $m=0$, use $L=0$ and apply (RTC) directly to $M$, giving the same
 one-slot conclusion. For $q>m+1$, take $y_i=0$ in the extra slots;
 the first $m+1$ elements already generate. ∎
 
+### 1.1. A bilateral alternative without unit approximation
+
+Suppose now that $S$ is also left Ore, so that
+$T=RS^{-1}=S^{-1}R$. Retain (RTC), but replace (U) by the following
+left-module property.
+
+- **Left torsion compression (LTC).** For every finitely generated left
+  $R$-module $C$ with $T\otimes_R C=0$ and every $s\in S$, there is
+  $y\in C$ such that $C=R(sy)$.
+
+There is no prescribed offset on the left. The expression $sy$ denotes
+the left action on $C$; multiplication by $s$ need not be an $R$-linear
+map.
+
+**Theorem.** Under bilateral regular Ore, (RTC) and (LTC), conclusion
+(1) holds for every finitely generated right module $M$, every
+$q\ge\mu_T(M_T)+1$, and every prescribed list of offsets and right
+factors. No Noetherian, field or dimension hypothesis enters this
+abstract statement.
+
+**Proof.** Put $m=\mu_T(M_T)$. For $m>0$, first take $q=m+1$ and let
+$D=\operatorname{diag}(s_1,\ldots,s_q)$. The finitely generated left module
+
+\[
+C_{\mathrm{left}}=\bigoplus_{i=1}^m R/(Rs_i)
+\]
+
+becomes zero over $T$. By (LTC), it has a generator represented by
+$(s_qu_1,\ldots,s_qu_m)$ for some $u_i\in R$. Consequently the rows
+of $DU$ generate the free left row module $R^{1\times m}$, where
+
+\[
+U=\begin{pmatrix}I_m\\u_1\ \cdots\ u_m\end{pmatrix}.
+\]
+
+Indeed, those rows are the $m$ diagonal rows with entries $s_i$ and
+the displayed representative of the left torsion generator. Expressing
+each standard row as their left linear combination gives an actual
+matrix $W\in M_{m,q}(R)$ with
+
+\[
+WDU=I_m.                                                   \tag{B1}
+\]
+
+Choose actual $g_1,\ldots,g_m\in M$ generating $M_T$, as in the
+first proof, and write $G=(g_1,\ldots,g_m)$ and
+$B=(\beta_1,\ldots,\beta_q)$. Rows of elements of the right module
+$M$ can be multiplied on the right by matrices over $R$. Set
+
+\[
+Y_0=(G-BU)W,\qquad \Gamma_0=B+Y_0D.
+\]
+
+Equation (B1) gives the integral identity
+$\Gamma_0U=BU+(G-BU)WDU=G$. Thus the entries of $\Gamma_0$ already
+generate a submodule containing $L=\sum_i g_iR$, and $C=M/L$ is
+finitely generated right $S$-torsion.
+
+The row over $T$
+
+\[
+z=(-s_qu_1s_1^{-1},\ldots,-s_qu_ms_m^{-1},1)
+\]
+
+satisfies $zDU=0$. A common left denominator $c\in S$ makes
+$Z=cz$ integral. Regularity embeds $R$ in $T$, so
+
+\[
+ZDU=0,\qquad Z_q=c                                      \tag{B2}
+\]
+
+are equalities in $R$. For any $y\in M$, put
+$Y=Y_0+yZ$ and $\Gamma=B+YD$. Equations (B1)--(B2) give
+$\Gamma U=G$, while
+
+\[
+\Gamma_q=(\Gamma_0)_q+ycs_q.
+\]
+
+Apply (RTC) to $C=M/L$, the offset given by $(\Gamma_0)_q$, and
+the regular factor $cs_q\in S$. Lift its correction to $y\in M$.
+Then $\Gamma_q$ generates $C$, and $\Gamma U=G$ retains $L$.
+Hence the entries of $\Gamma$ generate $M$, each in its prescribed
+form $\beta_i+Y_i s_i$. If $m=0$, apply (RTC) directly. If $q>m+1$,
+use the first $m+1$ slots and set corrections in surplus slots to zero. ∎
+
+Only a restricted part of (LTC) is used: every displayed finite direct
+sum must have a generator in $s_qC_{\mathrm{left}}$. Left Ore is
+used only to clear the finite row $z$. Thus the same proof works under
+right Ore if that restricted left generator property and a common left
+denominator for the chosen row are supplied separately.
+
+For a concrete sufficient hypothesis, let $R$ be left and right
+Noetherian with an infinite central field, and let $S$ be regular, full
+and bilateral Ore. Suppose every nonzero $R/sR$ has finite integer
+right Gabriel--Rentschler Krull dimension and every nonzero $R/(Rs)$
+has finite integer left dimension. The
+[full-source prescribed-coset theorem](bounded-torsion-compression.md#5-specializations-and-a-nonprime-example)
+applies to $R$ to give (RTC), and to $R^{\mathrm{op}}$ to give (LTC)
+with zero offset. The left and right principal-quotient hypotheses are
+separate. This gives (1) for such full-Ore localizations without a tensor
+presentation, a polynomial direction, division-ring fibres or (U).
+
 ## 2. A polynomial direction supplies unit approximation
 
 The [tensor-content localization theorem](tensor-content-generation.md)
@@ -177,8 +281,9 @@ principal-quotient hypothesis. The proof does not remove that hypothesis.
 
 ## 3. Packing corrections on a projective module
 
-Retain the abstract assumptions (U) and (RTC). Let $P$ be a finitely
-generated projective $R$-module, let $a,d\in\operatorname{End}_R(P)$,
+Assume either (U) and (RTC) under regular right Ore, or (RTC) and (LTC)
+under regular bilateral Ore. Let $P$ be a finitely generated projective
+$R$-module, let $a,d\in\operatorname{End}_R(P)$,
 and put $M=P/dP$. Products of endomorphisms denote composition, with the
 right-hand factor applied first. Suppose there are an integer $t\ge1$,
 elements $x_1,\ldots,x_t\in dP$, maps
@@ -248,8 +353,9 @@ The [source comparison](../literature/SOURCES.md#primitive-matrix-pivots-and-glo
 records these boundaries, including the distinction between central
 localizations and the division fibres in (3).
 
-The abstract theorem separates scalar approximation, relative torsion
-compression and integral dual-column construction. It does not assert
+The abstract arguments separate scalar approximation or left torsion
+compression, right torsion compression and integral dual-column
+construction. They do not assert
 that arbitrary local generating maps glue, that ranks determine marked
 projective complements, or that finite principal-quotient descent extends
 to arbitrary ordinals. These are additional mathematical questions.
@@ -282,9 +388,14 @@ sum has coefficient $1+xf_1(x)\ne0$; higher orders survive, and
 $a\in k[x]$ cannot cancel $\partial$. Thus (U) fails for
 $b=\partial$ and $s=x$.
 
-This obstructs the proof's requirement that the first $m$ admissible
-slots generate after localization, not the affine conclusion itself.
+This obstructs the first proof's requirement that the first $m$
+admissible slots generate after localization. It does not obstruct the
+bilateral alternative: the same anti-involution gives length $n$ to
+the left quotients $R/(Rx^n)$, so the opposite full-Ore theorem supplies
+(LTC). Section 1.1 therefore proves the affine conclusion for this
+localization despite failure of (U).
 For $C=k$, the tensor construction uses the larger denominator set
-$R\setminus\{0\}$ and is unaffected. A simultaneous two-slot argument
-under (RTC) alone remains open; the example does not prove (U) necessary
-for the theorem's conclusion.
+$R\setminus\{0\}$ and is also unaffected. Under regular right Ore and
+(RTC) alone, without (U) or the left generator and clearing properties
+used in Section 1.1, the prescribed-slot conclusion remains open here.
+The example does not refute that conclusion or prove (U) necessary.

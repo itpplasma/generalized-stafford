@@ -1,6 +1,6 @@
 # Generalized Stafford: live research state
 
-Updated: 30 October 2026. Private repository; work on `main`.
+Updated: 31 October 2026. Private repository; work on `main`.
 
 This is the sole live status authority. Earlier results, source boundaries
 and paused tracks remain in
@@ -23,8 +23,9 @@ conditions, without assuming that the image is projective or split.
 For the stated scalar extensions of simple domains, a short matrix-pivot
 argument gives maximum closed-fiber Goldie rank plus one globally, with
 no central-dimension or semilocality cost. A new abstract affine theorem
-retains arbitrary offsets and regular right factors using only unit
-approximation and prescribed-coset torsion compression. Exact dual columns
+retains arbitrary offsets and regular right factors using either unit
+approximation and right torsion compression, or left and right torsion
+compression over a bilateral Ore localization. Exact dual columns
 then give dimension-independent marked comparison when the primitive
 denominators are also left Ore.
 Unrestricted C1 and comparison beyond these hypotheses, human review
@@ -186,15 +187,45 @@ slots retain arbitrary affine constraints globally. No left Noetherianity
 or left Ore assumption is needed for this module-generation conclusion.
 Producing integral projective duals is a separate step below.
 
+There is also a bilateral proof that needs no unit approximation. Assume
+S is left as well as right Ore, retain the prescribed-offset right torsion
+property above, and assume every finitely generated left S-torsion module
+C and s in S admit y with C=R(sy). Left torsion here means
+T tensor_R C=0. Then the same q>=mu_T(M tensor_R T)+1 affine conclusion
+holds. The abstract proof again needs no field, Noetherianity or dimension.
+In fact the left input is needed only for the finite direct sums
+of left modules R/(R s_i), with a generator in a prescribed source s_q C.
+
+That left generator gives integral matrices D,U,W with D=diag(s_i)
+and WDU=1. For an actual row G of localized generators and prescribed
+offset row B, setting Y_0=(G-BU)W makes (B+Y_0D)U=G exactly in M.
+A left-cleared null row permits one more correction without changing G.
+Right torsion compression fills the quotient M/sum_i g_i R in its last
+prescribed slot. Thus the proof coordinates the generators integrally,
+without requiring any individual corrected slot to be a localized unit.
+
+A concrete producer is any left and right Noetherian ring with an
+infinite central field and regular full bilateral Ore set S, provided
+every nonzero right quotient R/sR has finite integer right Kdim and every
+nonzero left quotient R/(R s) has finite integer left Kdim. Applying the
+full-source theorem to R and its opposite supplies the two torsion inputs.
+These are separate side-specific dimension hypotheses. No simplicity,
+domain, tensor presentation or closed division-fiber condition is needed.
+The projective packing corollary applies under either affine route when
+the stated exact integral dual columns are available.
+
 Unit approximation is additional to torsion compression. For the first
 Weyl algebra R=A_1(k) in characteristic zero, write x,D for generators
 with Dx-xD=1 and take S={x^n:n>=0}. The full-Ore torsion theorem applies
 since R/x^nR has length n for n>0. Nevertheless D+ax is never a unit
 in T=k[x,x^(-1)][D;d/dx], for any a in R: it has positive D-order,
 whereas every unit has order zero. This refutes automatic unit
-approximation, not the conditional affine theorem or the same affine
-count under torsion compression alone. A simultaneous
-prescribed-slot argument without unit approximation remains open.
+approximation, not the affine conclusion. The opposite Weyl symmetry
+also gives the left quotient R/(R x^n) length n, so the bilateral proof
+now covers this localization despite failure of unit approximation.
+With only regular right Ore and prescribed-offset right torsion
+compression, the same affine count remains open: neither the left
+split matrix nor its integral null row has been supplied in that scope.
 
 The earlier classical comparison remains valid. If j is finite it gives
 mu_R(M)<=q(M)+j+1. For a J-prime p of C put
@@ -649,8 +680,9 @@ primitive-lifting boundary, the primitive matrix pivot and
 dimension-independent global Weyl bound,
 prescribed-right-tail spectrum generation and global Weyl comparison,
 the two-sided polynomial matrix pivot and right-Noetherian tensor localization,
-unit approximation, the abstract affine consumer and dimension-independent
-tensor comparison, the source-class extension, the Lorenz width example,
+unit approximation, the one-sided and bilateral abstract affine consumers,
+the left torsion split-frame construction and dimension-independent tensor
+comparison, the source-class extension, the Lorenz width example,
 prime-boundary compression, noncentral localization boundary,
 concrete Weyl/quantum applications, filtered adapters and partial lifting have
 independent mathematical model audits at their stated scopes.

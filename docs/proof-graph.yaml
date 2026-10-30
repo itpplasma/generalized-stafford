@@ -742,6 +742,34 @@ nodes:
       affine count under torsion compression alone.
     depends_on: [gst-unit-diagonal-approximation]
     source: relative-affine-generation.md
+  - id: gst-left-torsion-affine-frame
+    statement: >-
+      Suppose every finite direct sum of left modules R/(R s_i) has a
+      generator of the form s_q y for each prescribed s_q in S. Choosing
+      representatives u_i gives actual matrices D=diag(s_1,...,s_q),
+      U=[I_m; u] and W with WDU=I_m, where q=m+1. Prescribed-source
+      cyclicity of all finitely generated left S-torsion modules supplies
+      this condition when the denominators are units in the localization.
+      No field, Noetherianity or dimension enters the matrix construction.
+    depends_on: []
+    source: relative-affine-generation.md
+  - id: gst-bilateral-relative-affine-generation
+    statement: >-
+      For a regular bilateral Ore localization, prescribed-offset right
+      torsion compression and prescribed-source left torsion cyclicity give
+      any q at least mu_T(M tensor_R T)+1 integral affine generators with
+      arbitrary offsets and right factors in S. The integral split matrix
+      retains actual localized generators; a left-cleared null row permits
+      the final right torsion correction without changing them. Scalar unit
+      approximation, a field, Noetherianity and dimension are not consumer
+      hypotheses. Bilateral Noetherian full-Ore rings with an infinite
+      central field supply both torsion properties when all nonzero R/sR
+      have finite integer right dimension and all nonzero R/(R s) have
+      finite integer left dimension, by applying compression to R and R^op.
+      The two dimensions are separate assumptions; right torsion alone
+      does not supply this left split frame or its clearing.
+    depends_on: [gst-left-torsion-affine-frame, gst-relative-source-coset-absorption]
+    source: relative-affine-generation.md
   - id: gst-tensor-unit-approximation
     statement: >-
       Under the right-Noetherian tensor primitive-localization hypotheses,
@@ -763,13 +791,14 @@ nodes:
     source: relative-affine-generation.md
   - id: gst-relative-affine-column-packing
     statement: >-
-      Under scalar unit approximation and prescribed-slot relative torsion
-      compression, exact actual x_i in dP and Z_i:P to R satisfying
+      Under either the one-sided unit-approximation and right-torsion
+      hypotheses or the bilateral left-and-right torsion hypotheses, exact
+      actual x_i in dP and Z_i:P to R satisfying
       Z_i a x_l=c_i delta_il with regular c_i in S pack t prescribed
       generator slots into each affine endomorphism. For finite projective
       P, ceil((mu_T((P/dP) tensor_R T)+1)/t) affine blocks suffice.
       Neither projectivity of dP nor localized freeness is assumed.
-    depends_on: [gst-abstract-relative-affine-generation]
+    depends_on: [gst-abstract-relative-affine-generation, gst-bilateral-relative-affine-generation]
     source: relative-affine-generation.md
   - id: gst-global-tensor-exact-dual-frame
     statement: >-

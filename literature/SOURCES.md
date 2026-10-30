@@ -752,5 +752,40 @@ zero, but D+ax has positive order for every integral a in R. Thus the
 scalar unit-approximation hypothesis fails for this smaller denominator
 set, even though it holds for the full content denominator set in the
 tensor theorem. This refutes an automatic applicability inference; it
-does not refute the conditional affine theorem or the possibility of a
-simultaneous affine-slot theorem from torsion compression alone.
+does not refute the affine conclusion. The opposite Weyl symmetry also
+supplies left torsion compression, so the bilateral construction below
+covers this example. The purely right-sided torsion hypothesis remains
+insufficient for either proof as currently written; the conclusion in
+that scope is open.
+
+## Left and right torsion compression inspected 31 October 2026
+
+[Relative affine generation](../docs/relative-affine-generation.md)
+also has an elementary bilateral proof that does not use scalar unit
+approximation. A generator of the finite left torsion module
+direct_sum_i R/(R s_i), in a prescribed left source s_q, gives integral
+matrices D=diag(s_i), U and W with WDU=1. For a row G of actual
+localized generators and an arbitrary prescribed offset row B, the row
+Y_0=(G-BU)W satisfies (B+Y_0D)U=G in the original module. A common
+left denominator clears a null row Z with ZDU=0 and last entry c in S.
+Varying the correction along Z retains G while right prescribed-coset
+torsion compression fills the remaining quotient using the last tail
+c s_q. This proves the same one-additional-slot affine bound.
+
+The consumer needs regular bilateral Ore localization and the two stated
+torsion properties, without a field, dimension or Noetherian hypothesis.
+For a concrete full-Ore producer, apply the existing compression theorem
+to R and its opposite: R must be left and right Noetherian with an
+infinite central field; nonzero R/sR require finite integer right
+Gabriel--Rentschler dimension, and nonzero left R/(R s) require finite
+integer left dimension separately. No tensor, transcendental-direction,
+simple-ring or division-fiber condition is used. The earlier one-sided
+unit-approximation proof retains its weaker left-side assumptions in
+the tensor class.
+
+This composition uses elementary split matrices and left and right
+torsion compression. The Ferrand and Estes--Guralnick comparisons above
+remain relevant prior work, with their stated hypotheses preserved; no
+historical priority is asserted for the bilateral formulation. It does
+not establish the same affine theorem from right torsion compression
+alone or constrained comparison at varying fiber capacities.

@@ -41,9 +41,16 @@ make a localized generator matrix invertible; one final prescribed slot
 absorbs its torsion quotient. The abstract consumer requires only these
 two properties, without its own Noetherian, field or dimension hypothesis.
 The scalar extensions above supply both properties under their stated
-principal-quotient hypotheses. Unit approximation is an additional
-assumption: torsion compression alone does not imply it, as an explicit
-Weyl localization at powers of a coordinate shows.
+principal-quotient hypotheses. An alternative proof uses left and right
+torsion compression over a bilateral Ore localization. A left torsion
+generator gives a split integral matrix; a null row preserves the chosen
+generators while right torsion compression fills the last slot. This
+also covers bilateral Noetherian full-Ore rings with an infinite central
+field and finite left and right principal-quotient dimensions, without
+tensor or division-fiber assumptions.
+Unit approximation remains an additional property: the bilateral proof
+covers an explicit Weyl localization where it fails. The affine conclusion
+from right torsion compression alone remains open.
 
 A separate affine comparison theorem gives floor(n/r)+1 terms for every
 nonzero endomorphism of a finite projective module of quotient length n
