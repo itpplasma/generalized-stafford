@@ -243,8 +243,30 @@ nodes:
     depends_on: []
     source: primitive-ore-generation.md
   - id: gst-global-weyl-generation
-    statement: For Weyl algebras over commutative Noetherian Q-algebras of finite Krull dimension, the maximal-fibre rank plus maximal-spectrum dimension plus one bounds generation; semilocal bounds are sharp and vanishing fibre ranks imply cyclicity.
-    depends_on: [gst-primitive-weyl-structure, gst-weyl-finite-dimension, gst-relative-global-generation]
+    statement: For Weyl algebras over commutative Noetherian Q-algebras of finite Krull dimension, maximum closed-fibre Goldie rank plus one bounds generation sharply, without a central-dimension cost or semilocality. Singular and nonreduced coefficients are allowed.
+    depends_on: [gst-primitive-weyl-generator-equality, gst-weyl-finite-dimension, gst-relative-generation]
+    source: primitive-ore-generation.md
+  - id: gst-primitive-weyl-matrix-pivot
+    statement: >-
+      A finite Weyl matrix whose collective coefficient ideal is the whole
+      coefficient ring admits a PBW support-separated pairing uQv in the
+      primitive Ore set with first row entry u_1=1. Clearing right denominators
+      gives the same pivot for a matrix over the primitive localization that
+      is nonzero in every closed division fibre. Its image contains a free
+      rank-one summand of the ambient free module with an explicit free
+      complement of rank one less.
+    depends_on: [gst-primitive-weyl-ore, gst-primitive-weyl-structure]
+    source: primitive-ore-generation.md
+  - id: gst-primitive-weyl-generator-equality
+    statement: >-
+      Over any commutative Noetherian Q-algebra, without a finite dimension
+      assumption, every finitely generated module over primitive Weyl
+      localization needs exactly the maximum of its closed division-fibre
+      dimensions. A matrix pivot in the relation image removes one excess
+      generator at each step. Only right exactness of residue tensoring is
+      used. Constant-closed-rank finite projective localized modules are free
+      as a consequence, not an input.
+    depends_on: [gst-primitive-weyl-matrix-pivot]
     source: primitive-ore-generation.md
   - id: gst-primitive-quantum-ore
     statement: For a fixed scalar quantum torus with nondegenerate commutator bicharacter over an infinite field, coefficient projection and support translation give regular full primitive right Ore denominators over any commutative Noetherian coefficient algebra.

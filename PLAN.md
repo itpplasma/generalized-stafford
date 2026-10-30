@@ -20,6 +20,10 @@ Finite integer right module Krull dimension is sufficient. A separate
 gives the sharp uniform strict rank bound over simple bilateral
 Noetherian rings under the same field and regular-principal-quotient
 conditions, without assuming that the image is projective or split.
+For Weyl algebras of positive Weyl rank over commutative Noetherian Q-algebras of finite Krull
+dimension, a separate short matrix-pivot argument now gives the sharp
+global bound: maximum closed-fiber Goldie rank plus one, with no cost
+depending on central dimension or semilocality.
 Unrestricted C1 and comparison beyond these hypotheses, human review
 and formal verification remain open.
 
@@ -161,8 +165,28 @@ The finite principal-quotient hypothesis is still required.
 
 [Global Weyl generation](docs/primitive-ore-generation.md) covers
 A_n(C), n>=1, for every nonzero commutative Noetherian Q-algebra C of
-finite Krull dimension. The bound is independent of Weyl rank, and the
-semilocal overhead one is sharp. For n=0 classical Forster--Swan has no
+finite Krull dimension. Put q(M)=max_m dim_(D_m)(M tensor_R D_m), where
+D_m is the quotient division ring of the closed Weyl fiber at the
+maximal coefficient ideal m. The sharp global result is
+
+    q(M) <= mu_R(M) <= q(M)+1.
+
+It is independent of Weyl rank and central dimension, with no
+semilocality requirement. The new step is a primitive matrix pivot:
+two Poincare–Birkhoff–Witt (PBW) support shifts give a row u with first entry 1 and a column
+y in the relation image such that uy is a primitive denominator.
+The relation column splits off after localization, and ker u has an
+explicit free basis. Removing unnecessary generators proves
+mu_T(N)=max_m dim_(D_m)(N tensor_T D_m) for every finitely generated
+module over the primitive localization T, over any Noetherian C.
+This equality uses neither Warfield generation nor finite dim C.
+Finite central dimension remains in the integral theorem through
+the selected principal-quotient hypothesis of relative compression.
+The modules R^z direct_sum R/x_1R attain q(M)+1 globally.
+The earlier Warfield-based geometric bound remains a weaker valid
+comparison and a route for other scalar-extension classes; it is no
+longer needed for this Weyl consequence.
+For n=0 classical Forster--Swan has no
 additional Stafford generator. Primitive localization itself needs no
 finite Krull-dimension assumption on C.
 
@@ -488,6 +512,7 @@ The relative core, tensor-content theorem, singular-tail theorem,
 bounded Ore-torsion compression, prime affine generation, stratified
 generation, affine projective comparison, matrix-local comparison,
 simultaneous semilocal comparison,
+the primitive matrix pivot and dimension-independent global Weyl bound,
 the source-class extension, the Lorenz width example,
 prime-boundary compression, noncentral localization boundary,
 concrete Weyl/quantum applications, filtered adapters and partial lifting have

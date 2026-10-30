@@ -579,3 +579,33 @@ that field once its torsion hypothesis was supplied. The maximum of the
 local profile bounds is an existence bound; optimality for every profile
 and marked gluing over arbitrary positive-dimensional central spectra are
 not asserted. Human review and formal verification remain separate.
+
+## Primitive matrix pivots and global Weyl generation inspected 30 October 2026
+
+[Primitive Weyl localization](../docs/primitive-ore-generation.md#21-primitive-matrix-pivots)
+now admits an explicit free pivot in any matrix image nonzero at every
+closed division fiber. Two support shifts retain all PBW coefficients;
+the pairing row has first entry 1, giving a free complement directly.
+A right-exact presentation then removes excess generators without a
+Warfield dimension estimate. Relative full-Ore compression gives maximum
+closed-fiber Goldie rank plus one over Noetherian coefficient Q-algebras
+of finite Krull dimension, including nonlocal coefficients. The localization
+generator equality itself needs no finite central dimension. No
+commutative local-global theorem is applied to a noncommutative ring.
+
+The commutative support-separation ancestor is explicit in
+Gabber--Liu--Lorenzini, *Hypersurfaces in projective schemes and a moving
+lemma*, Duke Math. J. 164 (2015), Example 8.14, printed p.1263,
+DOI [10.1215/00127094-2877293](https://doi.org/10.1215/00127094-2877293).
+The [author PDF](https://www.math.u-bordeaux.fr/~qliu/articles/GLL2-Duke.pdf)
+was inspected. Proposition 8.13 attributes constant-rank projective
+freeness in that commutative setting to McDonald--Waterhouse, *Projective
+modules over rings with many units*, Proc. Amer. Math. Soc. 83 (1981),
+455--458, DOI [10.2307/2044095](https://doi.org/10.2307/2044095).
+These sources do not establish the stated Weyl matrix conclusion.
+The exact comparison with Estes--Guralnick, DOI
+[10.1016/0021-8693(82)90282-4](https://doi.org/10.1016/0021-8693(82)90282-4),
+and Ferrand, DOI
+[10.1016/0022-4049(82)90043-3](https://doi.org/10.1016/0022-4049(82)90043-3),
+remains to be completed from their full texts. Historical novelty, human
+review and new formal verification remain open.
