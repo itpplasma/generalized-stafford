@@ -195,12 +195,40 @@ These are ordinary generator results, not marked comparison theorems.
 ## 4. The remaining mathematical frontier
 
 The global Weyl benchmark and its tensor-class generalization are closed
-within the stated hypotheses. Universal C1 still requires genuinely
-noncentral prime-stratum compatibility, or a precise obstruction repairing
-the conjecture. Test its hypotheses on non-Morita simple-ring examples
-and on rings with linked nonsimple strata; do not describe all local
-compression theory as finished. The supplied Lorenz paper is a primary
-source for the tests, not a new published theorem of this programme.
+within the stated hypotheses. Two further written results narrow the
+noncentral frontier without establishing universal C1.
+
+[Prime-boundary compression](docs/prime-boundary-compression.md) applies
+to a prime right Noetherian ring R with an infinite central field. For
+regular d,a and finite integer Kdim(R/dR), every B admits H with
+
+    Ann_R(R/[dR+(B+Ha)dR]) != 0.
+
+Here Ann_R is the ordinary two-sided annihilator: the displayed right
+ideal contains a nonzero two-sided ideal. The proof retains finite
+admissible tests. Joining the dimension kernels with locally unfaithful
+torsion modules makes surviving cyclic section modules faithful, so
+denominator fullness is unnecessary. The finite descent still uses two
+recursive calls. It gives neither the identity with 1 for a general
+prime ring nor singular prime tails or global compatibility.
+
+[The noncentral localization boundary](docs/noncentral-localization-boundary.md)
+shows that no full right Ore localization of U(sl_2(k)), the enveloping
+algebra of the three-dimensional special linear Lie algebra over a
+characteristic-zero field k, can satisfy Goodearl's generic regularity
+condition on its J-spectrum. Full Ore localization preserves all simple
+Artinian matrix factors. The separating even-highest-weight family has
+odd dimensions and keeps the Cartan generator h regular at zero but
+singular at every member. This blocks a universal full-localization route to the classical generator
+bound; it is not a counterexample to C1 or relative compression.
+
+The first active gap is primewise affine basic-element compatibility with
+the torsion boundary, including simultaneous requirements at several
+primes. Generic module-coset constructions remain discovery candidates,
+not a proved compatibility theorem. Test the hypotheses on non-Morita
+simple-ring examples and linked nonsimple strata. The supplied Lorenz
+paper is a primary source for those tests, not a new published theorem
+of this programme.
 
 [Direct controlled lifting](docs/controlled-lifting-frontier.md) avoids
 the second recursive call when F_(e+1)(R/dR) has finite length, where
@@ -226,8 +254,9 @@ for the two generator theorems above.
 ## 5. Evidence, formal scope and next checks
 
 The relative core, tensor-content theorem, singular-tail theorem,
-concrete Weyl/quantum applications, filtered adapters and partial lifting
-have independent mathematical model audits at their stated scopes.
+prime-boundary compression, noncentral localization boundary, concrete
+Weyl/quantum applications, filtered adapters and partial lifting have
+independent mathematical model audits at their stated scopes.
 Human review, new Lean verification, semantic correspondence and
 originality remain open. Imported density, localization and
 Warfield--Goodearl generation retain their attribution in

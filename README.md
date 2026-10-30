@@ -18,6 +18,14 @@ assuming Morita equivalence to a domain. This does not prescribe a
 projective complement or establish the two-sided-spectrum bound for
 arbitrary Noetherian rings.
 
+For prime right Noetherian rings with an infinite central field, regular
+affine tails give compression to a quotient with nonzero ordinary
+annihilator when the fixed regular principal quotient has finite integer
+Krull dimension. Full denominators are unnecessary. A separate
+enveloping-algebra obstruction shows why full Ore localization cannot
+universally supply the classical generic regularity hypothesis. Compatibility
+between prime strata and their torsion boundaries remains open.
+
 The underlying Stafford identity, for prescribed nonzero elements d,a
 and an arbitrary element B of a ring R, asks for H,u,v in R with
 
@@ -40,6 +48,8 @@ open constructive and intrinsic targets.
 - [Content localization, scalar extension and the strict spectrum bound](docs/tensor-content-generation.md)
 - [Filtered scalar extensions, differential operators and symplectic applications](docs/filtered-tensor-applications.md)
 - [Singular source tails and strict simple-ring generation](docs/singular-tail-comparison.md)
+- [Prime-boundary compression through ordinary unfaithful modules](docs/prime-boundary-compression.md)
+- [The boundary of full Ore localization in noncentral rings](docs/noncentral-localization-boundary.md)
 - [Relative compression through full Ore denominators](docs/relative-full-ore-2026-10-30.md)
 - [Primitive Weyl localization and global generation](docs/primitive-ore-generation.md)
 - [Global generation for quantum tori over a Noetherian centre](docs/quantum-centre-generation.md)

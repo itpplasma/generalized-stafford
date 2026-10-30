@@ -119,21 +119,20 @@ survey does not discharge them.
   ideal proof keeps an essential prescribed first generator, giving
   prescribed-first two-generation for domains of Kdim 1. No S1 statement.
   Quotient kernels C_alpha, finite top length and cyclic-top lifting must be
-  credited to Robson and Gordon–Robson; escape with prescribed tails, affine
-  selection and synchronized/fixed-anchor descent are absent there.
+  credited to Robson and Gordon–Robson. The exact constrained affine
+  comparison is recorded below; these inspected statements alone do not
+  establish priority for our fixed-anchor conclusion.
   Report: `.lake/research/active/wave3-robson-full.md`.
 - **Categorical dimension descent is prior.** J. C. Robson,
   *Cyclic and faithful objects in quotient categories with applications to
   Noetherian simple or Asano rings*, LNM 545 (1976), 151–172, DOI
   [10.1007/BFb0080310](https://doi.org/10.1007/BFb0080310).
-  Only the publisher's [two-page preview](https://page-one.springer.com/pdf/preview/10.1007/BFb0080310)
-  was inspected: pp.151–152 use quotients by lower Krull dimension and describe
-  a cyclic submodule leaving a lower-dimensional quotient, yielding a
-  dimension-dependent generator bound. Pages 153–172 remain uninspected.
-  The full chapter's strongest lifting statements have neither been credited
-  nor excluded. Publisher metadata misidentifies the author as R. C. Robson;
-  the paper heading reads J. C. Robson. The finite-Krull candidate's originality
-  remains unresolved.
+  The complete supplied chapter has been inspected, superseding the earlier
+  two-page-preview boundary. It uses lower-dimensional quotients and cyclic
+  objects to obtain dimension-dependent generator bounds. The exact
+  ordinary-annihilator distinction and affine comparison are recorded below.
+  Publisher metadata misidentifies the author as R. C. Robson; the paper
+  heading reads J. C. Robson. Originality remains unresolved.
 - **Further ordinary-generator comparison.** R. M. Salem,
   [*Skew Polynomial Rings Satisfying R-Bnd Property*](https://www.emis.de/ft/52793),
   Portugaliae Mathematica 51 (1994), 63–69, defines ordinary torsion-generator
@@ -317,3 +316,52 @@ formal verification claim.
   progress. Acquisition does not establish that every such example meets
   the infinite-central-field and principal-quotient conditions, and no
   result of those tests is claimed as a new published theorem.
+
+## Prime-boundary and noncentral localization comparisons inspected 30 October 2026
+
+- **Robson's quotient annihilator is different.** In the complete supplied
+  chapter [Robson, LNM 545 (1976), pp.151--172](https://doi.org/10.1007/BFb0080310),
+  Definition 2.1, p.158, defines ann(FX) as the **sum** of the ordinary
+  annihilators Ann_R(Y) over representatives Y with FY isomorphic to FX;
+  F is the quotient functor. It need not equal Ann_R(X). Faithfulness
+  means ann(FX)=R_C, the largest kernel submodule of R (p.159), rather
+  than universally ann(FX)=0. Lemmas 2.5--2.6 require ideal invariance;
+  Example 2.7, pp.160--161, prevents dropping that hypothesis.
+- **Finite-top cyclicity is classical; the constrained endpoint needs its
+  own argument.** For the joined kernels in
+  [prime-boundary compression](../docs/prime-boundary-compression.md),
+  regard the kernels as localizing subcategories of all right R-modules.
+  Their section representatives have faithful nonzero submodules and R_C=0.
+  Robson Lemma 2.2(ii), p.158, therefore gives quotient faithfulness.
+  When a torsion object survives, the quotient image of R cannot have
+  finite length, since multiplication by each regular denominator gives
+  an isomorphic subobject and would otherwise kill every cyclic torsion
+  quotient. Proposition 4.2, pp.165--166, and Proposition 1.5, p.154,
+  then give finite-length torsion cyclicity in this quotient. This is a
+  classical consequence of the proved joined-category properties.
+  Definitions 1.2 and 1.4, pp.153--154, provide a cyclic representative
+  modulo the kernel; they do not specify an affine source or simultaneous
+  retained tests. Theorem 4.3, p.166, adds generators to remove successive
+  lower-dimensional remainders, giving m+1 for module dimension m below
+  the ring dimension and n+1 for ideals of simple rings of dimension n.
+  Theorem 5.4, p.171, retains n+1 under Noetherian Asano hypotheses.
+  These statements do not by themselves supply a quotient
+  R/[dR+(B+Ha)dR] with nonzero ordinary annihilator for specified regular
+  d,a and arbitrary B by choosing H. No complete classical
+  derivation of that constrained conclusion has been obtained here;
+  this does not establish originality or exclude such a derivation.
+- **Generic regularity has a quantified obstruction.**
+  [Goodearl, Section 2, p.89](https://msp.org/pjm/1986/122-1/pjm-v122-n1-p07-p.pdf#page=8),
+  defines it for a subset X of the two-sided prime spectrum: for every
+  prime Q, whether or not Q belongs to X, and every element x regular
+  modulo Q, there must be an ideal I strictly containing Q such that
+  x is regular modulo every P in X with Q contained in P and I not
+  contained in P. In the
+  [enveloping-algebra boundary](../docs/noncentral-localization-boundary.md),
+  take X to be the localized J-spectrum, Q=0 and x=h. The singular
+  even-highest-weight matrix factors survive all full right Ore
+  localizations and their kernels have zero intersection, contradicting
+  the required I. This excludes that route to Goodearl's generation
+  hypotheses; it refutes neither C1 nor patch continuity of normalized
+  ranks in Theorem 1.4, p.88. No novelty, human-review or formal gate is
+  closed by these comparisons.

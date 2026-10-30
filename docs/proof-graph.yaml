@@ -287,3 +287,47 @@ nodes:
     statement: For simple bilateral Noetherian R with an infinite central field and finite integer dimension of every nonzero regular principal quotient, singular-tail torsion generation and fractional Goldie capacity give mu_R(M) at most floor(rho(M)) plus one, with equality to the ceiling at nonintegral rank; this is ordinary unmarked generation.
     depends_on: [gst-singular-torsion, gst-goldie-fractional-capacity]
     source: singular-tail-comparison.md
+  - id: gst-prime-joined-strata
+    statement: >-
+      For prime right Noetherian R, the regular-torsion category's localizing
+      join of modules whose finitely generated submodules have nonzero ordinary
+      annihilator and modules locally below each integer Krull dimension has the
+      stated finite-filtration description; surviving cyclic section modules are
+      faithful, and finitely generated modules of finite integer Krull dimension
+      have finite length at their highest surviving stratum.
+    depends_on: []
+    source: prime-boundary-compression.md
+  - id: gst-prime-boundary-source
+    statement: >-
+      In these joined quotients, an infinite central field gives simultaneous
+      affine source selection and finite epic pencils without full denominators;
+      the affine tail is regular and the admissible right test tails are nonzero.
+    depends_on: [gst-prime-joined-strata]
+    source: prime-boundary-compression.md
+  - id: gst-prime-boundary-compression
+    statement: >-
+      For prime right Noetherian R with an infinite central field and fixed
+      regular d with finite integer right Krull dimension of R/dR, every regular
+      a and every B in R admit H in R such that dR+(B+Ha)dR contains a nonzero
+      two-sided ideal, retaining the stated finite admissible tests; a unit d
+      is immediate. The descent uses two recursive calls.
+    depends_on: [gst-prime-joined-strata, gst-prime-boundary-source, gst-relative-colon]
+    source: prime-boundary-compression.md
+  - id: gst-full-ore-artinian-capacity
+    statement: >-
+      For any ring R and right denominator set S of full elements s (RsR=R),
+      every simple Artinian quotient R/P survives unchanged in T=RS^(-1); all images of S
+      are units, PT is two-sided, and T/PT is isomorphic to R/P.
+    depends_on: []
+    source: noncentral-localization-boundary.md
+  - id: gst-noncentral-generic-regularity-boundary
+    statement: >-
+      For the enveloping algebra R=U(sl_2(k)) of the three-dimensional special
+      linear Lie algebra over a characteristic-zero field k, every right Ore
+      localization T at full regular denominators is a right Noetherian domain
+      whose J-spectrum fails Goodearl generic regularity: the Cartan generator h
+      is regular at zero but singular in the surviving matrix factors of even highest weight,
+      whose kernels have zero intersection. This obstructs the universal
+      full-localization route, without refuting the strict spectrum conjecture C1.
+    depends_on: [gst-full-ore-artinian-capacity]
+    source: noncentral-localization-boundary.md
