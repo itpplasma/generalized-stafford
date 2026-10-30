@@ -8,7 +8,7 @@ in [PLAN.history-through-2026-10-21.md](PLAN.history-through-2026-10-21.md)
 `011bb2cc75021d9dabff1bf10bf739f465bc1a3c`). Its results, source boundaries
 and paused tracks remain evidence, not a competing live plan.
 
-## 1. Current objective and 30 October result
+## 1. Current objective and 30 October results
 
 Seek a simpler proof of a more general relative basic-element theorem:
 compress full-denominator torsion in a fixed generator slot, then account
@@ -25,10 +25,14 @@ inferred from this working premise.
 
 The current relative argument is
 [Relative Stafford compression through full Ore denominators](docs/relative-full-ore-2026-10-30.md).
-**Status: complete written proof candidate, self-audited only; not a new
-independent model audit, not human-reviewed, not Lean-verified, and not an
-established novelty claim.** It develops an earlier relative-compression
-idea; the unavailable earlier proof packets are not audit evidence here.
+**Status: complete written proof with an independent mathematical model
+audit of Sections 2--6, including theorem A and its generator consequence.
+Not human-reviewed, Lean-verified or an established novelty claim.**
+The audit covers the restricted quotient categories, source selection,
+colon bound, finite fixed-anchor induction, torsion cyclicity and generator
+lifting. It does not audit Section 7's concrete Weyl adapter. The argument
+develops an earlier relative-compression idea; unavailable earlier proof
+packets are not evidence for this audit.
 
 ### Relative theorem A
 
@@ -50,7 +54,8 @@ S-torsion modules are cyclic and
 Gabriel quotients and their section modules stay inside the S-torsion
 category. R is not an object there, so F(R) is not used: source maps are
 epic module germs. An explicit subquotient proof of the mixed-anchor colon
-bound keeps its quotients S-torsion. These interfaces need independent audit.
+bound keeps its quotients S-torsion. These interfaces are included in the
+independent core audit.
 
 ### Local-centre theorem LC
 
@@ -73,27 +78,80 @@ The finite-dimensional qualification on local C is redundant by the
 [local dimension theorem](https://stacks.math.columbia.edu/tag/00KQ);
 removing it would simplify the statement, not extend its scope.
 
-The application checks S=R\mR: fullness by PBW coefficient extraction,
+The application checks S=R\mR: fullness by Poincare--Birkhoff--Witt (PBW)
+coefficient extraction,
 regularity through the m-adic layers, and Ore localizability by the
 classical polycentral-prime theorem. Nakayama is used over R S^-1, NOT
 over R. No flatness of M over C or generic openness of successful
 corrections is assumed. Tails must belong to S; a central nonunit tail
 gives an explicit negative control.
 
-**This does not prove global C1.** It does not glue different central
-maximal ideals, remove noncentral prime links, settle all ordinal
-strata, or solve comparison for arbitrary singular matrix inputs.
+### Global-centre Weyl generation
+
+[Primitive Weyl localization and global generation](docs/primitive-ore-generation.md)
+now gives the global bound for every nonzero commutative Noetherian
+Q-algebra C of finite Krull dimension and every finitely generated right
+M over R=A_n(C). For each maximal ideal m put
+
+    D_m=Frac(A_n(C/m)),
+    z_m(M)=dim_(D_m)((M/Mm) tensor_(A_n(C/m)) D_m),
+    j=dim MaxSpec(C).
+
+Here j is the dimension of the maximal spectrum with its Zariski topology,
+not the length of chains of maximal ideals. Then
+
+    sup_m z_m(M) <= mu_R(M) <= sup_m z_m(M)+j+epsilon_n,
+    epsilon_0=0,    epsilon_n=1 for n>=1.
+
+For n=0 the fibre count is dim_(C/m)(M/Mm), and the result is classical
+Forster--Swan. For n>=1 the derivation uses relative theorem A's generator
+consequence. The Weyl-specific localization and the global composition
+have independent mathematical model audits; A itself retains its status
+above. This is not new Lean, human-review or originality evidence.
+
+The proof uses classical generation after an explicit localization.
+An element is primitive when its PBW coefficients generate the ideal C.
+Separating PBW supports by right multiplication produces one such element
+in any right ideal whose collective coefficients generate C. These
+primitive elements form a regular full Ore set S, independently of A
+and without requiring finite Krull dimension of C. For T=RS^(-1), every
+primitive factor is D_m, and its J-primes (prime intersections of maximal
+ideals) correspond to those of C and are completely prime. The classical
+Warfield generator estimates in Goodearl's stated generality apply to T;
+relative compression adds one generator on return to R.
+
+This also proves sharp semilocal generation with j=0 for any finite number
+of central maximal ideals. No central flatness of M is assumed. Write
+J-Spec(C) for the primes that are intersections of maximal ideals and
+Jdim for the supremum of the numbers of strict inclusions in their chains.
+Thus Jdim(C)=j; the global-centre proof identifies these chains with chains
+of irreducible closed subsets of MaxSpec(C). For n>=1 the
+support-sensitive refinement is
+
+    mu_R(M) <= 1 + sup_{p in J-Spec(C), z_p(M)>0}
+                         [z_p(M)+Jdim(C/p)],
+
+where z_p(M)=dim_(D_p)(M tensor_R D_p),
+D_p=Frac(A_n(Frac(C/p))), and the empty supremum is zero.
+If all maximal-fibre ranks vanish, M is cyclic, even for a nonlocal centre.
+The n=0 case retains the sharper classical bound above.
+
+**Universal C1 remains open.** This result handles arbitrary central
+geometry in the stated Weyl class; it does not establish noncentral
+prime-stratum compatibility, all-ordinal descent or marked comparison.
 
 ## 2. Evidence and completion gates
 
 | Item | Status at this checkpoint | Remaining obligation |
 | --- | --- | --- |
-| Relative full-Ore theorem A | WRITTEN CANDIDATE; SELF-AUDITED | Independently reconstruct the restricted quotient category, epic-germ criterion, escape, second call and extraction. |
-| Local-centre theorem LC | WRITTEN CONSEQUENCE OF A | Independently audit PBW fullness, Ore regularity/localizability, dimension finiteness, local residue ring, lifting and sharpness. |
+| Relative full-Ore core, Sections 2--6 | INDEPENDENTLY MODEL-AUDITED WRITTEN PROOF | Human review, Lean implementation, semantic correspondence and priority remain open; the concrete adapter has separate evidence. |
+| Primitive Weyl localization | INDEPENDENTLY MODEL-AUDITED WRITTEN PROOF | Classical polycentral localization is an attributed input; no Lean, human-review or novelty claim. |
+| Local/semilocal and global-centre Weyl generation | INDEPENDENTLY MODEL-AUDITED CONSEQUENCES OF A | The relative core and these applications have distinct model audits; formal verification, human review and priority remain separate. |
+| Direct controlled lifting with finite higher quotient | INDEPENDENTLY MODEL-AUDITED PARTIAL RESULT | Construct the correction when the higher quotient is non-Artinian. |
 | Exact finite regressions | PASSED: 1,052 assertions | These check identities and examples, not abstract categories or universal correctness. |
-| New Lean implementation | NOT STARTED | Implement only in generalized-stafford-formal after the written audit; existing formal statements do not cover nonsimple relative R. |
+| New Lean implementation | NOT STARTED | The core written audit now permits scoped implementation in generalized-stafford-formal; existing formal statements do not cover nonsimple relative R. |
 | New semantic correspondence | OPEN | Independent concrete definitions of S-torsion, full denominator sets, local-centre Weyl algebras and residue rank. |
-| Novelty/priority | OPEN | Compare the relative statement and local-centre count against Stafford/Robson, general generator bounds and differential-operator literature. |
+| Novelty/priority | OPEN | Compare relative compression and its global-centre consequences against Stafford/Robson and the exact classical generator literature. Imported Warfield--Goodearl gluing is not new. |
 | Human review | OPEN | No human or editorial acceptance is inferred. |
 | Publication | DEFERRED | No submission, release or registration authorized/performed. |
 
@@ -104,10 +162,11 @@ extraction, certificates, module recovery, independent PBW multiplication,
 colon subquotients and activated pencils. A matrix negative control has
 quotient lengths 1,1,2: the colon maximum concerns Krull dimension, not length.
 
-## 3. Active frontier: compression and excision
+## 3. Active frontier after global Weyl generation
 
-Both targets below are **unproved**. Simplification requires an improvement
-lemma that does not hide the original Stafford theorem in an assumption.
+The global Weyl benchmark is now a written consequence of the accepted
+relative theorem. The remaining simplification problem requires a direct
+improvement step that does not hide that theorem in an assumption.
 
 ### Direct controlled lifting
 
@@ -120,10 +179,21 @@ e=Kdim(R/I)>=0 with I=dR+fdR, seek g in Ra and L in S such that
 and q_I gdL is epic in the e-th Gabriel quotient of S-torsion modules;
 q_I is the canonical source germ for R/I. A subsequent pencil f+lambda g
 must retain the prescribed tests.
-**First gap:** construct g,L directly with both the dimension bound and
-this epic top germ. Section 5 of A currently does so by a second recursive
-Stafford call. Its colon lemma and activated pencil then give strict
-dimension improvement while retaining f in B+Ra.
+[Direct controlled lifting](docs/controlled-lifting-frontier.md) now
+constructs g,L without invoking A when F_(e+1)(R/dR) has finite length;
+F_alpha is the Gabriel quotient killing dimensions below alpha. This
+condition holds if Kdim(R/dR)<=e+1, including ordinal e under the stated
+quotient machinery. Two simultaneous finite source tests supply exactly
+the colon and activated-pencil input, preserving the affine tail and
+old tests.
+
+The same note gives an A_3 example with simple residual R/I but
+non-Artinian F_1(R/dR). Thus finite higher length is not automatic, even
+under the existing finite-dimensional hypotheses.
+**First gap:** directly construct g,L with the dimension bound and epic
+top germ when this higher quotient is non-Artinian. Section 5 of A still
+uses a second recursive Stafford call there. A finite critical filtration
+at the ambient top does not close this lower-cutoff gap.
 
 Invoking the full affine theorem A is circular as a simplification:
 choose fdT in dR, L=Tad and a'=adTa; A at offset zero and tail a'
@@ -134,43 +204,44 @@ maximum bound, and finite top tests detecting strict descent, including
 at limit levels. Well-foundedness alone supplies none of these; composition
 length does not satisfy the needed maximum bound.
 
-### Fixed-source gluing over a global centre
+### Transport the mechanism beyond central Weyl strata
 
-Let C be any nonzero commutative Noetherian Q-algebra of finite Krull
-dimension, n>=0, R=A_n(C), and M any finitely generated right R-module.
-For every maximal ideal m of C put
+The former semilocal and global-centre benchmark is closed by the
+localization in Section 1, not by assuming local tuples glue. It preserves
+a global free-source generator count. Classical Warfield--Goodearl
+generation supplies the geometric cost; no new general excision theorem
+has been proved.
 
-    D_m=Frac(A_n(C/m)),
-    z_m(M)=dim_(D_m)((M/Mm) tensor_(A_n(C/m)) D_m).
+The reusable sufficient conditions are now explicit: a regular full Ore
+set with principal quotients of finite integer Krull dimension, and a localized ring
+with Artinian primitive factors, generic regularity on its J-primes and
+a controlled J-dimension. Verify these conditions in structural classes
+rather than treating the desired generator bound as a hypothesis.
+A quantum-torus adapter is being investigated; it is not promoted here.
 
-Let j be the Jacobson dimension, namely the dimension of MaxSpec(C)
-with its induced Zariski topology, not ordinary dim(C). The benchmark is
+Next, test a genuinely noncentral prime spectrum and determine which
+compatibility condition lets this localization mechanism survive, or
+produce a counterexample repairing C1. Marked free sources and projective
+complements remain separate data; ordinary generator counts do not settle
+anchored comparison. The Weyl--cusp kernel, nonflat specialization and
+disjoint successful parameter sets remain falsifiers for proposed stronger
+gluing statements.
 
-    mu_R(M) <= sup_m z_m(M)+j+epsilon_n,
-    epsilon_0=0,    epsilon_n=1 for n>=1.
-
-Start with semilocal C, where j=0, and finitely many central fibres.
-**First gap:** local q-generator surjections must yield one global
-surjection R^q -> M with the same free source. Descent of the target or
-of a projective source does not supply q global generators. Preserve
-integral relations and any specified columns; do not assume successful
-corrections are Zariski open. Test nonflat specialization, the Weyl--cusp
-kernel, disjoint successful parameter sets and projective complements.
-Local LC alone proves no simultaneous choice at different maximal ideals.
-
-After the semilocal test, seek an excision/basic-element theorem with an
-explicit geometric cost and derive this benchmark. Compare exact bounds
-and hypotheses with Stafford--Robson, Warfield, Swan and Coutinho before
-claiming a new theorem. Extend to noncentral two-sided prime strata only
-with a stated localization and compatibility interface, or repair C1
-using an obstruction exposed by a counterexample.
+Do not infer semilocality or radical containment for every central
+localization of T from its closed division-ring fibres. Swan's weaker
+central-localization criterion need not hold there. The successful bridge
+uses the primitive-factor and J-prime structure required by Goodearl.
 
 ### Validation and integration alongside discovery
 
-Independently reconstruct A's restricted quotient category, epic-germ
-criterion, escape, colon bound and second call, and LC's concrete adapter.
-Check the original Smith Ore input and generator literature; imported
-localization and filtered-dimension arguments retain their attribution.
+The relative core audit is complete; do not repeat it without changed
+premises. Preserve its Sections 2--6 scope alongside the independent
+localization, global-composition and partial-lifting audits. Next checks
+concern new structural adapters and faithful integration, followed by
+scoped formal implementation and its separate semantic correspondence. The supplied Warfield original has been read: its stronger standing
+hypotheses cannot replace Goodearl's explicit extension. Imported
+localization, generation and filtered-dimension arguments retain their
+attribution.
 Record the first failed implication and reopen its descendants while
 preserving valid work. Formalize an audited argument only in
 generalized-stafford-formal, with a separate semantic correspondence audit.
@@ -217,7 +288,8 @@ prime data rather than automatically by one-sided Krull dimension. The
 strict-count and sharper rounding variants, their classical fully bounded
 branches and the Goldie-torsion counterchecks are preserved in
 [the frontier note](docs/two-sided-dimension-frontier.md) and the history.
-LC is a sharply scoped nonsimple application, not a proof of universal C1.
+The global-centre Weyl theorem is a nonsimple central-spectrum case, not
+a proof of universal C1.
 
 U asks for sharp affine anchored comparison over arbitrary simple
 bilateral Noetherian rings, beyond integral Morita partners of S1 domains.
@@ -240,15 +312,16 @@ boundaries are preserved in the history and linked tracked documents.
 
 The candidate principle is:
 
-> Over a finite-dimensional Noetherian obstruction theory, torsion killed
-> by full Ore denominators can be absorbed in one extra generator. In
-> local-centre Weyl families, that excess is independent of the centre's
-> dimension and is sharply necessary.
+> Full-denominator torsion costs one generator to reconstruct. A suitable
+> full Ore localization exposes a separate classical geometric generation
+> problem. In Weyl families, the geometric cost is the maximal central
+> spectrum's dimension, and the reconstruction cost is sharp semilocally.
 
-The intended synthesis has two structural inputs: controlled relative
-compression and fixed-source excision with a quantified gluing cost.
-Recover existing Stafford and commutative generation results as explicit
-corollaries, and require a genuinely new, sharp consequence beyond them.
-Independent mathematical validation and a primary-source priority audit
-remain necessary for an established new principle. Neither a landmark
-claim nor universal nonlocal/noncentral gluing has been achieved.
+The current synthesis composes relative compression with classical
+Warfield--Goodearl generation after an explicit primitive localization.
+It recovers the sharp semilocal result and the global Weyl benchmark in
+one mechanism. Simplifying compression itself and extending the mechanism
+to noncentral strata remain mathematical tasks. Human review, formal
+verification with semantic correspondence and a primary-source priority
+audit remain necessary for an established new principle; no landmark or
+universal C1 claim is made.

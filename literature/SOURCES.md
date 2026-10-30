@@ -209,4 +209,52 @@ Theorem 3.10, gives a distinct stable-range theorem. These inspected primary
 sources establish that two-sided spectral overhead is already classical
 on that branch. The [precise comparison](../docs/two-sided-dimension-frontier.md)
 separates it from the still-open simple non-Artinian torsion-absorption step.
-The original Warfield generation papers have not been independently inspected.
+Warfield's 1980 *The number of generators of a module over a fully bounded
+ring* was subsequently supplied and inspected as recorded below; that
+reading supersedes its earlier acquisition boundary and is distinct from
+the cited cancellation paper.
+
+## Global-centre generation: exact inputs inspected 30 October 2026
+
+- **Polycentral localization.** Ardakov--Brown, *Primeness, semiprimeness
+  and localisation in Iwasawa algebras*,
+  [arXiv:math/0412401v1](https://arxiv.org/pdf/math/0412401v1), Section 3.6,
+  Proposition, pp.11--12, lifts classical right localizability across a
+  polycentral ideal I contained in a semiprime ideal P. For the Weyl
+  adapter over C_m take I=P=mA_n(C_m); the quotient is a Noetherian Weyl
+  domain, whose regular set is Ore by Goldie. The zero localized ideal's
+  Artin--Rees property is trivial. The authors credit the I=P case to
+  McConnell and cite Smith's Theorem 2.2. This is the classical input to
+  the primitive-denominator proof, independent of relative compression.
+- **Generation after primitive localization.** Goodearl's primary paper
+  linked above, Section 3(a)--(b), pp.92--93, explicitly gives both Warfield
+  estimates for right Noetherian rings whose right primitive factors are
+  Artinian and whose J-Spec satisfies generic regularity. The primewise
+  estimate uses Goldie generator count plus quotient J-dimension, with
+  contribution zero when the local count is zero; the uniform estimate
+  uses the largest primitive count plus J-dimension. Section 2, pp.90--91,
+  supplies generic regularity for a set of completely prime ideals.
+  The primitive Weyl localization has division-ring primitive factors and
+  completely prime J-primes, so these exact hypotheses, rather than fully
+  boundedness, are verified in
+  [the global-centre proof](../docs/primitive-ore-generation.md#5-global-generation).
+- **Original Warfield checked.** R. B. Warfield Jr., *The number of
+  generators of a module over a fully bounded ring*, J. Algebra 66 (1980),
+  425--447, DOI
+  [10.1016/0021-8693(80)90096-4](https://doi.org/10.1016/0021-8693(80)90096-4).
+  User-supplied publisher PDF acquired from Nextcloud;
+  `literature/pdfs/nextcloud/warfield1980-generators.pdf` and searchable
+  text are local and ignored. Its standing condition (*) on p.428 includes
+  right J-fully-boundedness, and Theorem 5, p.439, also assumes left Goldie
+  prime factors. These stronger assumptions are not silently dropped:
+  Goodearl's explicit extension is the applicability source for our
+  localized ring. Acquisition and these theorem checks imply neither
+  novelty nor formal verification of the resulting composition.
+- **Swan's alternative has a real boundary.** Swan, *The number of
+  generators of a module*, Math. Z. 102 (1967), 318--322, DOI
+  [10.1007/BF01110912](https://doi.org/10.1007/BF01110912), original pages
+  visually inspected. Theorem 1 permits replacing module-finiteness over
+  C by semilocality of the central localizations A_p and containment
+  pA_p in their Jacobson radicals for p in J-Spec(C). Weyl algebras and
+  their primitive localization cannot simply be assumed to satisfy that
+  condition. The global proof instead uses Goodearl's verified hypotheses.
