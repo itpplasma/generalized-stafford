@@ -102,6 +102,11 @@ generation now supplies finite-prime compatibility in full module cosets,
 and patch continuity closes the global bound under the main theorem's
 hypotheses. Unrestricted C1 remains open.
 
+Selecting a source to meet finitely many tests in full-Ore torsion
+quotients also works over finite central fields. The final descent argument
+retains the infinite-field hypothesis, so the full theorem is not extended
+to that scope.
+
 The underlying Stafford identity, for prescribed nonzero elements d,a
 and an arbitrary element B of a ring R, asks for H,u,v in R with
 

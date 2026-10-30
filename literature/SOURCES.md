@@ -789,3 +789,31 @@ remain relevant prior work, with their stated hypotheses preserved; no
 historical priority is asserted for the bilateral formulation. It does
 not establish the same affine theorem from right torsion compression
 alone or constrained comparison at varying fiber capacities.
+
+## Finite source selection over finite central fields inspected 31 October 2026
+
+[Relative full-Ore source selection](../docs/relative-full-ore-2026-10-30.md#31-finite-source-selection-over-any-central-field)
+now admits a proof over any central field. The restricted Gabriel
+quotients and critical section objects retain their classical framework.
+If a common annihilator of earlier germs also killed a new independent
+germ, adjunction would extend the resulting map across a finite
+semisimple object and express that germ in the earlier endomorphism-ring
+span. This contradiction gives annihilator separation. Full-denominator
+escape and finite affine avoidance then choose a correction while killing
+all earlier inputs exactly; over finite fields, finite-dimensional counting
+supplies the avoidance step. Ordinary simplicity of the section modules
+and unrestricted Jacobson density are not asserted.
+
+The lemma needs right Noetherianity, a central field, regular full right
+Ore denominators and the finite integer Gabriel test levels. It does not
+need finite dimensions of all selected principal quotients. If R/dR has
+finite length, the single stratum-zero test gives the fixed-anchor identity
+over any central field directly. If every selected R/sR has finite length,
+the elementary lifting argument also gives prescribed-slot torsion
+compression, cyclicity and the one-additional-generator bound. The case of
+arbitrary finite integer Krull dimension still retains the infinite central
+field. Activated descent uses a colon ideal depending on the correction, and a finite-field
+linear-algebra example makes its old scalar pencil fail at every scalar.
+That example is not a ring counterexample. The Robson quotient-category
+and critical-module precedents retain their attribution above; historical
+priority for this selection formulation is not established.

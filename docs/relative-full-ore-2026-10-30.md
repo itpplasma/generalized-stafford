@@ -17,6 +17,8 @@ and [fixed-anchor gluing](fixed-anchor-gluing.md), not a new claim of ownership
 of their source-selection or pencil arguments. The substantive change is to
 perform the dimension quotients **inside the Ore-torsion category**, and to
 use elements of its section modules instead of the undefined object F(R).
+Finite source selection also works over finite central fields, as proved
+in Section 3.1; the activated descent in Theorem A still requires infinitude.
 
 ## 1. Statements
 
@@ -181,6 +183,140 @@ apply T_L to any relation, then use the joint injection. For lambda!=0,
 
 The pencil lemma shows that v+lambda u is epic outside finitely many
 scalars. This does not lift a generator through an epimorphism.
+
+### 3.1. Finite source selection over any central field
+
+For this subsection only, allow the central field k to be finite. Retain
+right Noetherianity and the regular full right Ore set S. The torsion
+category, integer-stratum quotients and epic-germ criterion above are
+unchanged. The preceding rank-maximization and source-pencil argument
+remains an alternative under the standing infinite-field hypothesis.
+
+**Lemma.** For every finite list of admissible tests
+(e_i,V_i,q_i,z_i,b_i), every a in S and every B in R, there is H in R
+such that z_i+q_i(B+Ha)b_i is epic for every i, over any central field k.
+
+**Annihilator separation.** Let Q be simple in C_e, put W=G_e(Q) and
+E=End_Ce(Q), acting on the left. Every nonzero finitely generated
+submodule X of W has Kdim X=e. Indeed W has no nonzero L_e-submodule,
+so every nonzero X' contained in X has F_e(X')=Q=F_e(X). Hence
+F_e(X/X')=0 and Kdim(X/X')<e. In every descending chain of nonzero
+submodules all consecutive quotients therefore have dimension below e;
+a chain reaching zero has at most one further interval. The deviation
+definition gives Kdim X<=e, and F_e(X)!=0 excludes Kdim X<e.
+Consequently a simple section module from a lower stratum is killed by F_e.
+
+Take finitely many vectors w_j in simple section modules at strata at
+most e, and v in W. Identify isomorphic simple types at the same stratum.
+Suppose v is outside the E-span of the w_j of this Q-type, and set
+
+    K={r in R:w_j r=0 for every j}.
+
+Then vK!=0. Otherwise the assignment (w_1,...,w_n)r |-> vr defines
+an R-linear map from the cyclic tuple submodule L to W. This is an
+S-torsion module, so F_e applies to it. Exactness embeds F_e(L) into
+the finite semisimple sum of the same-stratum simple types; the lower
+strata vanish. Extend F_e of this map over that semisimple sum using
+a complement. Maps between distinct simple types vanish, and maps from
+Q to Q have coefficients in E. Adjunction and naturality of the section
+unit then identify the original map on L with that E-linear combination
+of the Q-type coordinate projections. At its generating tuple this says
+v is in the excluded E-span, a contradiction. This uses neither ordinary
+simplicity of W as an R-module nor an application of F_e to R.
+
+For any b in S and finite-dimensional E-space Y, vKb is not contained
+in Y. Choose r_0 in K with vr_0!=0 and apply the escape lemma to
+(vr_0)Rb. This lies in vKb because K is a right ideal. The k-linear map
+
+    K -> W/Y,          r |-> vrb+Y
+
+has infinite-dimensional image over k. Finite k-rank would place vKb
+in Y plus the E-span of finitely many lifts, contradicting escape.
+The central k-action lies in the centre of E, so Y is k-stable.
+
+**Finite affine avoidance.** A finite family of k-linear maps from a
+k-space K, each with infinite-dimensional image, has no finite union
+of prescribed fibres covering K. For finite k, write q=|k| and let n
+be the number of maps. Choose d with q^d>n, and choose a finite-dimensional
+subspace A of K on which every map has rank at least d, adjoining
+preimages of d independent image vectors for each map. Each nonempty
+bad fibre contains at most q^(-d)|A| elements of A, so their union
+misses A. For infinite k, finite avoidance of proper affine subspaces
+suffices. An empty family imposes no condition.
+
+**Construction of H.** For every simple type Q at a stratum e occurring
+in the tests, put E_Q=End_Ce(Q), W_Q=G_e(Q), and
+H_iQ=Hom_Ce(V_i,Q) for the tests at e. The maps
+
+    P_iQ:H_iQ -> W_Q,       h |-> G_e(h)(q_i)
+
+are injective by (3.1). Let U_Q be the finite E_Q-space spanned by
+their images and let
+
+    Z_iQ={G_e(h)(z_i+q_i B b_i):h in H_iQ},
+    t_i=a b_i in S.
+
+Each Z_iQ is a finite-dimensional E_Q-space. Choose an E_Q-basis of
+each U_Q and process these finitely many basis vectors in increasing
+order of stratum, with arbitrary type order within a stratum. Start H=0.
+
+For the current basis vector v of type Q, let K be the common right
+annihilator of all previously processed basis vectors. Annihilator
+separation gives vK!=0. For each test using this type set
+
+    Y_i=Z_iQ+span_EQ{w H t_i:w previously processed of type Q}.
+
+The maps K -> W_Q/Y_i, r |-> vr t_i+Y_i, have infinite k-rank.
+Finite affine avoidance chooses r in K with
+
+    v(H+r)t_i notin Y_i          for every such test i.
+
+Replace H by H+r. Earlier basis vectors w have wr=0, so every earlier
+value wHt_i is preserved exactly, including across other types and
+strata. The new image is independent of the earlier same-type images
+modulo each Z_iQ. Induction therefore makes right multiplication by
+Ht_i injective on U_Q modulo Z_iQ for every i,Q.
+
+For nonzero h in H_iQ, P_iQ(h) is nonzero and P_iQ(h)Ht_i is nonzero
+modulo Z_iQ, whereas G_e(h)(z_i+q_i B b_i) lies in Z_iQ. Their sum
+cannot vanish. Criterion (3.1) proves all the required epic tests. QED.
+
+**Corollary (finite-length principal quotients).** Over any central field,
+if d in S has R/dR of finite length, then for every a in S and B in R,
+
+    1=dU+(B+Ha)dV
+
+for some H,U,V in R. Indeed F_0 is the identity, X=R/dR has finite
+length and q=1+dR is epic. Apply the lemma to the single test
+(0,X,q,0,d), together with any retained tests, and source B+Ra.
+Then q(B+Ha)d generates X, giving the identity. Unit d is immediate.
+No activated pencil or dimension descent is needed.
+
+If every selected quotient R/sR has finite length, Corollary B and
+prescribed-offset torsion compression also hold over any central field.
+The elementary recovery in Section 6 proves cyclicity and the generator
+bound without another field assumption. For a cyclic S-torsion module
+C=qR with right annihilator I={r:qr=0}, choose d in I intersect S and write
+a prescribed element as beta=qB. The identity just proved gives
+q=(beta+(qH)a)dV. Thus C=(beta+ya)R with y=qH, for every prescribed
+beta in C and a in S. The zero module is immediate.
+
+This lemma does not remove the field hypothesis from activated descent.
+The linear-algebra pencil itself can fail at every scalar over finite k.
+Take a basis h_0,h_c (c in k^*) and independent vectors w_0,w_c in an
+infinite-dimensional k-space W. Define linear maps by
+
+    P_0(h_0)=0,       P_0(h_c)=w_c,
+    Q_0(h_0)=w_0,     Q_0(h_c)=-c^(-1)w_c,
+    T(w_0)=w_0,       T(w_c)=0,
+
+and extend T linearly to W. Then TP_0=0 and (P_0,TQ_0) is injective.
+But P_0+lambda Q_0 kills h_0 at lambda=0 and h_lambda at every
+nonzero lambda. This is a boundary for the scalar pencil, not a
+counterexample realized by a full-Ore ring. In Section 5 the relevant
+object F_e(R/J) depends on the already chosen correction g; the lemma
+does not select g against that future object while retaining the colon
+bound. Theorems A and B keep their infinite central field hypothesis.
 
 ## 4. A module-level mixed-anchor colon lemma
 

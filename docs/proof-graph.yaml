@@ -206,6 +206,25 @@ nodes:
     statement: Full denominators and an infinite central field give relative escape, epic-germ source selection and finite epic pencils inside the Ore-torsion category.
     depends_on: [gst-relative-strata]
     source: relative-full-ore-2026-10-30.md
+  - id: gst-field-free-relative-source
+    statement: >-
+      For right Noetherian R containing a central field of any cardinality
+      and regular full right Ore S, every finite list of epic-germ tests at
+      nonnegative integer Gabriel strata and every B in R, a in S admit
+      H in R such that B+Ha passes all tests.
+      Annihilator separation in simple section objects, ascending-stratum
+      processing and finite affine avoidance preserve all prior input germs
+      exactly. Finite-field counting replaces source-selection pencils.
+      No selected principal-quotient dimension is needed for this lemma.
+      For finite-length R/dR, one stratum-zero test gives the fixed-anchor
+      identity over any central field. If all selected principal quotients
+      have finite length, elementary torsion lifting gives prescribed-slot
+      compression, cyclicity and the one-additional-generator bound there.
+      Higher-dimensional activated descent remains open over finite central
+      fields; an exact
+      all-scalars-bad linear-algebra pencil is not a full-Ore ring counterexample.
+    depends_on: [gst-relative-strata]
+    source: relative-full-ore-2026-10-30.md
   - id: gst-relative-colon
     statement: The mixed-anchor colon subquotient bounds the intermediate quotient's Krull dimension by the maximum of the two input quotient dimensions.
     depends_on: []
