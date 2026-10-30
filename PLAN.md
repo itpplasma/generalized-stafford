@@ -426,37 +426,51 @@ Weyl symmetry, independently of the torsion compression argument.
 handles several residue components without paying for their number.
 Let R contain an infinite central field and let S be bilateral regular
 Ore denominators. Assume T=R[S^(-1)] is semilocal with residue
-T/Jac(T)=product_i D_i for finitely many division rings D_i, and retain
-the prescribed-offset S-torsion property with every tail in S.
-For a finite projective P put n_i=dim_(D_i)(P tensor_R D_i),
-r_i=rank_(D_i)(d_i), and t_i=rank_(D_i)(a_i d_i)>0, where subscripts
-denote residue maps. Every prescribed offset tuple then admits
+T/Jac(T)=product_i A_i for finitely many simple Artinian rings A_i.
+Require one actual idempotent f in T whose image is primitive in every
+A_i. For every finitely generated S-torsion C, prescribed b in C and
+integral e=cfs with c,s in S, require C=(b+ye)R for some y in C.
+For a finite projective P put n_i=length_(A_i)(P tensor_R A_i),
+r_i=length_(A_i)(im d_i), and t_i=length_(A_i)(im(a_i d_i))>0,
+where subscripts denote residue maps. Every prescribed offset tuple admits
 
     id_P=dU_0+sum_(j=1)^ell (B_j+H_j a)dU_j,
     ell=max_i ceil((n_i-r_i+1)/t_i).
 
-Neither localized freeness nor constant n_i is assumed. One column
-whose a-image is nonzero at every residue admits an exact integral
-dual after clearing a left denominator. Last-block inputs are retained
-inside that dual's kernel. A finite central pencil chooses the other
-endomorphisms to fill all residue quotients simultaneously. Changing
-only the reserved column then absorbs the torsion quotient without
-altering the integral submodule already generated. This proves the
-maximum of the local profile bounds, including when some t_i differ;
-no global openness of successful corrections or residue idempotent
-lifting is assumed.
+Neither localized freeness nor constant n_i is assumed. One localized
+column y_0 supported by f admits a dual F with F a y_0=f. Clearing
+denominators gives an integral dual Z and column x with Zax=cfs.
+This element may be singular and is never inverted. Last-block inputs
+are retained inside the exact kernel of Za. The projection onto that
+kernel proves its residue capacity is t_i-1 without flat residue
+reduction. Integral frame perturbations and finite central pencils fill
+all residue quotients simultaneously, even when a nonzero frame
+coordinate is singular. Changing only the reserved column absorbs the
+torsion quotient without altering the integral submodule already
+generated. No global openness of successful corrections is assumed.
+
+The common idempotent is an explicit hypothesis, not a consequence of
+semilocality. A sufficient producer of the torsion property is that R is
+right Noetherian, all selected nonzero R/sR have finite integer Krull
+dimension, and every element outside the finitely many primes
+ker(R -> A_i) is full. Finite central pencils verify the source-class
+closure, so prescribed-coset compression applies to the singular cfs.
+For division-ring residues take f=1; this recovers the earlier regular-tail
+semilocal theorem. For T=M_s(L), L local, take f=E_11.
 
 Weyl algebras of positive Weyl rank over arbitrary commutative
 Noetherian semilocal Q-algebras satisfy these hypotheses through their
-primitive full Ore set. Their finitely many closed fibers may have
-different profiles. When t_i=r_i for every i and q=max_i(n_i/r_i),
+primitive full Ore set. Their matrix rings satisfy the same theorem
+using scalar primitive denominators and f=E_11. Their finitely many
+closed fibers may have different profiles. When t_i=r_i for every i
+and q=max_i(n_i/r_i),
 the bound is floor(q)+1 terms and is exact at nonintegral q by the
 residue lower bound. Optimality for every possible profile is not
 asserted. This consumer uses the infinite central field for simultaneous
 rank selection; the earlier single-local consumer keeps its field-free
 abstract statement. Marked gluing over arbitrary positive-dimensional
-central spectra or multiple matrix residue blocks remains open beyond
-the stated theorems.
+central spectra, and removing the common-idempotent hypothesis for
+general semilocal localizations, remain open beyond the stated theorems.
 
 These are closed-residue ranks. The old Goldie marked-image equality
 criteria do not extend to them: over Q[epsilon]/(epsilon^2), the map

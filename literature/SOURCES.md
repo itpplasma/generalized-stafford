@@ -532,15 +532,26 @@ human review and formal verification remain separate.
 ## Simultaneous semilocal marked comparison inspected 30 October 2026
 
 [Semilocal projective comparison](../docs/semilocal-projective-comparison.md)
-uses one reserved column and its exact dual kernel. A projective lift of
-a residue functional gives the dual before clearing a left denominator.
+uses one reserved projective column and its exact dual kernel. The residue
+may be a finite product of simple Artinian rings. An actual idempotent in
+the localization, primitive in every residue component, is an explicit
+hypothesis. A projective lift of a residue functional gives the dual
+before clearing a left denominator.
 The resulting projection establishes the required kernel image after
 residue reduction; exactness of the residue tensor functor is not assumed.
 A maximum of finitely many residue ranks and central scalar pencils then
 select the integral endomorphisms simultaneously. The final torsion
 correction preserves the previously generated integral submodule exactly.
+The resulting integral pairing may be singular and is never inverted.
+For matrix residue components, the image of R is a prime Goldie order
+in the component by the classical-quotient converse of Goldie's theorem
+(Goodearl 1976, Corollary 3.36, printed p.100). Every nonzero submodule
+of a module over that quotient is faithful over the order: a nonzero
+annihilator ideal would contain a regular element. This supplies an
+integral frame perturbation even for a singular matrix coordinate.
+Morita corner functors then give the division-ring pencil argument.
 The proof does not claim that successful full corrections form an open
-parameter set, nor that residue idempotents lift. Projective lifting,
+parameter set, nor that arbitrary residue idempotents lift. Projective lifting,
 Nakayama and finite-dimensional central-pencil arguments remain classical
 inputs. Priority for this composition and its precise affine conclusion
 has not been established.
@@ -556,7 +567,11 @@ Ore. Coefficient extraction proves fullness and separated radical layers
 prove regularity. The finitely many Noetherian maximal ideals have finite
 heights, so the coefficient ring has finite Krull dimension; the filtered
 bound supplies principal-quotient finiteness. These checks allow singular
-and nonreduced coefficient rings.
+and nonreduced coefficient rings. For matrix rings use scalar primitive
+denominators and the common matrix idempotent E_11. Aggregate coefficient
+extraction proves fullness outside all residue-kernel primes. Finite
+central pencils verify source-class closure for that complement, and
+prescribed-coset compression supplies the required singular torsion tails.
 
 The new consumer retains the infinite central field for simultaneous
 rank selection. The earlier single-local abstract consumer did not need

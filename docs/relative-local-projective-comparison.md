@@ -545,9 +545,10 @@ No historical priority claim is made for their composition.
 Neither arbitrary ordinal torsion compression nor marked gluing across
 multiple simple residue components or central maximal ideals is proved
 here. A separate [simultaneous semilocal comparison theorem](semilocal-projective-comparison.md)
-handles finitely many division-ring residue components, with an infinite
-central field and the stated torsion property, by reserving one column
-and preserving its exact dual kernel. Left denominator clearing remains
+handles finitely many simple Artinian residue components, with an infinite
+central field, an actual common primitive idempotent and the stated
+torsion property, by reserving one column and preserving its exact dual
+kernel. Left denominator clearing remains
 a hypothesis. Human review,
 formal verification, semantic correspondence and novelty remain
 separate, as recorded in [the live plan](../PLAN.md).

@@ -41,11 +41,12 @@ coefficient rings give concrete applications. The notes distinguish
 residue ranks from Goldie quotient lengths; their integer equality
 criteria differ.
 
-For a semilocal localization with division-ring residue components, one
-reserved column gives simultaneous comparison at the maximum of the
-local rank bounds. It preserves all affine offsets and allows different
-rank profiles across the finitely many fibers. This includes Weyl
-algebras over arbitrary Noetherian semilocal coefficient Q-algebras.
+For a semilocal localization, one common projective column gives
+simultaneous comparison at the maximum of the local rank bounds.
+The residue factors may be matrix rings, with different rank profiles;
+the column's defining idempotent and the required torsion absorption are
+explicit hypotheses. This includes Weyl algebras over arbitrary
+Noetherian semilocal coefficient Q-algebras and their matrix rings.
 
 For prime right Noetherian rings with an infinite central field, regular
 affine tails give compression to a quotient with nonzero ordinary
