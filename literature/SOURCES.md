@@ -312,10 +312,9 @@ formal verification claim.
   The supplied publisher PDF is local and ignored at
   `literature/pdfs/nextcloud/lorenz1985-skew-group-k0.pdf`; its title page
   and abstract identify characteristic-p simple Noetherian examples not
-  Morita equivalent to domains. Tests against the new hypotheses are in
-  progress. Acquisition does not establish that every such example meets
-  the infinite-central-field and principal-quotient conditions, and no
-  result of those tests is claimed as a new published theorem.
+  Morita equivalent to domains. The characteristic-two quantum-torus
+  example is checked below against the comparison theorem's hypotheses;
+  no assertion about every example in the paper follows from acquisition.
 
 ## Prime-boundary and noncentral localization comparisons inspected 30 October 2026
 
@@ -450,3 +449,41 @@ it from the original stronger form. This source comparison supplies no
 bound on H, no selection rule for a prescribed power, and no identification
 with Stafford38's separate quantified result. Historical novelty, human
 review and formal verification remain unresolved.
+
+## Affine projective comparison inspected 30 October 2026
+
+[Affine projective comparison](../docs/affine-projective-comparison.md)
+uses the prescribed-offset torsion statement C=(b+ye)R for every finitely
+generated Goldie-torsion C and nonzero, possibly singular e. The prime
+affine theorem supplies exactly this statement on simple rings: its
+ordinary-unfaithful residual must vanish. Integral uniform-column
+reconstruction then uses bilateral Goldie localization to clear the
+dual maps on the left. This does not follow from a generator-count bound
+alone, nor require Morita equivalence to a domain. The earlier scalar-S1
+domain theorem retains its independent hypotheses. Uniform columns,
+projective lifting and finite-length prescribed-tail arguments remain
+classical methods; their assembly with the new torsion input does not
+establish historical priority.
+
+Lorenz's supplied paper, Example 1.8, p.46, Theorem 2.4, pp.47--48, and
+Example 2.5, p.48, give the characteristic-two two-generator quantum-torus
+crossed product, simplicity, Noetherianity, Goldie rank two and even
+projective Goldie lengths. The theorem's trace hypothesis is explicitly
+checked in Example 2.5. The base field F_2(lambda), with transcendental
+lambda, is infinite. For d=1+g the exact sequence
+0 -> dS -> S -> dS -> 0 gives quotient length one for dS; the even-length
+result excludes projectivity. Hence two ordinary terms are impossible.
+The comparison note gives a three-term certificate with the right
+multiplication order intact.
+
+[Gupta, arXiv:1409.6434v2, introduction and Theorem 5.1](https://arxiv.org/abs/1409.6434v2),
+records the Brookes commuting-subgroup criterion for the quantum torus's
+module Krull dimension. For xy=lambda yx with lambda of infinite order,
+commuting exponent subgroups have maximal rank one, so Kdim A=1.
+The original Brookes paper was not re-inspected. Since S is free of rank
+two as a right A-module, restriction gives Kdim(S_S)<=1. Thus this named
+example meets the comparison theorem's finite principal-quotient
+hypotheses, and every prescribed regular affine tail and offsets have
+anchored width exactly three. This is a source-checked example under the
+stated theorem, not a claim about every Lorenz construction. Human review,
+formal verification and novelty remain unresolved.

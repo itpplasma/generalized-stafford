@@ -31,6 +31,16 @@ forces A to be simple: a two-sided ideal containing q!=0 contains 1.
 The affine scalar identity implies the displayed S1 specialization;
 the proof needs only that specialization.
 
+The separate [affine projective comparison theorem](affine-projective-comparison.md)
+removes the domain and Morita-to-domain assumptions for simple bilateral
+Noetherian rings with an infinite central field and finite integer right
+dimensions of all nonzero regular principal quotients. It uses prescribed
+singular-tail torsion generation instead of scalar S1. Its Noetherian
+specialization has different hypotheses from the scalar-S1 theorem here.
+The abstract torsion-based consumer also covers this domain theorem,
+because Section 1 proves its torsion hypothesis. The equality criteria
+in Section 5 apply to both.
+
 ## 1. Prescribed-tail generation
 
 Prescribed-right-tail affine unimodularity is prior (Stafford 1977,
@@ -177,8 +187,9 @@ precisely when their restriction classes vanish in
 This follows from the Hom exact sequence and projectivity of P. Vanishing
 is required for at least one Theta. For a=I, splitting makes restriction
 onto, even with arbitrary offsets. For q=1 both criteria reduce to L=P.
-In the conditional domain/Morita scope, failure of the respective criterion
-forces exactly q+1 terms. A torsion-free quotient alone is insufficient:
+In the conditional domain/Morita scope and the separate affine comparison
+theorem's scope, failure of the respective criterion forces exactly q+1
+terms. A torsion-free quotient alone is insufficient:
 the marked isomorphism type and affine extension classes must also match.
 The spare slot (m-1)r>=n-r+1 in Section 2 absorbs residual torsion;
 at mr=n that slot disappears.
@@ -226,9 +237,11 @@ paths are local evidence, not tracked dependencies of the argument.
 
 The argument is written and independently model-audited; it is not
 human-reviewed or formally verified. Its general domain conclusion remains
-conditional on scalar S1. Unrestricted Conjecture U for simple bilateral
-Noetherian rings remains open: rational matrix units do not supply an
-integral projective generator with domain endomorphism ring and scalar S1.
+conditional on scalar S1. The separate affine projective theorem proves
+the same bound without Morita equivalence to a domain under its field
+and finite regular-principal-quotient hypotheses. Unrestricted Conjecture U
+for simple bilateral Noetherian rings outside the available torsion
+generation hypotheses remains open.
 No originality claim is made. Relative to Robson (1976) and Stafford (1976, 1977),
 the proposed additional content is the conditional integral affine bound
 floor(n/r)+1 and its marked-image equality criteria. [PLAN.md](../PLAN.md)

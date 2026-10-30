@@ -1,7 +1,9 @@
 # Stable finiteness does not make anchoring free
 
 This refutes the free-anchoring part of the programme's C2 conjecture.
-The strict-rank bound remains a separate open target.
+The [strict-rank upper bound](affine-projective-comparison.md) holds under
+the stated field and principal-quotient hypotheses; this example shows why
+its additional term can be necessary.
 
 ## 1. The ring, marked element and exact answer
 

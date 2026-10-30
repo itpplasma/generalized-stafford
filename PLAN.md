@@ -15,8 +15,13 @@ an infinite central field on any patch-closed prime spectrum containing
 all right primitive ideals and of finite chain height. Only selected factors
 that are not right fully bounded Noetherian require finite integer dimensions
 of nonzero regular principal quotients.
-Finite integer right module Krull dimension is sufficient. Unrestricted C1,
-marked comparison, human review and formal verification remain open.
+Finite integer right module Krull dimension is sufficient. A separate
+[affine projective comparison theorem](docs/affine-projective-comparison.md)
+gives the sharp uniform strict rank bound over simple bilateral
+Noetherian rings under the same field and regular-principal-quotient
+conditions, without assuming that the image is projective or split.
+Unrestricted C1 and comparison beyond these hypotheses, human review
+and formal verification remain open.
 
 ## 1. Relative compression: the common input
 
@@ -335,12 +340,39 @@ Well-founded minimality alone does not supply it or an all-ordinal proof.
 The complete relative proof retains its two-call finite induction; the
 bounded-torsion extremal proof still needs a second uniform optimization.
 
-Marked comparison remains separate. Conditional projective width for a
-rank-r endomorphism, r>0, of a rank-n projective over an Ore domain with
-scalar same-divisor compression gives floor(n/r)+1. A prescribed embedding
-and its projective complement contain information invisible to ordinary rank.
-The original free-anchoring C2 is refuted in M_2(A_1(Q)); its repaired
-comparison problem remains open. The C3 reconstruction, semiclassical
+Marked comparison now has a separate written theorem. Let R be simple
+bilateral Noetherian with an infinite central field and finite integer
+right Kdim(R/bR) for every regular nonunit b. For a nonzero finite
+projective P and nonzero d in End_R(P), put n=length_Q(P tensor_R Q)
+and r=length_Q((dP) tensor_R Q), where Q is the classical quotient ring.
+For every injective a and every prescribed list B_i, there are H_i,U_i
+with
+
+    id_P=dU_0+sum_(i=1)^ell (B_i+H_i a)dU_i,
+    ell=floor(n/r).
+
+[Affine projective comparison](docs/affine-projective-comparison.md)
+proves this without assuming dP projective, a split image or Morita
+equivalence to a domain. Singular-tail torsion compression supplies the
+exact prescribed-offset torsion generator needed by the earlier uniform
+column construction. Integral dual maps require left denominator clearing;
+the full affine theorem is not asserted under right Noetherianity alone.
+The abstract consumer needs only simple bilateral Goldie R and that
+torsion property. The earlier scalar-S1 Ore-domain theorem keeps its
+distinct hypotheses, which require neither Noetherianity nor a field.
+
+The rank lower bound is ceil(n/r); when n/r is nonintegral it is attained
+for every affine input. At integer n/r=q the answer is q or q+1, with
+the exact marked-image and affine-extension criteria in
+[projective anchored width, Section 5](docs/projective-anchored-width.md#5-exact-marked-image-criteria-at-integer-equality).
+For idempotents the unshifted comparison also follows under right
+Noetherianity alone from the corner generator counts. Lorenz's
+characteristic-two quantum-torus crossed product gives a nonprojective
+square-zero image with exact ordinary and anchored width three.
+The original free-anchoring C2 remains refuted in M_2(A_1(Q)); a
+prescribed complement contains information invisible to ordinary rank.
+Comparison without the stated torsion or denominator hypotheses remains
+open. The C3 reconstruction, semiclassical
 pole-order and quantization-simplicity tracks retain their historical
 scope and evidence levels. Their unresolved parts are not prerequisites
 for the generator theorems above.
@@ -349,7 +381,8 @@ for the generator theorems above.
 
 The relative core, tensor-content theorem, singular-tail theorem,
 bounded Ore-torsion compression, prime affine generation, stratified
-generation, prime-boundary compression, noncentral localization boundary,
+generation, affine projective comparison, the Lorenz width example,
+prime-boundary compression, noncentral localization boundary,
 concrete Weyl/quantum applications, filtered adapters and partial lifting have
 independent mathematical model audits at their stated scopes.
 Human review, new Lean verification, semantic correspondence and

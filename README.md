@@ -23,13 +23,15 @@ differential operators on smooth geometrically integral affine varieties,
 and suitable simple filtered quantizations over nonsimple coefficient
 rings. The notes state the exact structural and field hypotheses.
 
-A separate simple-ring theorem permits nonzero singular source tails while
-keeping the anchor regular. Under finite Krull-dimension hypotheses on
-regular principal quotients, it yields the strict ordinary generator count
-from normalized Goldie rank over bilateral Noetherian rings, without
-assuming Morita equivalence to a domain. This does not prescribe a
-projective complement or establish the two-sided-spectrum bound for
-arbitrary Noetherian rings.
+A separate affine comparison theorem gives floor(n/r)+1 terms for every
+nonzero endomorphism of a finite projective module of quotient length n
+whose image has quotient length r. It preserves an injective affine tail
+and arbitrary offsets over simple bilateral Noetherian rings with an
+infinite central field and finite integer dimensions of regular principal
+quotients. The image may be nonprojective and nonsplit; Morita equivalence
+to a domain is unnecessary. Nonintegral rank ratios attain the rank lower
+bound. At integral ratios, marked complements and affine extension classes
+decide whether the additional term is needed.
 
 For prime right Noetherian rings with an infinite central field, regular
 affine tails give compression to a quotient with nonzero ordinary
@@ -61,6 +63,7 @@ separate obligations. [PLAN.md](PLAN.md) gives exact status, including the
 open constructive and intrinsic targets.
 
 - [Main theorem: generation on a primitive-detecting prime spectrum](docs/stratified-generation.md)
+- [Affine projective comparison, singular images and exact marked criteria](docs/affine-projective-comparison.md)
 - [Prime affine generation and finite-prime fusion](docs/prime-affine-generation.md)
 - [Bounded compression for arbitrary regular Ore denominators](docs/bounded-torsion-compression.md)
 - [Content localization, scalar extension and the strict spectrum bound](docs/tensor-content-generation.md)

@@ -147,6 +147,49 @@ nodes:
     statement: Over a bilateral Ore domain with scalar S1, every finite projective has anchored width floor(n/r)+1, sharp, ceil(n/r) when r does not divide n, with integral Morita transfer.
     depends_on: [gst-compression]
     source: projective-anchored-width.md
+  - id: gst-affine-singular-torsion-generator
+    statement: >-
+      For simple right Noetherian R with an infinite central field and finite
+      integer right dimension of every nonzero regular principal quotient,
+      every finitely generated Goldie-torsion C, prescribed b in C and nonzero
+      possibly singular e admit y with C=(b+ye)R. The ordinary-unfaithful
+      residual supplied by prime affine compression is zero by simplicity.
+    depends_on: [gst-prime-singular-compression]
+    source: affine-projective-comparison.md
+  - id: gst-affine-projective-comparison
+    statement: >-
+      For a simple bilateral Goldie ring satisfying prescribed-offset nonzero-tail
+      torsion generation, every nonzero endomorphism d of a nonzero finite
+      projective P, injective a and prescribed offsets B_i admit an integral
+      identity id_P=dU_0+sum_i(B_i+H_i a)dU_i with floor(n/r)+1 terms, where n
+      and r are the quotient composition lengths of P and dP. No projectivity
+      or splitting of dP, or Morita equivalence to a domain, is required. The
+      preceding torsion producer supplies this for simple bilateral Noetherian
+      rings with an infinite central field and finite regular principal quotients.
+      Nonintegral n/r attains the rank lower bound; the existing marked-image
+      and affine-extension criteria decide q versus q+1 at integer n/r=q.
+    depends_on: [gst-affine-singular-torsion-generator, gst-projective-width]
+    source: affine-projective-comparison.md
+  - id: gst-right-corner-width
+    statement: >-
+      For a nonzero idempotent e in simple right Noetherian E with an infinite
+      central field and finite integer right module dimension, put B=eEe.
+      Ordinary width is mu_B(Ee), and anchored width is one plus mu_B((1-e)Ee).
+      Both lie between ceil(n/r) and floor(n/r)+1 for quotient lengths n of E
+      and r of eE, and coincide at the ceiling for nonintegral n/r. These
+      unshifted formulas also hold for von Neumann regular elements via dE=eE.
+    depends_on: [gst-intrinsic-spectrum-generation, gst-anchoring-obstruction]
+    source: affine-projective-comparison.md
+  - id: gst-lorenz-singular-image-width
+    statement: >-
+      In the characteristic-two Lorenz crossed product of the two-dimensional
+      quantum torus over F_2(lambda) by simultaneous inversion, d=1+g has
+      nonprojective square-zero image of quotient length one in a ring of
+      quotient length two. Ordinary width and every prescribed regular-tail
+      affine anchored width are exactly three. Lorenz's even projective
+      lengths exclude two terms; an explicit three-term certificate exists.
+    depends_on: [gst-affine-projective-comparison]
+    source: affine-projective-comparison.md
   - id: gst-exceptional-rank-two
     statement: The canonical quantization of (h+h*)/W is simple for every rank-two exceptional complex reflection group W=G_4..G_22, by a spherical degree obstruction, cyclic slices and Losev's total-asphericity criterion; S1 and the module package follow.
     depends_on: [gst-fixed-anchor]
