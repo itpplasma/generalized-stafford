@@ -1,12 +1,15 @@
 # Generalized Stafford
 
 Private research dossier on Stafford compression and module generation.
-The main theorem bounds generators by normalized Goldie rank and
-two-sided prime-chain dimension for left and right Noetherian rings
-with an infinite central field, finite classical dimension and finite
-integer module Krull dimension of every nonzero regular principal quotient in
-every prime factor. Its local count is the ceiling at right fully bounded
-Noetherian factors and the least integer strictly above rank elsewhere.
+The main theorem bounds generators by normalized Goldie rank and prime-chain
+height for right Noetherian rings with an infinite central field. One may
+select any patch-closed prime spectrum containing all right primitive
+ideals and of finite chain height. Only selected factors that are not
+right fully bounded Noetherian require finite integer module Krull dimension
+of their nonzero regular principal quotients. The local count is a ceiling
+at fully bounded factors or when finite module dimension equals remaining
+chain height, and the least integer strictly above rank elsewhere.
+The all-prime and right Jacobson spectra give canonical specializations.
 Finite integer right module Krull dimension of the ring is sufficient.
 Applications include enveloping algebras of all finite-dimensional Lie
 algebras in characteristic zero; simplicity is unnecessary.
@@ -57,7 +60,7 @@ originality, formal correspondence and the full constructive theorem remain
 separate obligations. [PLAN.md](PLAN.md) gives exact status, including the
 open constructive and intrinsic targets.
 
-- [Main theorem: generation from the two-sided prime spectrum](docs/stratified-generation.md)
+- [Main theorem: generation on a primitive-detecting prime spectrum](docs/stratified-generation.md)
 - [Prime affine generation and finite-prime fusion](docs/prime-affine-generation.md)
 - [Bounded compression for arbitrary regular Ore denominators](docs/bounded-torsion-compression.md)
 - [Content localization, scalar extension and the strict spectrum bound](docs/tensor-content-generation.md)

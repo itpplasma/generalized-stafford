@@ -10,9 +10,11 @@ frontiers. Commit and push completed mathematical checkpoints regularly.
 
 The objective is a simpler, more general theory explaining Stafford
 compression and its interaction with global module generation. The present
-written results establish a two-sided-spectrum generator bound for bilateral
-Noetherian rings with an infinite central field, finite classical dimension
-and finite-dimensional regular principal quotients in every prime factor.
+written results establish a generator bound for right Noetherian rings with
+an infinite central field on any patch-closed prime spectrum containing
+all right primitive ideals and of finite chain height. Only selected factors
+that are not right fully bounded Noetherian require finite integer dimensions
+of nonzero regular principal quotients.
 Finite integer right module Krull dimension is sufficient. Unrestricted C1,
 marked comparison, human review and formal verification remain open.
 
@@ -209,16 +211,25 @@ to a domain is assumed: singular-tail torsion generation fills unused
 fractional Goldie capacity. Left denominator clearing is used in this
 comparison, not in the right-Noetherian affine and torsion statements.
 These are ordinary generator results, not marked comparison theorems.
+The [right-sided affine construction](docs/prime-affine-generation.md#3-one-affine-element-at-normalized-rank-below-one)
+now gives the same ordinary count without left Noetherianity, as included
+in the theorem below.
 
-## 4. Generation from the two-sided prime spectrum
+## 4. Generation on a primitive-detecting prime spectrum
 
-[Stratified generation](docs/stratified-generation.md) has a complete
-written argument and an independent mathematical model audit. Let R be
-left and right Noetherian with an infinite central field. Assume its
-classical dimension cldim R, the largest length of a chain of strict
-two-sided prime inclusions, is finite. For every prime P, require every
-nonzero regular principal quotient of A_P=R/P to have finite integer
-right Gabriel--Rentschler dimension.
+[Stratified generation](docs/stratified-generation.md) now has right-sided
+local operations, numerical-equality ceilings and a right Jacobson refinement.
+The complete written theorem has an independent mathematical model audit.
+Let R be right Noetherian with an infinite central field. Select a
+patch-closed subset X of the two-sided prime spectrum
+containing every right primitive ideal, the annihilator of a simple
+right module. Assume finite chain height in X; write d_X(P) for the
+greatest number of strict inclusions in a chain in X starting at P.
+For every P in X whose factor A_P=R/P is not right fully bounded
+Noetherian (right FBN), require each nonzero regular principal quotient
+of A_P to have finite integer right Gabriel--Rentschler dimension.
+No principal-quotient dimension hypothesis is needed at FBN factors or
+at primes outside X, and finite ambient module dimension is unnecessary.
 
 For a finitely generated right module M set N_P=M/MP. Write
 Q_P=Q(A_P)=M_(s_P)(D_P), its Goldie quotient, with D_P a division ring,
@@ -232,25 +243,33 @@ it is not just positive-rank support or simple-quotient support.
 A ring is right fully bounded Noetherian (right FBN) if it is right
 Noetherian and every essential right ideal of each prime factor contains
 a nonzero two-sided ideal. Essential means meeting every nonzero right
-ideal nontrivially. Put lambda_P=ceil(rho_P) when A_P is right FBN and
-lambda_P=floor(rho_P)+1 otherwise. Then, with empty supremum zero,
+ideal nontrivially. Put h_P=ceil(rho_P) when A_P is right FBN or when
+Kdim(A_P)=d_X(P) is a finite integer, and h_P=floor(rho_P)+1 otherwise.
+Then, with empty supremum zero,
 
-    mu_R(M) <= sup_{P in Sigma(M)} [lambda_P(M)+cldim(R/P)].
+    mu_R(M) <= sup_{P in X intersect Sigma(M)} [h_P(M)+d_X(P)].
 
-In particular, the strict count floor(rho_P)+1 gives an upper bound over
-all two-sided primes under these hypotheses. The ceiling branch is
-structural: numerical equality of module and classical dimensions alone
-does not establish it for a factor that is not right FBN.
+For all two-sided primes, d_X(P)=cldim(R/P), the classical prime-chain
+dimension. This proves the historical numerical-equality ceiling branch
+under the stated principal-quotient and field hypotheses, including
+non-FBN factors. The right Jacobson spectrum, consisting of primes equal
+to the intersection of the right primitive ideals above them, is exactly
+their patch closure. Choosing it as X replaces classical dimension by
+right Jacobson chain dimension and gives a bound at least as strong.
+Right primitive ideals are not replaced by maximal two-sided ideals.
 
 [Prime affine generation](docs/prime-affine-generation.md) supplies
 ordinary-unfaithful quotients in every prescribed coset x+MJ whenever
 the normalized rank is below one and J is a nonzero ideal. Its torsion
 input permits singular nonzero affine tails. Finite-prime fusion in full
 module cosets preserves earlier fibre elements exactly. The global proof
-uses classical patch continuity and FBN local constancy to reduce only
-finitely many maximum-cost primes at each step. Thus primewise compatibility
+uses classical patch continuity, FBN local constancy and finite top-rank
+support at dimension-equality factors to reduce only finitely many
+maximum-cost primes at each step. Thus primewise compatibility
 with the torsion boundary is closed at this scope; fixed-last-source
-deletion at positive rank is not required.
+deletion at positive rank is not required. Common right denominators give
+the integral orthogonal products in the positive-rank affine operation;
+neither left Noetherianity nor left denominator clearing is needed.
 
 Finite integer Kdim R is a sufficient hypothesis for the theorem.
 An exhaustive nonnegative filtration with commutative Noetherian symbols
@@ -258,8 +277,11 @@ of finite integer dimension supplies it. In particular, every enveloping
 algebra U(g) of a finite-dimensional Lie algebra g over a characteristic-zero
 field satisfies the theorem, including nonsimple noncentral examples.
 The theorem recovers the commutative Forster--Swan formula and the strict
-simple-ring count. It asserts ordinary generation, without Stafford38's
-prescribed-power restrictions or a marked projective complement.
+simple-ring count. Earlier bilateral comparison theorems remain valid at
+their stronger hypotheses; the separate tensor-localization proof retains
+its own bilateral and fibre hypotheses. The new theorem asserts ordinary
+generation, without Stafford38's prescribed-power restrictions or a
+marked projective complement.
 
 ## 5. The remaining mathematical frontier
 
@@ -293,13 +315,13 @@ to the classical generator bound. The stratified proof uses patch
 continuity instead; the obstruction refutes neither C1 nor relative
 compression.
 
-The remaining generality questions are right Noetherian rings without
-left Noetherianity, prime factors with infinite-dimensional regular
-principal quotients, arbitrary ordinal dimensions and finite central
-fields. The historical ceiling branch based only on numerical equality
-Kdim(R/P)=cldim(R/P), without right FBN, remains unproved. No J-spectrum
-refinement is claimed. Positive-rank deletion using only a specified last
-source remains open, separately from the full-coset theorem used above.
+The remaining generality questions are selected non-FBN prime factors
+with infinite-dimensional regular principal quotients, arbitrary ordinal
+heights and rings without an infinite central field, including finite
+central fields. Neither finite ambient module dimension nor left
+Noetherianity remains a requirement of the new theorem. Positive-rank
+deletion using only a specified last source remains open, separately from
+the full-coset theorem used above.
 
 [Direct controlled lifting](docs/controlled-lifting-frontier.md) avoids
 the second recursive call when F_(e+1)(R/dR) has finite length, where

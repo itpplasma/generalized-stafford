@@ -390,7 +390,7 @@ nodes:
       ceiling when R/P is right fully bounded Noetherian and floor(rho_P)+1
       otherwise. Fully bounded means every essential right ideal of each prime
       factor contains a nonzero two-sided ideal. The weaker strict count over
-      all primes follows; numerical dimension equality alone gives no ceiling branch.
+      all primes follows. This FBN-only specialization makes no numerical-equality refinement.
     depends_on: [gst-prime-affine-cosets, gst-finite-prime-fusion, gst-classical-patch-generator-cover]
     source: stratified-generation.md
   - id: gst-stratified-finite-module-dimension
@@ -402,4 +402,68 @@ nodes:
       PBW therefore gives the theorem for U(g) of every finite-dimensional Lie
       algebra g over a characteristic-zero field. Simplicity is unnecessary.
     depends_on: [gst-stratified-generation, gst-finite-krull-producer]
+    source: stratified-generation.md
+  - id: gst-right-only-affine-operations
+    statement: >-
+      For prime right Noetherian A with an infinite central field, common right
+      denominators produce integral orthogonal products without left clearing.
+      If every nonzero regular principal quotient has finite integer right module
+      dimension, every coset a+NJ of a finitely generated module N of normalized
+      Goldie rank below one, with J a nonzero ideal, contains y with ordinary
+      annihilator of N/yA nonzero. Maximal localized cyclic length is selectable
+      without the dimension assumption. These local operations fuse over finite
+      prime families by corrections preserving earlier fibres exactly.
+    depends_on: [gst-prime-singular-compression]
+    source: stratified-generation.md
+  - id: gst-finite-top-rank-support
+    statement: >-
+      For right Noetherian B and finitely generated T of right module Krull
+      dimension at most the nonnegative integer e, only finitely many primes Q
+      have finite module dimension Kdim(B/Q)=e and positive normalized Goldie
+      rank of T/TQ. A finite critical filtration identifies each such Q with
+      an ordinary annihilator of one of its top critical factors.
+    depends_on: [gst-finite-krull-producer]
+    source: stratified-generation.md
+  - id: gst-numerical-equality-cost
+    statement: >-
+      On a finite-height patch-closed prime subset X, let d_X(P) be remaining
+      chain height. At a prime P with finite Kdim(R/P)=d_X(P), finite top-rank
+      support removes the integral-rank torsion exceptions and gives a strict
+      cost drop at proper descendants near P using the ceiling local count.
+      This does not assume FBN or unrestricted ceiling semicontinuity.
+    depends_on: [gst-finite-top-rank-support, gst-right-only-affine-operations, gst-classical-patch-generator-cover]
+    source: stratified-generation.md
+  - id: gst-right-primitive-patch-closure
+    statement: >-
+      The patch closure of the right primitive ideals is the right Jacobson
+      spectrum, the primes equal to the intersection of right primitive ideals
+      containing them. Quotient correspondence identifies its primes above P
+      with the right Jacobson spectrum of R/P, so remaining chain height is
+      right Jacobson dimension of that factor.
+    depends_on: []
+    source: stratified-generation.md
+  - id: gst-intrinsic-spectrum-generation
+    statement: >-
+      Let R be right Noetherian with an infinite central field and X a patch-closed
+      prime subset containing all right primitive ideals, of finite chain height.
+      Only for P in X with R/P not right FBN require finite integer right module
+      dimension of every nonzero regular principal quotient. Every finitely
+      generated M then satisfies mu_R(M) at most the supremum of h_P(M)+d_X(P)
+      over P in X whose fibre M/MP has zero ordinary annihilator over R/P, with
+      empty supremum zero. Here d_X is remaining chain height and h_P is the
+      ceiling of normalized Goldie rank when R/P is right FBN or has finite
+      Kdim(R/P)=d_X(P), and floor of that rank plus one otherwise.
+      The all-prime and right Jacobson spectra are canonical specializations;
+      the latter bound is at least as strong when both apply.
+    depends_on: [gst-right-only-affine-operations, gst-numerical-equality-cost, gst-classical-patch-generator-cover, gst-right-primitive-patch-closure]
+    source: stratified-generation.md
+  - id: gst-right-finite-module-dimension-generation
+    statement: >-
+      Finite integer right module Krull dimension of right Noetherian R with an
+      infinite central field supplies the intrinsic-spectrum theorem's height
+      and selected-factor hypotheses. Exhaustive nonnegative filtrations with
+      commutative Noetherian symbols of finite integer dimension suffice, hence
+      U(g) for every finite-dimensional Lie algebra g in characteristic zero.
+      Neither simplicity nor left Noetherianity is assumed by the theorem.
+    depends_on: [gst-intrinsic-spectrum-generation, gst-finite-krull-producer]
     source: stratified-generation.md

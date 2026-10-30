@@ -74,26 +74,35 @@ identified with the minimum number of some generating list.
 ## 4. Proved branch and remaining generality
 
 [Stratified generation](stratified-generation.md) proves the displayed
-strict-count bound when R is left and right Noetherian with an infinite
+strict-count bound when R is right Noetherian with an infinite
 central field, finite classical dimension and finite integer right
 Gabriel--Rentschler dimension for every nonzero regular principal quotient
-of every prime factor. Finite integer right module dimension of R is
+of every non-FBN prime factor. Here FBN means right fully bounded
+Noetherian. Finite integer right module dimension of R is
 sufficient. The stronger theorem restricts to faithful fibres and uses
-the ceiling count at right fully bounded Noetherian factors. It recovers
+the ceiling count at right FBN factors or factors whose finite module
+dimension equals classical dimension. This includes the historical
+numerical-equality branch without assuming FBN. It recovers
 commutative Forster--Swan and the strict simple non-Artinian count.
 
 The proof combines [prime affine generation](prime-affine-generation.md)
 in full module cosets, finite-prime fusion and the classical patch-cover
 argument. Continuity supplies a strict-count margin; the ceiling branch
-uses local constancy over the fully bounded factor. Generic regularity
+uses local constancy over a fully bounded factor or finite top-rank support
+at a dimension-equality factor. Generic regularity
 of the full spectrum is unnecessary, so the
 [enveloping-algebra obstruction](noncentral-localization-boundary.md)
 does not prevent this proof.
 
-The unrestricted right-Noetherian claim remains open beyond those field
-and dimension hypotheses. A ceiling branch from numerical equality of
-module and classical dimensions alone remains unproved outside the fully
-bounded setting. Neither fixed-last-source deletion at positive rank nor
+More generally, any patch-closed prime subset containing all right primitive
+ideals and having finite chain height can be used, with principal-quotient
+hypotheses only at its non-FBN factors. The right Jacobson spectrum is the
+patch closure of right primitive ideals. Its chain dimension gives a bound
+at least as strong as the all-prime bound, with the equality test using
+that same remaining chain height.
+
+The unrestricted right-Noetherian claim remains open beyond the field
+and dimension hypotheses. Neither fixed-last-source deletion at positive rank nor
 a marked projective comparison follows from the theorem. The complete
 Robson chapter and original Warfield generator theorem have now been
 inspected at the scopes recorded in [the source ledger](../literature/SOURCES.md);

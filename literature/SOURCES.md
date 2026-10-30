@@ -8,7 +8,7 @@ its exact edition and mathematical applicability still require inspection.
 | Source | Local copy / canonical identifier | Current evidence and next question |
 | --- | --- | --- |
 | Stafford, *Module structure of Weyl algebras* (1978) | `mailuefterl/nextcloud/stafford1978.pdf`; DOI [10.1112/jlms/s2-18.3.429](https://doi.org/10.1112/jlms/s2-18.3.429) | Imported. Compare exact original conclusions and Conjecture 3.8 with the three predecessor projects. |
-| Stafford, *Generating Modules Efficiently: Algebraic K-Theory for Noncommutative Noetherian Rings* / *On the Stable Range of Right Noetherian Rings* (1981) | `mailuefterl/nextcloud/stafford1981-generating-modules.pdf`, `stafford1981-stable-range.pdf` | Imported. Theorem 3.1 of *Generating modules efficiently* inspected in corpus text: mu(M) <= max_P[g(M,P)+Kdim(R/P)] over every Noetherian ring with Warfield's local count and one-sided Kdim, plus a prescribed-generator form; this is the predecessor C1 must strengthen. Verify versions and the 1983 corrigendum. |
+| Stafford, *Generating Modules Efficiently: Algebraic K-Theory for Noncommutative Noetherian Rings* / *On the Stable Range of Right Noetherian Rings* (1981) | `mailuefterl/nextcloud/stafford1981-generating-modules.pdf`, `stafford1981-stable-range.pdf` | Imported. Theorem 3.1 of *Generating modules efficiently* and Corollary 3.7 inspected: stable and ordinary generator bounds retain right module Krull dimension and an extra module-dimension term. The exact comparison and 1983 corrigendum scope are recorded below. |
 | Coutinho, basic-element methods | `mailuefterl/nextcloud/coutinho1991-basic-element.pdf`, `coutinho1995.pdf`, `coutinho1998.pdf` | Imported. Identify the exact dimension and locality hypotheses in each result. |
 | Hillebrand--Schmale, *Towards an effective version of a theorem of Stafford* (2001) | `mailuefterl/nextcloud/hillebrand2001.pdf`; DOI [10.1006/jsco.2001.0491](https://doi.org/10.1006/jsco.2001.0491) | Imported; title page and DOI inspected. Audit the algorithm and its source restrictions before claiming an improvement. |
 | Leykin, *Algorithmic proofs of two theorems of Stafford* | `mailuefterl/open-web/leykin-2004-algorithmic-proofs-stafford.pdf`; [arXiv:math/0204303](https://arxiv.org/abs/math/0204303) | Imported. Compare the PDF version with the published algorithm and identify required primitives. |
@@ -380,7 +380,7 @@ positive margin between rank and the next strictly larger integer suffice.
 
 Goodearl's fully bounded generic-regularity assertion on p.90 and
 Theorem 2.3, p.91, give local constancy on the prime spectrum of a right
-fully bounded Noetherian ring. The ceiling branch applies these results
+fully bounded Noetherian (FBN) ring. The FBN ceiling branch applies these results
 to the factor R/P itself, whose further prime factors remain fully
 bounded. It does not infer generic regularity of the ambient spectrum,
 or infer fully boundedness from equality of module and classical
@@ -391,10 +391,62 @@ two-sided-spectrum organization is claimed as new.
 The written theorem combines these imported inputs with
 [ordinary-annihilator prime affine generation and full-coset finite
 fusion](../docs/prime-affine-generation.md). Its local count uses the
-ceiling only at fully bounded factors and the strict normalized count
-elsewhere. [Bounded Ore-torsion compression](../docs/bounded-torsion-compression.md)
+ceiling at fully bounded factors or when finite module dimension equals
+remaining selected-spectrum chain height. The equality branch uses a
+separate finite top-rank support argument, not unrestricted ceiling
+continuity. Elsewhere it uses the strict normalized count.
+[Bounded Ore-torsion compression](../docs/bounded-torsion-compression.md)
 retains the Robson--Gordon dimension quotients and the preceding germ,
 pencil and colon arguments; its finite extremal formulation still uses
 a second uniform optimization. These compositions and their scoped model
 audits establish no historical originality, human-review approval, formal
 verification or correspondence with Stafford38's prescribed-power result.
+
+## Exact dimension and stable-generation comparison inspected 30 October 2026
+
+Stafford, *Generating modules efficiently* (1981), Theorem 3.1,
+pp.320,325--327, bounds stable generation using J-prime local counts
+plus right module Krull dimension and an additional module-dimension
+term; Corollary 3.7, p.327, gives the ordinary-generator consequence.
+The 1983 corrigendum, pp.294--296, repairs Proposition 4.2 and Theorem 4.5;
+it does not replace Theorem 3.1 by a classical-dimension theorem.
+[Stafford (1982), Theorem 1.6, p.76](https://doi.org/10.1007/BFb0092926),
+states the useful all-prime stable-generator form with local cost
+ceil(rho_P)+Kdim(R/P), where rho_P is normalized Goldie rank at the
+prime P, including the dimension term at rank zero.
+Theorem 2.6, pp.83--84, proves a version under weak ideal invariance;
+that extra hypothesis is not attached to Theorem 1.6's general attribution.
+
+When R has finite integer right module dimension, put m_P=Kdim(R/P)
+and d_P=cldim(R/P). For the numerical-equality-or-strict count, the old
+local cost minus the new one is zero if m_P=d_P. If m_P>d_P, it is
+m_P-d_P-1 at integral normalized rank and m_P-d_P at nonintegral rank.
+The FBN ceiling can improve this further. These comparisons do not
+authorize replacing module dimension by classical dimension in Stafford's
+theorem, or passing from an ordinary-generator bound to stable generation.
+Restriction to faithful fibres and the right Jacobson patch closure
+requires the new theorem's own quotient-stability and terminal arguments.
+Warfield's *The number of generators of a module over a fully bounded
+ring*, Theorem C and Theorem 2, pp.427,435, already supplies ceiling
+counts with J-dimension on its fully bounded branch; its standing
+condition (*) on p.428 retains right J-full boundedness, Artinian
+primitive factors and right Goldie J-prime factors. No unrestricted
+application of that theorem is made here.
+
+The stronger affine input has a separate stable-generation consequence.
+[Stafford (1978), p.435 and Conjecture 3.8, p.438](https://doi.org/10.1112/jlms/s2-18.3.429),
+defines stable cyclicity through deletion from every generating tuple
+with at least two entries.
+For torsion elements c,u in a simple ring under the affine theorem's
+field and principal-quotient hypotheses, the audited pair relation
+cR+uR=(c+uHe)R, for every prescribed nonzero e and a suitable H, gives
+exactly that deletion. Applied to two copies of R/dR it yields
+R=dR+HdR for nonzero d in a Weyl algebra, the original conjecture's
+affine form. This follows
+from the pair relation, not merely from the numerical generator bound.
+[Bellamy, arXiv:2510.19344v2, Section 3, p.6](https://arxiv.org/abs/2510.19344v2),
+records ordinary torsion cyclicity as open to his knowledge and distinguishes
+it from the original stronger form. This source comparison supplies no
+bound on H, no selection rule for a prescribed power, and no identification
+with Stafford38's separate quantified result. Historical novelty, human
+review and formal verification remain unresolved.

@@ -1,6 +1,6 @@
 # Affine generation modulo ordinary annihilators over prime rings
 
-Let $R$ be a prime left and right Noetherian unital ring containing an
+Let $R$ be a prime right Noetherian unital ring containing an
 infinite central field $k$. Assume that every nonzero quotient $R/dR$,
 with $d$ regular, has finite integer right Gabriel–Rentschler dimension.
 For a finitely generated right $R$-module $M$, let
@@ -44,9 +44,8 @@ $$
  \operatorname{Ann}_R\!\left(C/(x+he)R\right)\ne0.                 \tag{2}
 $$
 
-The torsion assertion requires only right Noetherianity, with the other
-stated prime, field and principal-quotient dimension hypotheses. Left
-Noetherianity is used to prove the positive-rank assertion in (1).
+Both assertions require only right Noetherianity, with the other stated
+prime, field and principal-quotient dimension hypotheses.
 Neither conclusion asserts actual generation over a general prime ring.
 If $R$ is simple, unfaithfulness forces the quotient to vanish, and the
 conclusions do give actual generation.
@@ -282,28 +281,49 @@ All arguments so far require only right Noetherianity.
 
 ## 3. One affine element at normalized rank below one
 
-Assume also left Noetherianity. Suppose $0<t=t(M)<s$, and fix
+Suppose $0<t=t(M)<s$, and fix
 $x\in M$ and a nonzero ideal $J$. Choose $j\in J\cap S$ and
 orthogonal primitive idempotents $E_1,\ldots,E_s$ of $Q$ whose sum
-is $1$. Right and left denominator clearing respectively give
+is $1$. We construct orthogonal pairs using only right denominators.
+For any finite list $a_i=b_is_i^{-1}\in Q$, a common regular right
+denominator exists: the right Ore property gives a common right multiple
+$su=tv\in S$ of any $s,t\in S$, with $u\in R$ and $v\in S$.
+Induction produces $c\in\bigcap_i s_iR\cap S$, and then every
+$a_ic$ lies in $R$.
+
+Apply this to $E_1,\ldots,E_s$, obtaining one $c\in S$ with
+$E_ic\in R$ for every $i$. Put $f_i=jE_ic\in J$. For each
+$\ell$, choose a right denominator $t_\ell\in S$ of
+$c^{-1}E_\ell$ and set
 
 $$
- 0\ne r_\ell\in R\cap E_\ell Q,\qquad
- c_\ell\in S\text{ with }c_\ell E_\ell\in R.
+ r_\ell=c^{-1}E_\ell t_\ell\in R,\qquad
+ e_\ell=f_\ell r_\ell=jE_\ell t_\ell\in R.
 $$
 
-Set $f_\ell=jc_\ell E_\ell\in J$ and
-$e_\ell=f_\ell r_\ell$. Then
+The common denominator cancels in the exact products
 
 $$
- f_\ell r_v=0\ (\ell\ne v),\qquad e_\ell\ne0,\qquad
+ f_i r_\ell=jE_icc^{-1}E_\ell t_\ell
+ =\begin{cases}e_\ell,&i=\ell,\\0,&i\ne\ell.\end{cases}
+                                                                    \tag{8}
+$$
+
+Since $c,j,t_\ell$ are units in $Q$, both $r_\ell$ and $e_\ell$
+are nonzero, and
+
+$$
+ r_\ell Q=c^{-1}E_\ell Q,\qquad e_\ell Q=jE_\ell Q,\qquad
  \operatorname{length}_Q(e_\ell Q)
- =\operatorname{length}_Q(r_\ell Q)=1.                            \tag{8}
+ =\operatorname{length}_Q(r_\ell Q)=1.
 $$
 
-The nonzeroness follows because $jc_\ell$ is regular and
-$E_\ell r_\ell=r_\ell$. The elements $e_\ell$ need not be
-idempotents in $R$.
+Indeed, left multiplication by $c^{-1}$ or $j$ is a right $Q$-linear
+isomorphism on the simple right ideal $E_\ell Q$. We do not need
+$r_\ell\in E_\ell Q$; its simple right span and (8) suffice.
+The elements $e_\ell$ need not be idempotents in $R$. This common
+right-denominator construction uses no left Ore condition or left
+denominator clearing.
 
 Identify elements of $M$ with their images only when taking spans in
 $M_Q$; no injectivity of $M\to M_Q$ is assumed. We choose
@@ -368,10 +388,19 @@ principal-quotient hypothesis and exactness of dimension prove the claim.
 No bound on $\operatorname{Kdim}(R)$ is used.
 
 Fix a positive integer $q$, put $E=M_q(R)$, and let $p$ be its
-$(1,1)$ matrix idempotent. The ring $E$ is prime and left and right
-Noetherian, with the same infinite central field. Its principal-quotient
-hypothesis follows by Morita equivalence. Indeed, for a regular matrix
-$A\in E$, its inverse exists in $M_q(Q)$, so
+$(1,1)$ matrix idempotent. The ring $E$ is prime and right Noetherian,
+with the same infinite central field. Its classical right Goldie quotient
+is $M_q(Q)$: a finite common right denominator for the entries of a
+matrix over $Q$ writes that matrix as $B(cI_q)^{-1}$ with $B\in E$
+and $c\in S$, where $I_q$ is the identity matrix. Each $cI_q$ is
+regular in $E$.
+
+Its principal-quotient hypothesis follows by Morita equivalence. A regular
+matrix $A\in E$ is invertible in $M_q(Q)$. Indeed, if it were
+singular, a nonzero matrix $X\in M_q(Q)$ with $AX=0$ could have
+its entries cleared by one regular right denominator $c$, giving a
+nonzero $X(cI_q)\in E$ annihilated by $A$, a contradiction.
+Consequently
 
 $$
  (E/AE)p\cong R^q/AR^q
@@ -558,7 +587,7 @@ would not justify (14). Comparable primes cause no difficulty; the
 reverse-containment order is what ensures (12).
 
 We next supply the local input from the affine generation theorem.
-Let $R$ be left and right Noetherian with an infinite central field $k$,
+Let $R$ be right Noetherian with an infinite central field $k$,
 and let $M$ be finitely generated. Fix a finite family of prime ideals
 such that every factor $A_P=R/P$ satisfies the principal-quotient
 dimension hypothesis: each nonzero $A_P/dA_P$, for regular $d\in A_P$,
@@ -576,7 +605,7 @@ ring, and $s_P$ is a positive integer. The rank here is that of the
 original factor module $M/MP$; the normalization is the composition
 length $s_P$ of the right regular $Q_P$-module.
 
-Every $A_P$ is prime and left and right Noetherian. The central field
+Every $A_P$ is prime and right Noetherian. The central field
 $k$ embeds into it, since its intersection with a proper ideal $P$ is
 zero. The module $N_P$ is finitely generated. Therefore (1) supplies
 (10) whenever the same fixed positive integer $q$ satisfies
