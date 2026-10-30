@@ -70,6 +70,7 @@ originality, formal correspondence and the full constructive theorem remain
 separate obligations. [PLAN.md](PLAN.md) gives exact status, including the
 open constructive and intrinsic targets.
 
+- [Differential stabilization and exact sphere-frame certificate](docs/differential-stabilization-2026-10-30.md) (conditional geometric classification; originality not established)
 - [Main theorem: generation on a primitive-detecting prime spectrum](docs/stratified-generation.md)
 - [Affine projective comparison, singular images and exact marked criteria](docs/affine-projective-comparison.md)
 - [Common matrix-local comparison and separate anchor and correction ranks](docs/relative-local-projective-comparison.md)
