@@ -353,3 +353,84 @@ Finite Krull dimension of \(C\) alone has not been shown to imply (K) for arbitr
 \(A\). The theorem makes no unrestricted primitive cost-one, universal C1, originality,
 formal-verification, semantic- correspondence or human-review claim. The independent
 Stafford38 manuscript and earlier Stafford results retain their own scopes.
+
+## 8. Simple quantum tori with Azumaya coefficients
+
+The theorem applies to simple quantum tori, with the positive homogeneous element
+chosen to be a unit. Let \(k\) be a field, \(d\geq2\), and
+\(q_{ij}\in k^*\) satisfy \(q_{ii}=1\) and \(q_{ij}q_{ji}=1\). Let \(A\) be the
+\(k\)-algebra on invertible generators \(x_1,\ldots,x_d\) with relations
+\(x_ix_j=q_{ij}x_jx_i\). For \(a\in\mathbb Z^d\), write
+\(x^a=x_1^{a_1}\cdots x_d^{a_d}\). Its commutator bicharacter is
+\[
+ \beta(a,b)=\prod_{i,j=1}^d q_{ij}^{a_i b_j},\qquad
+ x^ax^b=\beta(a,b)x^bx^a.
+\]
+Assume it is nondegenerate, meaning
+\(\operatorname{rad}\beta=\{a:\beta(a,b)=1\text{ for every }b\in\mathbb Z^d\}=0\).
+This forces \(k\) to be infinite: if \(e=|k^*|\) were finite, then
+\(e\mathbb Z^d\subseteq\operatorname{rad}\beta\). Thus the infinite central field
+premise of the integral conclusions is satisfied, in every characteristic.
+
+The ordered Laurent monomials \(x^a\) form a basis. Indeed, \(A\) is the iterated
+skew-Laurent extension in the order \(x_1,\ldots,x_d\), where the automorphism
+\(\sigma_j\) at stage \(j\) sends \(x_i\) to \(q_{ji}x_i\) for \(i<j\).
+These invertible diagonal scalings preserve all earlier relations, with convention
+\(x_jr=\sigma_j(r)x_j\). The same basis exists over every field extension \(L/k\).
+In the lexicographic order on \(\mathbb Z^d\), the largest exponent of a product
+of nonzero finite sums is uniquely the sum of their largest exponents, with nonzero
+coefficient. Hence \(A\otimes_k L\) is a domain for every \(L/k\).
+
+Conjugation by the generators shows that a central sum is supported in
+\(\operatorname{rad}\beta\), so \(Z(A)=k\). To prove simplicity, normalize a nonzero
+element of a two-sided ideal by a monomial unit and scalar so its constant coefficient
+is one. For any other exponent \(a\), choose \(b\) with \(\beta(b,a)\ne1\).
+Writing \(\operatorname{Ad}(x^b)(f)=x^b f(x^b)^{-1}\), the operator
+\[
+ \frac{\operatorname{Ad}(x^b)-\beta(b,a)\operatorname{id}}{1-\beta(b,a)}
+\]
+preserves the ideal and the constant coefficient, kills the \(a\)-term, and introduces
+no new exponents. Repeating leaves one, proving simplicity. Conversely a nonzero
+radical exponent yields a central nonunit \(1+x^a\): grade by a coordinate where
+\(a\) is nonzero and use additive homogeneous width. Thus nondegeneracy is exactly
+the simplicity condition. Give \(A\) the grading \(\deg x^a=a_1\) and take
+\(\tau=x_1\), a homogeneous unit of positive degree one.
+
+Let \(C\) be any nonzero commutative Noetherian \(k\)-algebra and \(B\) an Azumaya
+\(C\)-algebra, of possibly varying degree, and put \(R=A\otimes_k B\).
+The same skew-Laurent construction over \(C\), with each \(\sigma_j\) fixing \(C\),
+makes \(A\otimes_k C\) right Noetherian by the skew Hilbert basis theorem and
+localization. Section 2 then gives right Noetherianity of \(R\). All structural
+hypotheses of Section 1 are now verified. Its weighted rank openness, full regular
+right Ore set \(U\), localization with exhaustive closed fibres, and exact localized
+generator count (1) apply without a dimension bound on \(C\). Its integral generator
+bound, prescribed-coset assertion (2), and marked endomorphism identity (3) apply
+under (K). The intrinsic Goldie size \(g_{\mathfrak m}\) still divides the Azumaya
+degree \(s(\mathfrak m)\); it need not equal a matrix size of the coefficient fibre.
+
+Finite Krull dimension of \(C\) supplies (K) in this family. If \(n=\dim C<\infty\), then
+\(B\), finite over its central subring \(C\), satisfies
+\(\operatorname{Kdim}_B B\leq\operatorname{Kdim}_C B\leq n\).
+For the first inequality, right \(B\)-submodule chains are \(C\)-submodule chains;
+induction on finite commutative module dimension applies to their subquotients.
+Now write
+\[
+ R=B[x_1^{\pm1};\sigma_1]\cdots[x_d^{\pm1};\sigma_d],
+ \qquad \sigma_j|_B=\operatorname{id}_B,
+ \quad \sigma_j(x_i)=q_{ji}x_i\quad(i<j).
+\]
+Each stage is right Noetherian. For a right Noetherian coefficient ring of finite
+right Gabriel--Rentschler dimension and any automorphism, adjoining one skew-Laurent
+variable increases that dimension by at most one; see Goodearl--Lenagan (1984),
+[*Krull dimension of skew-Laurent extensions*, Part A, pp. 110–112](https://doi.org/10.2140/pjm.1984.114.109),
+especially the final paragraph of p. 112. This result allows noncommutative
+coefficients, so it iterates over \(B\) to give \(\operatorname{Kdim}_R R\leq n+d\).
+Every nonzero quotient \(R/uR\) consequently has finite integer dimension, proving
+(K) and hence all integral conclusions when \(\dim C<\infty\).
+
+Section 7 gives uniform sharpness with \(t=1+x_1\): for every integer \(z\geq0\),
+\(M_z=R^z\oplus R/(1+x_1)R\) has \(k(M_z)=z\) and \(\mu_R(M_z)=z+1\).
+Here \(1+x_1\) has positive homogeneous width although \(x_1\) is a unit; the
+sharpness assertion requires no dimension bound on \(C\). This application uses
+the common graded argument. Earlier crossed-product generation and its attribution
+are recorded in [Simple crossed products by free abelian groups](crossed-products.md).

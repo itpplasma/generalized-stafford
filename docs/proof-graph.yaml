@@ -1154,6 +1154,56 @@ nodes:
       dimensions nor the integral generation upper bound is used.
     depends_on: [gst-graded-azumaya-fibres]
     source: graded-azumaya-generation.md
+  - id: gst-graded-quantum-torus-hypotheses
+    statement: >-
+      Let k be any field, d>=2, and A the quantum torus on invertible
+      x_1,...,x_d with x_i x_j=q_ij x_j x_i, q_ij in k*, q_ii=1 and
+      q_ij q_ji=1. Assume the commutator bicharacter
+      beta(a,b)=product_(i,j) q_ij^(a_i b_j) on Z^d has radical zero.
+      Conjugation proves centre k and simplicity; the ordered Laurent
+      basis proves A tensor_k L is a domain for every field extension L/k.
+      The grading deg x^a=a_1 makes tau=x_1 a positive homogeneous unit.
+      Skew-Laurent iteration gives A tensor_k C right Noetherian for every
+      nonzero commutative Noetherian k-algebra C. Thus arbitrary Azumaya
+      C-algebras B satisfy the common graded hypotheses for R=A tensor_k B.
+      Nondegeneracy forces k infinite: if e=|k*| were finite, e Z^d would
+      lie in rad(beta). The infinite central field premise is therefore
+      satisfied in every characteristic, without an extra assumption.
+    depends_on: []
+    source: graded-azumaya-generation.md
+  - id: gst-graded-quantum-torus-finite-dimension
+    statement: >-
+      Under the quantum-torus hypotheses, if n=dim C is finite, the
+      finite central C-module B has Kdim_B B<=Kdim_C B<=n, by restriction
+      of submodule chains and induction on commutative module dimension.
+      Present R as d iterated skew-Laurent extensions of B, with each
+      automorphism fixing B and scaling prior generators by central q_ji.
+      Goodearl--Lenagan (1984), DOI 10.2140/pjm.1984.114.109, Part A
+      pp.110–112, allows any right Noetherian coefficient ring and
+      automorphism and raises finite integer right Gabriel--Rentschler
+      dimension by at most one. Thus Kdim_R R<=n+d and every nonzero
+      R/uR has finite integer dimension, proving (K). This supplies a
+      sufficient condition for the integral conclusions; localization
+      and exact localized generator counts need no dimension bound on C.
+    depends_on: [gst-graded-quantum-torus-hypotheses]
+    source: graded-azumaya-generation.md
+  - id: gst-graded-quantum-torus-application
+    statement: >-
+      The quantum-torus structural hypotheses instantiate the common
+      graded theorem, giving weighted rank openness, full regular right
+      Ore localization and its exact normalized closed-fibre generator
+      count for arbitrary nonzero commutative Noetherian C and Azumaya B.
+      The intrinsic Goldie size g_m divides the Azumaya degree s(m) and
+      is not identified with a coefficient-fibre matrix size. Under (K),
+      in particular when dim C is finite, all integral generator bounds,
+      prescribed affine slots and marked endomorphism identities follow
+      from that theorem without a separate quantum identity proof.
+      With t=1+x_1, its example M_z=R^z direct_sum R/tR has k(M_z)=z and
+      mu_R(M_z)=z+1 for every z>=0, independently of (K). Earlier
+      crossed-product generation and its attribution remain in
+      crossed-products.md; no originality conclusion is asserted.
+    depends_on: [gst-graded-quantum-torus-hypotheses, gst-graded-quantum-torus-finite-dimension, gst-graded-azumaya-generator-equality, gst-graded-azumaya-integral-consumers, gst-graded-azumaya-uniform-sharpness]
+    source: graded-azumaya-generation.md
   - id: gst-azumaya-weyl-graded-hypotheses
     statement: >-
       For any nonzero commutative Noetherian Q-algebra C and Azumaya

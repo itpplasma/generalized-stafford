@@ -38,9 +38,11 @@ the length of one whole free column; it does not assert primitive cost one.
 The scalar-extension class of simple domains supplies these hypotheses,
 so its global bounds need no central-dimension term or semilocality.
 A new [graded Azumaya theorem](docs/graded-azumaya-generation.md) supplies
-the common matrix-residue mechanism over any field; the Azumaya Weyl
-result is a short corollary. Its component arguments and the assembled
-theorem and corollary have independent mathematical model audits.
+the common matrix-residue mechanism over any field. Azumaya Weyl algebras
+and simple quantum tori with Azumaya coefficients are two applications.
+Its component arguments and the assembled theorem and Weyl corollary
+have independent mathematical model audits; the quantum-torus application
+has a separate independent structural and consumer-interface audit.
 Localization and exact normalized generator counts need no dimension
 bound or infinite field. Integral generation retains
 an infinite central field in the ring and finite integer dimensions
@@ -420,8 +422,7 @@ Finite degree decomposition assembles all conclusions componentwise.
 Without either integral hypothesis, R^z direct_sum R/(1+tau)R attains
 k=z and mu_R=z+1 for every integer z>=0, even if tau is a unit.
 Finite dim C alone is not asserted to supply the principal-quotient
-condition for arbitrary A. This theorem does not settle unrestricted C1
-or supply a new quantum adapter.
+condition for arbitrary A. This theorem does not settle unrestricted C1.
 
 [Azumaya Weyl generation](docs/azumaya-weyl-generation.md) is the short
 corollary with k=Q, A=A_n(Q), n>=1, tau=x_1 and R=A_n(B), where C is
@@ -439,6 +440,29 @@ endpoints. Finite dim C is sufficient in this Weyl case: the total-degree
 filtration gives Kdim_R(R)<=dim C+2n. The earlier sharp examples
 R^z direct_sum R/x_1R also remain valid without the integral dimension
 hypothesis. Finite clopen decomposition permits arbitrary Azumaya degree.
+
+The second application, [simple quantum tori with Azumaya coefficients](docs/graded-azumaya-generation.md#8-simple-quantum-tori-with-azumaya-coefficients),
+has an independent structural and consumer-interface audit. Let A have
+invertible generators x_1,...,x_d, d>=2, with x_i x_j=q_ij x_j x_i,
+where q_ij is in k*, q_ii=1 and q_ij q_ji=1. For ordered monomials
+x^a=x_1^(a_1)...x_d^(a_d), the commutator bicharacter beta is defined
+by x^a x^b=beta(a,b)x^b x^a for a,b in Z^d; assume
+rad(beta)={a:beta(a,b)=1 for every b}=0. This exact nondegeneracy gives
+simplicity and centre k; it also forces k infinite, since finite k with
+e=|k*| would put e Z^d in rad(beta). Thus arbitrary characteristic is
+allowed and the integral theorem's infinite central field premise holds.
+The ordered Laurent basis proves the domain condition after every field
+extension, and deg x^a=a_1 gives the positive homogeneous unit tau=x_1.
+For every nonzero commutative Noetherian k-algebra C and Azumaya C-algebra
+B, the common localization and exact generator count apply to R=A tensor_k B
+without a dimension bound on C. Integral conclusions retain (K), which
+finite dim C supplies: skew-Laurent iteration over B gives
+Kdim_R R<=dim C+d by [Goodearl--Lenagan (1984), Part A, pp.110–112](https://doi.org/10.2140/pjm.1984.114.109).
+The intrinsic Goldie size is not identified with a coefficient matrix size.
+[Uniform sharpness](docs/graded-azumaya-generation.md#7-sharpness-without-the-integral-hypotheses)
+gives overhead one using 1+x_1, without (K).
+Earlier [crossed-product generation and its attribution](docs/crossed-products.md#relation-to-earlier-generation-theorems)
+remain separate; this application uses the common graded proof.
 
 The [quaternion example](docs/azumaya-rank-frontier.md#2-ordinary-composition-rank-need-not-be-open)
 remains an obstruction to unweighted rank openness: over Q[t,t^(-1)],
@@ -1072,6 +1096,10 @@ homogeneous matrix nondecrease lemma, density and weighted rank descent,
 global localization and consumers, and uniform sharpness. Those audits
 retain their named imported premises. The assembled theorem and shortened
 Weyl corollary have also passed independent mathematical composition review.
+The second application to simple quantum tori with Azumaya coefficients
+has an independent audit of its structural hypotheses, arbitrary field
+extensions and Noetherian bases, finite-dimensional-base implication (K),
+consumer interface and 1+x_1 sharpness.
 Human review, new Lean verification, semantic correspondence and
 originality remain open. Imported density, localization
 and Warfield--Goodearl generation retain their attribution in
@@ -1087,8 +1115,8 @@ The [formal repository PLAN](https://github.com/itpplasma/generalized-stafford-f
 remains the authority for executable verification. Its existing
 commutative-symbol, finite-deviation/at-most-omega fixed-anchor and
 conditional projective-width results are not verification of these new
-nonsimple tensor, graded Azumaya or its Weyl corollary, singular-tail,
-bounded-torsion or stratified theorems.
+nonsimple tensor, graded Azumaya or its Weyl and quantum-torus applications,
+singular-tail, bounded-torsion or stratified theorems.
 Lean belongs only there;
 implement audited lemmas with a separate semantic correspondence check.
 [docs/proof.md](docs/proof.md) and [docs/proof-graph.yaml](docs/proof-graph.yaml)
