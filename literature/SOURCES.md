@@ -988,3 +988,35 @@ The exact marked-width formula is a new written composition in this
 dossier. The present source check does not establish historical priority
 for that formula, its Picard special case, or the finite-data applications.
 
+
+## Arbitrary-ordinal affine extraction inspected 31 October 2026
+
+Gary Brookfield, *The length of Noetherian modules*, primary author-hosted
+text: <https://www.calstatela.edu/sites/default/files/length.pdf>.
+Theorems 4.1 (printed p.17), 4.6 (p.18), 4.10 and its criticality discussion
+(p.20), Lemma 5.2 (p.21), and Theorem 5.8 (pp.27--28) were read directly.
+The paper uses left modules; the application here is to the opposite ring.
+Semiadditivity and extraction of a last Cantor term are modular-lattice
+facts and also apply to Noetherian objects in the Gabriel quotient.
+Theorem 5.8 already proves an unconstrained cyclic submodule of maximal
+ordinal length for simple Noetherian rings. It does not identify that
+submodule with the whole module. The new note
+[affine ordinal length](../docs/affine-ordinal-length-2026-10-31.md) retains
+an arbitrary offset and nonzero tail using regular annihilators, and gives
+a separate prime intrinsic version. No priority claim for this refinement
+or proof of the unrestricted Stafford identity follows.
+
+Quadrat--Robertz's author page currently links to RR-8225, version 2
+(4 March 2013), not directly to the journal typesetting:
+<https://who.rocq.inria.fr/Alban.Quadrat/OreModules/Stafford.pdf>.
+Definition 3, Eq. (6), Lemma 4 and Eqs. (7)--(8), printed pp.14--15,
+were read directly. Their very-simple hypothesis is a three-to-two
+reduction with two correction sources; it is not the fixed-first-affine
+one-source law in this mandate. The source cannot be used to assume that
+law for every simple Noetherian ring.
+
+The official Stafford 1982 and Robson 1976 chapter pages, and the
+Goodearl--Warfield appendix endpoint, were checked in this pass, but the
+complete texts were not newly accessible through those endpoints. Their
+older recorded primary-source audits above are retained with their dates;
+metadata or a paywalled preview is not recorded as a fresh full-text read.

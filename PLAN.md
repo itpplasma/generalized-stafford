@@ -128,6 +128,42 @@ freeness of finite projectives of rank at least two and K0=Z. Classical
 finite-Weyl inputs retain their attribution. This does not prove that an
 arbitrary Noetherian ring admits eligible stages.
 
+### 2.6 Field-free affine extraction at arbitrary ordinal dimension
+
+The [affine ordinal-length theorem](docs/affine-ordinal-length-2026-10-31.md)
+proves a new-to-this-dossier refinement of Brookfield's classical maximal-length
+cyclic-submodule argument. For every finitely generated Goldie-torsion module C
+over ANY nonzero simple right Noetherian ring, every x in C and every nonzero a,
+there is h in C such that
+
+    ell((x+ha)R)=ell(C).
+
+The induction is on the FINITE number of terms in the Cantor normal form of
+ordinal length, so no finite Krull dimension or central-field hypothesis is
+used. For a prime right Noetherian ring the same equality holds after the
+ordinary-unfaithfulness Gabriel quotient F. The corrections are actual module
+elements; no arbitrary section endomorphism is lifted. A correction can also
+be constrained to any submodule having the full (ordinary or intrinsic)
+ordinal length, preserving the original element modulo that submodule.
+
+At the exact fixed anchor this gives
+
+    ell((dR+(B+Ha)dR)/dR)=ell(R/dR),
+
+and consequently a residual of strictly smaller ordinal dimension when the
+original quotient is nonzero. The intrinsic prime analogue has the same
+scope. This is ONE-STEP reduction, not unrestricted exact compression or TA.
+The explicit A_2 example in the note has a proper cyclic submodule isomorphic
+to the whole original quotient, so equal ordinal length cannot be promoted
+to equality of modules. Nor does the result provide the uniform auxiliary
+bound needed by the existing two-call descent.
+
+The ordinary and prime proofs received independent adversarial model checking
+of ordinal arithmetic, finite termination, multiplication order, faithful
+sections and integral witness selection. The small PBW checker passes its
+ordered identities and four negative controls. No Lean build, human review,
+or historical-priority claim is supplied by this result.
+
 ## 3. Completed corollaries and geometric certificates
 
 ### Independent constructive branch now incorporated
@@ -232,7 +268,12 @@ All-divided-power results in characteristic p are not statements about ordinary 
 
 **Open U1: arbitrary-prime TA and unrestricted C1.** The first missing implication is a scalar certificate dR+HadR containing a nonzero two-sided ideal for arbitrary non-FBN prime factors, with the required regular anchor and nonzero tail. Existing field/intrinsic-dimension/coordinate producers do not supply it in full generality. The completed global assembly is conditional on that local input.
 
-**Open U2: transfinite intrinsic descent and finite-centre activation.** Finite-dimensional descent cannot be promoted by well-foundedness alone when auxiliary quotient dimensions are cofinal in a limit. An activating quotient-category projection must have an integral lift; the [projection-lifting criterion](docs/projection-lifting-descent.md) identifies, but does not automatically kill, its image and Ext obstructions. The finite-endomorphism and centroid-boundary examples remain counterexamples to shortcuts, not counterexamples to TA.
+**Open U2: exact transfinite intrinsic descent and finite-centre activation.**
+Section 2.6 now gives field-free affine extraction of full ordinal length
+and one strict residual-dimension drop at arbitrary ordinal dimension. It
+does not give the repeated single-generator compression required here.
+Finite-dimensional descent cannot be promoted by well-foundedness alone
+when auxiliary quotient dimensions are cofinal in a limit. An activating quotient-category projection must have an integral lift; the [projection-lifting criterion](docs/projection-lifting-descent.md) identifies, but does not automatically kill, its image and Ext obstructions. The finite-endomorphism and centroid-boundary examples remain counterexamples to shortcuts, not counterexamples to TA.
 
 The current direct-quotient proof needs a good NONZERO ordinary-pencil
 parameter. Over a finite field, finite linear algebra can leave only zero
@@ -262,6 +303,13 @@ by the coefficient-idempotent classification.
 **Open applications, not short corollaries:** Bellamy's support, leaf, simple-module existence and Ext questions, general canonical simplicity, and full QIso/PIso retain their independent research scopes. There is one precise correction: [the inclusive top endpoint printed in Question 7.3 is impossible already for Weyl algebras](docs/bellamy-endpoint-correction-2026-10-31.md), since a simple A_n-module has GK dimension at most 2n-1. This elementary endpoint obstruction does not solve the intended remaining existence problem. No Hodge, Jacobian, Dixmier, Langlands or physical-duality conclusion is asserted. Older C2/C3, pole-order, quantization-simplicity and projective-width lanes remain recorded in the archived plan and their own proof notes; none is silently certified here.
 
 ## 6. Verification and next gates
+
+The renewed unrestricted-target pass additionally ran
+`python3 research/check_affine_ordinal_length.py`: exact A_2 PBW identities,
+six defining relations, 64 generator-triple associativity controls and four
+rejected incorrect-order/certificate controls passed. The proof of the
+universal ordinal-length result is the written argument, independently
+model-audited, not the finite checker.
 
 The new full certificate command is:
 
