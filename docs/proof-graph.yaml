@@ -916,18 +916,24 @@ nodes:
     source: stratified-generation.md
   - id: gst-finite-length-prime-absorption
     statement: >-
-      For nonzero prime right Noetherian R, every finite-length Goldie-torsion
-      C, offset x in C and nonzero possibly singular a in R admit h in C
-      with ordinary Ann_R(C/(x+ha)R) nonzero. Quotienting the torsion category
-      by locally ordinary-unfaithful modules gives faithful cyclic sections.
-      The annihilator-separation and basis construction, together
-      with singular-tail escape, complete one joint-germ test;
-      no central field, scalar pencil or finite additive avoidance is used.
-      Actual-source induction preserves the offset and right tail. For a
-      regular d with R/dR finite length, offset Bd+dR and tail ad give
-      nonzero ideal containment in dR+(B+Ha)dR. The simple Noetherian
-      non-Artinian finite-length specialization is Stafford (1982),
-      Proposition 1.3, not an originality claim.
+      Let R be nonzero prime right Noetherian, T its Goldie-torsion category,
+      U the modules whose every finitely generated submodule has nonzero
+      ordinary annihilator, and F_U:T->T/U the exact Gabriel quotient.
+      Every finitely generated C in T with finite composition length of
+      F_U(C), every offset x in C and every nonzero possibly singular a in R
+      admit h in C with ordinary Ann_R(C/(x+ha)R) nonzero.
+      Ordinary finite length of C suffices but is unnecessary. The quotient
+      has faithful cyclic section submodules; separation and singular-tail
+      escape complete one joint-germ test without a central field, scalar
+      pencil or finite additive avoidance. Actual-source induction uses
+      finite-length subobjects F_U(C_i) of F_U(C), and unit naturality
+      identifies each completed germ with the actual element. The finitely
+      generated residual in U has nonzero ordinary annihilator.
+      For regular d with F_U(R/dR) finite length, offset Bd+dR and nonzero
+      tail ad give nonzero ideal containment in dR+(B+Ha)dR for arbitrary
+      B and nonzero a. The simple Noetherian non-Artinian ordinary
+      finite-length specialization is Stafford (1982), Proposition 1.3;
+      these standard proof inputs imply no originality claim.
     depends_on: [gst-prime-joined-strata, gst-ordered-localization-source]
     source: finite-length-prime-absorption.md#1-the-local-finite-length-theorem
   - id: gst-finite-length-prime-torsion-producer
@@ -2321,3 +2327,42 @@ nodes:
       refuted; no simple-ring or originality conclusion follows.
     depends_on: []
     source: centroid-source-boundary.md#5-cyclicity-after-a-field-extension-need-not-descend
+  - id: gst-quotient-length-prime-torsion-producer
+    statement: >-
+      Let R already be nonzero prime right Noetherian. In its Goldie-torsion
+      category let U consist of modules whose every finitely generated
+      submodule has nonzero ordinary annihilator, and F_U:T->T/U be the
+      exact quotient. If F_U(R/dR) has finite composition length for every
+      regular d, every finitely generated Goldie-torsion C has finite
+      F_U-length: its cyclic generator modules are images of such principal
+      quotients, and their finite sum maps onto C. Hence for every x in C
+      and nonzero a in R, some h in C has Ann_R(C/(x+ha)R) nonzero,
+      giving full torsion absorption (TA). Right Noetherianity is a retained
+      premise, not a consequence of quotient length. The independent
+      ordinary finite-length prime right Goldie producer still derives
+      Noetherianity by its ordinary-chain argument; it is unchanged.
+    depends_on: [gst-finite-length-prime-absorption]
+    source: finite-length-prime-absorption.md#3-principal-quotients-and-the-uniform-producer
+  - id: gst-faithful-hyperbolic-torsion-example
+    statement: >-
+      Let k=F_3, A=k[x^(+/-1),y^(+/-1)], sigma(x)=x^2y, sigma(y)=xy,
+      theta=sigma^(-1), and R=A[t,t^(-1);sigma] with ta=sigma(a)t.
+      This is a prime bilateral Noetherian domain with centre k and right
+      Gabriel-Rentschler Krull dimension at most three. The cyclic module
+      C=A, with usual right A-action and c t=theta(c), is R/(t-1)R,
+      Goldie-torsion, 1-critical and of infinite ordinary length; every
+      nonzero submodule of C is ordinarily faithful. With U and F_U the
+      locally ordinary-unfaithful kernel and quotient, F_U(C) is simple
+      with End(F_U(C))=k. Separately let F_1 quotient Goldie-torsion modules
+      by modules locally of Krull dimension below one, without adjoining U.
+      Then F_1(C) is simple and End(F_1(C))=k as well, proved by dense
+      stable-ideal maps and Frac(A)^sigma=k; the two quotients are not
+      identified. Finite quotient endomorphism fields do not imply finite
+      ordinary length or finite dimension over those fields. For every
+      integer n>=1, F_U(C^n) has length n, so every offset x in C^n and
+      nonzero a in R admit h in C^n with Ann_R(C^n/(x+ha)R) nonzero.
+      No finite-F_U-length hypothesis for all regular principal quotients,
+      nor unrestricted (TA) for this R or arbitrary finite-centre prime
+      rings, is established. No originality or review gate is closed.
+    depends_on: [gst-finite-length-prime-absorption]
+    source: finite-length-prime-absorption.md#5-a-faithful-infinite-length-module-with-finite-quotient-endomorphisms

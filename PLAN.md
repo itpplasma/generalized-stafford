@@ -72,9 +72,12 @@ prime right Noetherian factors.
 reduces this producer to the existing infinite-central-field theorem.
 Finite integer right module Krull dimension, together with an infinite
 central field, remains sufficient for all selected factors. Independently,
-[finite-length prime absorption](docs/finite-length-prime-absorption.md)
-requires no field: prime right Goldie rings whose regular principal
-quotients all have finite length satisfy local torsion absorption.
+[quotient-length prime absorption](docs/finite-length-prime-absorption.md)
+requires no field: a prime right Noetherian ring satisfies torsion
+absorption if all regular principal quotients have finite composition
+length modulo locally ordinary-unfaithful modules. The older ordinary
+finite-length producer needs only a prime right Goldie ring and recovers
+right Noetherianity.
 Consequently the stratified bound holds for every right Noetherian ring
 of right Gabriel--Rentschler module dimension at most one, with its exact
 test-spectrum and local-count conditions retained. The categorical and
@@ -1050,19 +1053,29 @@ prime factor automatically has infinite centre; for prime factors of a
 mixed-characteristic ambient ring this must be checked factor by factor.
 An infinite ambient centre alone is not enough. A separate
 [field-free local theorem](docs/finite-length-prime-absorption.md#1-the-local-finite-length-theorem)
-gives the (TA) conclusion for every finite-length Goldie-torsion module
-over any prime right Noetherian ring, with arbitrary offset and every
-nonzero, possibly singular tail. The quotient of the torsion category by locally
-ordinary-unfaithful modules has faithful cyclic section submodules.
-Annihilator separation and singular-tail escape complete one
-joint-germ test without a scalar pencil or finite additive avoidance.
-If every regular principal quotient of a prime right Goldie ring has
-finite length, the ring is automatically right Noetherian and every
-finitely generated Goldie-torsion module has finite length. Thus this
-[uniform producer](docs/finite-length-prime-absorption.md#3-principal-quotients-and-the-uniform-producer)
-supplies full (TA). It replaces the earlier simple-domain-only
-finite-length producer. Neither producer is required at FBN factors;
-the Morita transfer above remains another source of the same input.
+gives the (TA) conclusion for every finitely generated Goldie-torsion module
+C over a nonzero prime right Noetherian ring whenever F_U(C) has finite
+composition length. Here F_U quotients the torsion category by modules whose
+every finitely generated submodule has nonzero ordinary annihilator.
+Ordinary finite length is sufficient, but no longer necessary. Faithful
+cyclic section submodules support annihilator separation and singular-tail
+escape, completing one joint-germ test without a scalar pencil or finite
+additive avoidance. Every offset and nonzero, possibly singular tail is retained.
+The [quotient-length uniform producer](docs/finite-length-prime-absorption.md#3-principal-quotients-and-the-uniform-producer)
+supplies full (TA) if all regular principal quotients have finite F_U-length,
+provided the prime ring is already right Noetherian. This condition does not
+recover Noetherianity. The older ordinary finite-length producer remains:
+if every regular principal quotient of a prime right Goldie ring has finite
+ordinary length, the ring is automatically right Noetherian and every
+finitely generated Goldie-torsion module has finite ordinary length, so (TA)
+follows. Neither producer is required at FBN factors; Morita transfer remains
+another source of the same input.
+
+The [hyperbolic skew-Laurent example](docs/finite-length-prime-absorption.md#5-a-faithful-infinite-length-module-with-finite-quotient-endomorphisms)
+has a faithful Goldie-torsion module C of infinite ordinary length with
+F_U(C) simple and End(F_U(C))=F_3. Thus every finite power C^n, n>=1,
+has absorption for all offsets and nonzero tails. The uniform principal-
+quotient hypothesis and unrestricted (TA) for this example ring remain unproved.
 
 In particular, every right Noetherian R with Kdim(R_R)<=1 satisfies the
 [stratified bound without a field](docs/finite-length-prime-absorption.md#4-rings-of-module-dimension-at-most-one).
@@ -1227,8 +1240,9 @@ The finite-length principal-quotient compression case likewise needs no
 Noetherianity. Prime right Goldie rings with finite-length
 regular principal quotients now supply (TA) without a field, including
 all prime right Noetherian rings of module dimension at most one.
-The finite-length local theorem covers finite-length torsion modules
-and singular tails. The rational shift construction supplies another
+The local quotient-length theorem covers finitely generated Goldie-torsion modules
+of finite F_U-length and singular tails; its uniform producer retains right
+Noetherianity. The rational shift construction supplies another
 family, including finite centres. Outside these producers, (TA) for
 higher-dimensional prime rings remains open.
 For general full-Ore sets with principal quotients of arbitrary finite
