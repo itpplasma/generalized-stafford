@@ -514,9 +514,9 @@ Noetherianity.
 For principal quotients of arbitrary finite integer Krull dimension,
 the remaining full-Ore step is activated descent after constructing
 the colon ideal, which depends on the correction already chosen.
-Under finite higher length, ordinary source selection can reselect the
-auxiliary correction to handle any finite family of fixed quotient tests,
-retain the affine class and all old tests, and preserve the residual
+Under finite higher length, or a finite-length higher head, ordinary
+source selection can reselect the auxiliary correction to handle any
+finite family of fixed quotient tests, retain the affine class and all old tests, and preserve the residual
 dimension bound. Its own colon is contained in the new generating ideal,
 but activation of that newly produced colon was not a fixed input test.
 Joint-germ completion retains its separate fixed-auxiliary formula;
@@ -546,17 +546,25 @@ it does not refute the reselected construction or existence of a
 successful joint choice, and compression holds for its ring.
 
 [Direct controlled lifting](docs/controlled-lifting-frontier.md) avoids
-the second recursive call when F_(e+1)(R/dR) has finite length, where
-f is the current affine source and e=Kdim(R/(dR+fdR)). The functor
-F_alpha kills dimensions below alpha. This holds when Kdim(R/dR)<=e+1 and works
-with the stated ordinal quotient machinery. The construction requires no
-central field and can retain any finite test list on f+g. The later
-activated descent and uniform-bound argument still require an infinite
+the second recursive call when the higher quotient V=F_(e+1)(R/dR)
+has a finite-length head V/rad(V), where rad(V) is the intersection of
+its maximal proper subobjects, f is the current affine source and
+e=Kdim(R/(dR+fdR)). More generally a finite-length quotient of V with
+superfluous kernel suffices: adding that kernel to a proper subobject
+cannot give V. The quotient functor preserves Noetherian objects, so
+rad(V) is superfluous. The functor F_alpha kills dimensions below alpha.
+Finite length of V remains a sufficient special case, in particular
+when Kdim(R/dR)<=e+1, with the stated ordinal quotient machinery.
+No actual non-Artinian higher quotient with finite-length head in the
+stated full-Ore setting has been established here. The construction
+requires no central field and can retain any finite test list on f+g.
+The later activated descent and uniform-bound argument still require an infinite
 central field; selecting such a lift does not itself prove that f+g lowers
 the residual dimension. Field-free joint-germ completion gives a corrected
 source F in the original affine class, retaining all old tests. Write
-I_F=dR+FdR and let J be the colon ideal of the chosen lift. Under finite
-higher length the construction gives Kdim(R/I_F)<=e and
+I_F=dR+FdR and let J be the colon ideal of the chosen lift. Under the
+same finite-head or superfluous-kernel quotient condition the construction
+gives Kdim(R/I_F)<=e and
 F_e(R/(I_F+J))=0. It does not give J contained in I_F or
 F_e(R/I_F)=0; even the dimension bound does not replace that missing
 comparison. A simpler construction in
@@ -578,11 +586,24 @@ colon quotient still has finite length n+1, for integers n>=1.
 All displayed sources already give zero residual after correction,
 so the uniform criterion is sufficient but unnecessary.
 The fixed-g factorized formula remains separate.
+
+Once a controlled g exists, the
+[exact length criterion](docs/controlled-lifting-frontier.md#44-the-exact-length-defect-gives-a-conditional-descent-criterion)
+needs no higher-head hypothesis, activation lemma or central field.
+For F=f+g, let r,r_F be the residual e-top lengths before and after
+correction, q the auxiliary e-top length, and s the e-top length of
+R/(dR+gdR). Section 4.4 defines nonnegative defect lengths t,m,h and proves
+r_F=t-h and q=r_F+h+m+s, so strict top-length decrease is equivalent to
+h+m+s>q-r. Either t<r or q-s<r suffices. Actual characteristic-two data
+can saturate both bounds while passing a previous fixed-colon test;
+that example does not minimize q globally. No admissible exchange lowering
+the residual or auxiliary minimum has been constructed.
+
 The A_3 example has simple residual but non-Artinian F_1(R/dR),
-disproving automatic finite higher length. The first gap is a direct
-correction with the same affine tail,
-low-dimensional cokernel and retained tests in that non-Artinian quotient.
-Well-founded minimality alone does not supply it or an all-ordinal proof.
+disproving automatic finite higher length without deciding its head.
+Beyond the sufficient head condition, direct correction with the same
+affine tail, low-dimensional cokernel and retained tests is still missing.
+Well-founded minimality alone supplies neither it nor an all-ordinal proof.
 The complete relative proof retains its two-call finite induction; the
 bounded-torsion extremal proof still needs a second uniform optimization.
 At limit ordinal dimension, a finite critical filtration does not supply

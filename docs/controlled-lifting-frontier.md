@@ -1,17 +1,18 @@
-# Direct controlled lifting and its finite-length boundary
+# Direct controlled lifting and its finite-head boundary
 
 A direct lifting construction supplies a correction that both generates
 the current top obstruction and keeps the auxiliary quotient's dimension
 under control. In the [relative proof, Section 5](relative-full-ore-2026-10-30.md#5-proof-of-theorem-a),
 a second recursive Stafford call performs this task. The construction here
 replaces that call when the part of the principal quotient above the
-residual dimension has finite length in the relevant Gabriel quotient.
+residual dimension has a finite-length head in the relevant Gabriel quotient.
 The lifting construction needs no central field, and its tests may lie
 at arbitrary ordinal Krull strata. Its later descent step still uses an
-infinite central field. The finite-length condition holds when the
+infinite central field. The stronger finite-length condition holds when the
 principal quotient is at most one dimension level above the residual.
-An explicit example in the third Weyl algebra shows why it cannot be
-assumed at every step.
+An explicit example in the third Weyl algebra shows why that stronger
+condition cannot be assumed at every step; its head has not been shown
+to have finite length.
 
 ## 1. Conventions and the direct lifting lemma
 
@@ -96,6 +97,85 @@ For an additional test (alpha,V',q,z,b) on f+g, include the test
 without changing the argument. This does not assert that f+g itself
 already lowers the residual dimension. QED.
 
+### 1.1. A finite head suffices
+
+For an object V, call a subobject K **superfluous** if C+K=V forces
+C=V for every subobject C. The direct lifting lemma remains true if
+(H) is replaced by the existence of an epimorphism pi:V -> A, where
+
+    V=F_(e+1)(R/dR),    length A<infinity,
+    ker(pi) is superfluous in V.                         (H_quot)
+
+In the present setting V is Noetherian. Its radical rad(V), defined as
+the intersection of its maximal proper subobjects, is superfluous.
+Consequently the following intrinsic condition suffices:
+
+    length(V/rad(V))<infinity.                           (H_head)
+
+The quotient V/rad(V) is called the head of V. Condition (H) implies
+(H_head), so the original lemma and its proof remain an easy sufficient
+case. No semisimplicity of the head is needed.
+
+**Proof.** First, an exact Gabriel quotient F with fully faithful right
+adjoint G preserves Noetherian objects. For a subobject U of F(X), write
+p_U:F(X) -> F(X)/U for the quotient and eta_X:X -> GF(X) for the unit.
+Set
+
+    N(U)=ker(G(p_U) eta_X).
+
+Exactness of F identifies F(N(U)) with the kernel of F(G(p_U) eta_X).
+Under the counit isomorphism FG -> Id, naturality and the triangle
+identity identify this map with p_U, so F(N(U))=U as subobjects of F(X).
+If U is contained in U', the quotient p_U' factors through p_U; applying
+G to this factorization gives N(U) contained in N(U'). An ascending
+chain of subobjects of F(X) therefore lifts to one in X and stabilizes
+when X is Noetherian. This does not require G to preserve epimorphisms.
+Apply this to the Noetherian S-torsion module X=R/dR to obtain that V
+is Noetherian.
+
+Every proper subobject C of a Noetherian object V is contained in a
+maximal proper subobject P, since otherwise successive strict
+enlargements contradict the ascending chain condition. Intersections
+of subobjects exist in this Grothendieck category. If C+rad(V)=V with
+C proper, then C and rad(V) both lie in such a P, a contradiction.
+Thus rad(V) is superfluous, proving that (H_head) implies (H_quot).
+For V=0 take rad(V)=0.
+
+It remains to prove the lift under (H_quot). Choose L in S with fdL in
+dR, as before, and put W=F_e(R/I), which has finite length. Compose
+
+    t:X --eta_X--> G_(e+1)(V) --G_(e+1)(pi)--> G_(e+1)(A),
+    q_A=t(1+dR).
+
+Applying F_(e+1) and the counit identifies F_(e+1)(t) with pi. Since X
+is cyclic, q_A is an epic germ in A; no module-level epimorphism under
+G_(e+1) is asserted. Finite source selection with zero offset, affine
+tail a, and the tests
+
+    (e+1,A,q_A,0,dL),    (e,W,q_I,0,dL)
+
+gives g=Ha in Ra. Put Z=(dR+gdLR)/dR and C=F_(e+1)(Z), viewed as a
+subobject of V by exactness. Naturality identifies the selected cyclic
+image in A with pi(C). The first test makes pi(C)=A, hence
+C+ker(pi)=V and superfluity gives C=V. Exactness then yields
+
+    F_(e+1)(R/(dR+gdLR))=0.
+
+The quotient is finitely generated and S-torsion, so its dimension is
+below e+1, equivalently at most e. The second test gives the remaining
+epicity in (1), and additional tests on f+g have the same shifted
+offset z+qfb as in the original proof. If A=0, superfluity forces V=0;
+omit that vacuous test and the dimension bound already holds. QED.
+
+Whenever the higher finite-length target is used in direct lifting or
+the finite simultaneous constructions of Sections 4.2--4.3, it may
+therefore be replaced by this finite head and its germ q_A. Epicity in
+the head forces epicity in V by the same superfluity argument. All
+other tests are unchanged. This is a sufficient condition; no example
+in the stated full-Ore setting where V is non-Artinian and has
+finite-length head has been established here. It does not prove lifting
+for arbitrary non-Artinian V or all-ordinal Stafford compression.
+
 ## 2. The correction has the required descent property
 
 For this section assume additionally that R contains an infinite central
@@ -175,6 +255,7 @@ x_3^j form a strict infinite descending chain. It has finite Weyl Krull
 dimension at least one, and therefore survives F_1. Exactness makes all
 the successive quotients F_1(X_m)/F_1(X_(m+1)) nonzero. Thus F_1(X) has
 infinite length, although the current residual is simple.
+This disproves (H) for these data; no finite-head assertion is made.
 
 ## 4. The remaining construction
 
@@ -184,9 +265,9 @@ at most e when higher dimensions of R/dR survive. The example above
 refutes that proposed shortcut; it does not refute controlled lifting.
 
 The unresolved target is to construct g and L satisfying (1) without
-(H), for right Noetherian R and regular full Ore S as above, whenever
-e=Kdim(R/(dR+fdR)) is an ordinal. The construction must allow
-non-Artinian F_(e+1)(R/dR) and retain the same affine tail and finite
+either (H_head) or (H_quot), for right Noetherian R and regular full Ore
+S as above, whenever e=Kdim(R/(dR+fdR)) is an ordinal. The construction
+must allow non-Artinian F_(e+1)(R/dR) and retain the same affine tail and finite
 tests. Well-founded minimality can replace the termination argument only
 after this improvement step is established for every input in that class.
 
@@ -230,9 +311,9 @@ compression without an infinite central field remain open.
 
 ### 4.2. Joint-germ completion retains the affine source and old tests
 
-Return to the field-free hypotheses of Section 1, including (H), and
-choose g,L satisfying (1). Suppose f=B_0+H_0a already satisfies a finite
-list of admissible tests. Put
+Return to the field-free hypotheses of Section 1, allowing (H_head) in
+place of (H), and choose g,L satisfying (1). Suppose f=B_0+H_0a already
+satisfies a finite list of admissible tests. Put
 
     I=dR+fdR,    Q=dR+gdLR,
     K={r in R:gd r belongs to dR},    J=dR+fdK.
@@ -256,12 +337,13 @@ with right tail b_i. Its first germ is already epic, so the pair jointly
 generates V_i. Its corrected value is z_i+q_i F b_i. Consequently one H
 in (4.1) preserves every old test as well as the affine source.
 
-The same choice can retain the dimension bound. Let q_X be the canonical
-germ of X=R/dR at stratum e+1. The object F_(e+1)(X) has finite length
-by (H), and the bound Kdim(R/Q)<=e in (1) makes q_XgdL epic there.
-Add the pair (0,q_XgdL) with right tail dL to the same application.
-Its output q_XgdLHa dL is epic.
-Since fdL belongs to dR, this is q_XFdL. Exactness therefore gives
+The same choice can retain the dimension bound. Let A be the finite
+head of F_(e+1)(R/dR), or a quotient supplied by (H_quot), with germ
+q_A as in Section 1.1. The bound Kdim(R/Q)<=e in (1) makes q_AgdL epic.
+Add the pair (0,q_AgdL) with
+right tail dL to the same application. Its output q_AgdLHa dL is epic.
+Since fdL belongs to dR, this is q_AFdL. Superfluity and exactness,
+as in Section 1.1, therefore give
 
     F_(e+1)(R/(dR+FdLR))=0,
     Kdim(R/I_F)<=e,    I_F=dR+FdR.                    (4.2)
@@ -294,8 +376,8 @@ or a joint choice of the auxiliary source and coefficient.
 When the auxiliary source may be reselected, ordinary source selection
 gives a simpler construction than the fixed-g factorization (4.1).
 Retain the data of Section 1, with I=dR+fdR proper and e=Kdim(R/I),
-and assume (H). Let f in B+Ra pass a finite list Omega of admissible
-tests, and fix L in S with fdL in dR. Put
+and assume (H_head), which follows from (H). Let f in B+Ra pass a
+finite list Omega of admissible tests, and fix L in S with fdL in dR. Put
 
     C={g in Ra: Kdim R/(dR+gdLR)<=e
                  and q_IgdL is epic in F_e(R/I)},
@@ -316,21 +398,23 @@ generates the e-top modulo each individual J_i.
 
 **Proof.** For a nonempty family, the diagonal map embeds R/J_* in the
 finite sum of the R/J_i. Thus Kdim(R/J_*)<=e and V_*=F_e(R/J_*) has
-finite length. Let q_* be its canonical germ, and q_X the canonical germ
-of R/dR at stratum e+1. Apply ordinary source selection to h=Ha with
+finite length. Let q_* be its canonical germ, and let A and q_A be
+the finite head and its germ at stratum e+1 from Section 1.1
+(or use a quotient supplied by (H_quot)).
+Apply ordinary source selection to h=Ha with
 the three tests
 
-    (e+1,F_(e+1)(R/dR),q_X,0,dL),
+    (e+1,A,q_A,0,dL),
     (e,F_e(R/I),q_I,0,dL),
     (e,V_*,q_*,q_*fd,d).
 
 The third test is omitted when m=0.
 For each old test (alpha,V,q,z,b), also include
 (alpha,V,q,z+qfb,b). All targets have finite length, all tails belong
-to S, and only finitely many ordinal strata occur. The first two tests
-put h in C; the shifted tests retain Omega at F=f+h. If r belongs to
-K_h, then hdr belongs to dR and fdr=Fdr-hdr belongs to I_F. Hence
-J_h subset I_F, and the colon bound gives Kdim(R/I_F)<=e. The third
+to S, and only finitely many ordinal strata occur. By Section 1.1 the
+first two tests put h in C; the shifted tests retain Omega at F=f+h.
+If r belongs to K_h, then hdr belongs to dR and fdr=Fdr-hdr belongs to
+I_F. Hence J_h subset I_F, and the colon bound gives Kdim(R/I_F)<=e. The third
 test says q_*Fd is epic; its cokernel is F_e(R/(J_*+I_F)). This proves
 (4.3), and the individual assertions follow by quotient. QED.
 
@@ -361,6 +445,117 @@ Right Noetherianity supplies no descending-chain condition on these
 intersections. This is a corollary of the direct lift with additional
 tests, not a replacement for the fixed-g result of Section 4.2 or a
 field-free strict-descent theorem.
+
+### 4.4. The exact length defect gives a conditional descent criterion
+
+Retain the ring, denominator and ordinal quotient conventions of Section 1.
+Fix d,a,L in S and f in B+Ra with I=dR+fdR proper and
+e=Kdim(R/I) an ordinal. Suppose fdL belongs to dR and a controlled
+auxiliary g in Ra has already been found, meaning that
+
+    Q=dR+gdLR,    Kdim(R/Q)<=e,
+    q_IgdL is epic in F_e(R/I).
+
+No higher-length or finite-head hypothesis is needed in this section.
+Put F=f+g and define the right ideals
+
+    N={x in R:fdx belongs to dR},
+    K={x in R:gdx belongs to dR},    J=dR+fdK,
+    I_g=dR+gdR,    I_F=dR+FdR.
+
+For the S-torsion modules below write ell(M)=length F_e(M), and put
+
+    r=ell(R/I)>0,    q=ell(R/Q),    s=ell(R/I_g),
+    t=ell(R/(N+K)),    m=ell((N+K)/(K+LR)),
+    h=ell((I intersection I_F)/J),    r_F=ell(R/I_F).
+
+All these lengths are finite. The exact identities are
+
+    ell(R/J)=r+t,    q=t+m+s,
+    r_F=t-h,        q=r_F+h+m+s.                         (4.4)
+
+In particular r_F<=t<=q-s. If F retains the old admissible tests, it
+strictly lowers the residual e-top length exactly when
+
+    h+m+s>q-r.                                           (4.5)
+
+Either t<r or q-s<r is sufficient, and hence so is q<r. This conclusion
+needs no activation lemma or central field. Strict decrease of top length
+need not yet decrease the residual dimension.
+
+**Proof.** Since fdL belongs to dR, LR is contained in N. The maps
+x -> fdx+J and x -> gdx+Q give isomorphisms
+
+    I/J isomorphic to R/(N+K),
+    I_g/Q isomorphic to R/(K+LR).
+
+For the first, fdx belongs to J precisely when fdx=dy+fdk for some y
+in R and k in K, or x-k belongs to N. For the second, gdx belongs to
+Q precisely when gd(x-Ly) belongs to dR for some y in R. No factors
+have been commuted. The short exact sequences
+
+    0 -> I/J -> R/J -> R/I -> 0,
+    0 -> (N+K)/(K+LR) -> R/(K+LR) -> R/(N+K) -> 0,
+    0 -> I_g/Q -> R/Q -> R/I_g -> 0
+
+give the first two equalities in (4.4). To justify the lengths before
+using additivity, R/(K+LR), R/(N+K) and (N+K)/(K+LR) are torsion
+subquotients of R/Q. Their dimensions are at most e. The first sequence
+then gives Kdim(R/J)<=e, without a separate colon lemma. The quotients
+R/I, R/J, R/Q and R/I_g are S-torsion because their defining ideals
+contain dR; right Noetherianity and finite top length give finiteness.
+
+For x in K the identity fdx=Fdx-gdx gives J subset I_F, while
+gdL=FdL-fdL gives Q subset I_F. Thus R/I_F is also torsion of dimension
+at most e. The controlled epic germ says F_e(R/(I+Q))=0. Its quotient
+F_e(R/(I+I_F)) is therefore zero. The short exact sequence
+
+    0 -> (I intersection I_F)/J -> I/J
+      -> (I+I_F)/I_F -> 0
+
+and the sequence
+
+    0 -> (I+I_F)/I_F -> R/I_F -> R/(I+I_F) -> 0
+
+give t=h+r_F by exactness. The argument of h is a torsion subquotient
+of I/J, so it too has finite top length. Substitution into q=t+m+s
+proves the remaining identities and (4.5). No functor is applied to R
+or to an ordinary right ideal. QED.
+
+These bounds can be sharp even for actual controlled sources passing a
+previous fixed-colon test. Reuse the characteristic-two ring, anchor
+X=H direct_sum H, and elements f,d,L of the
+[right-completion example, Section 6](anchor-idealizer-boundary.md#6-a-right-completion-output-can-retain-the-top-obstruction).
+Write g_0,s_0,z_0 for that example's g,s,z, to distinguish them from the
+length s above. With affine class R and no old tests, take
+
+    g=f+g_0,    F=f+g=g_0,
+    u=q_Xgd=(s_0,z_0),    uL=(s_0,0),
+
+where q_X=1+dR is the canonical germ at e=0. The ratio s_0/z_0 is not
+fixed by the coefficient-field automorphism, so u and its translate
+by the skew Laurent generator are linearly independent over that field
+and generate X. Thus I_g=R.
+The controlled image uL and the new image q_XFd both generate the first
+summand; the original image q_Xfd generates the second. The annihilator
+K of u kills both coordinates, so fdK is contained in dR and J=dR.
+Consequently
+
+    r=q=t=r_F=1,    m=s=h=0.
+
+The previous colon is J_0=I, and I_F+J_0=R. Thus its fixed-colon test
+passes while both bounds r_F<=t<=q-s are equalities with a nonzero
+residual. This does not supply a positive global minimum of q: another
+auxiliary has q=0 by finite-length source selection.
+
+If f minimizes residual top length over the full admissible affine
+class of residual dimension at most e and that minimum is positive,
+then every admissible F=f+g satisfies q>=r+h+m+s. Minimizing q among
+controlled auxiliaries adds no mutation. A strict exchange must still
+construct a new admissible pair, including its annihilating denominator,
+and compare the new auxiliary quotient; finite-test selection within the
+q-minimizer locus has not been established. Neither (4.4) nor the fixed
+quotient tests of Section 4.3 provide this missing construction.
 
 ## 5. The limit-ordinal obstruction to uniform minimality
 

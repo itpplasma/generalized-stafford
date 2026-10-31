@@ -328,11 +328,14 @@ nodes:
     source: quantum-centre-generation.md
   - id: gst-controlled-lifting-partial
     statement: >-
-      Under the stated ordinal quotient and finite-top machinery, finite
-      length of F_(e+1)(R/dR) gives direct controlled lifting without a
-      central field, including any finite additional tests for f+g.
+      Under the stated ordinal quotient and finite-top machinery, a
+      finite-length head of V=F_(e+1)(R/dR), or a finite-length quotient
+      of V with superfluous kernel, gives direct controlled lifting without
+      a central field, including any finite additional tests for f+g.
+      The exact Gabriel quotient preserves Noetherian objects, so the
+      radical of V is superfluous; finite length of V is a special case.
       Joint-germ completion gives F=f+gdLHa in the original affine class,
-      retaining all old tests; the same finite-higher-length hypothesis
+      retaining all old tests; the same finite-head hypothesis
       gives Kdim(R/I_F)<=e for I_F=dR+FdR. Its activated test kills
       F_e(R/(I_F+J)), where J is the colon ideal, not F_e(R/I_F).
       If the auxiliary source may be reselected, ordinary finite source
@@ -343,10 +346,15 @@ nodes:
       This uses source selection and the colon bound, without joint-germ
       reparameterization. Activation of its own moving colon or a uniform
       bound for the intersection of all controlled colons is not supplied.
-      The missing colon comparison still prevents strict field-free
-      descent. The existing descent proof requires an infinite central
-      field. Non-Artinian lifting and unrestricted ordinal compression
-      remain open.
+      Once controlled g exists, the exact auxiliary-length decomposition
+      of Section 4.4 gives a conditional strict top-length criterion for
+      admissible F=f+g, with no higher-head hypothesis, activation or
+      central field. An admissible exchange lowering a global residual or
+      auxiliary minimum is not constructed. The general descent proof
+      still uses an infinite central field. No actual non-Artinian V
+      with finite-length head in this full-Ore setting is established;
+      lifting beyond the sufficient head condition and unrestricted
+      ordinal compression remain open.
     depends_on: [gst-field-free-relative-source, gst-relative-source, gst-relative-colon]
     source: controlled-lifting-frontier.md
   - id: gst-controlled-lifting-boundary
