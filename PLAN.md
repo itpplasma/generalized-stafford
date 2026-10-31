@@ -161,6 +161,16 @@ field already supplies an infinite central field.
 The separate unit-approximation and bilateral torsion affine theorems retain
 their own hypotheses; no left Ore condition or central field is required by
 the rank-exchange consumer.
+A [finite intrinsic-endomorphism example](docs/finite-intrinsic-endomorphisms.md)
+gives, for every prime p, a simple left and right Noetherian domain with
+centre F_p and a faithful Goldie-torsion critical module of intrinsic
+dimension e, 1<=e<=4, whose simple image in the corresponding Gabriel
+quotient has endomorphism ring F_p. This refutes a universal
+infinite-endomorphism premise in positive finite intrinsic dimension.
+In the same ring an independent finite certificate proves the zero-offset,
+unit-tail scalar identity at one specified anchor. Three scoped mathematical
+audits and complete composition and intended-reader review pass; no
+universal torsion absorption or C1 conclusion follows.
 Unrestricted C1 and comparison beyond these hypotheses, human review
 and formal verification remain open.
 
@@ -1335,6 +1345,20 @@ no transfinite intrinsic descent; an ordinary-dimension-omega anchor whose
 image has dimension zero does not close that frontier. The rational shift
 construction supplies another family, including finite centres. Outside these producers, (TA) for
 higher-dimensional prime rings remains open.
+The [finite intrinsic-endomorphism example](docs/finite-intrinsic-endomorphisms.md)
+rules out obtaining that extension merely by asserting that every positive
+finite intrinsic critical stratum has infinite endomorphism ring.
+For every prime p, its simple bilateral Noetherian domain has centre F_p,
+and an actual faithful Goldie-torsion critical module of intrinsic dimension
+between one and four has simple image with endomorphism ring F_p in the
+actual Gabriel quotient. This is distinct from the earlier
+[hyperbolic example](docs/finite-length-prime-absorption.md#5-a-faithful-infinite-length-module-with-finite-quotient-endomorphisms),
+whose image after removing locally ordinarily unfaithful modules is already
+simple. An independent explicit scalar identity works at the new example's
+one specified anchor with zero offset and unit tail. It supplies no theorem
+for all anchors, prescribed offsets and tails, retained finite tests or
+general integral lifting. The intrinsic descent theorem's infinite central
+field hypothesis and the open status of unrestricted (TA) and C1 remain.
 For general full-Ore sets with principal quotients of arbitrary finite
 integer Krull dimension, the remaining step is activated descent after
 constructing the colon ideal, which depends on the correction already chosen.

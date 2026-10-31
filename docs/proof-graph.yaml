@@ -2740,3 +2740,66 @@ nodes:
       formal verification, semantic correspondence or human review follows.
     depends_on: [gst-full-divided-power-affine-compression, gst-divided-power-primitive-full-ore, gst-ideal-family-scalar-equivalence]
     source: full-divided-power-compression.md#4-prescribed-cosets-and-localized-generator-counts
+  - id: gst-finite-intrinsic-end-ring
+    statement: >-
+      For every prime p, let k=F_p(q_11,q_12,q_21,q_22) with independent
+      parameters and A the quantum torus on u_1,u_2,v_1,v_2 with
+      u_i v_j=q_ij v_j u_i and commuting u-generators and v-generators.
+      The integral exponent actions U=((2,1),(1,1)), V=((3,2),(1,1))
+      define sigma on u,v and on central exponent matrices by C->UCV^T.
+      An invariant bi-order on the associated central group extension
+      gives an equivariant Mal'cev-Neumann division-series embedding over
+      F_p. The least-support argument proves D^sigma=F_p for D=Frac(A),
+      including actual fractions. The ring R=A[t,t^(-1);sigma],
+      ta=sigma(a)t, is a simple left and right Noetherian domain with
+      centre F_p. Four automorphic skew-Laurent adjunctions over k give
+      right Gabriel-Rentschler dimension of A at most four by the imported
+      Goodearl-Lenagan bound. The series theorem and dimension bound are
+      attributed inputs; sigma is generally not k-linear.
+    depends_on: []
+    source: finite-intrinsic-endomorphisms.md
+  - id: gst-positive-intrinsic-finite-end
+    statement: >-
+      For the preceding simple bilateral Noetherian domain R with centre
+      F_p, C=A with c t=sigma^(-1)(c) is R/(t-1)R and Goldie-torsion.
+      In B=k[u_1^(+/-1),u_2^(+/-1)] put m=(u_1-1,u_2-1)B.
+      The sigma-stable nonzero right A-ideals m^n A have zero intersection
+      and are Ore-essential in C, excluding all nonzero
+      Artinian submodules. The bound dim_R C<=dim_A A<=4 supplies a
+      Noetherian critical L subset C of least positive dimension e,
+      1<=e<=4. Simplicity of R makes the locally ordinarily unfaithful
+      class U zero, so L is faithful and its intrinsic dimension is e.
+      In the Goldie-torsion category T let B_e be the localizing class
+      whose every Noetherian subobject has dimension below e, and
+      Q_e:T->T/B_e the quotient. Then Q_e L is nonzero simple. In the
+      full source-and-target Gabriel morphism formula the target kernel
+      is zero and source ideals I are nonzero sigma-stable right A-ideals.
+      Every representative f:I->L is left multiplication by f(n)n^(-1)
+      in D^sigma=F_p, for any nonzero n in I.
+      Hence the scalar map F_p->End_(T/B_e)(Q_e L) is an isomorphism.
+      This refutes a universal infinite-endomorphism premise for positive
+      finite intrinsic critical strata, not torsion absorption or C1.
+      No exact e, arbitrary operator lift or review-gate claim follows.
+    depends_on: [gst-finite-intrinsic-end-ring]
+    source: finite-intrinsic-endomorphisms.md
+  - id: gst-finite-end-single-anchor-identity
+    statement: >-
+      In the same R=A[t,t^(-1);sigma], for every prime p put d=t-1
+      and H=q_11 u_1. The commuting units h_j=sigma^j(H), 0<=j<=3,
+      satisfy that c_0=h_2 h_0 h_1^(-3) and c_1=h_3 h_1 h_2^(-3)
+      are distinct parameter monomials. Their difference is nonzero in
+      every characteristic and a unit of k. Explicit coefficients a_j
+      in k[u_1^(+/-1),u_2^(+/-1)] give
+      sum_(j=0)^2(h_(j+1)-h_j)a_j=1. Finite skew-Laurent formulas
+      then give U_int,V_int in R with 1=d U_int+H d V_int in exactly
+      that order, before taking any quotient. Every coefficient
+      denominator is already a unit of the commutative subring.
+      This calculation depends on the ring construction, independently
+      of the critical module or its finite top endomorphism ring.
+      It supplies only this anchor, zero offset and unit tail; no
+      all-anchor, arbitrary-tail-and-offset, finite-test-retention,
+      universal torsion absorption, C1 or general integral lifting
+      conclusion is asserted. Formal, semantic, human-review and novelty
+      gates remain separate.
+    depends_on: [gst-finite-intrinsic-end-ring]
+    source: finite-intrinsic-endomorphisms.md
