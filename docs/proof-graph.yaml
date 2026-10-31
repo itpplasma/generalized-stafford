@@ -1019,7 +1019,7 @@ nodes:
     source: azumaya-rank-frontier.md
   - id: gst-azumaya-weighted-rank-openness
     statement: >-
-      Let C be a nonzero finite-type commutative Q-algebra, B an Azumaya
+      Let C be a nonzero commutative Noetherian Q-algebra, B an Azumaya
       C-algebra of constant degree s and R=A_n(B), n>=1. At a maximal
       ideal m write B tensor_C (C/m)=M_(g_m)(Delta_m), with central
       division Delta_m of dimension e_m^2 over C/m. The Schur index e_m
@@ -1029,13 +1029,101 @@ nodes:
       matrix H over Q_m. Every finite such H has
       open integer upper-threshold loci for e_m length_(Q_m)(im H_m).
       Etale splitting, exact quotient extension and descent prove this
-      without reducedness or smoothness of C. This supplies only weighted
-      rank openness; global regular right Ore localization, exhaustive
-      simple residues, finite-family corrections, full-rank right-ideal
-      packing and right torsion compression remain separate unproved inputs.
-      No generator bound for this family follows.
+      without reducedness or smoothness of C. For the splitting maps f_j,
+      the restricted spaces Y_j=f_j^(-1)(MaxSpec C) lie in MaxSpec C_j
+      and map openly and continuously onto a cover of MaxSpec C.
+      No Jacobson or finite-type hypothesis on C is used. This is the
+      weighted topological input; packing and localization are proved
+      separately below. Ordinary unweighted openness remains false.
     depends_on: [gst-tensor-rank-preservation]
     source: azumaya-rank-frontier.md
+  - id: gst-azumaya-weyl-common-power-preservation
+    statement: >-
+      Under the Azumaya weighted-openness hypotheses, the Weyl grading
+      with deg x_1=1 and deg y_1=-1 defines a lowest-term valuation on
+      every closed division quotient. Finite scalar Gaussian certificates
+      bound the valuations of all inverse entries uniformly on finitely
+      many charts. Etale splitting and exact length multiplication by e_m
+      then give one integer N_0 for every finite family of compatible
+      integral triples H_i,L_i,V_i, such that every N>=N_0 preserves all
+      closed-fibre ranks of H_i+L_i(x_1^N I)V_i. Every x_1^N belongs to U,
+      the integral elements invertible in all Q_m. No finite dimension,
+      global matrix splitting or left Ore condition is required.
+    depends_on: [gst-azumaya-weighted-rank-openness, gst-tensor-rank-preservation]
+    source: azumaya-weyl-generation.md
+  - id: gst-azumaya-weyl-prelocal-packing
+    statement: >-
+      Under the same Azumaya hypotheses, rank-one separators in the actual
+      right orders F_m=R/mR inside Q_m lift to R. The common power
+      preserves their finite family of ranks before choosing a separator,
+      giving a strict increase at a deficient fibre and no decrease
+      elsewhere. Weighted open rank thresholds and e_m g_m=s terminate
+      the process. Thus every finite right ideal I with I Q_m=Q_m at
+      every maximal m meets U. This uses local right orders only, before
+      constructing the global localization.
+    depends_on: [gst-azumaya-weighted-rank-openness, gst-azumaya-weyl-common-power-preservation]
+    source: azumaya-weyl-generation.md
+  - id: gst-azumaya-weyl-localization
+    statement: >-
+      Under the same Azumaya hypotheses, R is right Noetherian and U is
+      multiplicative, regular on both sides, full and right Ore. Central
+      adic layers give regularity. The central Rees argument extends the
+      domain-quotient Ore lemma to semiprime right Goldie quotients;
+      prelocal packing then gives the global right Ore equations.
+      Weyl coefficient extraction and the Azumaya endomorphism identity
+      give fullness. For T=RU^(-1), each residue map is surjective onto
+      Q_m with kernel mT, and every simple right T-module factors through
+      one of these residues. No left Ore property or global Morita
+      equivalence to a domain is asserted.
+    depends_on: [gst-azumaya-weyl-prelocal-packing, gst-right-central-ideal-ore]
+    source: azumaya-weyl-generation.md
+  - id: gst-azumaya-weyl-generator-equality
+    statement: >-
+      Under the same Azumaya hypotheses, every finite right T-module N
+      has mu_T(N)=max_m ceil(length_(Q_m)(N tensor_T Q_m)/g_m).
+      Weights e_m and bound s, common-power finite-family preservation,
+      and the exhaustive simple residues supply Artinian rank exchange.
+      Length denotes ordinary composition length; the weights are used
+      for termination only. No dimension or torsion-compression hypothesis
+      is needed.
+    depends_on: [gst-azumaya-weyl-localization, gst-azumaya-weyl-common-power-preservation, gst-artinian-rank-exchange-selection]
+    source: azumaya-weyl-generation.md
+  - id: gst-azumaya-weyl-finite-dimension
+    statement: >-
+      If C also has finite ordinary Krull dimension, the nonnegative
+      total-degree filtration of R=A_n(B) has graded ring
+      B[X_1,...,X_n,Y_1,...,Y_n], finite over the central Noetherian
+      polynomial ring over C. The direct filtered dimension bridge gives
+      right Gabriel--Rentschler Kdim_R R<=dim C+2n. Thus every nonzero
+      R/uR has finite integer right dimension, including all u in U,
+      without reducedness, smoothness or finite type of C. This is a
+      sufficient condition, not a premise of localized generator equality.
+    depends_on: []
+    source: azumaya-weyl-generation.md
+  - id: gst-azumaya-weyl-integral-consumers
+    statement: >-
+      Under the same Azumaya hypotheses, assume every nonzero R/uR,
+      u in U, has finite integer right Gabriel--Rentschler dimension;
+      finite dim C supplies this condition by the preceding node.
+      Full-Ore compression gives every finite U-torsion module E a
+      generator beta+za for any prescribed beta in E and a in U.
+      Every finite right R-module M has k(M)<=mu_R(M)<=k(M)+1, where
+      k(M)=max_m ceil(length_(Q_m)(M tensor_R Q_m)/g_m), and admits any
+      q>=k(M)+1 prescribed affine slots beta_i+z_i a_i with a_i in U.
+      For finite projective P and endomorphisms d,a, put
+      P_m=P tensor_R Q_m, n_m=length(P_m), r_m=length(im d_m),
+      and t_m=length(im(a_m d_m)).
+      If every t_m>0, arbitrary offsets b_j admit
+      id_P=dv_0+sum_j(b_j+h_j a)dv_j, with endomorphisms h_j,v_j
+      including v_0, and ell=max_m ceil((n_m-r_m+g_m)/t_m) affine blocks.
+      The modules R^z direct_sum R/x_1R have k=z and mu_R=z+1 for
+      every integer z>=0, even without the dimension condition.
+      Singular and nonreduced bases are allowed. This does not give
+      primitive cost one or floor(rho)+1 at nonintegral normalized rank
+      rho=max_m length_(Q_m)(M tensor_R Q_m)/g_m,
+      or unrestricted C1; no left Ore or global splitting is required.
+    depends_on: [gst-azumaya-weyl-generator-equality, gst-artinian-rank-exchange-integral-consumers, gst-relative-affine, gst-relative-generation]
+    source: azumaya-weyl-generation.md
   - id: gst-unit-diagonal-approximation
     statement: >-
       For a regular right Ore localization T=RS^(-1), assume every b in T

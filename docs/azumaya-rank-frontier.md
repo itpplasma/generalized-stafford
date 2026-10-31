@@ -3,13 +3,13 @@
 For Weyl algebras with Azumaya coefficients, ordinary composition rank
 need not have open upper-threshold loci, even for the identity matrix.
 Multiplication by the coefficient fibre's Schur index repairs this
-openness statement. It supplies the weighted openness hypothesis of
-[Artinian rank exchange](artinian-rank-exchange.md), but the remaining
-localization and integral correction hypotheses are separate.
+openness statement over every commutative Noetherian rational base. This
+is the topological input to the [generation theorem](azumaya-weyl-generation.md);
+openness by itself does not construct its localization or integral corrections.
 
 ## 1. Conventions and fibre quotients
 
-Let \(C\) be a nonzero finite-type commutative \(\mathbb Q\)-algebra,
+Let \(C\) be a nonzero commutative Noetherian \(\mathbb Q\)-algebra,
 and let \(B\) be an Azumaya \(C\)-algebra of constant degree \(s\geq1\).
 Here Azumaya means étale locally a matrix algebra, and degree \(s\)
 means that the underlying locally free \(C\)-module has rank \(s^2\);
@@ -135,10 +135,11 @@ No reducedness or smoothness assumption on \(C\) is needed.
 affine opens \(\operatorname{Spec}C_j\), and select finitely many whose
 images cover \(\operatorname{Spec}C\). This is possible because étale
 maps are open and the base is quasi-compact; affine restrictions remain
-étale. Each \(C\to C_j\) is finitely presented, so each nonempty \(C_j\)
-is finite type over \(\mathbb Q\). These étale facts are
+étale. Each \(C\to C_j\) is finitely presented, so each \(C_j\) is
+Noetherian. These étale facts are
 [Stacks, Lemmas 29.37.2 and 29.37.13](https://stacks.math.columbia.edu/tag/02GH)
-and [Definition 10.143.1](https://stacks.math.columbia.edu/tag/00U0).
+and [Definition 10.143.1](https://stacks.math.columbia.edu/tag/00U0);
+Noetherianity follows from [Lemma 10.31.1](https://stacks.math.columbia.edu/tag/00FM).
 Constant degree gives \(R\otimes_C C_j\cong M_s(A_n(C_j))\).
 Flatten \(H\) into an \(sa\)-by-\(sb\) matrix \(H_j\) over \(A_n(C_j)\).
 
@@ -188,22 +189,20 @@ map to the flattened map \(H_j\bmod z\). Equation (1) proves
  \operatorname{rank}_{D_L}(H_j\bmod z)=\sigma_{\mathfrak m}(H). \tag{2}
 \]
 
-Finally restrict the splitting maps \(f_j\) to maximal spectra.
-Finite-type algebras over a field are Jacobson, and locally finite-type
-maps to a Jacobson scheme send closed points to closed points; see
-[Stacks, Lemma 10.35.2](https://stacks.math.columbia.edu/tag/00G1) and
-[Lemma 29.16.8](https://stacks.math.columbia.edu/tag/01T9).
-The restrictions are thus defined and continuous. For every open
-\(W\subseteq\operatorname{Spec}C_j\), one has
-\(f_j(W\cap\operatorname{MaxSpec}C_j)=f_j(W)\cap X\): a point above
-a closed base point is closed in its étale fibre, a disjoint union of
-spectra of finite separable fields, and that fibre is closed in the
-source ([Stacks, Lemma 29.37.7](https://stacks.math.columbia.edu/tag/02GH)).
-Thus each restricted map is open. Their disjoint union is surjective
-by the covering property and the same fibre argument, hence is a
-quotient map. By (2), the inverse image of the desired locus is the
-union of the scalar open loci. This proves openness. Empty matrices
-have zero image and satisfy the statement as well. \(\square\)
+Finally let \(f_j:\operatorname{Spec}C_j\to\operatorname{Spec}C\)
+be the splitting maps and put \(Y_j=f_j^{-1}(X)\). Every point of
+\(Y_j\) is closed in its étale fibre, a disjoint union of spectra of
+finite separable residue-field extensions, and that fibre is closed
+in the source ([Stacks, Lemma 29.37.7](https://stacks.math.columbia.edu/tag/02GH)).
+Thus \(Y_j\subseteq\operatorname{MaxSpec}C_j\). For every open
+\(W\subseteq\operatorname{Spec}C_j\),
+\(f_j(W\cap Y_j)=f_j(W)\cap X\). The restrictions to \(Y_j\) are
+therefore continuous and open. Their disjoint union maps surjectively
+to \(X\), hence is a quotient map. Equation (2) identifies the inverse
+image of the desired locus with the scalar open loci restricted to
+the \(Y_j\). This proves openness without a Jacobson hypothesis or
+the assertion that all maximal ideals of \(C_j\) contract to maximal
+ideals of \(C\). Empty matrices have zero image. \(\square\)
 
 ## 4. What this supplies
 
@@ -214,10 +213,11 @@ The quotient embedding and length calculation do not assert that
 primitive idempotents remain primitive or identify tensor products of
 quotient rings. They do not descend a chosen generating tuple.
 
-This note does not prove that the elements of full rank in every closed
-quotient fibre form a global regular right Ore set. It does not construct
-a localization with surjective fibre maps exhausting its simple modules,
-finite-family rank-preserving corrections, full-rank right-ideal packing,
-or right torsion compression. It therefore establishes no generator bound
-or application of the conditional exchange theorem to this family.
-No originality, formal-verification, or human-review claim is made.
+Openness alone gives neither a global regular right Ore set nor
+surjective fibre maps exhausting simple modules, ideal packing, or
+torsion compression. The [generation theorem](azumaya-weyl-generation.md)
+proves those additional assertions separately: the localized generator
+formula needs no dimension bound, while its integral conclusions require
+finite integer dimensions of the selected principal quotients, which
+finite Krull dimension of \(C\) supplies. Neither note asserts originality,
+formal verification, or human review.
