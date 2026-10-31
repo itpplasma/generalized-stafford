@@ -206,7 +206,7 @@ first-publication or priority claim.
   torsion-free and of Ore rank one. Apply
   [rank consequences, Section 1](docs/rank-consequences.md#1-localization-facts-and-retained-generators)
   directly:
-  \\(\\mu_R(I)\\le2\\).
+  \(\mu_R(I)\le2\).
   Use the opposite ring for left ideals. In dimension zero, R is a field
   and ideals are principal. Explicitly identify this with Bellamy Section
   6 and Björk, Problem 2.10, while comparing prior published solutions.
@@ -221,7 +221,7 @@ first-publication or priority claim.
   pieces or F_0 U=C are unnecessary in the generalized theorem. By
   [the common filtered theorem](docs/proof.md), U and U^op satisfy
   the full affine identity for all nonzero d,a and all offsets B:
-  \\(1=dv+(B+Ha)dw\\).
+  \(1=dv+(B+Ha)dw\).
   For X a point treat U=C as the trivial division case. Derive the
   consequences below by reference to the existing suffix, **without**
   another proof of descent. This addresses Bellamy's *question after*
