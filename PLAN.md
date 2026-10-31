@@ -1172,6 +1172,26 @@ recursive calls. Its regular-tail statement is now complemented by
 singular prime tails and full-coset finite fusion in the prime affine
 note. It does not give the identity with 1 for a general prime ring.
 
+For prime right Noetherian R, [extended-centroid scalars](docs/centroid-source-boundary.md#1-section-scalars-and-the-fractional-colon-repair)
+act classically on sections of quotient categories of Goldie-torsion
+modules whose kernel contains the locally ordinarily unfaithful modules.
+Write K=Z(Q(R)) for the extended centroid of the classical quotient ring.
+For regular d and arbitrary f,g in R, put J=dR+fd{s in R:gds in dR}.
+The fractional colon comparison has a conditional integral repair: if
+lambda g is in R and lambda D is contained in R for a nonzero two-sided
+ideal D and lambda in K, then JD is contained in dR+(f+lambda g)dR,
+and replacing J by JD preserves the quotient object.
+In the exact Weyl colon example, the old quotient has length one while
+the bad-scalar count is arbitrarily large; its anchor and auxiliary quotient
+grow, so no fixed-anchor or recursively constrained bound is excluded.
+Over A_1(Q)[z], with Q the rational field, a simple quotient section
+already fails to realize the single prescribed scalar 1/z by an integral
+coefficient. Finite denominator
+preparation and categorical simplicity therefore supply neither a successful
+affine source nor exact interpolation. The remaining input is an integral
+affine family escaping the exceptional set after its target is fixed, or a
+bound available before denominator preparation; this choice remains open.
+
 [The noncentral localization boundary](docs/noncentral-localization-boundary.md)
 shows that no full right Ore localization of U(sl_2(k)), the enveloping
 algebra of the three-dimensional special linear Lie algebra over a

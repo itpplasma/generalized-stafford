@@ -2142,3 +2142,53 @@ nodes:
       lifting or global gluing. In characteristic zero kappa=Q suffices.
     depends_on: [gst-finite-coalgebra-jet-compression]
     source: finite-coalgebra-compression.md#4-affine-mixing-finite-compatibility-and-polynomial-evaluation
+  - id: gst-centroid-section-action-and-colon-repair
+    statement: >-
+      Let R be prime right Noetherian, Q its classical simple Artinian
+      right quotient ring and K=Z(Q). In the category of Goldie-torsion
+      right R-modules, take a localizing kernel containing all modules
+      whose finitely generated submodules have nonzero ordinary two-sided
+      annihilator, and write F for its quotient functor. The right-adjoint
+      sections have a canonical RK-action, all R-linear section maps are RK-linear, and K acts as
+      central natural scalars on the quotient category. This is classical
+      localization theory (Wisbauer Theorem 1.11, applied to the opposite
+      ring), without perfectness or a tensor description. For every right
+      ideal J containing a regular element and nonzero two-sided ideal D,
+      the canonical map F(R/JD)->F(R/J) is an isomorphism. For regular d
+      and arbitrary f,g in R, put K_g={s:gds in dR} and J=dR+fdK_g.
+      If lambda in K,
+      lambda g in R and lambda D is contained in R, then
+      JD is contained in I'=dR+(f+lambda g)dR. If the germ at the integral
+      element (f+lambda g)d is epic in F(R/J), this implies F(R/I')=0.
+      Only quotient objects, not ordinary Krull dimensions, are compared.
+      Finite lists lambda_i in K admit a common nonzero denominator ideal D.
+      Given a,t,r in R with a'=adtra nonzero, choose regular j in D; conditional on an
+      admissible zero-offset recursive call with tail ja' and all carried tests,
+      its output H_2'ja' gives H_2=H_2'j and lambda_i H_2 in R.
+      A regular-tail recursive premise additionally requires a' regular.
+      This does not supply the recursive premise or a good scalar choice.
+    depends_on: []
+    source: centroid-source-boundary.md#1-section-scalars-and-the-fractional-colon-repair
+  - id: gst-integral-centroid-source-boundaries
+    statement: >-
+      Over every characteristic-zero field k and each m>=2, an integral
+      construction in R=A_1(k), with regular d=x^m and regular activating
+      multiplier L, realizes the actual colon K_g={s:gds in dR}=dR and
+      J=dR+fdK_g=dR. The colon target R/J has length m, the old quotient
+      R/(dR+fdR) has length one, and the auxiliary quotient
+      R/(dR+gdLR) has length m-1. For arbitrary distinct nonzero mu_i in k,
+      dR+(f+lambda g)dR=R holds exactly outside
+      {0,-mu_1^(-1),...,-mu_(m-1)^(-1)}. Thus old quotient length alone
+      cannot bound the bad scalars; the anchor and auxiliary quotient grow,
+      so no fixed-anchor or recursively constrained bound is excluded.
+      Separately, for R=A_1(Q)[z] over the rational field Q, quotienting
+      Goldie-torsion modules by local ordinary unfaithfulness gives the central-localization category.
+      Its simple object with section W=Q(z)[t] has End_R(W)=Q(z), but for q=1,
+      qR=Q[z,t], so the prescribed natural centroid value q/z is not qr
+      for any r in R; the difference remains nonzero in the section.
+      Categorical simplicity is insufficient for ordinary exact density.
+      Neither example refutes absorption or joint integral source selection;
+      a preselected finite denominator list alone supplies no bound for the
+      exceptional set of the colon target determined by a later recursive output.
+    depends_on: [gst-centroid-section-action-and-colon-repair]
+    source: centroid-source-boundary.md#3-an-exact-weyl-colon-with-arbitrarily-many-bad-scalars
