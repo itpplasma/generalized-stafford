@@ -207,41 +207,155 @@ contrary to faithfulness. Thus the ideal contains one. The same
 commutator argument for a central element leaves only its identity
 coefficient; commuting with $D$ and the group units gives $Z(R)=C^G$.
 
-## 3. Two orbit-density sources and a boundary
+## 3. Orbit density, Frobenius and algebraic coefficients
 
-First suppose the action on $C$ is faithful and $C^G$ contains an
-infinite subfield $k$. For finite $W$, the distinct automorphisms
-$\phi_w=\sigma_{w^{-1}}|_C$ are linearly independent as functions over
-$C$. The Dedekind–Artin argument is short: in a nonzero relation with
-minimum support, choose a supported map $\phi_{w_0}$ and compare its
-value at $yx$ with $\phi_{w_0}(y)$ times its value at $x$, choosing
-$y$ that distinguishes two supported maps.
-One term disappears and another survives, a contradiction; a one-term
-relation is impossible at $x=1$. Therefore their evaluation vectors
-span $C^W$. Choose $h_1,\ldots,h_n\in C$ for which
-$M=(\phi_w(h_i))$ is invertible. For $\lambda\in k^n$, the orbit of
-$H=\sum_i\lambda_i h_i$ is $M\lambda$. The grid $k^n$ is Zariski
-dense over $C$ by the one-variable root bound and induction. Invertible
-linear substitution preserves density, proving (4).
+Orbit density has an exact automorphism criterion. If $C$ is finite,
+it fails even for one coordinate, since $X^{|C|}-X$ vanishes on $C$.
+For infinite $C$, condition (4) is equivalent to faithfulness of the
+action on $C$ when $C$ has characteristic zero or is imperfect. If $C$ is
+perfect of characteristic $p>0$, it is equivalent to injectivity of
 
-Second let $G$ be infinite and $D=D_0(x_g:g\in G)$ for any division
-ring $D_0$, with independent central variables and the regular left
-shift fixing $D_0$. Then
-$C=Z(D_0)(x_g:g\in G)$, with no finite-central-degree restriction;
+$$
+                G\longrightarrow\operatorname{Aut}(C)/\langle\mathrm{Fr}\rangle,
+                \qquad \mathrm{Fr}(x)=x^p.
+$$
+
+Frobenius is central in the automorphism group. Thus in the perfect
+case **every** nonidentity group element must act by an automorphism
+that is not an integer Frobenius power, including power zero.
+
+For additive maps $\lambda_1,\ldots,\lambda_n$ from an additive group
+into $C$, write $\Lambda(x)=(\lambda_i(x))$. If their evaluations are
+polynomially dependent, choose a nonzero relation $P$ of least total
+degree $d$. Then $P(0)=0$ and $d\geq1$. For each $y$, the polynomial
+
+$$
+       Q_y(X)=P(X+\Lambda(y))-P(X)-P(\Lambda(y))
+$$
+
+vanishes on the image of $\Lambda$ and has degree less than $d$, so
+minimality makes it zero. In $Q(X,Y)=P(X+Y)-P(X)-P(Y)$, each coefficient
+of a nonconstant $X$-monomial therefore vanishes on that image as a
+polynomial in $Y$, and has degree less than $d$. Minimality again
+makes it zero; the constant $X$-coefficient is zero because $P(0)=0$.
+Hence $P$ is formally additive. Separating coordinate vectors gives
+$P=\sum_i P_i(X_i)$. In one variable, different monomial degrees
+cannot cancel in the additivity identity. A surviving exponent is
+one in characteristic zero, by its first mixed binomial coefficient.
+In characteristic $p$, write it as $p^v s$ with $p\nmid s$; the
+same coefficient after extracting the $p^v$-power forces $s=1$.
+Thus the relation has the form
+
+$$
+       \sum_i a_i\lambda_i=0\quad\text{in characteristic zero},
+       \qquad
+       \sum_{i,r\geq0}a_{i,r}\lambda_i^{p^r}=0
+                        \quad\text{in characteristic }p.
+$$
+
+In the applicable case the sum is finite and nonzero.
+Distinct multiplicative characters of a group into $C^*$ are linearly
+independent over $C$: from a shortest relation, subtract its value at
+$x$ times one character's value at $y$ from its value at $yx$,
+choosing $y$ that distinguishes two supported characters. This gives
+a shorter nonzero relation; a one-term relation is impossible.
+This is Artin's character-independence argument.
+
+Apply it on $C^*$ to the field automorphisms $\phi_i$. In characteristic
+zero, distinct $\phi_i$ cannot satisfy a polynomial relation, by the
+additive reduction. In characteristic $p$, dependence forces two of
+the homomorphisms $\mathrm{Fr}^r\phi_i$ to coincide. They cannot have
+the same $i$ and different $r$: cancellation and surjectivity of $\phi_i$
+would give $x^{p^m}=x$ on the whole infinite field for some $m>0$.
+For different $i,j$, cancelling the smaller Frobenius power shows that
+one automorphism is a nonnegative Frobenius iterate of the other.
+Conversely such an equality gives a polynomial relation between their
+coordinates. On an imperfect field positive Frobenius powers are not
+surjective, so only repeated automorphisms obstruct density. On a
+perfect field the obstruction is exactly coincidence modulo integer
+Frobenius powers. Applying this finite-family statement to
+$\phi_w=\sigma_{w^{-1}}|_C$ proves the action criterion above.
+
+The reduction is [Lang, Algebra, VI §12, Theorem 12.1 (Artin),
+pp.309–310](https://web.math.utk.edu/~finotti/files/m551/Lang-Algebra-V-VI.pdf);
+the additive-polynomial forms follow in the discussion on p.310.
+The proof of Theorem 12.2 on p.311 contains the character/Frobenius
+comparison. That theorem's statement concerns a finite automorphism
+group; the criterion for arbitrary actions here follows from the
+explicit cancellation argument above.
+
+The regular shift realizes (4) by a single fresh variable. Let $G$ be infinite and
+$D=D_0(x_g:g\in G)$ for any division ring $D_0$, with central variables
+and the left shift fixing $D_0$. Then $C=Z(D_0)(x_g:g\in G)$;
 see the [exact center proof](division-shift-compression.md#4-simplicity-and-the-exact-center).
-The coefficients of a nonzero polynomial $f\in C[z_w:w\in W]$ lie in
-$C_0=Z(D_0)(x_s:s\in S)$ for finite $S$. Choose $v\notin WS$ and
-$H=x_v$. The entries $x_{w^{-1}v}$ are distinct variables outside $S$,
-so they are algebraically independent over $C_0$, and $f$ cannot vanish.
-This proves orbit density even when $C^G=Z(D_0)$ is finite. Independence
-is over the finite coefficient subfield $C_0$, not over all of $C$.
+The coefficients of $0\ne f\in C[z_w:w\in W]$ lie in
+$C_0=Z(D_0)(x_s:s\in S)$ for finite $S$. Choose $v\notin WS$.
+For $H=x_v$, the entries $x_{w^{-1}v}$ are distinct variables outside
+$S$, hence algebraically independent over $C_0$, so $f$ cannot vanish.
+This works even when $C^G=Z(D_0)$ is finite; independence is over
+$C_0$, not over all of $C$.
 
-Faithfulness and infinitude of $C$ alone do not suffice. On
-$C=\overline{\mathbb F_q}$ let $G=\mathbb Z$ act by powers of
-$\sigma(c)=c^q$. This action is faithful: no positive power fixes the
-whole infinite field, by the root bound for $X^{q^m}-X$. But for
-$W=\{0,1\}$ every orbit pair satisfies $z_1^q-z_0=0$, so (4) fails.
-This is a boundary of the sufficient criterion, with no conclusion
+There are also examples with entirely algebraic coefficients. Fix any
+prime $p$ and put $C=\overline{\mathbb F_p}$. For $d\geq1$, choose
+residues $a_d,b_d$ modulo $d$ by the Chinese remainder theorem:
+
+$$
+ \begin{array}{lll}
+ a_d\equiv2&\text{modulo the }3\text{-primary part of }d,
+ &a_d\equiv1\text{ modulo its coprime part},\\
+ b_d\equiv2&\text{modulo the }5\text{-primary part of }d,
+ &b_d\equiv1\text{ modulo its coprime part}.
+ \end{array}
+$$
+
+These residues restrict compatibly whenever $d$ divides $e$. On
+$\mathbb F_{p^d}$ define $\sigma=\mathrm{Fr}^{a_d}$ and
+$\tau=\mathrm{Fr}^{b_d}$. They give commuting automorphisms of $C$,
+with inverses given by exponents $-a_d,-b_d$. Each exponent is coprime
+to $d$, so $C^\sigma=C^\tau=\mathbb F_p$. Here we use the finite-field
+Galois and subfield facts in
+[Milne, Propositions 4.20 and 4.23, pp.66–67](https://www.jmilne.org/math/Books/FT0.pdf).
+If $\sigma^n\tau^m=\mathrm{Fr}^k$ for integers $n,m,k$, restriction
+to extension degrees $2^s,3^s,5^s$ for every $s\geq1$ gives
+
+$$
+                 n+m=k,\qquad 2n+m=k,\qquad n+2m=k
+$$
+
+as integer equalities, since the respective congruences hold modulo
+arbitrarily large prime powers. Hence $n=m=k=0$. The primes index
+extension degrees, so this argument also permits $p=2,3,5$.
+The resulting $\mathbb Z^2$ action is injective modulo Frobenius.
+
+Its crossed product
+$R=C[t^{\pm1},u^{\pm1};\sigma,\tau]$, with $tu=ut$, is a bilateral
+Noetherian domain by two automorphic skew-Laurent steps. The criterion
+and Section 2 give simplicity, center $\mathbb F_p$, and (1) for every
+nonzero $d,a$, with $H\in C$. No transcendental coefficient variables
+have been introduced. Its full nonzero Ore set gives the exact torsion
+and generator consumers of Section 5.
+
+Its right Gabriel–Rentschler Krull dimension is exactly two. The upper
+bound follows by applying the skew-Laurent bound twice, starting at
+the dimension-zero field; see
+[Goodearl–Lenagan, Part A, p.112](https://msp.org/pjm/1984/114-1/pjm-v114-n1-p06-s.pdf).
+For the lower bound put $B=C[u^{\pm1};\tau]$ and extend $\sigma$ by
+fixing $u$. As right $R$-modules, $R/(t-1)R\cong B$, with its usual
+right $B$-action and $b\cdot t=\sigma^{-1}(b)$. Indeed the map
+$\sum_i t^i b_i\mapsto\sum_i b_i$ is an onto module map with kernel
+$(t-1)R$, by Laurent telescoping. The right ideals $(u-1)^rB$ are
+stable under $\sigma^{\pm1}$ and strictly descend: cancellation of
+an equality would give a right inverse for $u-1$, impossible because
+nonzero Laurent widths add. Thus this quotient is not Artinian.
+Domain cancellation identifies every successive factor of
+$R\supset(t-1)R\supset(t-1)^2R\supset\cdots$ with that quotient.
+Right Krull dimension at most one would require all but finitely many
+factors in every descending chain to be Artinian, a contradiction.
+
+For comparison, ordinary Frobenius powers on $\overline{\mathbb F_q}$
+give a faithful $\mathbb Z$ action but fail (4): with $\sigma(c)=c^q$
+and $W=\{0,1\}$, every inverse-action orbit pair satisfies
+$z_1^q-z_0=0$. Failure of orbit density alone gives no conclusion
 about failure of (1).
 
 ## 4. Rational differential operators and polynomial jets

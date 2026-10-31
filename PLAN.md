@@ -29,6 +29,11 @@ by its maximal ideal. These give the same ordered scalar identity and,
 under a chosen regular right Ore localization, exact prescribed-coset
 cyclicity and the one-additional-generator bound. The field finite-algebra
 case follows from the classical Flanders–Atkinson maximal-rank lemma.
+The orbit-density hypothesis now has a complete criterion in terms of
+field automorphisms and Frobenius. An explicit action on the algebraic
+closure of a finite prime field gives a simple bilateral Noetherian Ore
+domain with finite centre and right Gabriel–Rentschler dimension two,
+without transcendental coefficient variables.
 Separate component audits, final written composition and intended-reader
 review of the combined note pass.
 The [field-coefficient theorem](docs/amenable-shift-compression.md) retains
@@ -195,16 +200,39 @@ Følner supports and packing supply the matrix ranks. Clearing one common
 right polynomial denominator before evaluating the orbit tuple preserves
 the finite certificate without evaluating arbitrary rational functions.
 
-Two sources of orbit density now unify the actions treated here. Faithful
-action on C suffices when the fixed field C^G contains an infinite
-subfield. Distinct field automorphisms give an invertible evaluation
-matrix, and the infinite fixed subfield supplies a dense grid. The central
-rational shifts below also have orbit density, including finite fixed
-centre, because fresh variables avoid every finite coefficient support.
-Faithfulness and infinite C alone are insufficient: Frobenius on an
-algebraic closure of a finite field gives a faithful cyclic action whose
-orbit pairs satisfy a nonzero polynomial. This is a failure of the density
-criterion, not a counterexample to scalar compression.
+The [exact orbit-density criterion](docs/generic-mixing-compression.md#3-orbit-density-frobenius-and-algebraic-coefficients)
+now classifies the coefficient action. The centre C must be infinite;
+finite C never has orbit density, even for a one-coordinate test.
+If C has characteristic zero, or positive characteristic and is imperfect,
+orbit density is equivalent to faithfulness of the action on C. If C is
+perfect of characteristic p>0, let Fr be Frobenius, Fr(c)=c^p. Then orbit
+density is equivalent to injectivity of G->Aut(C)/⟨Fr⟩, where Aut(C) is
+the field automorphism group and ⟨Fr⟩ consists of all integer Frobenius
+powers. Equivalently, sigma_g must avoid every integer Frobenius power
+for every nonidentity g in G. Testing chosen generators alone is
+insufficient. The additive-polynomial reduction is classical, due to
+Artin as presented in Lang; the general-action criterion is proved with
+its full characteristic and infinitude conditions. No novelty is claimed.
+
+The earlier infinite-fixed-subfield and fresh-shift constructions remain
+sufficient examples of the exact criterion. In particular, an infinite
+coefficient centre can have a finite fixed field. For every prime p there
+is an explicit action of G=Z^2 on C, the algebraic closure of the p-element
+field F_p, given by two commuting automorphisms sigma,tau with common
+fixed field F_p.
+Compatible Chinese remainder Frobenius exponents on the finite subfields
+ensure that sigma^n tau^m=Fr^k forces n=m=k=0 for all integers n,m,k.
+Thus the full action is injective modulo Frobenius. The untwisted ring
+R=C[t^(+/-1),u^(+/-1);sigma,tau], with tu=ut, is a simple bilateral
+Noetherian Ore domain with centre F_p and exact right Gabriel–Rentschler
+module dimension two. It satisfies 1=dU+HadV for every nonzero d,a,
+with H in C and U,V in R, and the full nonzero Ore set gives exact
+prescribed-coset torsion compression and the rank-plus-one generator
+bound. No transcendental coefficient variables are introduced.
+
+Ordinary Frobenius on an algebraic closure of a finite field fails the
+criterion, despite its faithful action on an infinite field. This is a
+failure of orbit density, not a counterexample to scalar compression.
 
 [Rational differential compression](docs/generic-mixing-compression.md#4-rational-differential-operators-and-polynomial-jets)
 uses a different specialization of the same mixing theorem. For a
@@ -1005,13 +1033,19 @@ its central-family conclusion does not settle unrestricted C1.
 The [generic mixing mechanism](docs/generic-mixing-compression.md) now
 includes finite operator families over arbitrary division rings,
 orbit-dense amenable crossed products, and rational differential operators.
-Orbit density unifies fresh central shifts and faithful centre actions
-with an infinite fixed subfield. It remains a sufficient hypothesis;
-faithfulness with infinite centre alone does not supply it. The next
-action question is which further systems realize the required generic
-operators. Arbitrary actions, cocycles and general derivation systems
-remain outside the proved scope. The older commutative transcendence-degree
-criterion remains valid, including for dependent diagonal data.
+Orbit density is now classified completely for coefficient-field
+automorphisms: the centre must be infinite, with faithful action in
+characteristic zero or imperfect positive characteristic, and action
+injective modulo integer Frobenius powers in the infinite perfect case.
+The criterion tests every nonidentity group element. The explicit
+Z^2 action on the algebraic closure of F_p, for each prime p, supplies a
+dimension-two finite-centre example without transcendental coefficient
+variables.
+This classifies the sufficient density input; it does not make that
+input necessary for scalar compression. Compression when density fails,
+cocycle twists and general derivation systems remain outside these
+results. The older commutative transcendence-degree criterion remains
+valid, including for dependent diagonal data.
 
 The differential application detects the unit through a nilpotent socle,
 rather than independent diagonal entries. It gives polynomial H with
@@ -1594,6 +1628,16 @@ The field finite-algebra mixing statement follows from the classical
 Flanders–Atkinson lemma; the division-ring result carries no priority
 claim. Polynomial H in the rational differential application does not
 promote polynomial coefficients for U,V or replace the integral theorem.
+The exact orbit-density classification has a passing independent audit,
+including finite fields, imperfect fields, integer Frobenius powers and
+the test of every nonidentity group element. The algebraic-coefficient
+Z^2 example has a separate passing audit of its compatible action, exact fixed field,
+Noetherian domain and Ore structure, simplicity, scalar consumers and
+right Gabriel–Rentschler dimension two. The revised combined note's final
+composition and intended-reader review pass. Artin's classical
+additive-map reduction in Lang, and the finite-field and skew-Laurent
+dimension inputs, retain their attribution. No priority follows from the
+classification or this example.
 Human review, new Lean verification,
 semantic correspondence and originality remain open. Imported density, localization
 and Warfield--Goodearl generation retain their attribution in
