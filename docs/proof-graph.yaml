@@ -156,19 +156,48 @@ nodes:
       residual supplied by prime affine compression is zero by simplicity.
     depends_on: [gst-prime-singular-compression]
     source: affine-projective-comparison.md
+  - id: gst-right-goldie-primitive-column
+    statement: >-
+      For simple right Goldie R and finite projective P, a nonzero image
+      im(a_Q d_Q) supplies an actual x in dP with xQ simple and an actual
+      primitive-valued row Z:P to R such that e=Zax is nonzero and eQ
+      has length one. The exact localized kernel in (dP)^ell has adjustable
+      image length ell times length(im(a_Q d_Q)) minus one. Integral
+      simple-image corrections strictly raise a deficient quotient rank.
+      Neither left denominators, central pencils nor finite generation of
+      the kernel is required.
+    depends_on: []
+    source: affine-projective-comparison.md
+  - id: gst-marked-image-integer-equality
+    statement: >-
+      Let R be semiprime right Goldie with simple Artinian quotient Q,
+      P finite projective, and length_Q(P_Q)=q length_Q((dP)_Q)>0.
+      Put L=dP, N=P/L and pi:P to N. An unshifted anchored identity
+      has q terms exactly when L splits in P and N is isomorphic to
+      L^(q-1). For fixed injective a and offsets B_i, q terms exist
+      exactly when L splits and an isomorphism Theta:L^(q-1) to N has
+      columns theta_i with theta_i-pi B_i restricted to L equal to
+      f_i a restricted to L for maps f_i:P to N. These criteria use
+      neither scalar S1 nor a left Goldie hypothesis; a q+1 alternative
+      requires a separate upper bound.
+    depends_on: []
+    source: projective-anchored-width.md
   - id: gst-affine-projective-comparison
     statement: >-
-      For a simple bilateral Goldie ring satisfying prescribed-offset nonzero-tail
-      torsion generation, every nonzero endomorphism d of a nonzero finite
-      projective P, injective a and prescribed offsets B_i admit an integral
-      identity id_P=dU_0+sum_i(B_i+H_i a)dU_i with floor(n/r)+1 terms, where n
-      and r are the quotient composition lengths of P and dP. No projectivity
-      or splitting of dP, or Morita equivalence to a domain, is required. The
-      preceding torsion producer supplies this for simple bilateral Noetherian
-      rings with an infinite central field and finite regular principal quotients.
-      Nonintegral n/r attains the rank lower bound; the existing marked-image
-      and affine-extension criteria decide q versus q+1 at integer n/r=q.
-    depends_on: [gst-affine-singular-torsion-generator, gst-projective-width]
+      For a simple right Goldie ring satisfying prescribed-offset torsion
+      generation for every nonzero tail, finite projective P, endomorphisms
+      d,a and prescribed offsets B_i admit the integral identity
+      id_P=dU_0+sum_i(B_i+H_i a)dU_i with ceil((n-r+1)/t) affine blocks,
+      where n,r,t are quotient composition lengths of P, im d and im(ad),
+      and t is positive. No left Goldie, Noetherianity, central field,
+      projectivity or splitting of dP, or Morita-domain condition is needed
+      by the consumer. The torsion producer supplies simple right Noetherian
+      rings with an infinite central field and finite integer dimensions of
+      regular principal quotients. Injective a gives floor(n/r)+1 total
+      terms; in that specialization nonintegral n/r attains the rank lower
+      bound, and marked-image and affine-extension criteria decide q versus
+      q+1 at integer n/r=q.
+    depends_on: [gst-right-goldie-primitive-column, gst-affine-singular-torsion-generator, gst-marked-image-integer-equality]
     source: affine-projective-comparison.md
   - id: gst-right-corner-width
     statement: >-
@@ -635,12 +664,15 @@ nodes:
       For bilateral regular Ore localization T with finitely many simple
       Artinian residue components, take an actual idempotent f in T with
       nonzero residues f_i of lengths c_i=length(f_i A_i). For a finite
-      projective P and endomorphisms a,d, require length(im(a_i d_i)) at
-      least c_i. Then an actual x in dP and integral dual Z satisfy
-      Zax=cfs for c,s in S. The possibly singular cfs is never inverted.
-      A localized projection onto dP intersect ker(Za) proves its residue
-      image without flat reduction; its adjustable image length is
-      length(im(a_i d_i)) minus c_i. The corners need not be division rings.
+      projective P and endomorphisms a,d, put t_i=length(im(a_i d_i)).
+      For any positive ell with ell t_i at least c_i in every component,
+      one column supported by f is reserved in D=(dP)^ell. An actual
+      x in D and integral row Z=(Z_j) satisfy Z a^Delta x=cfs for c,s
+      in S, where a^Delta acts componentwise. The possibly singular cfs
+      is never inverted. A localized projection onto D intersect
+      ker(Z a^Delta) proves its residue image without flat reduction;
+      its adjustable image length is ell t_i minus c_i. The corners
+      need not be division rings.
     depends_on: []
     source: semilocal-projective-comparison.md
   - id: gst-semilocal-integral-rank-selection
@@ -664,13 +696,15 @@ nodes:
       Assume every finitely generated S-torsion C, prescribed b and integral
       e=cfs for c,s in S admit y with C=(b+ye)R. For finite projective P
       let n_i, r_i, t_i be the residue lengths of P, im d and im(ad), and
-      require t_i at least c_i. Every prescribed offset tuple admits the
+      require every t_i positive. Every prescribed offset tuple admits the
       integral affine anchored identity with max_i ceil((n_i-r_i+c_i)/t_i)
       affine blocks plus the original d block. The exact dual kernel
-      retains prior integral generation while one supported column absorbs
-      torsion. Primitive residues c_i=1 recover the earlier formula and
+      retains prior integral generation while one supported column across
+      all blocks absorbs torsion. Updating all H_j by Y Z_j vanishes on
+      that combined kernel. Primitive residues c_i=1 recover the earlier formula and
       its nonintegral-ratio sharpness; f=1 gives the matrix-size costs.
-      Localized freeness and constant residue lengths are unnecessary.
+      Localized freeness and constant residue lengths are unnecessary;
+      f=1 works also when individual t_i are below those matrix sizes.
     depends_on: [gst-semilocal-retained-kernel, gst-semilocal-integral-rank-selection]
     source: semilocal-projective-comparison.md
   - id: gst-semilocal-column-cost-boundary

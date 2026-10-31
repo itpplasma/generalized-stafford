@@ -1,16 +1,16 @@
-# Affine projective comparison over simple Goldie rings
+# Affine projective comparison over simple right Goldie rings
 
-Singular endomorphisms of finite projective modules satisfy the same
-strict rank bound as the domain case, provided torsion modules admit
-prescribed-tail cyclic generators. The construction preserves an arbitrary
-injective affine tail and every prescribed offset. It applies even when
-the image of the endomorphism is nonprojective and does not split.
+Finite projective modules admit anchored affine comparison using only a
+classical right quotient and prescribed-tail generation of torsion modules.
+The affine map may be singular: the bound counts the part of the retained
+image on which it can act. One actual primitive column absorbs the final
+torsion residual, even when the retained image is nonprojective and nonsplit.
 
 All modules are right modules, rings are unital, and products of maps mean
-composition. An element of a ring is *regular* if multiplication by it is
-injective on both sides. For a simple left and right Goldie ring $R$, write
-$Q=Q(R)\cong M_s(D)$ for its classical quotient ring, where $D$ is a
-division ring and $s$ is a positive integer. Write $X_Q=X\otimes_RQ$.
+composition. An element is *regular* if multiplication by it is injective
+on both sides. For a nonzero simple right Goldie ring $R$, write
+$Q=Q(R)\cong M_s(D)$ for its classical right quotient ring, where $D$ is
+a division ring and $s$ is a positive integer. Write $X_Q=X\otimes_RQ$.
 A module $C$ is *Goldie-torsion* if $C_Q=0$.
 
 ## 1. The comparison theorem and its torsion hypothesis
@@ -19,178 +19,197 @@ Consider the following property of $R$:
 
 $$
  \text{for every finitely generated Goldie-torsion }C,
- \quad x\in C,\quad 0\ne e\in R,
- \quad C=(x+he)R\text{ for some }h\in C.                 \tag{TC}
+ \quad b\in C,\quad 0\ne e\in R,
+ \quad C=(b+ye)R\text{ for some }y\in C.                 \tag{TC}
 $$
 
-The element $e$ may be singular. In particular, ordinary torsion cyclicity
-alone is weaker than the hypothesis used here.
+The element $e$ may be singular. Neither ordinary torsion cyclicity nor
+the version restricted to regular $e$ supplies the hypothesis used here.
 
-**Theorem.** Let $R$ be simple, left and right Goldie, and satisfy
+**Theorem.** Let $R$ be a nonzero simple right Goldie ring satisfying
 $\mathrm{(TC)}$. Let $P$ be a nonzero finitely generated projective right
-$R$-module, let $0\ne d\in\operatorname{End}_R(P)$, and put
+$R$-module, and let $d,a\in\operatorname{End}_R(P)$. Put
 
 $$
+ \begin{gathered}
+ D_0=\operatorname{im}d_Q,\qquad
  n=\operatorname{length}_Q(P_Q),\qquad
- r=\operatorname{length}_Q((dP)_Q),\qquad
- \ell=\lfloor n/r\rfloor.
+ r=\operatorname{length}_Q(D_0),\\
+ t=\operatorname{length}_Q(a_QD_0)>0,\qquad
+ \kappa=n-r,\qquad
+ \ell=\left\lceil\frac{\kappa+1}{t}\right\rceil.
+ \end{gathered}
 $$
 
-These are composition lengths over $Q$, so $1\leq r\leq n$; they are
-not normalized by dividing by $s$. For every injective
-$a\in\operatorname{End}_R(P)$ and every prescribed
+These are composition lengths over $Q$, without normalization by $s$;
+thus $1\leq t\leq r\leq n$. For every prescribed
 $B_1,\ldots,B_\ell\in\operatorname{End}_R(P)$, there exist
-$H_1,\ldots,H_\ell,U_0,\ldots,U_\ell\in\operatorname{End}_R(P)$ with
+$H_1,\ldots,H_\ell,U_0,\ldots,U_\ell$ in the same endomorphism ring with
 
 $$
  \operatorname{id}_P
    =dU_0+\sum_{i=1}^{\ell}(B_i+H_i a)dU_i.                 \tag{1}
 $$
 
-Thus $\lfloor n/r\rfloor+1$ terms suffice, with the first copy of $d$
-retained. Neither $dP$ nor its saturation is assumed projective or split.
-There is no hypothesis that $R$ is Morita equivalent to a domain.
+Neither $dP$ nor its saturation is assumed projective or split. The
+abstract theorem needs no left Goldie condition, Noetherianity, central
+field, or Morita equivalence to a domain. If $t=r$, then
+$\ell=\lfloor n/r\rfloor$. In particular, every injective $a$ gives the
+strict bound of $\lfloor n/r\rfloor+1$ terms, with the first copy of $d$
+retained. No sharpness claim for every singular-$a$ configuration is made.
 
-This is the semisimple-localization case of the
-[common matrix-local comparison theorem](relative-local-projective-comparison.md).
-That theorem also treats nonsimple rings and arbitrary affine maps with
-positive adjustable residue capacity. The integer equality criteria
-below concern Goldie quotient lengths and retain their stated hypotheses.
+The [matrix-local comparison theorem](relative-local-projective-comparison.md)
+provides a complementary extension to nonsimple rings under bilateral
+Ore localization. The proof here avoids left denominators by constructing
+an actual primitive-valued row. The integer equality criteria below
+concern Goldie quotient lengths and retain their injective-tail scope.
 
-**Noetherian specialization.** The theorem applies if $R$ is simple,
-left and right Noetherian, contains an infinite central field, and every
-nonzero principal quotient $R/bR$, with $b$ regular, has finite integer
-right Gabriel–Rentschler Krull dimension. In particular, finite integer
-right Krull dimension of $R$ suffices.
+**Noetherian specialization.** The theorem applies if $R$ is simple and
+right Noetherian, contains an infinite central field, and every nonzero
+principal quotient $R/bR$, with $b$ regular, has finite integer right
+Gabriel–Rentschler Krull dimension. In particular, finite integer right
+Krull dimension of $R$ suffices.
 
-Indeed, the [singular-tail torsion theorem](prime-affine-generation.md#2-torsion-compression-in-a-prescribed-coset)
-provides, for every $C,x,e$ in $\mathrm{(TC)}$, an $h$ such that the
-ordinary two-sided annihilator of $C/(x+he)R$ is nonzero. Simplicity
+Indeed, right Noetherianity supplies the right Goldie condition. The
+[singular-tail torsion theorem](prime-affine-generation.md#2-torsion-compression-in-a-prescribed-coset)
+provides, for every $C,b,e$ in $\mathrm{(TC)}$, a $y$ such that the
+ordinary two-sided annihilator of $C/(b+ye)R$ is nonzero. Simplicity
 forces this quotient to vanish. This implication uses the ordinary
 annihilator, not an annihilator of an object in a quotient category.
-Left Noetherianity supplies the left Goldie localization needed below;
-the torsion theorem itself needs only right Noetherianity.
+No left Noetherianity is needed in either this implication or the
+comparison argument.
 
 The [scalar-S1 domain theorem](projective-anchored-width.md) retains its
 separate scope: it does not require Noetherianity or a central field.
-The abstract theorem here likewise uses neither assumption once
-$\mathrm{(TC)}$ and bilateral Goldie localization are available.
-In fact, Section 1 of that domain theorem proves $\mathrm{(TC)}$ from
-scalar S1. Thus both the domain argument and the present Noetherian
-specialization feed the same abstract projective comparison theorem.
+Section 1 of that theorem proves $\mathrm{(TC)}$ from scalar S1.
+Thus its torsion argument and the present Noetherian specialization feed
+the same abstract projective comparison theorem.
 
-## 2. Integral columns and separated dual maps
+## 2. An integral primitive column and row
 
-Finite projectivity embeds $P$ as a direct summand of some $R^N$.
-Consequently $P$ embeds in $P_Q$ and is Goldie-torsion-free. Exactness of
-Goldie localization identifies $(dP)_Q$ with $\operatorname{im}d_Q$.
-Since $d\ne0$, its image has positive length. Since $a$ is injective,
-$a_Q$ is an injective endomorphism of a finite-length module and hence
-an automorphism.
-
-Choose a decomposition into simple right $Q$-modules
+Finite projectivity supplies a split embedding
+$\iota:P\to R^N$ and retraction $p_0:R^N\to P$. In particular, $P$
+embeds in $P_Q$, and exact right Ore localization identifies $(dP)_Q$
+with $D_0$. Since $Q$ is simple Artinian, its modules are semisimple.
+Choose a simple submodule $W\subseteq D_0$ on which $a_Q$ is injective;
+this is possible because $a_QD_0\ne0$. Choose $0\ne w\in W$ and a
+preimage $v\in P_Q$ under $d_Q$. Write $v=ps^{-1}$ with $p\in P$ and
+$s\in R$ regular. Then
 
 $$
- \operatorname{im}d_Q=W_1\oplus\cdots\oplus W_r.
+ x=d(p)=ws\in dP,\qquad xQ=W,\qquad ax\ne0.               \tag{2}
 $$
 
-For each $j$, choose $0\ne w_j\in W_j$ and a preimage $v_j\in P_Q$
-under $d_Q$. Right localization writes $v_j=p_jt_j^{-1}$, with $p_j\in P$
-and $t_j\in R$ regular. Then
+Some coordinate row $z_0:P\to R$ of $\iota$ has $q=z_0ax\ne0$.
+The nonzero map $(z_0)_Qa_Q:W\to Q$ has simple image $qQ$.
+Simplicity gives $RqR=R$, so some $b\in R$ satisfies $qbq\ne0$.
+Otherwise an expression $1=\sum_j\alpha_jq\beta_j$, multiplied by $q$
+on the left, would imply $q=0$. Define the actual row and tail
 
 $$
- x_j=d(p_j)=w_jt_j\in dP\cap W_j,\qquad x_jQ=W_j.        \tag{2}
+ Z=qbz_0:P\longrightarrow R,\qquad e=Zax=qbq\ne0.          \tag{3}
 $$
 
-The $x_j$ have independent simple localized spans. They need not be
-right-linearly independent over $R$: their right annihilators may be
-nonzero.
+The whole image of $Z_Q$ lies in $qQ$, and its restriction after $a_Q$
+to $W$ is nonzero. Hence $Z_Qa_Q|_W:W\to qQ$ is an isomorphism.
+In particular, $eQ=qQ$ has composition length one. The row is already
+defined over $R$: no rational row, left denominator, or lifted primitive
+idempotent is needed. The element $e$ may be singular.
 
-For each $j$, choose a $Q$-linear map $F_j:P_Q\to Q$ vanishing on
-$a_QW_l$ for $l\ne j$ and nonzero on $a_QW_j$. Such a map exists because
-these simple submodules form a direct sum, each embeds in the right
-regular $Q$-module, and the sum has a complement in $P_Q$.
-
-Choose a split embedding $j_0:P\to R^N$ and retraction $p_0:R^N\to P$.
-The map $F_j(p_0)_Q$ is a finite row of elements of $Q$. Bilateral
-Goldie localization supplies a common regular **left** denominator $c_j$
-whose multiplication clears all entries of this row. Hence
+Put $V=(dP)^\ell\subseteq P^\ell$ and let $A$ act componentwise by
+$a$ on $P^\ell$. Reserve the last column by setting
 
 $$
- Z_j=(c_jF_j(p_0)_Q)j_0\in\operatorname{Hom}_R(P,R),
- \qquad Z_ja x_l=0\ (l\ne j),\qquad
- e_j=Z_ja x_j\ne0.                                      \tag{3}
+ \xi=(0,\ldots,0,x)\in V,\qquad
+ \mathcal Z=(0,\ldots,0,Z):P^\ell\to R,\qquad
+ K=\ker(\mathcal ZA|_V).
 $$
 
-Here $c_j$ multiplies values in $Q$ on the left, which is right-linear.
-Its invertibility in $Q$ preserves nonzeroness. No right multiplication
-of every vector of $P$ by a noncentral denominator is being defined.
-This is the only step requiring left denominator clearing.
-
-The restriction of $c_jF_ja_Q$ to $W_j$ is a nonzero homomorphism from a
-simple module. It identifies $W_j$ with $e_jQ$ and sends $x_j$ to $e_j$.
-Writing $\operatorname{ann}_Q(v)=\{q\in Q:vq=0\}$ for the right
-annihilator of an individual element, we obtain
+Exact right Ore localization gives
+$K_Q=\ker(\mathcal Z_QA_Q|_{V_Q})$, without finite generation of $K$.
+The map $\mathcal Z_Q$ sends $A_QV_Q$ onto $qQ$. Taking preimages under
+$A_Q$ shows that $A_QK_Q$ is its kernel on $A_QV_Q$. Therefore
 
 $$
- \operatorname{length}_Q(e_jQ)=1,
- \qquad \operatorname{ann}_Q(x_j)=\operatorname{ann}_Q(e_j). \tag{4}
+ \operatorname{length}_Q(A_QK_Q)=\ell t-1\geq\kappa.       \tag{4}
 $$
 
-In particular, the $e_j$ may be singular. Property $\mathrm{(TC)}$
-was deliberately stated for every nonzero tail.
+## 3. Strict rank increase with integral corrections
 
-## 3. Filling the localized quotient and its torsion residual
+We need one separation fact. If $N$ is a right $Q$-module,
+$0\ne\bar u\in N$ and $0\ne c\in Q$, there is $h\in R$ such that
+$hQ$ is simple and $\bar u h c\ne0$. To prove this, retain $q$ from
+Section 2. Since $RqR=R$, the nonzero $R$-module $\bar uRqR=\bar uR$
+is faithful. If every $\bar u\alpha q\beta c$ vanished for
+$\alpha,\beta\in R$, a right denominator $s$ with $0\ne cs\in R$
+would give a nonzero annihilator of this module. Thus
+$h=\alpha q\beta$ works for some $\alpha,\beta$. The module $hQ$ is
+simple, being a nonzero image of the simple module $qQ$.
 
-Put $M=P/dP$ and let $\pi:P\to M$ be the quotient map. Its localized
-length is $k=n-r$. There are $L=\ell r$ column slots, indexed by
-$(i,j)$ with $1\leq i\leq\ell$ and $1\leq j\leq r$. Writing
-$n=\ell r+t$ with $0\leq t<r$ gives
-
-$$
- L-k=r-t\geq1.                                          \tag{5}
-$$
-
-The prescribed offset for slot $(i,j)$ is $b_{ij}=\pi B_ix_j$.
-Every localized element $b_{ij}+ye_j$, with $y\in M$, has cyclic
-$Q$-length at most one. In fact, the common right annihilator in (4)
-kills both summands, so their sum generates a quotient of the simple
-module $Q/\operatorname{ann}_Q(x_j)$.
-
-Order the slots arbitrarily. Choose their first $k$ adjustments
-successively so that their localized cyclic spans form a direct sum.
-Suppose the preceding spans have sum $W\subsetneq M_Q$. If the current
-offset $b$ lies outside $W$, take its adjustment to be zero. Otherwise,
-the image $T$ of $M$ in $M_Q/W$ is nonzero, since its $Q$-span is
-$M_Q/W$. As a nonzero module over a simple ring, $T$ is faithful.
-Since the slot's $e_j$ is nonzero, some $y\in M$ has $ye_j\notin W$.
-Thus $b+ye_j$ lies outside $W$. Its cyclic localized module is simple,
-so it increases the length of the sum by exactly one.
-
-After these $k$ choices, let $C$ be the quotient of $M$ by their integral
-cyclic submodules. It is finitely generated and Goldie-torsion. By (5)
-there is a next slot. Apply $\mathrm{(TC)}$ to its prescribed image of
-$b_{ij}$ and its nonzero tail $e_j$, then lift the resulting adjustment
-from $C$ to $M$. The first $k+1$ adjusted columns generate $M$ over $R$.
-Set unused adjustments to zero. The argument includes $k=0$ and $C=0$.
-
-## 4. Realizing the adjustments by endomorphisms
-
-Lift every chosen $y_{ij}\in M$ to $\widetilde y_{ij}\in P$ and
-let $Y_{ij}:R\to P$ send $z$ to $\widetilde y_{ij}z$. Define
+For an actual tuple $H=(H_1,\ldots,H_\ell)$ define
 
 $$
- H_i=\sum_{j=1}^rY_{ij}Z_j\in\operatorname{End}_R(P).
+ \Psi_H:V\to P,\qquad
+ \Psi_H(v)=\sum_i(B_i+H_i a)v_i,\qquad
+ S_H=D_0+\Psi_{H,Q}(K_Q)\subseteq P_Q.
 $$
 
-The separated duals (3) give exactly
+Choose such a tuple maximizing $\operatorname{length}_Q(S_H)$; the
+attained lengths form a nonempty subset of $\{0,\ldots,n\}$.
+Suppose this maximum is less than $n$. Write $\pi_Q:P_Q\to P_Q/D_0$
+for the quotient. A semisimple complement $L$ of
+$\ker(A_Q|_{K_Q})$ in $K_Q$ has length $\ell t-1\geq\kappa$ by (4),
+whereas the image of $\pi_Q\Psi_{H,Q}|_L$ has length less than
+$\kappa$. Hence there is $0\ne v=(v_i)\in L$ with
+$\Psi_{H,Q}(v)\in D_0$ and some $a_Qv_j\ne0$.
+
+A frame row $z:P\to R$ has $c=z_Qa_Qv_j\ne0$, and a frame column
+$u=p_0(e_\alpha)$ lies outside $S_H$. Apply the separation fact in
+$P_Q/S_H$ to $\bar u$ and $c$, obtaining $h\in R$ with simple $hQ$
+and $uhc\notin S_H$. Replace the actual endomorphism $H_j$ by
+$H_j+uhz$. On $D_0\oplus K_Q$ consider
 
 $$
- \pi(B_i+H_i a)x_j=b_{ij}+y_{ij}e_j.                     \tag{6}
+ F(y,k)=y+\Psi_{H,Q}(k),\qquad
+ T(y,k)=uhz_Qa_Qk_j.
 $$
 
-These columns generate $P/dP$. Since every $x_j$ belongs to $dP$, the
-map
+The image of $T$ has length at most one. The vector
+$(-\Psi_{H,Q}(v),v)\in\ker F$ maps under $T$ to $uhc\notin\operatorname{im}F$.
+Thus $\operatorname{im}T$ is simple and
+$T(\ker F)=\operatorname{im}T$, so
+$\operatorname{im}T\subseteq\operatorname{im}(F+T)$.
+The identity $F=(F+T)-T$ then also puts $\operatorname{im}F$ inside
+$\operatorname{im}(F+T)$. Since the two former images intersect
+trivially, the length increases by one. This contradicts maximality.
+Consequently an actual tuple satisfies
+
+$$
+ D_0+\Psi_{H,Q}(K_Q)=P_Q.                                \tag{5}
+$$
+
+This argument uses neither central pencils nor any finite generation
+assumption on $K$. If $\kappa=0$, (5) holds immediately.
+
+## 4. Absorbing the torsion residual and splitting the epimorphism
+
+Let $M=P/dP$, with quotient map $\pi:P\to M$, and put
+$C=M/\pi\Psi_H(K)$. This is finitely generated as a quotient of $P$,
+and (5) gives $C_Q=0$. Let $b_0$ be the image of
+$\pi\Psi_H(\xi)$ in $C$. Apply $\mathrm{(TC)}$ to $C,b_0$ and the
+nonzero tail $e$ in (3). Lift the resulting $y\in C$ to
+$\widetilde y\in P$ and let $Y:R\to P$ send $1$ to $\widetilde y$.
+Replace $H_\ell$ by $H_\ell+YZ$.
+
+The resulting change of $\Psi_H$ is $Y\mathcal ZA$. It vanishes on
+$K$ and takes $\xi$ to $Ye$. Thus the new $\pi\Psi_H(V)$ contains
+the previous $\pi\Psi_H(K)$ and maps onto its quotient $C$:
+
+$$
+ \pi\Psi_H(V)=M.                                         \tag{6}
+$$
+
+Since $V=(dP)^\ell$, the actual map
 
 $$
  \Phi:P^{\ell+1}\longrightarrow P,\qquad
@@ -198,10 +217,9 @@ $$
        =dp_0+\sum_{i=1}^{\ell}(B_i+H_i a)dp_i
 $$
 
-is onto. Projectivity of the target $P$ supplies an integral section of
-$\Phi$. Its component maps are $U_0,\ldots,U_\ell$, and the section
-identity is (1). This uses no splitting of $dP$, no extension of a map
-defined only on $dP$, and no claim that a rational section is integral.
+is onto. Projectivity of its target $P$ supplies an $R$-linear section.
+Its component maps $U_0,\ldots,U_\ell$ give (1). No section of $d$
+or extension of a map defined only on $dP$ is used.
 
 ## 5. Sharpness and the exact integer-rank obstruction
 
@@ -212,11 +230,12 @@ $$
  m\geq\lceil n/r\rceil.                                 \tag{7}
 $$
 
-When $n/r$ is nonintegral, the theorem attains this lower bound for
-every fixed injective tail and prescribed offset tuple.
+For the injective-tail specialization, $t=r$. When $n/r$ is
+nonintegral, the theorem attains this lower bound for every fixed
+injective tail and prescribed offset tuple.
 
-Suppose $n/r=q$ is an integer. The least number of terms is either $q$
-or $q+1$. The [marked-image criteria](projective-anchored-width.md#5-exact-marked-image-criteria-at-integer-equality)
+Still with an injective tail, suppose $n/r=q$ is an integer. The least
+number of terms is either $q$ or $q+1$. The [marked-image criteria](projective-anchored-width.md#5-exact-marked-image-criteria-at-integer-equality)
 apply here: their proofs require only a semiprime right Goldie ring
 with simple Artinian quotient. With $L=dP$, $N=P/L$ and quotient map
 $\pi:P\to N$, the unshifted identity with $a=\operatorname{id}_P$ and
@@ -320,8 +339,8 @@ The same unshifted formulas apply to a nonzero von Neumann regular
 element $d\in E$, meaning $dxd=d$ for some $x\in E$. Then $e=dx$ is
 idempotent and $dE=eE$, with $e=dx$ and $d=ed$. Substituting these
 identities in either kind of certificate shows that both widths depend
-only on the indicated principal right ideal. This argument does not
-extend the full affine theorem to right Noetherian rings alone.
+only on the indicated principal right ideal. The full affine theorem
+under these hypotheses follows directly from Sections 1–4.
 
 ## 7. A singular nonprojective image with exact width three
 
@@ -398,20 +417,21 @@ extending an arbitrary homomorphism from that image.
 ## 8. Scope and attribution
 
 The proof separates the singular-tail torsion theorem from integral
-projective reconstruction. The reconstruction uses uniform localized
-columns, separated integral duals and projective lifting; these are
-classical Goldie and projective-module methods. Its stronger scope comes
-from supplying the precise torsion statement for modules that need not
-have finite length. Prescribed-tail and projective methods in Stafford's
+projective reconstruction. The reconstruction uses an actual primitive
+column and row, strict rank increase over a simple Artinian quotient,
+and projective lifting. Goldie localization and these projective-module
+methods are classical inputs. Prescribed-tail arguments in Stafford's
 work remain prior mathematical inputs; no historical priority claim is
 made for this composition.
 
-The abstract theorem requires bilateral Goldie localization and
-$\mathrm{(TC)}$. The stated Noetherian specialization obtains the latter
-from an infinite central field and finite integer dimensions of every
-regular principal quotient. Arbitrary ordinal principal-quotient
-dimensions, finite central fields, and a full affine theorem under right
-Noetherianity alone are not established here. The right-only corner
-comparison has its separately stated finite-dimension hypotheses.
-Human review, formal verification, semantic correspondence and novelty
-remain separate questions, as recorded in [the live plan](../PLAN.md).
+The abstract theorem requires a simple right Goldie ring and
+$\mathrm{(TC)}$ for every nonzero tail, including singular ones. The
+stated right Noetherian specialization obtains this property from an
+infinite central field and finite integer dimensions of every regular
+principal quotient. No left Goldie or left Noetherian condition is
+required. Arbitrary ordinal principal-quotient dimensions, finite central
+fields in this specialization, and $\mathrm{(TC)}$ for arbitrary simple
+right Goldie rings remain outside the result. The corner comparison
+retains its separately stated finite-dimension hypotheses. Human review,
+formal verification, semantic correspondence and novelty remain separate
+questions, as recorded in [the live plan](../PLAN.md).

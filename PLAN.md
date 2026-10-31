@@ -17,9 +17,11 @@ that are not right fully bounded Noetherian require finite integer dimensions
 of nonzero regular principal quotients.
 Finite integer right module Krull dimension is sufficient. A separate
 [affine projective comparison theorem](docs/affine-projective-comparison.md)
-gives the sharp uniform strict rank bound over simple bilateral
-Noetherian rings under the same field and regular-principal-quotient
-conditions, without assuming that the image is projective or split.
+gives the sharp uniform strict rank bound over simple right Noetherian
+rings under the same field and regular-principal-quotient conditions,
+without assuming that the image is projective or split. Its abstract
+consumer needs only a simple right Goldie ring and prescribed-coset
+torsion generation for every nonzero tail, including singular tails.
 A single [relative rank-exchange principle](docs/relative-rank-exchange.md)
 now gives both prescribed affine generation and marked projective comparison
 with each division fibre's own capacity. Its structural assumptions concern
@@ -392,8 +394,8 @@ then every finitely generated Goldie-torsion module N satisfies
 
     for every nonzero e in R, there is y in N with N=y eR.
 
-For the strict comparison additionally assume R is left Noetherian.
-Write its Goldie ring Q=M_s(D), let t(M)=length_Q(M tensor_R Q), and
+An earlier proof of strict ordinary generation additionally assumed R
+left Noetherian. Write its Goldie ring Q=M_s(D), let t(M)=length_Q(M tensor_R Q), and
 rho(M)=t(M)/s. Then every finitely generated right module satisfies
 
     mu_R(M) <= floor(rho(M))+1.
@@ -401,8 +403,8 @@ rho(M)=t(M)/s. Then every finitely generated right module satisfies
 At noninteger rho the exact value is ceil(rho). For Artinian R the
 stronger exact value is ceil(rho) at every rank. No Morita equivalence
 to a domain is assumed: singular-tail torsion generation fills unused
-fractional Goldie capacity. Left denominator clearing is used in this
-comparison, not in the right-Noetherian affine and torsion statements.
+fractional Goldie capacity. Left denominator clearing is used in that
+earlier comparison, not in the right-Noetherian affine and torsion statements.
 These are ordinary generator results, not marked comparison theorems.
 The [right-sided affine construction](docs/prime-affine-generation.md#3-one-affine-element-at-normalized-rank-below-one)
 now gives the same ordinary count without left Noetherianity, as included
@@ -622,28 +624,31 @@ for the actual correction data. This isolates the missing attainment
 step without supplying the independent lift.
 
 Marked comparison now has a separate written theorem. Let R be simple
-bilateral Noetherian with an infinite central field and finite integer
+right Noetherian with an infinite central field and finite integer
 right Kdim(R/bR) for every regular nonunit b. For a nonzero finite
-projective P and nonzero d in End_R(P), put n=length_Q(P tensor_R Q)
-and r=length_Q((dP) tensor_R Q), where Q is the classical quotient ring.
-For every injective a and every prescribed list B_i, there are H_i,U_i
-with
+projective P and endomorphisms d,a, put n=length_Q(P tensor_R Q),
+r=length_Q(im d_Q) and t=length_Q(im(a_Q d_Q)), where Q is the
+classical right quotient ring and lengths are composition lengths.
+If t>0, every prescribed list B_i admits H_i,U_i with
 
     id_P=dU_0+sum_(i=1)^ell (B_i+H_i a)dU_i,
-    ell=floor(n/r).
+    ell=ceil((n-r+1)/t).
 
 [Affine projective comparison](docs/affine-projective-comparison.md)
 proves this without assuming dP projective, a split image or Morita
-equivalence to a domain. Singular-tail torsion compression supplies the
-exact prescribed-offset torsion generator needed by the earlier uniform
-column construction. Integral dual maps require left denominator clearing;
-the full affine theorem is not asserted under right Noetherianity alone.
-The abstract consumer needs only simple bilateral Goldie R and that
-torsion property. The earlier scalar-S1 Ore-domain theorem keeps its
-distinct hypotheses, which require neither Noetherianity nor a field.
+equivalence to a domain. An actual primitive column and primitive-valued
+row replace left denominator clearing; a strict simple-image rank
+increase replaces the central-pencil selection. Singular-tail torsion
+compression supplies the exact prescribed-offset torsion generator.
+The abstract consumer needs only simple right Goldie R and that torsion
+property for every nonzero tail, with no Noetherianity or field condition.
+The earlier scalar-S1 Ore-domain theorem keeps its distinct hypotheses,
+which also require neither Noetherianity nor a field.
 
-The rank lower bound is ceil(n/r); when n/r is nonintegral it is attained
-for every affine input. At integer n/r=q the answer is q or q+1, with
+For injective a, or more generally t=r, the bound is floor(n/r)+1 total
+terms. In the injective-tail specialization, the rank lower bound is
+ceil(n/r); when n/r is nonintegral it is attained for every affine input.
+At integer n/r=q the answer is q or q+1, with
 the exact marked-image and affine-extension criteria in
 [projective anchored width, Section 5](docs/projective-anchored-width.md#5-exact-marked-image-criteria-at-integer-equality).
 For idempotents the unshifted comparison also follows under right
@@ -652,8 +657,9 @@ characteristic-two quantum-torus crossed product gives a nonprojective
 square-zero image with exact ordinary and anchored width three.
 The original free-anchoring C2 remains refuted in M_2(A_1(Q)); a
 prescribed complement contains information invisible to ordinary rank.
-Both comparison arguments are now instances of a single theorem through
-a [matrix-local Ore localization](docs/relative-local-projective-comparison.md).
+The [matrix-local Ore localization theorem](docs/relative-local-projective-comparison.md)
+also contains the earlier bilateral comparison cases and extends to
+nonsimple rings under its own hypotheses.
 Let S be bilateral Ore regular denominators and T=R[S^(-1)]=M_s(L),
 where L is local. Fix f=E_11 in T and write A=T/Jac(T) for its simple
 Artinian residue ring. Assume every finitely generated S-torsion C,
@@ -692,28 +698,31 @@ S-torsion C, prescribed b in C and integral e=cfs with c,s in S,
 require C=(b+ye)R for some y in C. For a finite projective P put
 n_i=length_(A_i)(P tensor_R A_i), r_i=length_(A_i)(im d_i), and
 t_i=length_(A_i)(im(a_i d_i)), where subscripts denote residue maps.
-If t_i>=c_i for every i, every prescribed offset tuple admits
+If t_i>0 for every i, every prescribed offset tuple admits
 
     id_P=dU_0+sum_(j=1)^ell (B_j+H_j a)dU_j,
     ell=max_i ceil((n_i-r_i+c_i)/t_i).
 
-Neither localized freeness nor constant n_i is assumed. One localized
-column y_0 supported by f admits a dual F with F a y_0=f. Clearing
-denominators gives an integral dual Z and column x with Zax=cfs.
-This element may be singular and is never inverted. Last-block inputs
-are retained inside the exact kernel of Za. Its projection proves
-adjustable residue length t_i-c_i without flat residue reduction.
+Neither localized freeness nor constant n_i is assumed. Reserve one
+column supported by f across all ell blocks in D=(dP)^ell. With a^Delta
+acting componentwise on P^ell, this column y_0 admits a dual F with
+F a^Delta y_0=f. Clearing denominators gives an integral row
+Z=(Z_1,...,Z_ell) and column x in D with Z a^Delta x=cfs.
+This element may be singular and is never inverted. The exact kernel
+D intersect ker(Z a^Delta) retains adjustable residue length
+ell t_i-c_i, as proved by a localized projection without flat residue reduction.
 Integral frame perturbations and finite central pencils fill all residue
 quotients simultaneously, even when a nonzero frame coordinate is
-singular. Changing only the reserved column absorbs the torsion quotient
+singular. Updating every H_j by the same correcting column Y times Z_j
+vanishes on the combined kernel and absorbs the torsion quotient on x,
 without altering the integral submodule already generated. No openness
 of successful corrections is assumed.
 
 The choice f=1 is always available, with c_i the matrix sizes of A_i,
-but requires the corresponding larger capacities t_i>=c_i. In this
-case the torsion property needs only regular right factors in S. When
-f_i is primitive in every component, c_i=1 recovers the earlier sharper
-formula requiring only t_i>0. A finite order over the two-point
+and works for every positive t_i, including t_i<c_i: the reserved cost
+is paid across all blocks. This choice needs only regular right factors
+in S in the torsion property. When f_i is primitive in every component,
+c_i=1 gives the sharper formula. A finite order over the two-point
 localization of Q[z], with residue Q times Q times M_2(Q), has no such
 common primitive choice: primitiveness in the first two factors forces
 an idempotent to be 1, which is not primitive in the last. Thus
@@ -742,9 +751,10 @@ and Nakayama give the stronger ell=max_i ceil((n_i-r_i)/t_i) for all
 t_i>0, without a field, common idempotent or torsion hypothesis. This
 does not provide torsion absorption over a proper Ore subring R of T.
 The remaining questions concern the least realizable column costs and
-comparison at capacities below those costs, as well as unrestricted
-matrix and noncentral gluing. The finite-order example obstructs one
-primitive-column construction, not comparison itself.
+unrestricted matrix and noncentral gluing. Individual capacities below
+the reserved column costs no longer obstruct this construction. The
+finite-order example obstructs one primitive-column construction,
+not comparison itself.
 
 [Relative rank exchange](docs/relative-rank-exchange.md) separates a common
 selection principle from its concrete producers. Let R be right Noetherian,
@@ -831,8 +841,8 @@ uniform bound can occur on different fibres; the variable-capacity
 bound resolves this loss, including singular a. A sharp optimum for
 every varying profile is not asserted. The remaining comparison frontier
 is beyond the stated tensor and torsion hypotheses, including
-unrestricted noncentral gluing and capacities below realizable column
-costs. Ordinary generator counts or scalar stable range one alone do not
+unrestricted noncentral gluing and the least realizable column costs.
+Ordinary generator counts or scalar stable range one alone do not
 supply those comparisons.
 
 These are closed-residue ranks. The old Goldie marked-image equality
@@ -851,8 +861,9 @@ The relative core, tensor-content theorem, singular-tail theorem,
 source selection without a central field and finite-length compression
 without Noetherianity, bounded Ore-torsion
 compression, prime affine generation, stratified
-generation, affine projective comparison, matrix-local comparison,
-simultaneous semilocal comparison with weighted column costs and its
+generation, right-Goldie affine projective comparison with an integral
+primitive row, matrix-local comparison,
+simultaneous semilocal comparison with distributed weighted column costs and its
 primitive-lifting boundary, the primitive matrix pivot and
 dimension-independent global Weyl bound,
 prescribed-right-tail spectrum generation and global Weyl comparison,
