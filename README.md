@@ -4,6 +4,8 @@ Private research dossier on scalar compression, module generation, splitting and
 
 ## Main theorem packages
 
+**A shorter abstract theorem.** [The core audit and deduction](docs/core-audit-2026-10-31.md) give the same-divisor identity for simple right Noetherian rings over an infinite central field, with regular anchor, any nonzero affine tail, and finite integer dimension of the anchor quotient. No filtration is needed in this abstract statement. Centrally finite actual symbols of finite dimension verify the hypotheses even with nilpotents or zero divisors, covering all simple enveloping-algebra quotients. The sharp generation consumer gives `ceil(rho(M)) <= mu(M) <= floor(rho(M))+1` in normalized Goldie rank. Anchor regularity remains necessary.
+
 **A common Stafford identity.** For the simple filtered class in [the core proof](docs/proof.md),
 
     1 = d u + (B + H a) d v
@@ -16,10 +18,13 @@ for all nonzero d,a and arbitrary B. The actual symbol algebra is a commutative 
 
 **Prime-spectrum generation.** [Stratified generation](docs/stratified-generation.md) globalizes local torsion absorption over relevant prime factors. It is conditional on that local property. Unrestricted TA/C1 and transfinite intrinsic descent are NOT proved.
 
+**Infinite-centre intrinsic compression.** [The intrinsic extension](docs/universal-frontier-audit-2026-10-31.md) removes the embedded-field hypothesis: an infinite centre and finite intrinsic anchor dimension suffice, even when ordinary dimensions are infinite. Central localization preserves the entire intrinsic quotient category.
+
 ## Corollaries, sharp boundaries and explicit geometry
 
 - [Independent primitive-polynomial compression](docs/primitive-polynomial-compression-2026-10-31.md) and [one-shot splitting of induced bundles](docs/one-shot-induced-bundle-splitting-2026-10-31.md), without universal Stafford or rank-preservation inputs.
 - [Universal three-shear central-row completion](docs/commutator-completion-2026-10-31.md): explicit inverse differential matrices of order at most four over every commutative coefficient ring; [functoriality and classical-limit obstruction](docs/semiclassical-frame-boundary-2026-10-31.md).
+- [Sharp Azumaya polynomial criterion and geometric extensions](docs/geometric-audit-2026-10-31.md): primitive reduced norm exactly characterizes bounded generator counts of direct powers; one central line cancels independently; ordinary induced lines remain rigid over every commutative base.
 - [Compact structural corollaries](docs/compact-corollaries-2026-10-31.md): small presentations, rank bounds, splitting, cancellation and K-theory consequences with their exact hypotheses.
 - [Relative Serre splitting](docs/relative-serre-splitting-2026-10-31.md) and [one-variable differential stabilization](docs/relative-cancellation-2026-10-31.md).
 - [Affine PBW twisted differential operators](docs/twisted-differential-corollaries-2026-10-31.md).
@@ -28,7 +33,7 @@ for all nonzero d,a and arbitrary B. The actual symbol algebra is a commutative 
 - [Sharp rank-one boundary](docs/sharp-rank-one-boundary-2026-10-31.md): I+R is free while I is not; rank-one cancellation is false in general.
 - [Sphere differential-frame certificate](research/verify_sphere_frame.py).
 
-The main new notes contain written proofs from explicit upstream inputs. No new independent human review, Lean verification, or historical priority is claimed. Exact symbolic verification of the Bott/sphere certificates is separate from verification of the universal statements. The field case of many Stafford corollaries is classical.
+The main new notes contain written proofs from explicit upstream inputs and separate scoped model cross-reviews. No independent human review, new Lean verification, or historical priority is claimed. Exact symbolic verification of the Bott/sphere and polynomial-matrix certificates is separate from verification of the universal statements. The field case of many Stafford corollaries is classical. [Bellamy's printed Question 7.3 endpoint](docs/bellamy-endpoint-correction-2026-10-31.md) is excluded by a short classical dimension argument; the intended remaining existence problem is still open here.
 
 ## Proof sources and status
 

@@ -6,9 +6,9 @@ This is the sole live status authority. The preceding full plan is preserved byt
 
 ## 1. Present result and evidence boundaries
 
-The programme has a common scalar-compression mechanism, a filtered same-divisor theorem, conditional prime-spectrum generation, and several concrete relative-localization producers. It now also has complete written corollary deductions, matrix-residue cancellation, arbitrary-coefficient geometric families, and exact finite topological certificates.
+The programme has a common scalar-compression mechanism, a simple-ring same-divisor theorem without a domain-symbol assumption, conditional prime-spectrum generation, and concrete relative-localization producers. It also has complete written corollary deductions, matrix-residue cancellation, arbitrary-coefficient geometric families, sharp polynomial-matrix compression, and exact finite topological certificates.
 
-**Written proof is not the same as independent verification.** The latest cancellation/family arguments are complete deductions from named upstream lemmas. They have been checked in this execution for factor order, rank capacity, nonflat descent, and the displayed algebraic implications, but have no new independent mathematical audit or Lean proof. Earlier recorded model audits retain their original scopes; they do not certify these new compositions. No historical priority or publication claim follows.
+**Written proof is not the same as independent verification.** The current pass added separate model audits and cross-reviews of the core, intrinsic, and elementary geometric arguments. Their exact scopes are in [core audit](docs/core-audit-2026-10-31.md), [intrinsic extension](docs/universal-frontier-audit-2026-10-31.md), and [geometric audit](docs/geometric-audit-2026-10-31.md). The matrix-residue cancellation proof and its Artinian exchange interface were also reread in this pass. These checks are not human review or a new Lean proof. No historical priority or publication claim follows.
 
 **Unrestricted torsion absorption (TA), unrestricted C1, and arbitrary-ordinal intrinsic descent are NOT proved.** Rank-one cancellation is FALSE in general, not a remaining universal conjecture: see Section 5.
 
@@ -16,7 +16,36 @@ The current completion record is [completion audit](docs/completion-audit-2026-1
 
 ## 2. The compact unifying theorem package
 
-### 2.1 Filtered same-divisor theorem and its original specializations
+### 2.1 Compact simple-ring theorem and filtered specializations
+
+The [shorter abstract deduction](docs/core-audit-2026-10-31.md) treats a
+simple right Noetherian ring R over an infinite central field. For a regular
+anchor d with finite integer Kdim(R/dR), every nonzero affine tail a and
+every offset B admit
+
+    1 = d U + (B + H a) d V.
+
+The direct full-Ore proof uses regular tails; the displayed nonzero-tail
+strengthening is explicitly supplied by the prime intrinsic argument.
+If every regular principal quotient has finite integer dimension, every
+finite Goldie-torsion module is cyclic and every right ideal is two-generated.
+The [prime affine consumer](docs/prime-affine-generation.md), whose rank
+construction was checked in this pass, sharpens the generator bound to
+
+    ceil(rho(M)) <= mu_R(M) <= floor(rho(M)) + 1,
+
+where rho is normalized Goldie rank. In particular nonzero ideals with
+rho<1 are principal. Kdim(R)<=omega suffices for the principal-quotient
+condition. Left conclusions have their corresponding left hypotheses.
+
+A self-contained filtered dimension comparison verifies this interface when
+the ACTUAL symbols are finite over any central commutative Noetherian ring
+of finite dimension; that central subring need not be graded. Symbols may
+have zero divisors or nilpotents. In particular all SIMPLE quotients
+U(g)/J of finite-dimensional Lie-algebra enveloping algebras are covered,
+without complete primality. Primitive quotients are not automatically simple.
+Anchor regularity is necessary: a rank-one d in M_3(k) cannot produce 1 as
+dU+FdV. No symbol condition is imposed on the abstract theorem itself.
 
 [The core theorem](docs/proof.md) proves
 
@@ -50,6 +79,17 @@ For every nonzero commutative Q-algebra C, every Azumaya C-algebra B and n>=1, t
 
 The upper bounds retain their upstream proof dependencies. The lower stable-range bound is elementary: pass to a coefficient residue and a matrix corner, then use the Weyl row (x_1,partial_1*x_1). This is not a topological stable-rank statement.
 
+### 2.4 Infinite-centre intrinsic descent
+
+[Central localization preserves the entire intrinsic torsion category](docs/universal-frontier-audit-2026-10-31.md).
+The finite-intrinsic-dimension producer therefore works over prime right
+Noetherian rings with INFINITE CENTRE, even without an embedded field or
+finite ordinary dimension. Every nonzero central element is invertible on
+quotient sections, while the chosen pencil parameters remain integral in
+the centre. The note supplies the full proof and a Noetherian mixed-integer
+Nagata/Weyl example needing both relaxations. This covers singular nonzero
+tails but does not close finite-centre activation or limit-dimensional descent.
+
 ## 3. Completed corollaries and geometric certificates
 
 ### Independent constructive branch now incorporated
@@ -74,6 +114,23 @@ inverting hbar. Positive-metric finite-order unitary maps have order zero.
 These conclusions have direct algebraic proofs; no claim of optimal frame
 order or historical priority is made.
 
+The [geometric extension](docs/geometric-audit-2026-10-31.md) also proves:
+
+* cancellation of one initially CENTRAL stabilizing line for arbitrary
+  induced projectives of fibre rank at least two, independently of the
+  general cancellation package;
+* rigidity of induced ordinary line bundles over EVERY commutative ring,
+  including nonreduced and positive-characteristic rings;
+* if m*1_C=0 and P+C is free, rank(P)>=2, then P^(direct sum m) is free,
+  with matrices obtained from the universal completion;
+* for a degree-s Azumaya C-algebra B over any nonzero commutative Q-algebra,
+  and polynomial b(t), primitive reduced norm is equivalent to cyclicity of
+  every finite power of A_1(B)/bA_1(B), and already to cyclicity of its
+  (s+1)-st power. The source is explicitly p^D for D>=deg(Nrd(b)).
+  Nonprimitive norm forces generator counts to grow at least as ceil(r/s)
+  for r copies; the more general m-generator test uses ms+1 copies and is
+  sharp. Mere right-unimodular noncommutative coefficient content fails.
+
 - [x] Write the compact Bellamy and module-theoretic deductions with exact hypotheses.
 - [x] Supply relative splitting and cancellation in the division-residue case.
 - [x] Extend cancellation to matrix residues and fibrewise lower bounds, including arbitrary Azumaya Weyl coefficients.
@@ -86,7 +143,8 @@ order or historical priority is made.
 - [x] Give a universal order-four central-row completion, with explicit inverse and coefficient-base-change formulas.
 - [x] Prove induced-bundle splitting and positive-rank K0 realization independently of the general cancellation/localization package.
 - [x] Replace the impossible unrestricted rank-one cancellation target by an explicit counterexample.
-- [ ] Independent review of the new proof compositions and of their exact upstream interfaces.
+- [x] Separate model audits and cross-reviews of the core, intrinsic extension, and elementary geometric branch, with explicit scopes.
+- [ ] Independent human review of the new proof compositions and their exact upstream interfaces.
 - [ ] Full historical comparison and paper-to-Lean correspondence for the new scope.
 - [ ] Efficient general construction and useful order bounds beyond the completed central-row and explicit Bott cases.
 
@@ -118,7 +176,7 @@ All-divided-power results in characteristic p are not statements about ordinary 
 
 **FALSE target: unrestricted rank-one cancellation.** The [explicit ideal](docs/sharp-rank-one-boundary-2026-10-31.md) I=x^2R+(x partial-1)R satisfies I+R=R^2 but I is not free. This holds already over A_1(k), and its projector transports the example to all supported commutative-coefficient Weyl rings. The meaningful question is classification within rank-one stable classes, not a universal cancellation theorem.
 
-**Open applications, not short corollaries:** Bellamy's geometric Questions 7.1-7.4, general canonical simplicity, and full QIso/PIso retain their independent research scopes. No Hodge, Jacobian, Dixmier, Langlands or physical-duality conclusion is asserted. Older C2/C3, pole-order, quantization-simplicity and projective-width lanes remain recorded in the archived plan and their own proof notes; none is silently certified here.
+**Open applications, not short corollaries:** Bellamy's support, leaf, simple-module existence and Ext questions, general canonical simplicity, and full QIso/PIso retain their independent research scopes. There is one precise correction: [the inclusive top endpoint printed in Question 7.3 is impossible already for Weyl algebras](docs/bellamy-endpoint-correction-2026-10-31.md), since a simple A_n-module has GK dimension at most 2n-1. This elementary endpoint obstruction does not solve the intended remaining existence problem. No Hodge, Jacobian, Dixmier, Langlands or physical-duality conclusion is asserted. Older C2/C3, pole-order, quantization-simplicity and projective-width lanes remain recorded in the archived plan and their own proof notes; none is silently certified here.
 
 ## 6. Verification and next gates
 
@@ -135,6 +193,11 @@ order four. The two-generator checker verifies the polynomial anchor,
 annihilator divisibility, exponent stride and displayed orders; generation
 still uses the written polynomial cyclic-column theorem. Relevant negative
 controls were rejected. These are scoped finite checks, not universal proofs.
+The new standard-library checker `research/verify_azumaya_polynomial.py`
+also passed: it checks ordered matrix-adjugate certificates, the
+noncommutative-content counterexample, sharp corner-module capacity maps,
+and finite-characteristic Weyl matrices, with incorrect-order and
+characteristic-zero negative controls.
 
 It uses Python 3.10+, SymPy, and a GCC/Clang-compatible C++17 compiler. The committed Python and C++ blob hashes were matched to the locally replayed sources. All 208 coefficients in f^2-f vanished exactly; 12,653 coefficient monomials were expanded and denominators cleared by 48. The intentionally corrupted projector was rejected. Arithmetic overflow is an ERROR, not a successful verification. The original scalar/Chern and sphere checkers were also replayed successfully. This proves finite identities, not universal theorem statements.
 
