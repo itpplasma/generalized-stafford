@@ -1947,21 +1947,24 @@ nodes:
     statement: >-
       Let D be any division ring with centre C, n>=1, and E=D^n a right
       vector space. Let q_i be a finite list of right D-linear operators
-      whose C-span contains the identity. For central independent z_i,
-      F=D(z_i), H=sum_i q_i z_i and fixed right D-subspaces U,V with
+      whose C-span contains the identity, and M_0 any constant right
+      D-linear operator. For central independent z_i, F=D(z_i),
+      H=M_0+sum_i q_i z_i, and fixed right D-subspaces U,V with
       dim U+dim V>=n, U_F+HV_F contains the nonzero right orbit span
-      span_F{q_i v} for some nonzero v. Translation makes H invertible;
-      a nonzero intersection and ordered differentiation yield q_i v.
-      If the list spans a finite-dimensional unital C-operator algebra,
-      its orbit span is invariant. For any finite operator family, using
-      all words of length at most n-1, including the identity, also gives
-      a nonzero invariant right F-subspace, without finite C-dimension of
-      the generated algebra. This holds in every characteristic and with
-      finite centre. It does not assert irreducibility preservation under
-      scalar extension. Over fields the finite-algebra conclusion follows
-      from the classical Flanders-Atkinson maximal-rank lemma. Coordinate
-      projections recover the generic diagonal; the regular representation
-      of a commutative algebra gives a nonzero ideal, including with nilpotents.
+      span_F{q_i v} for some nonzero v. A central parameter change isolates
+      a variable times I; its highest polynomial coefficient rules out
+      a kernel of H. Ordered differentiation in the original parameters
+      gives q_i v. M_0 need not preserve U or V. If the list spans a
+      finite-dimensional unital C-operator algebra, its orbit span is invariant. For any finite
+      operator family, all words of length at most n-1, including I, also
+      give a nonzero invariant right F-subspace, without finite C-dimension
+      of the generated algebra. This holds in every characteristic and with
+      finite centre, without an invertible specialization or an algebra of
+      arbitrary noncentral scalar-extended operators. Irreducibility
+      preservation under extension is not asserted. The zero-offset field
+      finite-algebra case retains its classical Flanders-Atkinson attribution.
+      At zero offset, coordinate projections recover the diagonal; regular commutative
+      algebra representations give nonzero ideals, including with nilpotents.
     depends_on: []
     source: generic-mixing-compression.md#1-the-finite-operator-mixing-mechanism
   - id: gst-orbit-density-compression
@@ -2055,46 +2058,69 @@ nodes:
   - id: gst-finite-coalgebra-jet-compression
     statement: >-
       Let D be a division ring in any characteristic, C its centre, and
-      k a subfield of C. Let a finite-dimensional k-Lie algebra g act on D by
-      k-linear derivations, and an amenable discrete group G act on D by
-      k-automorphisms and on g by compatible k-Lie automorphisms. Put
+      k a subfield of C. Let a finite-dimensional k-Lie algebra g act on D
+      by k-linear derivations, and a discrete group G act on D and g by
+      compatible k-automorphisms and k-Lie automorphisms. Put
       R=(D # U_k(g)) crossed with G, untwisted, with ordinary enveloping
       algebra. Assume mixed central jet density: for every finite nonempty
-      subset W of G and integer N>=0, the tuples (S(u)sigma_(w^(-1))(H))_(w,u), H in C,
-      are Zariski dense over C, where u is a PBW basis in degree <=N and
-      S is the antipode. Then every regular d and nonzero possibly singular
-      a in R admit 1=dU+HadV with H in C and U,V in R. Products of the dual
-      algebras of finite PBW coalgebras act coregularly with central matrices; nilpotence
-      and the common kernel of each maximal ideal put a group unit T^w
-      in every nonzero invariant right subspace after division extension.
-      Generic operator mixing, Folner support packing and PBW growth give
-      this subspace. One common RIGHT polynomial denominator is cleared
-      before evaluation at a central mixed jet; the final group inverse
-      stays on the right. No ambient domain, Noetherianity or Ore condition
-      is assumed and no simplicity is asserted from abstract jet density.
-      For any chosen regular right Ore set Sigma and T=R Sigma^(-1), exact
-      prescribed-coset torsion cyclicity holds for every nonzero tail and
-      finitely generated torsion module, and
-      mu_T(M tensor_R T)<=mu_R(M)<=mu_T(M tensor_R T)+1
-      for finitely generated right M. Pure group and rational coordinate
-      differential systems are adapters; the earlier polynomial-H
-      refinement in the rational differential case is retained separately.
+      subset W of G and integer N>=0, the tuples
+      (S(u)sigma_(w^(-1))(H))_(w,u), H in C, are Zariski dense over C,
+      where u is a PBW basis in degree <=N and S is the antipode.
+      Then R is simple without amenability. PBW evaluation independence
+      with left D-coefficients gives the coefficient centralizer D, and
+      a minimal-degree/group-support ideal element is a unit. If G is
+      amenable, every regular d, nonzero possibly singular a and arbitrary
+      B admit 1=dU+(B+Ha)dV with H in C and U,V in R. Here C need not be
+      central in R. The dual algebras of finite PBW coalgebras act coregularly;
+      their nilpotent ideals detect individual group units. Packed-source
+      injectivity of ad defines M_0(ad x)=Bd x even when ad is singular.
+      Affine generic mixing and Folner/PBW growth give a fixed nonzero
+      central-jet polynomial certificate. A common RIGHT denominator is
+      cleared before evaluation; the group inverse stays last on the right.
+      No ambient domain, Noetherianity or Ore hypothesis is assumed.
+      Any chosen regular right Ore localization T gives exact prescribed-coset
+      torsion cyclicity for every nonzero tail and finitely generated torsion
+      module, and mu_T(M tensor_R T)<=mu_R(M)<=mu_T(M tensor_R T)+1 for
+      finitely generated right M. The earlier zero-offset rational polynomial-H refinement
+      and unlocalized Weyl boundary remain separate and unchanged.
     depends_on: [gst-generic-division-operator-mixing, gst-ideal-family-scalar-equivalence, gst-fixed-anchor-exact-compression]
     source: finite-coalgebra-compression.md#1-the-mixed-operator-ring-and-its-density-hypothesis
   - id: gst-characteristic-zero-central-jet-density
     statement: >-
-      In the finite-coalgebra setting over characteristic zero, suppose
-      a k-basis of g restricts to C-linearly independent derivations of
-      C=Z(D), and G acts faithfully on C. The restricted compatible field
-      action gives independent finite operators S(u)sigma_(w^(-1)) on C.
-      An invertible finite evaluation matrix maps a rational constant
-      grid to a Zariski-dense set, proving mixed central jet density.
-      Thus the finite-coalgebra scalar and conditional Ore conclusions
-      apply. Noncommuting Lie generators and noncommutative D are allowed;
-      the field action proof is used only on C. No analogous density
-      theorem from independence is asserted in positive characteristic,
-      nor a general simplicity theorem under the abstract density input.
-      Dependent central derivations, nonconstant Lie-Rinehart structure,
-      cocycle twists and unlocalized Weyl descent are outside this adapter.
+      In the structural finite-coalgebra setting over characteristic zero,
+      mixed central jet density holds if and only if a k-basis of g restricts
+      to C-linearly independent derivations of C=Z(D) and G acts faithfully
+      on C. Amenability is unnecessary for this equivalence. Necessity
+      follows from degree-one and two-group-coordinate polynomial tests.
+      Sufficiency uses the independent field-action centralizer and ideal
+      proof on C, without assuming jet density; finite operator independence,
+      an invertible evaluation matrix and a dense rational constant grid
+      then give density. There is no circular appeal to density-implies-
+      simplicity. Noncommuting Lie generators and noncommutative D are
+      allowed. With amenable G the scalar and conditional Ore conclusions
+      apply. No analogous positive-characteristic equivalence, nonconstant
+      Lie-Rinehart, cocycle or unlocalized Weyl extension is asserted.
     depends_on: [gst-finite-coalgebra-jet-compression]
     source: finite-coalgebra-compression.md#5-a-characteristic-zero-producer-of-central-mixed-jet-density
+  - id: gst-affine-central-fusion-and-tests
+    statement: >-
+      In the amenable mixed-jet-density ring, any finite family of regular
+      d_i, nonzero a_i and arbitrary B_i admits one H in C=Z(D) and separate
+      U_i,V_i with 1=d_i U_i+(B_i+H a_i)d_i V_i for every i. Common finite
+      jet frames and a product of nonzero certificate polynomials prove
+      finite fusion; no infinite common constant field is required for it.
+      For preservation assume additionally an infinite field kappa in C,
+      fixed by G and killed by every Lie derivation. Each of finitely many
+      tests lies in a kappa-linear abelian category with arbitrary source A_j, finite-length
+      target V_j, unital kappa-algebra action rho_j:R->End(A_j), maps
+      z_j,e_j:A_j->V_j and fixed b_j in R. It requires
+      z_j+(e_j composed with rho_j(x b_j)) to be epic. If every test attached
+      to B_i already passes, the same H can make all B_i+H a_i pass their
+      tests while solving all affine identities. A constant-field line
+      through one valid jet has a cofinite certificate locus and only
+      finitely many bad epic-pencil parameters. No finite-length source
+      condition is required. This does
+      not assert arbitrary-R open good loci, infinite fusion, prime-factor
+      lifting or global gluing. In characteristic zero kappa=Q suffices.
+    depends_on: [gst-finite-coalgebra-jet-compression]
+    source: finite-coalgebra-compression.md#4-affine-mixing-finite-compatibility-and-polynomial-evaluation

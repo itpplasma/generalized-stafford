@@ -3,18 +3,19 @@
 Finite coalgebra frames give a common scalar identity for differential,
 difference and mixed operators over division coefficients. The needed
 coefficient condition is density of finite lists of central mixed jets.
-Under this condition, for every regular $d$ and every nonzero, possibly
-singular $a$, there are $H$ in the coefficient center and operators $U,V$
-such that
+Under this condition the ring is simple, and for every regular $d$,
+nonzero, possibly singular $a$, and arbitrary offset $B_0$, there are
+$H$ in the coefficient center and operators $U,V$ such that
 
 $$
-                           1=dU+HadV.                         \tag{1}
+                           1=dU+(B_0+Ha)dV.                   \tag{1}
 $$
 
 The finite dual algebra detects an actual group unit in the operator
 frame. This replaces any requirement that a generic matrix have full
-row rank. In characteristic zero, independent central derivations and
-a faithful action on the center imply the required jet density.
+row rank. One $H$ solves any finite family of these affine problems.
+In characteristic zero, independent central derivations and a faithful
+action on the center are exactly the required jet-density criterion.
 
 ## 1. The mixed operator ring and its density hypothesis
 
@@ -66,11 +67,43 @@ is Zariski dense over $C$. Equivalently, every nonzero polynomial over
 $C$ in these coordinates is nonzero at some actual mixed jet.
 A change of $k$-basis of $\mathcal C_N$ leaves this condition unchanged.
 
-**Theorem.** Under these hypotheses, (1) holds with $H\in C$ and
-$U,V\in R$ for every regular $d\in R$ and nonzero $a\in R$.
+**Theorem.** Under these hypotheses $R$ is simple, and (1) holds with
+$H\in C$ and $U,V\in R$ for every regular $d\in R$, nonzero $a\in R$,
+and $B_0\in R$. One $H$ can serve any finite list of input triples,
+with separate witnesses $U,V$.
 Here regular means multiplication on both sides is injective.
 The theorem needs no Noetherianity, Ore condition, domain hypothesis
-on $R$, or finite dimension of $D$ over its center.
+on $R$, or finite dimension of $D$ over its center. Simplicity alone
+does not require amenability. Elements of $C$ need not be central in $R$.
+
+**Simplicity lemma.** If the centralizer of $C$ in $A$ is $D$ and the
+$G$-action on $C$ is faithful, then $R$ is simple. In a nonzero ideal
+choose $P=\sum_hP_hT^h$ minimizing lexicographically its maximum PBW
+coefficient degree and then the number of coefficients of that degree.
+Choose a top index $h_0$. Commutators with $C$ lower positive PBW degree.
+For $c\in C$, the twisted commutator $Pc-\sigma_{h_0}(c)P$ lowers
+that component's degree and cannot increase any other degree, so
+minimality makes it zero. This includes degree
+zero, where the chosen commutator component vanishes. The principal
+symbol of each nonzero coefficient's own equation gives
+$p_h(\sigma_h(c)-\sigma_{h_0}(c))=0$. Its scalar difference is central
+and hence either zero or a unit. Faithfulness forces $h=h_0$, even
+for lower-degree components. The remaining coefficient centralizes
+$\sigma_{h_0}(C)=C$, so lies in $D^*$; thus $P$ is a unit.
+
+Jet density supplies these hypotheses in every characteristic. At
+$W=\{1\}$ it makes the maps $S(u):C\to C$ linearly independent over $C$.
+The antipode is invertible on $\mathcal C_N$, so the PBW maps $u$
+are independent as well. Independence also holds with
+left $D$-coefficients: a nonzero such relation, followed by a $C$-linear
+functional on its finite coefficient span, would give a nonzero
+$C$-coefficient relation. Centrality of the values justifies this step.
+If $P\in A$ centralizes $C$, let $b=P[1]\in D$ in the natural action
+on $D$. Then $P[c]=cb=bc$, so $P-b$ acts as zero on $C$.
+The just-proved independence of its formal left PBW expansion gives
+$P=b\in D$. Finally, at $N=0$ any nonidentity group element fixing
+$C$ would give two equal jet coordinates, contradicting density.
+The simplicity lemma applies, without using amenability or compression.
 
 ## 2. The finite dual algebra detects individual group units
 
@@ -137,90 +170,158 @@ are precisely (2), and all lie in $C$.
 
 ## 3. Group packing and polynomial degree growth provide the ranks
 
-Fix regular $d$ and nonzero $a$. Put $e=ad\ne0$, using right regularity
-of $d$. Write $D_0=\operatorname{supp}_G d$, $E_0=\operatorname{supp}_G e$,
-$c=|E_0^{-1}E_0|\geq1$, and choose a degree bound $L$ for their
-differential coefficients. Amenability and polynomial PBW growth give
-a finite nonempty $F_0\subseteq G$ and an integer $M\geq0$ with
+Fix regular $d$, nonzero $a$, and offset $B_0$. Put $e=ad\ne0$, using
+right regularity of $d$, and $f=B_0d$. Write
+$D_0=\operatorname{supp}_G d$, $E_0=\operatorname{supp}_G e$,
+$K_0=\operatorname{supp}_G f$, and $c=|E_0^{-1}E_0|\geq1$.
+The set $K_0$ may be empty. Choose a common degree bound $L$ for the
+nonzero differential coefficients of $d,e,f$. Amenability and polynomial
+PBW growth give finite nonempty $F_0\subseteq G$ and $M\geq0$ with
 
 $$
- W=(D_0\cup E_0)F_0,\qquad
+ W=(D_0\cup E_0\cup K_0)F_0,\qquad
  \frac{|W|}{|F_0|}<1+\frac1{3c},\qquad
  \frac{h_{M+L}}{h_M}<1+\frac1{3c}.
 $$
 
 For finite $G$ take $F_0=G$; for $r=0$ the second ratio is one.
-Both $d$ and $e$ map the source $E_{F_0,M}$ into $E_{W,M+L}$,
-because group automorphisms preserve degree. Put $q=|F_0|h_M$ and
-$n=|W|h_{M+L}$. The $d$-image $P$ has dimension $q$ over $D$,
-by left regularity.
+The full source $\mathcal S_0=E_{F_0,M}$ has dimension $q=|F_0|h_M$.
+All three operators carry it into the target $X=E_{W,M+L}$ of dimension
+$n=|W|h_{M+L}$, since group automorphisms preserve degree.
+The $d$-image $P$ has dimension $q$ by left regularity.
 
 The $e$-image of each single group block $T^h\mathcal C_MD$ has
 dimension $h_M$. Indeed if $e=\sum_gP_gT^g$ and $0\ne v\in\mathcal C_MD$,
 its coefficient at $gh$ in $eT^hv$ is $P_g\sigma_{gh}(v)$, nonzero
-whenever $P_g\ne0$, since $A$ is a domain. Greedily choose group
-indices with pairwise disjoint supports $E_0h$. Selecting $h$ removes
-at most $c$ possibilities, namely $h'\in E_0^{-1}E_0h$, so at least
-$|F_0|/c$ blocks remain. Their images have disjoint group supports.
-Consequently the whole $e$-image $Q$ satisfies
+whenever $P_g\ne0$, since $A$ is a domain. Greedily select
+$F_1\subseteq F_0$ with pairwise disjoint supports $E_0h$.
+Selecting $h$ removes at most $c$ possibilities, namely
+$h'\in E_0^{-1}E_0h$, so $|F_1|\geq|F_0|/c$.
+On the packed source $\mathcal S_1=E_{F_1,M}$ these images are independent.
+Thus $e:\mathcal S_1\to Q=e\mathcal S_1$ is an isomorphism and
 
 $$
  \dim_D P+\dim_D Q\geq(1+1/c)q>n,
 $$
 
-where the strict bound follows from $(1+1/(3c))^2<1+1/c$.
-This uses no regularity of $e$ in $R$ and allows singular $a$.
+using $(1+1/(3c))^2<1+1/c$. No injectivity of $e$ on the full source
+or on $R$ is asserted. Its restricted injectivity makes
+$M_0(ex)=fx$, $x\in\mathcal S_1$, a well-defined right $D$-linear map
+from $Q$ to $X$. Extend it to $X$ using a vector-space complement.
+Enlarging the target for $f$ changes neither the packing constant nor
+this argument. This is the step that allows singular tails and offsets.
 
-## 4. Generic mixing and evaluation of one polynomial certificate
+## 4. Affine mixing, finite compatibility and polynomial evaluation
 
 Take the blockwise PBW-dual basis $b_1,\ldots,b_n$ of $B_{W,M+L}$,
-acting on the target frame, and independent central variables $z_i$.
+acting on $X$, and independent central variables $z_i$.
 Over $F=D(z_1,\ldots,z_n)$ let $M(z)=\sum_i b_i z_i$.
-The [finite-operator mixing lemma](generic-mixing-compression.md#1-the-finite-operator-mixing-mechanism)
-places a nonzero invariant right $F$-subspace in $P_F+M(z)Q_F$.
-Section 2 puts a unit $T^w$ in it. This uses a finite central operator
-algebra, rather than an algebra formed by arbitrary noncentral
-$F$-linear combinations of operators.
+The [affine finite-operator mixing lemma](generic-mixing-compression.md#1-the-finite-operator-mixing-mechanism)
+places a nonzero invariant right $F$-subspace in
+$P_F+(M_0+M(z))Q_F$. Section 2 puts a unit $T^w$ in it.
+This uses the finite central operator algebra, without assuming an
+algebra of arbitrary noncentral $F$-linear combinations of operators.
 
-Let $A_d,A_e$ be the right $D$-column matrices of the two source maps.
-There are columns $\beta,\delta$ over $F$ with
-$A_d\beta+M(z)A_e\delta=\mathbf e_{w,1}$, the target coordinate of $T^w$.
-Choose a common nonzero **right** denominator $Q_0\in D[z]$ for all
-their entries, and write $\beta=\mathbf pQ_0^{-1}$,
-$\delta=\mathbf rQ_0^{-1}$ with polynomial columns $\mathbf p,\mathbf r$.
-The [central polynomial Ore construction](division-shift-compression.md#1-central-rational-extensions)
-justifies this choice. Multiplication on the right gives
+Let $A_d$ be the matrix of $d$ on $\mathcal S_0$ and $A_e,A_f$ the
+matrices of $e,f$ on the same packed source $\mathcal S_1$.
+Since $M_0A_e=A_f$, the unit coordinate gives columns $\beta,\delta$ with
+$A_d\beta+(A_f+M(z)A_e)\delta=\mathbf e_{w,1}$.
+Choose a common nonzero **right** denominator $Q_0\in D[z]$ and write
+$\beta=\mathbf pQ_0^{-1}$, $\delta=\mathbf rQ_0^{-1}$ with polynomial
+columns. The [central polynomial Ore construction](division-shift-compression.md#1-central-rational-extensions)
+gives this choice. Multiplication on the right yields
 
 $$
-                  A_d\mathbf p+M(z)A_e\mathbf r=\mathbf e_{w,1}Q_0. \tag{4}
+ A_d\mathbf p+(A_f+M(z)A_e)\mathbf r=\mathbf e_{w,1}Q_0.       \tag{4}
 $$
 
-in $D[z]^n$. A $C$-linear functional on the finite $C$-span of the
-coefficients of $Q_0$, nonzero on one of them, gives a nonzero scalar
-polynomial $f\in C[z]$. Density (2) supplies an actual mixed jet
-$\xi$ of some $H\in C$ with $f(\xi)\ne0$, hence $Q_0(\xi)\ne0$.
-Its coordinates are central, so polynomial evaluation $D[z]\to D$
-is a homomorphism. Evaluate (4) **before** taking an inverse.
-If $s_i$ denotes the source frame, the actual action (3) then yields
-(1) with
+A $C$-linear functional on the finite $C$-span of the coefficients of
+$Q_0$, nonzero on one of them, gives a nonzero scalar polynomial
+$\varphi\in C[z]$. Every actual jet $\xi$ of $H\in C$ with
+$\varphi(\xi)\ne0$ has $Q_0(\xi)\ne0$. Such $H$ exists by (2).
+Centrality makes polynomial evaluation $D[z]\to D$ a homomorphism.
+Evaluate (4) **before** taking an inverse. If $(s_i),(t_j)$ denote the
+full and packed source frames, respectively, then
 
 $$
  U=\Bigl(\sum_i s_i p_i(\xi)\Bigr)Q_0(\xi)^{-1}T^{w^{-1}},\qquad
- V=\Bigl(\sum_i s_i r_i(\xi)\Bigr)Q_0(\xi)^{-1}T^{w^{-1}}.
+ V=\Bigl(\sum_j t_j r_j(\xi)\Bigr)Q_0(\xi)^{-1}T^{w^{-1}}
 $$
 
-Both final factors stay on the right, in the indicated order.
-No rational specialization map or infinitely many translated denominator
-conditions are needed. The argument detects one unit coordinate and
-never asserts full target rank.
+give (1), by (3) and $f=B_0d$, $e=ad$. Both final factors remain
+on the right in the indicated order. This fixed polynomial certificate
+works for every $H$ with $\varphi(\xi)\ne0$. No rational specialization
+map, infinite denominator family, or full target rank is needed.
+
+For a nonempty finite list of triples $(d_i,a_i,B_i)$, each construction gives
+a nonzero $\varphi_i$ on a finite jet frame $(W_i,N_i)$. Use
+$W=\bigcup_i W_i$ and $N=\max_i N_i$, with the same ordered Lie basis.
+Each old jet tuple is a coordinate projection of the enlarged one.
+The product of the $\varphi_i$ remains a nonzero polynomial over $C$.
+Density supplies one $H$ at which the product is nonzero, giving
+
+$$
+                  1=d_iU_i+(B_i+Ha_i)d_iV_i\quad\text{for every }i.
+$$
+
+This finite compatibility needs no infinite common constant field.
+All problems belong to the same ring, with separate witnesses $U_i,V_i$.
+An empty list admits any $H$.
+
+### Preserving finite-length epimorphism tests
+
+Suppose an infinite subfield $\kappa\subseteq C$ is fixed by $G$ and
+killed by every Lie derivation, so is central in $R$.
+In each of finitely many $\kappa$-linear abelian categories choose a
+source object $A_j$, a finite-length target $V_j$, and a unital
+$\kappa$-algebra homomorphism $\rho_j:R\to\operatorname{End}(A_j)$.
+For a map $x$ out of $A_j$ set $xr=x\circ\rho_j(r)$.
+Fix maps $z_j,e_j:A_j\to V_j$ and elements $b_j\in R$.
+If $B_0$ already makes every $z_j+e_j(B_0b_j)$ an epimorphism,
+then $H$ in (1) can be chosen so that $B_0+Ha$ preserves every test.
+This includes tests in $\kappa$-linear exact quotient categories:
+take $A_j$ to be the image of the right module $R$ and induce its
+action by left multiplication.
+
+Choose $H_*$ with its polynomial certificate nonzero. On the line
+$H=tH_*$, $t\in\kappa$, the jet is $t\xi_*$, and
+$\varphi(t\xi_*)$ is nonzero at $t=1$, so only finitely many $t$ fail
+that certificate. Each test becomes the ordinary pencil
+
+$$
+             [z_j+e_j(B_0b_j)]+t\,e_j(H_*ab_j).
+$$
+
+Such a pencil, epic at zero, is epic outside finitely many $t$.
+For each simple composition type $Q$ of $V_j$, let
+$E_Q=\operatorname{End}(Q)$, a division ring.
+The left $E_Q$-space $\operatorname{Hom}(V_j,Q)$ is finite-dimensional,
+by induction on a composition series. Precomposition with the zero-value
+map is injective into $\operatorname{Hom}(A_j,Q)$. A left inverse of
+this injection retracts the pencil to $I+tT$ on the finite-dimensional
+space. It is invertible except at finitely many $t$: distinct central
+eigenvalues have independent eigenvectors. No finite dimension of
+$\operatorname{Hom}(A_j,Q)$ is required. A nonzero cokernel, being a
+quotient of $V_j$, has a simple quotient of one of these finitely many
+types. Thus injectivity of all the precomposition maps implies epimorphy.
+Avoid their finite exceptional sets and the certificate roots in
+$\kappa$ to obtain the claimed $H$.
+
+The same scaling argument preserves finite tests already passed by each
+$B_i$ in a finite family, using its common product certificate.
+It gives a cofinite good set on this chosen constant-field line;
+it asserts neither openness in all of $R$ nor gluing across prime factors.
 
 ## 5. A characteristic-zero producer of central mixed jet density
 
-Suppose now that $\operatorname{char}k=0$, that the restrictions of
-$\delta_{X_1},\ldots,\delta_{X_r}$ to $C$ are $C$-linearly independent,
-and that the $G$-action on $C$ is faithful. These hypotheses imply (2),
-including when $D$ is noncommutative and $\mathfrak g$ is nonabelian.
-The argument takes place entirely in the coefficient field $C$.
+In characteristic zero, (2) holds if and only if the restrictions of
+$\delta_{X_1},\ldots,\delta_{X_r}$ to $C$ are $C$-linearly independent
+and the $G$-action on $C$ is faithful. Amenability is unnecessary for
+this equivalence. At $W=\{1\}$, $N=1$, a dependence among the restricted
+derivations gives a nonzero linear polynomial in their jet coordinates.
+At $N=0$, an action-kernel element gives two equal coordinates.
+Density excludes both obstructions. Sufficiency takes place entirely in the field
+$C$, including when $D$ is noncommutative and $\mathfrak g$ nonabelian.
 
 Set $A_C=C\#U_k(\mathfrak g)$ and $R_C=A_C\rtimes G$. The centralizer
 of $C$ in $A_C$ is $C$. For an element of positive degree $m$ with
@@ -237,17 +338,9 @@ $f$, compare symbol coefficients and use independence of the derivations.
 All partial derivatives of $p$ vanish. Characteristic zero makes $p$
 constant, contradicting its positive homogeneous degree.
 
-In a nonzero ideal of $R_C$, choose $P=\sum_hP_hT^h$ minimizing
-lexicographically its maximum coefficient degree and then the number
-of coefficients of that degree. Choose a top-degree index $h_0$.
-For every $f\in C$, the twisted commutator
-$Pf-\sigma_{h_0}(f)P$ loses that top component and cannot increase
-any other degree, so minimality makes it zero. For each nonzero $P_h$,
-the principal symbol of its own coefficient equation gives
-$p_h(\sigma_h(f)-\sigma_{h_0}(f))=0$. Faithfulness forces $h=h_0$,
-including for lower-degree components. The remaining coefficient
-centralizes $C$, hence lies in $C^*$. Thus $P$ is a unit and $R_C$
-is simple. The case $r=0$ uses the same argument with degree zero.
+The simplicity lemma of Section 1 now applies to $R_C$, using this
+centralizer and the assumed faithful center action, without invoking jet
+density. Thus $R_C$ is simple.
 
 Its natural action on $C$ is nonzero and therefore faithful, since its
 kernel is an ideal. Hence the finite operators
@@ -261,8 +354,7 @@ $H=\sum_j\lambda_jh_j$ is $J\lambda$: rationals are fixed by the
 group and killed by every derivation. The grid $\mathbb Q^n$ is
 Zariski dense over $C$ by the finite-root bound and induction on the
 number of variables. Invertible linear substitution preserves density,
-so (2) follows. This proves density for the division-coefficient theorem;
-the simplicity argument above concerns only the auxiliary field ring $R_C$.
+so (2) follows.
 
 ## 6. Specializations and exact consumers
 
@@ -270,13 +362,14 @@ For $\mathfrak g=0$, each $B_N=C$, its product action is diagonal,
 and (2) is exactly [central orbit density](generic-mixing-compression.md#2-central-orbit-density-in-amenable-crossed-products).
 For $G=\{1\}$, $D=C=k(x_1,\ldots,x_s)$ and commuting coordinate
 derivations in characteristic zero, their independence gives (1) with
-$H\in C$. The [rational differential proof](generic-mixing-compression.md#4-rational-differential-operators-and-polynomial-jets)
+$H\in C$. For zero offset, the
+[rational differential proof](generic-mixing-compression.md#4-rational-differential-operators-and-polynomial-jets)
 further gives polynomial $H$; that refinement is not required here.
 
 For any multiplicative right Ore set $S_0$ of regular elements with
 $1\in S_0$, $0\notin S_0$, put $T=RS_0^{-1}$.
 The [scalar compression theorem](scalar-compression.md#1-compression-modulo-a-family-of-ideals)
-applies to (1) with ideal family $\{R\}$ and source class $R\setminus\{0\}$.
+applies to (1) at $B_0=0$, with ideal family $\{R\}$ and source class $R\setminus\{0\}$.
 Every finitely generated right $S_0$-torsion module $M$, every $x\in M$
 and every nonzero tail $a\in R$ admit $h\in M$ with $M=(x+ha)R$.
 Torsion means each element is killed on the right by some member of $S_0$.
@@ -287,8 +380,8 @@ $$
 $$
 
 where $\mu$ is the minimum generator number. The localization $T$ need
-not be a division ring. No Ore property or simplicity is asserted
-for the full mixed ring under abstract jet density. The stated
-hypotheses do not give an identity in an unlocalized Weyl algebra,
+not be a division ring. No full regular Ore property is asserted
+for arbitrary amenable $G$. The stated hypotheses do not give an
+identity in an unlocalized Weyl algebra,
 controlled lifts of a prescribed localized generating list, or an
 unrestricted generator bound for arbitrary Noetherian rings.

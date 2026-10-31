@@ -19,10 +19,11 @@ socle, which represents the differential-operator unit in the chosen basis.
 Let $D$ be a division ring with center $C$, and let $E=D^n$, $n\geq1$,
 be a right vector space of columns. Choose finitely many right
 $D$-linear operators $q_1,\ldots,q_r$ whose $C$-span contains the
-identity. For independent central parameters put
+identity. Fix any right $D$-linear operator $M_0$ on $E$.
+For independent central parameters put
 
 $$
- F=D(z_1,\ldots,z_r),\qquad H=\sum_i q_i z_i.
+ F=D(z_1,\ldots,z_r),\qquad H=M_0+\sum_i q_i z_i.
 $$
 
 For a right $D$-subspace $U$, write $U_F$ for its right $F$-span in
@@ -38,13 +39,15 @@ $$
 All spans use right coefficients. No invariance is asserted until the
 operator list has an additional closure property.
 
-First $H$ is invertible. Express $I=\sum_i q_i c_i$ with $c_i\in C$
-and translate $z_i=c_i+t_i$, giving $H=I+\sum_iq_i t_i$. If $H$ had
-nonzero right kernel, clear a common **right** polynomial denominator
-from a kernel column to obtain $0\ne p\in D[t]^n$ with $Hp=0$.
-The lowest nonzero homogeneous component of $p$ is also the component
-of that degree in $Hp$, a contradiction. Thus $H$ is injective, hence
-invertible over the division ring $F$. The needed central rational
+First $H$ is invertible. Express $I=\sum_i q_i c_i$ with $c_i\in C$.
+The vector $(c_i)$ is nonzero; complete it to the first column of an
+invertible matrix over $C$ and use that matrix to change variables
+from $z$ to $y$. Then $H=y_1I+K(y_2,\ldots,y_r)$, with $M_0$ included
+in $K$. Clear a common **right** polynomial denominator from any
+nonzero kernel column to obtain $0\ne p\in D[y]^n$ with $Hp=0$.
+If $p_d$ is its highest nonzero coefficient in $y_1$, the coefficient
+of $y_1^{d+1}$ in $Hp$ is exactly $p_d$, a contradiction. Thus $H$
+is injective, hence invertible over $F$. The needed central rational
 extension and common denominators are constructed in
 [central rational extensions](division-shift-compression.md#1-central-rational-extensions).
 
@@ -58,8 +61,8 @@ Choose $0\ne u=Hv$ in the intersection. Central partial derivations
 $\partial_i=\partial/\partial z_i$ fixing $D$ extend to $F$ by the
 Ore localization property, with
 $\partial_i(b^{-1})=-b^{-1}(\partial_i b)b^{-1}$.
-They preserve the two fixed scalar-extended subspaces. Differentiating
-in the displayed order gives
+They preserve the two fixed scalar-extended subspaces and fix $M_0$.
+Differentiating in the original $z$-coordinates gives
 
 $$
                     q_i v=\partial_i u-H\partial_i v\in W.
@@ -82,14 +85,14 @@ strict increases from dimension one make $N_{n-1}=F^n$.
 Thus (2) contains a nonzero invariant subspace without a finite
 $C$-dimension hypothesis on the generated operator algebra.
 
-For a field $D=K$, a basis of a unital algebra
+For a field $D=K$ and $M_0=0$, a basis of a unital algebra
 $B\subseteq\operatorname{End}_K(E)$ gives the field-module theorem:
 $U_F+HV_F$ contains a nonzero $B_F$-submodule, where $B_F=F\otimes_KB$. Here
 $\dim_K B$ need not equal $n$. The regular representation of a
 finite-dimensional algebra gives a nonzero left ideal, and for a
 commutative algebra an ideal.
 
-The field case is a corollary of the classical maximal-rank
+The field case with $M_0=0$ is a corollary of the classical maximal-rank
 kernel/image lemma: if $M$ has maximum rank in a matrix space over
 an infinite field, every $N$ in the space satisfies
 $N\ker M\subseteq\operatorname{im}M$. This is the first conclusion
@@ -101,7 +104,7 @@ Generic rank is maximal there by vanishing-minor identities, even
 when the original field is finite. This attribution concerns the
 field result, rather than a stated division-ring version in that source.
 
-For arbitrary $D$, take the $q_i$ to be the coordinate projections.
+For arbitrary $D$, take $M_0=0$ and the $q_i$ to be the coordinate projections.
 Then $H=\operatorname{diag}(z)$, and (2) contains
 $\mathbf e_i v_i$ for every $i$. Some $v_i\ne0$; multiplying on the
 **right** by $v_i^{-1}$ gives a coordinate column. In matrix terms,
