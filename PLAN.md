@@ -1077,6 +1077,22 @@ F_U(C) simple and End(F_U(C))=F_3. Thus every finite power C^n, n>=1,
 has absorption for all offsets and nonzero tails. The uniform principal-
 quotient hypothesis and unrestricted (TA) for this example ring remain unproved.
 
+The [fixed-anchor intrinsic-dimension theorem](docs/intrinsic-obstruction-dimension.md#1-the-fixed-anchor-theorem)
+weakens finite ordinary dimension to finite Gabriel–Rentschler dimension
+of F_U(R/dR) inside the quotient category. For prime right Noetherian R
+containing an infinite central field and a fixed regular d, every offset B
+and nonzero, possibly singular a admit H with dR+(B+Ha)dR containing a
+nonzero two-sided ideal, preserving any finite compatible epic-germ tests
+in the stated intrinsic strata. The dimension bound concerns only this
+anchor image and its subquotients; no ordinary dimension bound is assumed.
+The intrinsic-dimension-zero endpoint is field-free by the local quotient-
+length theorem, without a field-free finite-test claim. A
+[Nagata–Weyl anchor](docs/intrinsic-obstruction-dimension.md#6-a-strict-improvement-of-the-dimension-hypothesis)
+has ordinary dimension omega but nonzero simple F_U-image, of intrinsic
+dimension zero. The dimension-strata and quotient-length mechanism is
+[attributed to Robson](docs/intrinsic-obstruction-dimension.md#7-attribution);
+no originality claim follows.
+
 In particular, every right Noetherian R with Kdim(R_R)<=1 satisfies the
 [stratified bound without a field](docs/finite-length-prime-absorption.md#4-rings-of-module-dimension-at-most-one).
 Regular principal quotients have finite length, as do those of every
@@ -1242,8 +1258,12 @@ regular principal quotients now supply (TA) without a field, including
 all prime right Noetherian rings of module dimension at most one.
 The local quotient-length theorem covers finitely generated Goldie-torsion modules
 of finite F_U-length and singular tails; its uniform producer retains right
-Noetherianity. The rational shift construction supplies another
-family, including finite centres. Outside these producers, (TA) for
+Noetherianity. Over an infinite central field, the fixed-anchor theorem
+also allows finite intrinsic dimension of F_U(R/dR), without finite
+ordinary dimension. Its descent still uses two recursive calls and proves
+no transfinite intrinsic descent; an ordinary-dimension-omega anchor whose
+image has dimension zero does not close that frontier. The rational shift
+construction supplies another family, including finite centres. Outside these producers, (TA) for
 higher-dimensional prime rings remains open.
 For general full-Ore sets with principal quotients of arbitrary finite
 integer Krull dimension, the remaining step is activated descent after

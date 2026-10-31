@@ -2366,3 +2366,77 @@ nodes:
       rings, is established. No originality or review gate is closed.
     depends_on: [gst-finite-length-prime-absorption]
     source: finite-length-prime-absorption.md#5-a-faithful-infinite-length-module-with-finite-quotient-endomorphisms
+  - id: gst-intrinsic-unfaithfulness-strata
+    statement: >-
+      For nonzero prime right Noetherian R, let T be its Goldie-torsion
+      category, U the modules whose every finitely generated submodule
+      has nonzero ordinary two-sided annihilator, and P:T->A=T/U the exact
+      Gabriel quotient. U is localizing; P preserves Noetherian objects
+      by canonical section pullbacks, and A is locally Noetherian.
+      Finite intrinsic Gabriel-Rentschler deviation bounds form increasing
+      Serre classes D_e, with D_(-1)={0}, D_0 Artinian, and exact maxima.
+      The objects whose Noetherian subobjects lie in D_(e-1) form a
+      localizing class B_e. For Noetherian C in D_e its image under
+      Q_e:A->A/B_e has finite composition length and vanishes exactly
+      when C lies in D_(e-1). If P(R/dR) has finite integer bound N for
+      fixed regular d, delta(Y)=dim_A(PY) takes values -1 through N on
+      finitely generated torsion subquotients Y of R/dR; exact sequences
+      take maxima and delta=-1 exactly when ordinary Ann_R(Y) is nonzero.
+      The composite E_e=Q_e P has actual torsion sections whose nonzero
+      cyclic submodules are ordinarily faithful, giving singular-tail
+      escape. With an infinite central field, the imported finite-source
+      and ordinary, reversed and activated pencil proofs apply to these
+      strata without identifying them with joined ordinary dimension strata.
+      A test (e,V,q,z,b) has finite-length V, epic section germ q, arbitrary
+      germ z and nonzero b, and asks that z+q(B+Ha)b be epic. Compatibility
+      means ab is nonzero or the constant value z+qBb is already epic.
+      Activated pencils require vL=0 and joint generation by v,uL but
+      do not require regularity of L or exactness of sections.
+    depends_on: [gst-prime-joined-strata, gst-prime-boundary-source]
+    source: intrinsic-obstruction-dimension.md#2-intrinsic-finite-bounds-and-finite-top-length
+  - id: gst-intrinsic-fixed-anchor-descent
+    statement: >-
+      Let R be nonzero prime right Noetherian with an infinite central
+      field, d a fixed regular element, T its Goldie-torsion category,
+      U its locally ordinary-unfaithful class, and P:T->A=T/U the exact
+      quotient. If dim_A(P(R/dR))<=N for some integer N>=0, with zero
+      assigned dimension -1, every B and nonzero possibly singular a
+      admit H such that dR+(B+Ha)dR contains a nonzero two-sided ideal,
+      retaining any finite compatible epic-germ tests in intrinsic strata
+      e<=N. The bound can be enlarged to cover any finite list of integer
+      strata; no ordinary dimension of R/dR or global dimension is assumed.
+      The two-call finite induction keeps the same anchor d. For fdL in
+      dR, K={s:gds in dR} and J=dR+fdK, the colon comparison uses only
+      torsion subquotients of R/dR and allows singular L. The second call
+      has nonzero tail a'=adT_0ra and only the new d-test, with regular
+      T_0 chosen by Ore; writing F_2=H_2a' and g=H_2a gives F_2d=gdL
+      for L=T_0rad. Final ordinary pencils preserve the old tests while
+      activation strictly lowers the finite intrinsic residual dimension.
+      Its value -1 gives the nonzero ordinary annihilator inside the
+      resulting right ideal; if P(R/dR)=0 the endpoint is automatic.
+      Intrinsic dimension zero also gives this endpoint without a field,
+      by finite quotient length, without extending the field-free claim
+      to the finite tests. Robson's dimension-strata and quotient-length
+      mechanism is classical. No transfinite descent, universal torsion
+      absorption, originality or review-gate completion is asserted.
+    depends_on: [gst-intrinsic-unfaithfulness-strata, gst-finite-length-prime-absorption]
+    source: intrinsic-obstruction-dimension.md#1-the-fixed-anchor-theorem
+  - id: gst-intrinsic-anchor-dimension-strictness
+    statement: >-
+      For Nagata's Noetherian Q-domain C with one block of m variables
+      for each m>=1 and ordinary module dimension omega, let R=A_1(C)
+      with partial x-x partial=1. R is a bilateral Noetherian domain;
+      d=x is regular and full, and X=R/xR is the Goldie-torsion module
+      C[t] with right partial multiplying by t and right x differentiating.
+      Its submodules are precisely I[t], for ideals I of C, so its complete
+      submodule lattice has ordinary Gabriel-Rentschler dimension omega.
+      Every nonzero I[t] is ordinarily faithful by central localization
+      to the simple Weyl algebra A_1(Frac(C)), while X/I[t] is killed by
+      the nonzero ideal IR. Thus the quotient P:T->T/U by locally ordinary
+      unfaithfulness has P(X) nonzero simple, of intrinsic dimension zero.
+      Finite intrinsic anchor dimension is strictly weaker than finite
+      ordinary anchor dimension, even for the same nonzero full regular
+      anchor. No assertion for every anchor of R, transfinite descent,
+      universal torsion absorption or originality follows.
+    depends_on: [gst-ordinal-anchor-cofinality-boundary, gst-intrinsic-unfaithfulness-strata]
+    source: intrinsic-obstruction-dimension.md#6-a-strict-improvement-of-the-dimension-hypothesis
