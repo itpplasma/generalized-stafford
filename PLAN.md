@@ -35,10 +35,13 @@ field or global finite height is assumed; finite support cost gives the
 numerical bound. Height removal and the field-free local operations have
 separate passing mathematical audits, and independent final composition
 review passes.
-Infinite central fields and finite integer dimensions of regular principal
-quotients remain one concrete producer of the local absorption hypothesis.
+Infinite centres and finite integer dimensions of all nonzero regular
+principal quotients now give a concrete producer of local absorption at
+prime right Noetherian factors.
+[Central-localization invariance](docs/central-localization-absorption.md)
+reduces this producer to the existing infinite-central-field theorem.
 Finite integer right module Krull dimension, together with an infinite
-central field, is sufficient. Independently,
+central field, remains sufficient for all selected factors. Independently,
 [finite-length prime absorption](docs/finite-length-prime-absorption.md)
 requires no field: prime right Goldie rings whose regular principal
 quotients all have finite length satisfy local torsion absorption.
@@ -152,6 +155,19 @@ input, without transferring free generator counts, marked widths or
 chosen complements. It does not establish (TA) in arbitrary prime right
 Goldie rings outside these Morita classes.
 
+[Central-localization invariance](docs/central-localization-absorption.md#2-scalar-descent-and-invariance)
+gives (TA) over a nonzero prime right Noetherian ring R if and only if
+it holds over R[Z^(-1)], for any multiplicative set Z of nonzero central
+elements containing one. Ascent requires only prime right Goldie R.
+Scalar descent contracts one nonzero ideal witness and clears its finite
+right generating list with one central denominator and one coefficient H,
+preserving the order H,a,d in dR+HadR. Finite-integer module dimension
+does not increase under this localization. Localizing an infinite centre
+to its fraction field therefore supplies (TA) when all nonzero regular
+principal quotients have finite integer dimension. The scalar and dimension
+arguments have separate passing audits, and their assembled proof has
+passed independent composition and intended-reader review.
+
 [Finite source selection](docs/relative-full-ore-2026-10-30.md#31-finite-source-selection-over-any-central-field)
 works in finitely many ordered exact Gabriel localizations of the category
 of S-torsion modules over any unital R, with S regular, full and right Ore.
@@ -189,11 +205,13 @@ the bilateral affine theorem then gives arbitrary prescribed affine
 slots for every q at least mu_T(M tensor_R T)+1, still without a field
 or Noetherianity.
 
-This does not remove the infinite-field hypothesis for principal quotients
-of arbitrary finite integer Krull dimension. Their later activated descent
-still has to preserve a colon ideal depending on the correction already
-chosen. Over every
-finite field an exact linear-algebra example makes all scalar values in
+For general full right Ore sets, finite source selection does not remove
+the infinite-field hypothesis for principal quotients of arbitrary finite
+integer Krull dimension. Their later activated descent still has to
+preserve a colon ideal depending on the correction already chosen.
+Central localization supplies the prime (TA) conclusion above under an
+infinite-centre hypothesis; it does not replace this general full-Ore step.
+Over every finite field an exact linear-algebra example makes all scalar values in
 the activated pencil fail; it is not a full-Ore ring counterexample.
 
 [Bounded Ore-torsion compression](docs/bounded-torsion-compression.md)
@@ -755,9 +773,14 @@ any finite q>=b_X(M) admits M=sum_i(beta_i+y_i s_i)R, with the displayed
 right multiplication order. The additive set M s_i is not a submodule.
 
 A concrete producer of (TA) is that each selected non-FBN factor has
-its own infinite central field and every nonzero regular principal
-quotient has finite integer right module Krull dimension. The fields
-need not agree or lift to R. A separate
+an infinite centre and every nonzero regular principal quotient has finite
+integer right module Krull dimension. The
+[infinite-centre criterion](docs/central-localization-absorption.md#4-the-infinite-centre-producer)
+uses central-localization invariance and the original infinite-field
+producer. No common dimension bound is required. A characteristic-zero
+prime factor automatically has infinite centre; for prime factors of a
+mixed-characteristic ambient ring this must be checked factor by factor.
+An infinite ambient centre alone is not enough. A separate
 [field-free local theorem](docs/finite-length-prime-absorption.md#1-the-local-finite-length-theorem)
 gives the (TA) conclusion for every finite-length Goldie-torsion module
 over any prime right Noetherian ring, with arbitrary offset and every
@@ -862,20 +885,23 @@ Unrestricted C1 remains open because (TA) is not known for arbitrary
 non-FBN prime factors. The global generator argument no longer requires
 finite global height or a central field: finite numerical support cost
 suffices once (TA) is supplied. Arbitrary-ordinal controlled lifting and
-higher-dimensional compression without an infinite central field remain
-separate frontiers. Full-Ore finite source selection now requires no central field;
+higher-dimensional finite-centre prime absorption remain separate
+frontiers. The infinite-centre producer closes the finite-integer prime
+case under its all-regular-principal-quotient hypothesis; it supplies
+neither arbitrary-prime (TA) nor general full-Ore compression. Full-Ore
+finite source selection now requires no central field;
 its ordered-localization formulation also needs no Noetherianity, and
 right Noetherian ordinal Krull strata supply its compatibility condition.
 The finite-length principal-quotient compression case likewise needs no
 Noetherianity. Prime right Goldie rings with finite-length
 regular principal quotients now supply (TA) without a field, including
 all prime right Noetherian rings of module dimension at most one.
-The local theorem covers finite-length torsion modules and singular
-tails; it does not establish (TA) for arbitrary finitely generated
-torsion modules in higher-dimensional prime rings.
-For principal quotients of arbitrary finite integer Krull dimension,
-the remaining full-Ore step is activated descent after constructing
-the colon ideal, which depends on the correction already chosen.
+The finite-length local theorem covers finite-length torsion modules
+and singular tails. Beyond that producer and the infinite-centre criterion,
+(TA) for higher-dimensional prime rings remains open.
+For general full-Ore sets with principal quotients of arbitrary finite
+integer Krull dimension, the remaining step is activated descent after
+constructing the colon ideal, which depends on the correction already chosen.
 Under finite higher length, or a finite-length higher head, ordinary
 source selection can reselect the auxiliary correction to handle any
 finite family of fixed quotient tests, retain the affine class and all old tests, and preserve the residual
@@ -1358,6 +1384,12 @@ also verifies the prime specialization and central-spanning closure.
 Full-corner scalar descent and Morita invariance of ordinary (TA),
 including the exact fixed-anchor domain consequence, have a separate
 independent mathematical audit.
+Central-localization invariance of (TA), with prime right Goldie ascent
+and prime right Noetherian descent, has a passing scalar audit. The
+finite-integer localization bound and infinite-centre producer have a
+separate passing dimension audit. The assembled proof has passed
+independent composition and intended-reader review, retaining the original
+infinite-field producer as an input.
 Finite-length prime absorption has separate passing categorical and
 ring-theoretic audits, including singular-tail completion, automatic
 Noetherianity of the uniform producer and its module-dimension-at-most-one

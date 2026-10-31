@@ -755,14 +755,16 @@ through the quotient induction; no hypotheses are inferred outside it.
 ## 7. Finite ambient dimension and filtered applications
 
 **Concrete local producer corollary.** The theorem holds if each selected
-non-FBN factor $A_P$ contains an infinite central field of its own and
-each nonzero regular principal quotient $A_P/aA_P$ has finite integer
-right Gabriel–Rentschler dimension. The
-[singular-tail torsion theorem](prime-affine-generation.md#2-torsion-compression-in-a-prescribed-coset)
-supplies (TA) at each such factor. Its proof requires only right
-Noetherianity together with these field and principal-quotient hypotheses.
-The fields need not agree or lift to $R$. Selected FBN factors require
-neither a field nor a principal-quotient condition.
+non-FBN factor $A_P$ has infinite centre and each nonzero regular principal
+quotient $A_P/aA_P$ has finite integer right Gabriel–Rentschler dimension.
+The [infinite-centre criterion](central-localization-absorption.md#4-the-infinite-centre-producer)
+supplies (TA): localize the centre to its fraction field, apply the original
+[singular-tail theorem over an infinite central field](prime-affine-generation.md#1-compression-with-a-singular-affine-tail),
+and descend by central-localization invariance. No common dimension bound
+or central field already embedded in $A_P$ is required. Characteristic-zero
+prime factors automatically have infinite centre; factors of a
+mixed-characteristic ambient ring require their own check. Selected FBN
+factors impose no condition on their centres or principal quotients.
 
 Another sufficient producer is a prime right Goldie factor $A_P$ whose
 every regular principal quotient $A_P/dA_P$ has finite composition

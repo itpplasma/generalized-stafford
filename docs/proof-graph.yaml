@@ -886,15 +886,15 @@ nodes:
   - id: gst-stratified-local-torsion-producers
     statement: >-
       Selected non-FBN prime right Noetherian factors satisfy (TA) if each
-      has its own infinite central field and finite integer right module
-      dimensions for every nonzero regular principal quotient. Those fields
-      need not agree or lift to R. A separate field-free producer is any
+      has infinite centre and finite integer right module dimensions for
+      every nonzero regular principal quotient; no common dimension bound
+      or embedded central field is required. A separate field-free producer is any
       prime right Goldie factor whose regular principal quotients all have
       finite length: this recovers right Noetherianity and makes every
       finitely generated Goldie-torsion module finite length, so the local
       finite-length theorem supplies (TA), including every singular tail.
       Neither producer imposes conditions on selected FBN factors.
-    depends_on: [gst-prime-affine-cosets, gst-finite-length-prime-torsion-producer]
+    depends_on: [gst-infinite-centre-torsion-producer, gst-finite-length-prime-torsion-producer]
     source: stratified-generation.md
   - id: gst-finite-length-prime-absorption
     statement: >-
@@ -1646,6 +1646,32 @@ nodes:
       right Goldie rings.
     depends_on: [gst-full-corner-scalar-descent, gst-ideal-family-scalar-equivalence, gst-fixed-anchor-exact-compression]
     source: scalar-compression.md#5-morita-invariance
+  - id: gst-central-localization-torsion-invariance
+    statement: >-
+      For nonzero prime right Noetherian R and any multiplicative set Z of
+      nonzero central elements containing one, ordinary torsion absorption
+      (TA) holds over R if and only if it holds over B=R[Z^(-1)]. Ascent
+      needs only prime right Goldie R. Scalar descent contracts one nonzero
+      ideal witness and clears its finite right generating list with one
+      central denominator and one coefficient H, giving a nonzero ideal
+      contained in dR+HadR with that multiplication order. Every offset and
+      nonzero tail, including singular tails, is retained by scalar equivalence.
+    depends_on: [gst-ideal-family-scalar-equivalence]
+    source: central-localization-absorption.md#2-scalar-descent-and-invariance
+  - id: gst-infinite-centre-torsion-producer
+    statement: >-
+      A nonzero prime right Noetherian R with infinite centre satisfies (TA)
+      if every nonzero regular principal quotient has finite integer right
+      Gabriel--Rentschler module dimension. Central localization cannot
+      increase a finite-integer module dimension bound. Localizing the
+      centre to its fraction field therefore verifies the original
+      infinite-central-field producer's hypotheses, and invariance descends
+      its scalar conclusion. No common dimension bound or finite ambient
+      dimension is required. Characteristic-zero prime rings have infinite
+      centre; prime factors of mixed-characteristic rings need separate
+      checks. No finite-centre or arbitrary-ordinal producer is asserted.
+    depends_on: [gst-central-localization-torsion-invariance, gst-prime-singular-compression]
+    source: central-localization-absorption.md#4-the-infinite-centre-producer
   - id: gst-central-scalar-closure
     statement: >-
       For any nonzero unital R with central commutative C, suppose each pair
