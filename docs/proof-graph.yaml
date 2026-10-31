@@ -2803,3 +2803,37 @@ nodes:
       gates remain separate.
     depends_on: [gst-finite-intrinsic-end-ring]
     source: finite-intrinsic-endomorphisms.md
+  - id: gst-full-ore-tail-closure
+    statement: >-
+      In a nonzero unital ring R, let D be a multiplicative right Ore
+      set of full elements. Then ad is full for every full a in R and
+      every d in D, without assuming regularity. If RadR were proper,
+      the image denominators in the quotient would remain full and
+      nonzero. Ore refines a finite fullness witness for a to a common
+      right image denominator, which the witness then forces to zero.
+      This proves right source stability for full Ore denominators,
+      not closure of products of arbitrary full elements.
+    depends_on: []
+    source: scalar-compression.md#21-full-tails-and-torsion-kernels
+  - id: gst-torsion-kernel-affine-fusion
+    statement: >-
+      Let S be full regular right Ore in a nonzero unital R. Assume
+      that for every d in S, full a and offset B there are H,P,Q with
+      1=dP+(B+Ha)dQ. Full-tail closure and the ideal-family scalar
+      equivalence give C=(x+ha)R for every finitely generated S-torsion
+      C, every x in C and every full possibly singular a.
+      Let M be finitely generated, K an S-torsion submodule, x in M
+      and a full. If a generator of M/K has a lift c=x+ha with
+      cw=0 for some w in a full multiplicative right Ore set W,
+      then M has a generator in x+Ma. Choose finite K_0 subset K
+      with M=cR+K_0; affine cyclicity at full tail aw gives
+      K_0=(uaw)R. For z=c+ua, zw=uaw, so K_0 subset zR and
+      c=z-ua lies in zR, whence M=zR and z=x+(h+u)a.
+      No Noetherianity, finite presentation, splitting, finite generation
+      of K, regularity of W or inclusion S subset W is required.
+      Only the chosen affine lift c needs a W-annihilator. Scalar
+      certificates remain a hypothesis; integral affine-lattice descent
+      for nested localizations, transitivity, generator-increment fusion
+      and unrestricted torsion absorption or C1 are not proved here.
+    depends_on: [gst-full-ore-tail-closure, gst-ideal-family-scalar-equivalence]
+    source: scalar-compression.md#21-full-tails-and-torsion-kernels

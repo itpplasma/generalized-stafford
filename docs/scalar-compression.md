@@ -157,6 +157,93 @@ it $S$-torsion; it is finitely generated, hence cyclic by (2) at $x=0$,
 $a=1$. One lift of that cyclic generator completes the $m_i$ to a
 generating list in $M$.
 
+### 2.1. Full tails and torsion kernels
+
+**Full-tail closure.** If $D$ is a multiplicative right Ore set of full
+elements of a nonzero unital ring $R$, then $ad$ is full for every full
+$a\in R$ and $d\in D$. Regularity is not needed for this assertion.
+
+**Proof.** Suppose $J=RadR$ is proper and put $B=R/J$. Bars denote
+images in $B$. Every member of $\overline D$ is full and hence nonzero,
+and $\overline D$ retains the multiplicative and right Ore properties.
+Choose $1=\sum_i u_iav_i$. For each $i$, choose $t_i\in\overline D$
+and $b_i\in B$ with $\overline{v_i}t_i=\overline d b_i$.
+A common right multiple $t\in\overline D$ of the $t_i$ then satisfies
+$\overline a\,\overline{v_i}t=0$ for every $i$, since
+$\overline a\,\overline d=0$. The fullness witness gives $t=0$, a
+contradiction. Thus $J=R$. ∎
+
+Assume again that $S$ is regular, and suppose every $s\in S$ is full.
+The class $\mathcal A$ of full elements satisfies $\mathcal A S\subseteq
+\mathcal A$. Section 1 with $\mathcal F=\{R\}$ therefore makes the
+following two laws equivalent. For every $d\in S$, full $a\in R$ and
+$B\in R$, there are $H,P,Q\in R$ with
+
+$$
+                     1=dP+(B+Ha)dQ.                         \tag{4}
+$$
+
+Equivalently, for every finite $S$-torsion module $C$, every $x\in C$
+and full $a\in R$, there is $h\in C$ with
+
+$$
+                         C=(x+ha)R.                         \tag{5}
+$$
+
+The full tail $a$ may be singular. Existence of the scalar certificates
+remains an additional hypothesis.
+
+**Lifting across a torsion kernel.** Assume (4). Let $M$ be a finite
+right $R$-module, $K\subseteq M$ an $S$-torsion submodule, $x\in M$,
+and $a\in R$ full. Suppose $M/K$ has a generator $\overline x+
+\overline h a$ with a lift $c=x+ha$ satisfying $cw=0$ for some $w$
+in a multiplicative right Ore set $W$ of full elements. Then $M$ has
+a generator in $x+Ma$.
+
+**Proof.** Choose finitely many $k_i\in K$ such that
+$M=cR+K_0$, where $K_0=\sum_i k_iR$. The module $K_0$ is finite
+$S$-torsion, and $aw$ is full by full-tail closure. Apply (5) to $K_0$
+with offset zero and tail $aw$ to get $K_0=(uaw)R$ for some $u\in K_0$.
+For $z=c+ua$, we have $zw=uaw$, so $K_0\subseteq zR$ and
+$c=z-ua\in zR$. Thus $M=zR$ and $z=x+(h+u)a$. ∎
+
+The kernel $K$ need not be finitely generated. No Noetherianity, finite
+presentation, splitting, regularity of $W$, or inclusion $S\subseteq W$
+is required. For the pair $M=cR+uR$ with $u$ $S$-torsion, (5) gives
+$uR=(uHaw)R$; if $u=uHawr$, then $z=c+uHa$ satisfies $u=zwr$,
+recovering $u$ and then $c$ from $z$.
+
+### 2.2. The remaining gap for nested localizations
+
+Let $T=RS^{-1}$, let $V$ be a full regular right Ore set in $T$, and
+put $U=TV^{-1}$. Assume the preimage $W\subseteq R$ of the units of
+$U$ is itself full regular right Ore. In particular $S\subseteq W$.
+Suppose (4) holds for $(R,S)$ and for $(T,V)$.
+
+For any finite $W$-torsion $M$, let $K=\tau_S(M)$ be its submodule
+of $S$-torsion elements. Then $N=M/K$ is finite, $S$-torsionfree and
+$W$-torsion, and embeds in $N_T=N\otimes_R T\cong M\otimes_R T$.
+Indeed, if $(m+K)s=0$ for $s\in S$, then $ms$ is killed by some
+$t\in S$, so $m(st)=0$ and $m\in K$. Exact Ore localization gives
+the embedding and identification. Since $M\otimes_R U=0$, the module
+$N_T$ is finite $V$-torsion. By (5) over $T$, for every $x\in N$ and
+full $a\in R$ there is $h_T\in N_T$ such that
+
+$$
+                     N_T=(x\otimes1+h_Ta)T.                 \tag{6}
+$$
+
+The unresolved descent assertion asks whether every such $N,x,a$ admits
+$h\in N$ with $N=(x+ha)R$. Here $N$ is finitely generated and need not
+be finitely presented. Equation (6) does not supply this integral affine
+generator. If the assertion is proved, the torsion-kernel
+lemma lifts the generator to $M$, and the equivalence in Section 1
+gives (4) for $(R,W)$. Conversely, (4) for $(R,W)$ directly gives
+the integral assertion by (5). Thus transitivity remains precisely
+the affine generator-descent problem for these $S$-torsionfree,
+$W$-torsion integral lattices; no transitivity theorem is asserted here.
+
+
 ## 3. Prime torsion absorption
 
 Let $R$ be a nonzero prime right Goldie ring, let $S$ be its regular

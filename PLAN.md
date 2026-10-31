@@ -232,13 +232,15 @@ first-publication or priority claim.
 - [ ] **One compact Stafford consequence package** under a bilateral
   Ore-domain S1 hypothesis on both sides (checked automatically for the
   preceding filtered examples): every finitely generated torsion right
-  module cyclic; every nonzero right ideal at most two-generated;
+  module cyclic; every nonzero finitely generated right ideal at most
+  two-generated;
   for a finite module of Ore rank r, at most r+1 generators; right stable
   range at most two; finite torsion-free/projective rank-r modules have
   the established free-plus-rank-one splitting at its precise scope;
   stably free modules of rank at least two free; and cancellation of
   finitely generated projective modules of rank at least two under the
-  precise opposite-S1 and bilateral Ore hypotheses. Reuse
+  precise opposite-S1 and bilateral Ore hypotheses.
+  Right Noetherianity gives the assertion for all right ideals. Reuse
   [rank consequences](docs/rank-consequences.md) and
   [filtered applications](docs/applications.md); cite which side is used.
   Do not state that all projectives are free, that rank-one cancellation
@@ -355,6 +357,18 @@ tails; this law implies fullness and gives exact prescribed-coset torsion
 compression and the one-additional-generator bound above. No field,
 dimension or Noetherianity is needed for this equivalence or generator
 lifting. The dimensional producers retain their own hypotheses.
+
+[Full-tail closure and torsion-kernel fusion](docs/scalar-compression.md#21-full-tails-and-torsion-kernels)
+now give two additional elementary lemmas. Right multiplication by a
+member of a full right Ore set preserves fullness without regularity.
+Assume the full-tail scalar law for full regular right Ore S. For finitely
+generated M and an S-torsion submodule K, a generator of M/K in a
+prescribed affine coset lifts to one of M in that coset if its chosen
+affine lift c is killed by some w in a full right Ore set W.
+Here W need not be regular or contain S, and K need not be finitely
+generated. No Noetherianity or finite presentation is required. The scoped
+mathematical audit and complete composition and intended-reader review pass;
+the scalar law remains a hypothesis.
 
 [Generic finite-operator mixing](docs/generic-mixing-compression.md#1-the-finite-operator-mixing-mechanism)
 is the common finite-dimensional input. Let D be any division ring, C its
@@ -1494,6 +1508,19 @@ one specified anchor with zero offset and unit tail. It supplies no theorem
 for all anchors, prescribed offsets and tails, retained finite tests or
 general integral lifting. The intrinsic descent theorem's infinite central
 field hypothesis and the open status of unrestricted (TA) and C1 remain.
+[Nested full regular Ore localization](docs/scalar-compression.md#22-the-remaining-gap-for-nested-localizations)
+remains open at integral affine descent. Write T=RS^(-1) for full regular
+right Ore S in R and U=TV^(-1) for full regular right Ore V in T.
+Explicitly assume the preimage W in R of the units of U is full
+regular right Ore. Even when both local full-tail scalar laws hold,
+they give affine cyclicity only over T. The missing assertion is an
+integral generator in each prescribed coset x+Na for every finitely
+generated S-torsionfree W-torsion N, every x in N and every full a in R.
+Finite presentation is not available. The proved torsion-kernel lemma would
+then finish fusion; equivalently, the remaining assertion is the full-tail
+scalar law for (R,W). Neither transitivity nor fusion of two additive-one
+bounds is proved.
+
 For general full-Ore sets with principal quotients of arbitrary finite
 integer Krull dimension, the remaining step is activated descent after
 constructing the colon ideal, which depends on the correction already chosen.
