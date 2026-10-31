@@ -335,6 +335,14 @@ nodes:
       retaining all old tests; the same finite-higher-length hypothesis
       gives Kdim(R/I_F)<=e for I_F=dR+FdR. Its activated test kills
       F_e(R/(I_F+J)), where J is the colon ideal, not F_e(R/I_F).
+      If the auxiliary source may be reselected, ordinary finite source
+      selection instead gives F=f+h retaining the affine class and old
+      tests, with its own J_h contained in I_F and Kdim(R/I_F)<=e.
+      It kills F_e(R/(I_F+intersection_i J_i)) for any finite fixed
+      right ideals J_i containing dR with Kdim(R/J_i)<=e.
+      This uses source selection and the colon bound, without joint-germ
+      reparameterization. Activation of its own moving colon or a uniform
+      bound for the intersection of all controlled colons is not supplied.
       The missing colon comparison still prevents strict field-free
       descent. The existing descent proof requires an infinite central
       field. Non-Artinian lifting and unrestricted ordinal compression
@@ -357,6 +365,35 @@ nodes:
       The anchor inclusion survives. This refutes automatic activation
       for an arbitrary fixed valid correction, not relative compression
       or a joint choice of another correction and its coefficient.
+    depends_on: []
+    source: anchor-idealizer-boundary.md
+  - id: gst-right-completion-descent-boundary
+    statement: >-
+      In a simple bilateral Noetherian skew Laurent principal ideal domain
+      over F_2, explicit controlled-lifting data with e=0 and L=Td admit
+      a right coefficient eligible in the joint-germ construction for
+      which F=f+gdLh retains every stated finite-layer output condition,
+      but R/(dR+FdR) remains simple and nonzero. The anchor is a sum of
+      two simple modules, J is one summand, and I_F/dR is diagonal.
+      This refutes automatic strict descent from those output conditions,
+      not the joint-germ theorem, the reselected finite-quotient
+      construction, compression or existence of a successful joint choice.
+    depends_on: []
+    source: anchor-idealizer-boundary.md
+  - id: gst-uniform-colon-intersection-boundary
+    statement: >-
+      In R=A_2(k) over a characteristic-zero field with Weyl pairs
+      (x,D) and (y,E), explicit controlled sources with d=L=x, f=yD
+      and e=0 have F_1(R/dR) simple, yet
+      the intersection over all controlled-source colons is dR and
+      its quotient has Krull dimension one. The displayed sequence g_n
+      has colon quotients of finite length n+1 for n>=1, and every
+      finite intersection still has finite-length quotient.
+      Thus finite higher length does not imply the sufficient uniform
+      intersection bound, even restricted to successful sources:
+      every displayed g_n already has dR+(f+g_n)dR=R.
+      This does not refute finite fixed-quotient
+      fusion, compression or a successful joint choice.
     depends_on: []
     source: anchor-idealizer-boundary.md
   - id: gst-tensor-density

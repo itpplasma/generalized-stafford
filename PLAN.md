@@ -514,9 +514,13 @@ Noetherianity.
 For principal quotients of arbitrary finite integer Krull dimension,
 the remaining full-Ore step is activated descent after constructing
 the colon ideal, which depends on the correction already chosen.
-Joint-germ completion preserves the affine class and all old tests;
-under finite higher length it also preserves the residual dimension bound.
-It still does not supply the colon comparison needed for strict descent.
+Under finite higher length, ordinary source selection can reselect the
+auxiliary correction to handle any finite family of fixed quotient tests,
+retain the affine class and all old tests, and preserve the residual
+dimension bound. Its own colon is contained in the new generating ideal,
+but activation of that newly produced colon was not a fixed input test.
+Joint-germ completion retains its separate fixed-auxiliary formula;
+its finite-layer outputs likewise do not supply strict descent.
 Neither finite ambient module dimension nor left Noetherianity remains a
 requirement of the new theorem. Positive-rank deletion using only a
 specified last source remains open, separately from the full-coset theorem
@@ -529,9 +533,17 @@ field has R/sR of finite length for every nonzero s in R and valid
 controlled-lifting data, yet every endomorphism of its anchor quotient
 fails the activation test on the resulting colon quotient. The anchor
 inclusion remains valid, and relative compression already holds for this
-ring. A joint choice of
-the auxiliary correction and its coefficient remains open; the example
-refutes only choosing the coefficient after an arbitrary valid correction.
+ring. A joint choice of the auxiliary correction and its coefficient
+remains open; the example refutes only choosing the coefficient after
+an arbitrary valid correction.
+
+A [separate right-completion example](docs/anchor-idealizer-boundary.md#6-a-right-completion-output-can-retain-the-top-obstruction)
+satisfies every stated finite-layer output condition, including the
+actual coefficient-selection condition, yet leaves a simple nonzero
+residual at dimension zero. Its anchor is semisimple and its corrected
+image is diagonal. This tests the fixed-auxiliary factorized output;
+it does not refute the reselected construction or existence of a
+successful joint choice, and compression holds for its ring.
 
 [Direct controlled lifting](docs/controlled-lifting-frontier.md) avoids
 the second recursive call when F_(e+1)(R/dR) has finite length, where
@@ -547,7 +559,26 @@ I_F=dR+FdR and let J be the colon ideal of the chosen lift. Under finite
 higher length the construction gives Kdim(R/I_F)<=e and
 F_e(R/(I_F+J))=0. It does not give J contained in I_F or
 F_e(R/I_F)=0; even the dimension bound does not replace that missing
-comparison. The A_3 example has simple residual but non-Artinian F_1(R/dR),
+comparison. A simpler construction in
+[Section 4.3](docs/controlled-lifting-frontier.md#43-reselecting-the-auxiliary-source-handles-finite-fixed-quotients)
+reselects h and sets F=f+h. For any finite fixed right ideals J_i
+containing dR with Kdim(R/J_i)<=e, it preserves the same affine class
+and old tests, gives J_h contained in I_F and Kdim(R/I_F)<=e, and kills
+F_e(R/(I_F+intersection_i J_i)). Here J_h is the colon formed from h.
+The remaining comparison is with this moving colon, not with any finite
+family supplied in advance. A uniform bound
+Kdim(R/(intersection_(g in C) J_g))<=e would suffice, where C consists
+of auxiliary sources satisfying the direct-lifting conditions with the
+same L. Finite higher length does not imply this uniform bound:
+a [counterexample in A_2](docs/anchor-idealizer-boundary.md#7-finite-higher-length-does-not-bound-the-intersection-of-colons)
+over a characteristic-zero field has e=0 and
+F_1(R/dR) simple, while the intersection over all controlled colons
+is dR and its quotient has dimension one. Each displayed individual
+colon quotient still has finite length n+1, for integers n>=1.
+All displayed sources already give zero residual after correction,
+so the uniform criterion is sufficient but unnecessary.
+The fixed-g factorized formula remains separate.
+The A_3 example has simple residual but non-Artinian F_1(R/dR),
 disproving automatic finite higher length. The first gap is a direct
 correction with the same affine tail,
 low-dimensional cokernel and retained tests in that non-Artinian quotient.

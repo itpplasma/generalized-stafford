@@ -281,6 +281,87 @@ another proof that the remaining e-top vanishes. The fixed-g idealizer
 counterexample does not refute this different right-coefficient
 construction; it also does not provide the missing comparison.
 
+The [right-completion counterexample](anchor-idealizer-boundary.md#6-a-right-completion-output-can-retain-the-top-obstruction)
+shows that these output conditions alone cannot imply descent. Its anchor
+is a sum of two simple modules, J is one summand, and I_F/dR is diagonal.
+All the stated tests hold, including the optional higher tests and the
+actual finite-basis selection condition, yet R/I_F remains simple and
+nonzero at e=0. This does not exclude a different successful coefficient
+or a joint choice of the auxiliary source and coefficient.
+
+### 4.3. Reselecting the auxiliary source handles finite fixed quotients
+
+When the auxiliary source may be reselected, ordinary source selection
+gives a simpler construction than the fixed-g factorization (4.1).
+Retain the data of Section 1, with I=dR+fdR proper and e=Kdim(R/I),
+and assume (H). Let f in B+Ra pass a finite list Omega of admissible
+tests, and fix L in S with fdL in dR. Put
+
+    C={g in Ra: Kdim R/(dR+gdLR)<=e
+                 and q_IgdL is epic in F_e(R/I)},
+    K_g={r in R:gd r belongs to dR},    J_g=dR+fdK_g.
+
+The direct lift makes C nonempty with this fixed L, and the colon bound
+gives Kdim(R/J_g)<=e for every g in C.
+
+**Lemma.** Let J_1,...,J_m be any finite family of right ideals containing
+dR with Kdim(R/J_i)<=e. There is h in C such that F=f+h lies in B+Ra,
+retains Omega, and, with I_F=dR+FdR and J_*=intersection_i J_i, satisfies
+
+    J_h subset I_F,       Kdim(R/I_F)<=e,
+    F_e(R/(I_F+J_*))=0.                                  (4.3)
+
+For an empty family set J_*=R and omit its vacuous test. The same F
+generates the e-top modulo each individual J_i.
+
+**Proof.** For a nonempty family, the diagonal map embeds R/J_* in the
+finite sum of the R/J_i. Thus Kdim(R/J_*)<=e and V_*=F_e(R/J_*) has
+finite length. Let q_* be its canonical germ, and q_X the canonical germ
+of R/dR at stratum e+1. Apply ordinary source selection to h=Ha with
+the three tests
+
+    (e+1,F_(e+1)(R/dR),q_X,0,dL),
+    (e,F_e(R/I),q_I,0,dL),
+    (e,V_*,q_*,q_*fd,d).
+
+The third test is omitted when m=0.
+For each old test (alpha,V,q,z,b), also include
+(alpha,V,q,z+qfb,b). All targets have finite length, all tails belong
+to S, and only finitely many ordinal strata occur. The first two tests
+put h in C; the shifted tests retain Omega at F=f+h. If r belongs to
+K_h, then hdr belongs to dR and fdr=Fdr-hdr belongs to I_F. Hence
+J_h subset I_F, and the colon bound gives Kdim(R/I_F)<=e. The third
+test says q_*Fd is epic; its cokernel is F_e(R/(J_*+I_F)). This proves
+(4.3), and the individual assertions follow by quotient. QED.
+
+The ideals J_i are fixed before selection; in particular they may be
+the colons of any finite family of earlier controlled sources. The
+newly produced colon J_h is not among those prescribed tests. If
+J_* subset J_h, then (4.3) gives F_e(R/I_F)=0 and strict descent.
+More generally, it suffices that
+Kdim(J_*/(J_* intersection I_F))<e, by the exact sequence with middle
+R/I_F and final quotient R/(I_F+J_*). The former subquotient is
+S-torsion; no quotient functor is applied to J_* itself.
+
+A sufficient uniform condition is Kdim(R/J_C)<=e, where
+J_C=intersection_(g in C) J_g. One could then select against the single
+finite-top quotient R/J_C, and the output would satisfy
+J_C subset J_h subset I_F. The implication from (H) to this uniform
+bound is false. A [counterexample in A_2](anchor-idealizer-boundary.md#7-finite-higher-length-does-not-bound-the-intersection-of-colons)
+over a characteristic-zero field has e=0 and F_1(R/dR) simple, but
+J_C=dR and Kdim(R/J_C)=1.
+For an explicit sequence g_n in C, the colon J_(g_n) has quotient
+length n+1, for integers n>=1; every finite intersection has finite-length
+quotient. Each displayed source already makes f+g_n successful, so
+even the intersection restricted to successful sources fails the bound.
+The uniform criterion is sufficient but unnecessary.
+Finite compatibility therefore leaves the diagonal problem
+of activating the new source's own moving colon.
+Right Noetherianity supplies no descending-chain condition on these
+intersections. This is a corollary of the direct lift with additional
+tests, not a replacement for the fixed-g result of Section 4.2 or a
+field-free strict-descent theorem.
+
 ## 5. The limit-ordinal obstruction to uniform minimality
 
 In this section retain an infinite central field k for the activated
