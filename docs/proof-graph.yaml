@@ -6,6 +6,8 @@ purpose: >-
   Logical dependencies only; live review and formalization states are in PLAN.md.
   terminal_claim names the earlier weighted-localization component. The relative,
   global-generation and controlled-lifting components below have separate endpoints.
+  The compact simple-ring proof and the latest intrinsic/geometric extensions are
+  indexed in completion-proof-graph-2026-10-31.yaml; no old endpoint is silently replaced.
 nodes:
   - id: gst-interface
     statement: Exact unital filtration and actual associated-graded interface.
@@ -2861,3 +2863,4 @@ nodes:
       of every projective, Lean verification or historical priority follows.
     depends_on: [gst-affine, gst-opposite, gst-rank, gst-application-inputs]
     source: bellamy-consequences.md
+

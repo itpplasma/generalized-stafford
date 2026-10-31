@@ -876,3 +876,71 @@ scalar pencil fail at every scalar. That example is not a ring
 counterexample. The Robson quotient-category and critical-module
 precedents retain their attribution above; historical priority for this
 selection formulation is not established.
+
+## Deeper completion review inspected 31 October 2026
+
+The [compact simple-ring proof](../docs/compact-simple-ring-proof-2026-10-31.md)
+uses the classical Goldie localization, Gabriel quotient and finite critical
+filtration machinery already attributed above. Its written contribution to
+this dossier is a single fixed-anchor induction, including singular nonzero
+affine tails. It requires finite integer dimension for the chosen regular
+anchor quotient. Its module-generation consumer requires this condition for
+every regular nonunit anchor. These are different quantifiers; neither is
+an assertion for arbitrary ordinal dimension. The previous Robson and
+Stafford comparisons remain in force. This review has not established
+historical priority for the resulting abstract theorem or its corollaries.
+
+The following primary sources were checked for the new comparisons:
+
+* K. Ardakov's [doctoral thesis](https://people.maths.ox.ac.uk/ardakov/thesis.pdf),
+  Proposition 2.2.7 and Theorem 2.2.8(i), records the classical transfer of
+  Noetherianity and the inequality Kdim(R)<=Kdim(gr R) in the stated
+  Zariskian setting, including positive Noetherian-symbol filtrations.
+  The [core audit](../docs/core-audit-2026-10-31.md) supplies a separate
+  right-ideal-lattice proof for symbols finite over a central Noetherian
+  finite-dimensional ring, allowing a central subring that is not graded.
+  Filtered dimension transfer itself is not claimed as a new result.
+* The Stacks Project, [Tag 02JC](https://stacks.math.columbia.edu/tag/02JC),
+  gives Nagata's block-localization construction over a field of a
+  Noetherian ring of infinite dimension. The mixed-integer construction in
+  [the intrinsic extension](../docs/universal-frontier-audit-2026-10-31.md)
+  is proved there directly, including its finite-character argument and
+  local dimensions. The cited field example does not itself establish the
+  integer variant or the intrinsic-category equivalence. The extension to
+  an infinite centre concerns the intrinsic prime-ring producer, not an
+  unproved field-free full-Ore theorem at arbitrary dimension.
+* The Stacks Project, [Tag 00DX](https://stacks.math.columbia.edu/tag/00DX),
+  states Cayley--Hamilton over an arbitrary commutative coefficient ring.
+  The [Azumaya polynomial proof](../docs/geometric-audit-2026-10-31.md)
+  uses its standard reduced-characteristic-polynomial form, obtained by
+  faithfully flat splitting, to produce the ordered reduced adjugate.
+  The sharp generator-count criterion is deduced in the note from that
+  classical identity and the separately proved primitive-polynomial
+  compression theorem. No novelty is claimed for the adjugate construction.
+* A. Quadrat and D. Robertz, *Computation of bases of free modules over the
+  Weyl algebras*, Journal of Symbolic Computation 42 (2007), 1113--1141:
+  the [authors' publication page and abstract](https://who.rocq.inria.fr/Alban.Quadrat/OreModules/bases.html)
+  give a constructive proof and basis algorithm for stably free Weyl
+  modules of rank at least two over a characteristic-zero field. This is
+  a direct constructive predecessor. The present inspection was of that
+  primary abstract, not a new full comparison of the algorithms. The
+  arbitrary-base order-four central-row formula therefore has no asserted
+  priority or comparative efficiency claim.
+* G. Bellamy's [published survey PDF](https://eprints.gla.ac.uk/372520/2/372520.pdf),
+  Question 7.3, was checked against the
+  [publisher's version](https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/jlms.70373).
+  Its displayed range includes the full-dimensional top endpoint.
+  The [endpoint note](../docs/bellamy-endpoint-correction-2026-10-31.md)
+  excludes that literal endpoint already for Weyl algebras by the ordinary
+  principal-symbol dimension bound. A possible intended strict endpoint
+  has not been confirmed with the author, and the remaining existence
+  question is not solved by this correction.
+
+The historical Stafford and Robson entries above retain their recorded
+inspection scopes; metadata retrieval in this pass is not represented as
+a fresh reading of unavailable full texts. The new model cross-reviews and
+exact finite certificate replays are documented separately in
+[the completion audit](../docs/completion-audit-2026-10-31.md#7-deeper-pass-compact-proof-new-scope-and-cross-review).
+They do not certify literature novelty, replace human review, or establish
+a paper-to-Lean correspondence.
+

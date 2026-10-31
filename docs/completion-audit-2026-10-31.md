@@ -2,6 +2,12 @@
 
 31 October 2026. Execution baseline: `23a24b558e82988229e94507261de64016e43a09`. This report records concrete work in response to the instruction to finish the previous research execution. PLAN.md remains the sole frontier authority.
 
+**Later-pass update.** Sections 1-6 below retain the earlier execution record.
+Their statements that two explicit Bott generators and model cross-review
+were absent have since been superseded by the precise results in Section 7.
+The unrestricted universal problems and human/formal verification gates
+remain open at the scopes stated in PLAN.md.
+
 ## 1. What was actually closed
 
 ### Matrix-residue cancellation
@@ -89,3 +95,79 @@ The strongest concrete cross-field consequence is dimension-independent cancella
 ## 6. Repository consolidation
 
 The live plan and README have been condensed to match the actual written results and unresolved obligations. Their full previous blobs are archived byte-for-byte, and the original proof sources and old graphs remain intact. The supplemental completion graph records dependencies without upgrading upstream review statuses. This is a research checkpoint, not a publication or release.
+
+## 7. Deeper pass: compact proof, new scope and cross-review
+
+Baseline for this pass: `282566d12e83685b9791113a4a36c84242ad6c4e`.
+The first connector checkpoint was `1862584d8c0855ed90c3ae7e50fc522e2c8cef1d`;
+the mathematical extensions were synced in
+`92487efd2b1cb8a0489afa3193c32408f3ea3ed4`. Further integration is recorded
+in repository history and PLAN, not by claiming this note names its own
+future commit.
+
+### Completed mathematical additions
+
+1. [Compact simple-ring proof](compact-simple-ring-proof-2026-10-31.md):
+   regular anchor, any nonzero affine tail, finite principal-quotient
+   dimension; a complete short proof with finite strata and fixed-anchor
+   descent. The [filtered adapter](core-audit-2026-10-31.md) allows centrally
+   finite symbols with zero divisors and nilpotents, hence simple enveloping
+   algebra quotients without complete primality. The separate checked prime
+   affine consumer supplies the stronger `floor(rho)+1` generator bound
+   for finitely generated modules when R/dR has finite integer dimension
+   for every regular nonunit d.
+2. [Infinite-centre intrinsic compression](universal-frontier-audit-2026-10-31.md):
+   exact intrinsic-category equivalence under central localization and
+   integral pencil choices without an embedded field. A mixed-integer
+   Noetherian example has infinite ordinary but finite positive intrinsic
+   anchor dimension.
+3. [Geometric additions](geometric-audit-2026-10-31.md): one central line
+   cancellation independent of general rank preservation, ordinary-line
+   rigidity over every commutative base, and a finite-characteristic matrix
+   specialization of the integral row formula.
+4. The same geometric note gives a sharp Azumaya polynomial criterion:
+   primitive reduced norm is equivalent to bounded generator counts of
+   direct powers, with explicit derivative-power generators and sharp
+   `ms+1` tests for generation by m elements. It includes an exact
+   noncommutative-content counterexample.
+5. [Bellamy endpoint correction](bellamy-endpoint-correction-2026-10-31.md):
+   the published Question 7.3 includes a full-dimensional endpoint already
+   impossible for simple Weyl modules. This excludes a literal target; it
+   does not solve the intended remaining existence problem.
+
+### Review scope
+
+Separate agents checked the core, intrinsic and elementary geometry sources;
+each new branch received a second reading by another agent and the integrating
+agent. The compact proof received a targeted additional review of escape,
+singular multipliers, and preservation of old tests. No unsupported
+implication was found in those inspected arguments. The Artinian exchange
+and cancellation calculations were reread by the integrating agent,
+including the finite-family choice, transverse column, opposite torsion
+equation, and ordered shears. This is scoped model review, not independent
+human review, a kernel-checked proof, or a full new literature audit.
+
+The deeper universal attempt did not close finite-centre activation. The
+existing special-colon obstruction defeats repairing a fixed correction
+through anchor-preserving endomorphisms. Finite-field extension and matrix
+amplification still lack the singular corner-tail control needed for descent.
+The finite intrinsic recursion also still requires an attained finite bound;
+no limit-ordinal termination claim is made.
+
+### Actual verification
+
+The existing short-completion, two-Bott-generator, full-Bott-square and
+Bott-stabilization scripts all passed using Python and SymPy 1.14.0. The full
+square check verified all 208 polynomial coefficients with overflow-checked
+Gaussian-integer arithmetic and rejected its corrupted projector. The
+relative-full-Ore script passed all 1,052 exact assertions. The new
+`research/verify_azumaya_polynomial.py` passed with the standard library;
+it checks the ordered adjugate certificate, sharp corner maps and truncated
+polynomial Weyl matrices, including negative controls.
+
+The proof of universal polynomial compression remains written mathematics;
+the root-stride check is not presented as its formal proof. No Lean build
+was run in this pass. These finite verifications do not certify the
+categorical dimension argument, historical novelty, analytic usefulness,
+or universal efficiency.
+

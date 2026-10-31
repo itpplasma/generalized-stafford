@@ -1,5 +1,33 @@
 # A common Stafford identity
 
+## Compact abstract entry point
+
+The [compact simple-ring proof](compact-simple-ring-proof-2026-10-31.md)
+now gives a broader entry point to this dossier. If R is simple right
+Noetherian over an infinite central field, d is regular, and R/dR has finite
+integer right Krull dimension, then for every nonzero a and every B,
+
+    1=dU+(B+Ha)dV.
+
+The proof keeps d fixed and uses finite torsion-category strata, an activated
+pencil and an explicit colon subquotient. It proves the singular-tail case
+internally. No filtration or symbol-domain assumption is needed for this
+abstract statement. The [filtered lattice comparison](core-audit-2026-10-31.md#2-an-elementary-filtered-dimension-comparison)
+supplies its finiteness hypothesis even when the actual symbols have zero
+divisors or nilpotents and are finite over a central commutative Noetherian
+ring of finite dimension. The earlier symbol-localization proof below is
+retained in full, with its own carried-chart interfaces.
+
+If R/dR has finite integer dimension for every regular nonunit d, the
+[prime affine consumer](prime-affine-generation.md) also yields
+`ceil(rho(M)) <= mu_R(M) <= floor(rho(M))+1` for finitely generated modules,
+where rho is normalized Goldie rank. The new proof and consumers received
+scoped model cross-review; no new Lean or independent human verification is
+claimed. The [completion dependency graph](completion-proof-graph-2026-10-31.yaml)
+records the additional entry point without replacing the original graph.
+
+## The filtered formulation
+
 Let $k$ be an infinite field and $U$ a nonzero simple unital $k$-algebra.
 Suppose $U$ has an exhaustive increasing filtration by $k$-subspaces
 
@@ -368,3 +396,4 @@ right Krull dimension is written in [the intrinsic theorem](intrinsic-finite-kru
 quotients and to $\operatorname{Kdim} R\le\omega$. These results are written
 and model-audited, human review open. Their separate formal-verification and
 unresolved priority gates remain recorded in PLAN.
+

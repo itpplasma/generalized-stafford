@@ -1,9 +1,111 @@
-version: 1
+version: 2
 date: '2026-10-31'
 role: supplemental dependency inventory; PLAN.md is the sole live status authority
 baseline: 23a24b558e82988229e94507261de64016e43a09
-no_new_lean_or_independent_review: true
+no_new_lean: true
+independent_human_review: false
+model_review: scoped independent readings and cross-reviews; see completion audit Section 7
 nodes:
+  - id: torsion-finite-strata
+    source: relative-full-ore-2026-10-30.md
+    status: inherited_categorical_input_reread
+    scope: regular Ore torsion category, finite critical filtrations, exact dimension quotients and section functors
+  - id: compact-simple-ring-affine
+    source: compact-simple-ring-proof-2026-10-31.md
+    status: complete_written_proof_with_scoped_model_cross_review
+    depends_on: [torsion-finite-strata]
+    inputs: [simple right Noetherian ring, infinite central field, regular anchor d, finite integer Kdim(R/dR)]
+    affine_tail: any nonzero element, possibly singular
+    mechanisms: [escape, finite pencils, singular prime separator, colon subquotient, fixed-anchor two-call induction]
+    excludes: [singular anchors, arbitrary finite centres, arbitrary ordinal anchor dimension]
+  - id: filtered-finite-dimension-adapter
+    source: core-audit-2026-10-31.md
+    status: complete_written_lattice_proof_with_model_cross_review
+    symbols: actual graded ring finite over a central commutative Noetherian ring of finite dimension
+    allows: [zero divisors, nilpotents, ungraded central coefficient subring]
+  - id: simple-enveloping-quotients
+    source: core-audit-2026-10-31.md
+    status: written_corollary
+    depends_on: [compact-simple-ring-affine, filtered-finite-dimension-adapter]
+    inputs: [finite-dimensional Lie algebra over infinite field, simple quotient of its enveloping algebra]
+    excludes: [unproved simplicity of arbitrary primitive quotients]
+  - id: sharp-simple-goldie-generation
+    source: prime-affine-generation.md
+    status: existing_consumer_reread_and_composed
+    depends_on: [compact-simple-ring-affine]
+    inputs: [finite integer Kdim(R/dR) for every regular nonunit d, finitely generated right module M]
+    formula: ceil(rho(M)) <= mu(M) <= floor(rho(M))+1
+    extra_mechanisms: [right-denominator orthogonal pairs, singular-tail torsion absorption, matrix transfer]
+    consequence: nonzero right ideals of normalized rank below one are principal
+  - id: intrinsic-central-localization
+    source: universal-frontier-audit-2026-10-31.md
+    status: complete_written_equivalence_with_model_cross_review
+    inputs: [prime right Noetherian ring, nonzero central denominators]
+    conclusion: intrinsic Goldie-torsion categories modulo local ordinary unfaithfulness are equivalent
+  - id: infinite-centre-intrinsic-compression
+    source: universal-frontier-audit-2026-10-31.md
+    status: written_extension_with_model_cross_review
+    depends_on: [intrinsic-central-localization]
+    upstream_files: [intrinsic-obstruction-dimension.md]
+    inputs: [infinite centre, regular anchor, finite intrinsic anchor dimension]
+    allows: [no embedded field, infinite ordinary dimension, singular nonzero affine tails]
+    excludes: [automatic finite-centre activation, limit-ordinal termination]
+  - id: primitive-polynomial-cyclic-column
+    source: primitive-polynomial-compression-2026-10-31.md
+    status: complete_written_proof_with_scoped_model_cross_review
+    inputs: [commutative Q-algebra, primitive polynomial in one Weyl coordinate]
+    mechanisms: [finite-support simple modules, exponent separation, Dixmier coefficient descent]
+    does_not_depend_on: [compact-simple-ring-affine, universal-TA, artinian-exchange-input]
+  - id: azumaya-polynomial-norm
+    source: geometric-audit-2026-10-31.md
+    status: written_sharp_equivalence_with_model_cross_review
+    depends_on: [primitive-polynomial-cyclic-column]
+    extra_input: reduced adjugate and Cayley-Hamilton descent
+    statement: primitive reduced norm iff bounded generator counts of direct powers of the polynomial principal quotient
+    finite_test: degree s and m >= 1; at most m generators for ms+1 copies
+    explicit_source: p^D with D >= max(1,degree(reduced norm))
+    sharpness: rank-one matrix corner example
+    script: ../research/verify_azumaya_polynomial.py
+  - id: central-row-three-shears
+    source: commutator-completion-2026-10-31.md
+    status: direct_universal_algebraic_proof_with_model_cross_review
+    inputs: [any commutative coefficient ring, central unimodular row of length at least three]
+    inverse_operator_order_bound: 4
+    script: ../research/verify_short_completion.py
+  - id: independent-induced-splitting
+    source: one-shot-induced-bundle-splitting-2026-10-31.md
+    status: complete_written_proof_with_scoped_model_cross_review
+    depends_on: [primitive-polynomial-cyclic-column]
+    extra_input: generic commutative determinant frame
+  - id: independent-central-line-cancellation
+    source: geometric-audit-2026-10-31.md
+    status: complete_written_proof_with_model_cross_review
+    depends_on: [primitive-polynomial-cyclic-column]
+    rank_condition: induced coefficient projectives of fibre rank at least two
+    scope: one initially central stabilizing line
+    excludes: [automatic iteration on operator-valued isomorphisms, uniform order-four bound]
+  - id: induced-line-rigidity
+    source: geometric-audit-2026-10-31.md
+    status: direct_written_proof_with_model_cross_review
+    inputs: [any commutative coefficient ring, invertible coefficient modules]
+    mechanism: PBW units modulo coefficient primes and central transition identities
+  - id: finite-characteristic-shadow
+    source: geometric-audit-2026-10-31.md
+    status: written_corollary_with_exact_matrix_witnesses
+    depends_on: [central-row-three-shears]
+    inputs: [m*1_C=0, P+C free, rank(P) >= 2]
+    conclusion: m direct copies of P are free
+  - id: bott-two-explicit-generators
+    source: two-bott-generators-2026-10-31.md
+    status: written_construction_and_finite_exact_certificate_replayed
+    depends_on: [primitive-polynomial-cyclic-column, bott-full-square]
+    operator_orders: [0, 46]
+    script: ../research/verify_bott_two_generators.py
+  - id: bellamy-printed-endpoint
+    source: bellamy-endpoint-correction-2026-10-31.md
+    status: elementary_obstruction_checked_against_published_pdf
+    statement: simple A_n modules have GK dimension at most 2n-1 for n >= 1
+    excludes: [solution of intended remaining Question 7.3, novelty claim]
   - id: artinian-exchange-input
     source: artinian-rank-exchange.md
     status: inherited_written_input
@@ -67,3 +169,4 @@ nodes:
     status: open
     upstream_files: [intrinsic-obstruction-dimension.md, controlled-lifting-frontier.md, projection-lifting-descent.md]
     missing: controlled integral activation with actual termination beyond finite intrinsic bounds
+

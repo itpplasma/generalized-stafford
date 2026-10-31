@@ -18,15 +18,18 @@ The current completion record is [completion audit](docs/completion-audit-2026-1
 
 ### 2.1 Compact simple-ring theorem and filtered specializations
 
-The [shorter abstract deduction](docs/core-audit-2026-10-31.md) treats a
+The [compact proof](docs/compact-simple-ring-proof-2026-10-31.md) treats a
 simple right Noetherian ring R over an infinite central field. For a regular
 anchor d with finite integer Kdim(R/dR), every nonzero affine tail a and
 every offset B admit
 
     1 = d U + (B + H a) d V.
 
-The direct full-Ore proof uses regular tails; the displayed nonzero-tail
-strengthening is explicitly supplied by the prime intrinsic argument.
+The compact proof establishes the singular-tail case internally, using a
+prime-ring separator while retaining the regular anchor. Its complete
+argument is approximately 1,600 words, with named standard categorical
+inputs. The [core audit](docs/core-audit-2026-10-31.md) gives the separate
+filtered adapter and details the older full-Ore/intrinsic interfaces.
 If every regular principal quotient has finite integer dimension, every
 finite Goldie-torsion module is cyclic and every right ideal is two-generated.
 The [prime affine consumer](docs/prime-affine-generation.md), whose rank
@@ -126,7 +129,7 @@ The [geometric extension](docs/geometric-audit-2026-10-31.md) also proves:
 * for a degree-s Azumaya C-algebra B over any nonzero commutative Q-algebra,
   and polynomial b(t), primitive reduced norm is equivalent to cyclicity of
   every finite power of A_1(B)/bA_1(B), and already to cyclicity of its
-  (s+1)-st power. The source is explicitly p^D for D>=deg(Nrd(b)).
+  (s+1)-st power. The source is explicitly p^D for D>=max(1,deg(Nrd(b))).
   Nonprimitive norm forces generator counts to grow at least as ceil(r/s)
   for r copies; the more general m-generator test uses ms+1 copies and is
   sharp. Mere right-unimodular noncommutative coefficient content fails.
@@ -172,6 +175,13 @@ All-divided-power results in characteristic p are not statements about ordinary 
 
 **Open U2: transfinite intrinsic descent and finite-centre activation.** Finite-dimensional descent cannot be promoted by well-foundedness alone when auxiliary quotient dimensions are cofinal in a limit. An activating quotient-category projection must have an integral lift; the [projection-lifting criterion](docs/projection-lifting-descent.md) identifies, but does not automatically kill, its image and Ext obstructions. The finite-endomorphism and centroid-boundary examples remain counterexamples to shortcuts, not counterexamples to TA.
 
+The renewed closure attempt also checked two specific alternatives. The
+existing [special-colon counterexample](docs/anchor-idealizer-boundary.md)
+rules out repairing an already selected correction solely through
+anchor-preserving endomorphisms. Finite-field extension plus matrix
+amplification supplies diagonal coefficient data but not the singular corner
+tails required to descend a cyclic generator. Neither route closes U2.
+
 **Open U3: marked/global comparison beyond the explicit interfaces.** Cancellation of projectives does not solve arbitrary marked singular-image comparison or glue unrelated local choices. Matrix-residue cancellation is now written; generic marked noncentral gluing remains separate.
 
 **FALSE target: unrestricted rank-one cancellation.** The [explicit ideal](docs/sharp-rank-one-boundary-2026-10-31.md) I=x^2R+(x partial-1)R satisfies I+R=R^2 but I is not free. This holds already over A_1(k), and its projector transports the example to all supported commutative-coefficient Weyl rings. The meaningful question is classification within rank-one stable classes, not a universal cancellation theorem.
@@ -203,5 +213,14 @@ It uses Python 3.10+, SymPy, and a GCC/Clang-compatible C++17 compiler. The comm
 
 No new Lean build or repository-wide CI was run. The latest checked formal-repository head remains `5c92c4d014bbe4148e024e345ef73b5fc60767c5`; consult that repository for its independently scoped endpoints and correspondence records. Do not infer formal coverage of these new files from predecessor builds or Git signatures.
 
-Next mathematical review should follow the dependency edges in the completion graph: the exact finite-family exchange premise, opposite torsion input, transverse-column construction, and nonflat good-open descent. Next novelty review should compare Stafford's 1977/1978/1981 work, Warfield/Goodearl, Bass/Serre, and constructive Stafford literature. Do not count classical corollaries as independent discoveries. No publication or public release is authorized by this status update.
+The compact proof is the main entry point for further expert review. The
+geometric reduced-norm theorem and the integral order-four commutator formula
+form a separate independent branch. The remaining human/formal checks should
+follow the exact dependency edges, especially quotient-category section
+objects, the finite-family exchange premise, opposite torsion input and
+nonflat good-open descent. Historical comparison must include Robson's 1976
+quotient-category work, Stafford's 1976/1977/1978 work, Warfield/Goodearl,
+Bass/Serre, and the constructive Stafford literature. Classical corollaries
+are not independent discoveries. No publication or public release is
+authorized by this status update.
 

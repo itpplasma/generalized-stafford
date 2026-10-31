@@ -246,6 +246,14 @@ For torsion modules rho=0, and they are cyclic. For a nonzero right ideal
 one has 0<rho<=1, giving two generators. Nonintegral normalized ranks are
 allowed; they must not be silently rounded down or treated as domain ranks.
 
+With the nonzero singular-tail strengthening below, the already written
+[prime affine consumer](prime-affine-generation.md), Sections 2-4, gives
+the sharper upper bound floor(rho(M))+1. Its right-denominator orthogonal
+pairs, unused primitive component and matrix transfer were checked in this
+pass. This is an additional consumer of singular-tail compression; it is
+not an inference from (3.2) alone. In particular every nonzero right ideal
+with normalized rank below one is principal.
+
 ### Why a regular anchor cannot be replaced by a nonzero anchor
 
 In M_3(k), take the rank-one idempotent d=diag(1,0,0). For any U,F,V,
