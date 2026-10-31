@@ -792,7 +792,7 @@ alone or constrained comparison at varying fiber capacities.
 
 ## Source selection without a central field inspected 31 October 2026
 
-[Relative full-Ore source selection](../docs/relative-full-ore-2026-10-30.md#31-finite-source-selection-over-any-central-field)
+[Relative full-Ore source selection](../docs/relative-full-ore-2026-10-30.md#31-finite-source-selection-without-a-central-field)
 now admits a proof without a central field or characteristic assumption.
 The restricted Gabriel
 quotients and critical section objects retain their classical framework.
@@ -943,4 +943,48 @@ exact finite certificate replays are documented separately in
 [the completion audit](../docs/completion-audit-2026-10-31.md#7-deeper-pass-compact-proof-new-scope-and-cross-review).
 They do not certify literature novelty, replace human review, or establish
 a paper-to-Lean correspondence.
+
+## Direct descent, finite-data closure and marked K-theory inspected 31 October 2026
+
+The [direct-quotient proof](../docs/direct-quotient-descent-2026-10-31.md)
+retains the classical categorical inputs and their attribution above. Its
+shortening is the explicit auxiliary-quotient inclusion; it does not claim
+that finite critical filtrations, scalar pencils or filtered dimension
+transfer are new. The [finite-data note](../docs/finite-data-compression-2026-10-31.md)
+uses elementary finite witness transfer for directed unions, Ore localization
+and ultraproducts. The latter is the relevant instance of the classical
+ultraproduct theorem, proved directly with witness sequences in the note.
+The projective and stable-range conclusions for arbitrary-index Weyl
+algebras retain the finite-Weyl attributions already recorded in this ledger.
+
+The substantive additional application is the complete eligible-stage
+exhaustion of the existing Nagata differential example. Its underlying
+Nagata construction and previous dimension calculation are preserved;
+the new argument proves every anchor identity there without asserting a
+general arbitrary-ordinal induction theorem.
+
+For [the higher-rank marked-width classification](../docs/marked-width-k0-classification-2026-10-31.md),
+the filtered K-theory input was checked in Deepam Patel,
+[*K-theory of algebraic microdifferential operators and epsilon factors*](https://www.math.purdue.edu/~patel471/Micro_epsilon.pdf),
+Theorem 3.2.4, printed page 18, with the standing hypotheses at Section 3.2.
+That statement recalls Quillen's theorem for positive filtrations: the
+inclusion of the degree-zero ring induces a K-theory equivalence when the
+Noetherian graded-regular and finite Tor-dimension conditions hold. For
+R=A_1(C) with C smooth integral of finite type in characteristic zero,
+gr R=C[t,xi] is regular Noetherian and free over C; the two-variable Koszul
+resolution supplies the other finite Tor-dimension condition. Thus the
+specific map K0(C)->K0(R) used in the width proof is an isomorphism.
+This is a classical imported theorem, not a new K-theory computation.
+
+The [rank-one Picard theorem](../docs/marked-picard-obstruction-2026-10-31.md)
+and the explicit surface counterexample have a separate elementary proof
+using the primitive-polynomial cyclic column, coefficient-chart units and
+induced-line rigidity. They do not use Quillen's theorem or general
+cancellation. The Bott width corollary uses the existing coefficient
+projector and its previously verified second Chern class; it introduces
+neither a new instanton connection nor a computation of the full K0 group.
+
+The exact marked-width formula is a new written composition in this
+dossier. The present source check does not establish historical priority
+for that formula, its Picard special case, or the finite-data applications.
 

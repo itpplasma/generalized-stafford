@@ -6,11 +6,11 @@ This is the sole live status authority. The preceding full plan is preserved byt
 
 ## 1. Present result and evidence boundaries
 
-The programme has a common scalar-compression mechanism, a simple-ring same-divisor theorem without a domain-symbol assumption, conditional prime-spectrum generation, and concrete relative-localization producers. It also has complete written corollary deductions, matrix-residue cancellation, arbitrary-coefficient geometric families, sharp polynomial-matrix compression, and exact finite topological certificates.
+The programme has a common scalar-compression mechanism, a simple-ring same-divisor theorem without a domain-symbol assumption, conditional prime-spectrum generation, and concrete relative-localization producers. It also has complete written corollary deductions, matrix-residue cancellation, arbitrary-coefficient geometric families, sharp polynomial-matrix compression, finite-data producers beyond global dimension bounds, an exact K0 classification of marked coefficient-idempotent width, and exact finite topological certificates.
 
 **Written proof is not the same as independent verification.** The current pass added separate model audits and cross-reviews of the core, intrinsic, and elementary geometric arguments. Their exact scopes are in [core audit](docs/core-audit-2026-10-31.md), [intrinsic extension](docs/universal-frontier-audit-2026-10-31.md), and [geometric audit](docs/geometric-audit-2026-10-31.md). The matrix-residue cancellation proof and its Artinian exchange interface were also reread in this pass. These checks are not human review or a new Lean proof. No historical priority or publication claim follows.
 
-**Unrestricted torsion absorption (TA), unrestricted C1, and arbitrary-ordinal intrinsic descent are NOT proved.** Rank-one cancellation is FALSE in general, not a remaining universal conjecture: see Section 5.
+**Unrestricted torsion absorption (TA), unrestricted C1, and arbitrary-ordinal intrinsic descent are NOT proved.** All anchors in the explicit intrinsically nonfinite Nagata differential example are now covered by a separate finite-stage theorem. Rank-one cancellation and unconditional gluing at locally minimal marked width are FALSE in general: see Section 5.
 
 The current completion record is [completion audit](docs/completion-audit-2026-10-31.md). The new dependency inventory is [completion proof graph](docs/completion-proof-graph-2026-10-31.yaml); the original [core graph](docs/proof-graph.yaml) retains its own scope.
 
@@ -96,6 +96,38 @@ the centre. The note supplies the full proof and a Noetherian mixed-integer
 Nagata/Weyl example needing both relaxations. This covers singular nonzero
 tails but does not close finite-centre activation or limit-dimensional descent.
 
+### 2.5 Finite-data producers beyond global dimension bounds
+
+The [finite-data theorem](docs/finite-data-compression-2026-10-31.md) proves
+the full regular-anchor identity whenever every finite subset of a nonzero
+ring lies in a simple right Noetherian stage satisfying Section 2.1's
+all-anchor condition. The whole ring need not be Noetherian or have a
+dimension bound, and the affine tail may be singular. Regularity only needs
+to reflect from the whole ring into a stage; transition maps need not
+preserve it. Unital filtered colimits of these stages are covered.
+
+Domain stages also make the whole ring Ore, giving finite torsion cyclicity
+and rank-plus-one generation. The domain identity passes to further regular
+Ore localizations and to ultraproducts of Ore domains satisfying it.
+Ultraproduct simplicity follows from the uniform scalar certificate,
+not from a general preservation theorem for simplicity.
+
+This proves ALL anchors for the simple bilateral Noetherian rings S and
+A_1(S) in the [intrinsically nonfinite example](docs/integral-coefficient-compression.md#appendix-an-intrinsic-anchor-of-nonfinite-ordinal-dimension).
+The actual finite stages are localized Laurent coefficient rings with
+diagonal derivation, followed by differential Ore and Weyl extensions.
+Their symbols are commutative Noetherian domains of finite dimension.
+The global quotient R/xR still has intrinsic dimension at least omega;
+the new argument bypasses that dimension by finite data. All one-sided
+ideals of these global Noetherian rings are consequently two-generated.
+
+Arbitrary-index Weyl algebras and ultraproducts of A_n(k), char(k)=0,
+give genuinely non-Noetherian examples. For arbitrary-index Weyl algebras,
+finite-data transfer additionally gives exact left/right stable range two,
+freeness of finite projectives of rank at least two and K0=Z. Classical
+finite-Weyl inputs retain their attribution. This does not prove that an
+arbitrary Noetherian ring admits eligible stages.
+
 ## 3. Completed corollaries and geometric certificates
 
 ### Independent constructive branch now incorporated
@@ -137,6 +169,26 @@ The [geometric extension](docs/geometric-audit-2026-10-31.md) also proves:
   for r copies; the more general m-generator test uses ms+1 copies and is
   sharp. Mere right-unimodular noncommutative coefficient content fails.
 
+### Exact marked width and the obstruction to local gluing
+
+The [independent Picard theorem](docs/marked-picard-obstruction-2026-10-31.md)
+treats any commutative Q-domain C, R=A_1(C), and coefficient rank-one
+idempotent e in M_2(C). With L=eC^2, its anchored width is two exactly when
+L tensor L is trivial, and otherwise exactly three. The first left
+coefficient in the certificate is fixed. An explicit smooth affine surface
+uv=z(1-z) has local width two on D(z), D(1-z), but global width three.
+Its correction sources have orders zero and sixteen. This proof depends
+only on primitive-polynomial compression and elementary line rigidity.
+
+The [higher-rank classification](docs/marked-width-k0-classification-2026-10-31.md)
+adds the existing global comparison/cancellation theorems and classical
+Quillen filtered K-theory. For C smooth integral finite type in characteristic
+zero and rank-r e in M_n(C), write L=eC^n. The width is ceil(n/r) when
+r does not divide n. When n=qr, it is q precisely if q[L]=n[C] in K0(C),
+and q+1 otherwise. The original rank-two coefficient Bott projector in
+M_4(C) therefore has global width three and local width two, detected by
+its nonzero second Chern class. No full K0 computation is needed.
+
 - [x] Write the compact Bellamy and module-theoretic deductions with exact hypotheses.
 - [x] Supply relative splitting and cancellation in the division-residue case.
 - [x] Extend cancellation to matrix residues and fibrewise lower bounds, including arbitrary Azumaya Weyl coefficients.
@@ -150,6 +202,10 @@ The [geometric extension](docs/geometric-audit-2026-10-31.md) also proves:
 - [x] Prove induced-bundle splitting and positive-rank K0 realization independently of the general cancellation/localization package.
 - [x] Replace the impossible unrestricted rank-one cancellation target by an explicit counterexample.
 - [x] Separate model audits and cross-reviews of the core, intrinsic extension, and elementary geometric branch, with explicit scopes.
+- [x] Remove colon and activated-pencil machinery from the compact core by direct auxiliary-quotient descent.
+- [x] Prove all anchors in the actual intrinsically nonfinite Nagata differential example, with explicit eligible finite stages.
+- [x] Prove finite-data, Ore-localization and ultraproduct closure with their separate module hypotheses.
+- [x] Classify marked coefficient-idempotent width through Picard/K0 obstructions; give exact local-two/global-three surface and Bott examples.
 - [ ] Independent human review of the new proof compositions and their exact upstream interfaces.
 - [ ] Full historical comparison and paper-to-Lean correspondence for the new scope.
 - [ ] Efficient general construction and useful order bounds beyond the completed central-row and explicit Bott cases.
@@ -178,6 +234,14 @@ All-divided-power results in characteristic p are not statements about ordinary 
 
 **Open U2: transfinite intrinsic descent and finite-centre activation.** Finite-dimensional descent cannot be promoted by well-foundedness alone when auxiliary quotient dimensions are cofinal in a limit. An activating quotient-category projection must have an integral lift; the [projection-lifting criterion](docs/projection-lifting-descent.md) identifies, but does not automatically kill, its image and Ext obstructions. The finite-endomorphism and centroid-boundary examples remain counterexamples to shortcuts, not counterexamples to TA.
 
+The current direct-quotient proof needs a good NONZERO ordinary-pencil
+parameter. Over a finite field, finite linear algebra can leave only zero
+good; this is not a ring counterexample. Replacing a finite-length stratum
+by a whole Noetherian module also fails: the [explicit Weyl A_2 pencil](docs/finite-data-compression-2026-10-31.md#6-why-a-pencil-on-the-whole-module-does-not-finish-ordinal-descent)
+has no globally generating parameter. Finite-stage descent now resolves
+the explicit nonfinite Nagata example, but does not establish general
+limit attainment.
+
 The renewed closure attempt also checked two specific alternatives. The
 existing [special-colon counterexample](docs/anchor-idealizer-boundary.md)
 rules out repairing an already selected correction solely through
@@ -185,7 +249,13 @@ anchor-preserving endomorphisms. Finite-field extension plus matrix
 amplification supplies diagonal coefficient data but not the singular corner
 tails required to descend a cyclic generator. Neither route closes U2.
 
-**Open U3: marked/global comparison beyond the explicit interfaces.** Cancellation of projectives does not solve arbitrary marked singular-image comparison or glue unrelated local choices. Matrix-residue cancellation is now written; generic marked noncentral gluing remains separate.
+**U3: coefficient-idempotent width CLOSED; arbitrary marked comparison OPEN.**
+The Picard/K0 criteria in Section 3 completely determine the width in their
+stated coefficient-idempotent classes. Unconditional gluing of the locally
+minimal width is FALSE, with exact surface and Bott counterexamples.
+Arbitrary singular images, affine extension obstructions and noncentral
+marked comparison retain their separate hypotheses; these are not settled
+by the coefficient-idempotent classification.
 
 **FALSE target: unrestricted rank-one cancellation.** The [explicit ideal](docs/sharp-rank-one-boundary-2026-10-31.md) I=x^2R+(x partial-1)R satisfies I+R=R^2 but I is not free. This holds already over A_1(k), and its projector transports the example to all supported commutative-coefficient Weyl rings. The meaningful question is classification within rank-one stable classes, not a universal cancellation theorem.
 
@@ -211,12 +281,18 @@ also passed: it checks ordered matrix-adjugate certificates, the
 noncommutative-content counterexample, sharp corner-module capacity maps,
 and finite-characteristic Weyl matrices, with incorrect-order and
 characteristic-zero negative controls.
+The new SymPy checker `research/verify_marked_picard_gluing.py` also passed:
+both chart diagonalizations and local certificates, the primitive degree-eight
+pairing, all three polynomial anchor identities, both integral correction
+maps and their orders zero/sixteen. Corrupted projector, pairing and
+correction identities were rejected. The Picard and K0 obstructions are
+written arguments, not consequences of finite sampling.
 
 It uses Python 3.10+, SymPy, and a GCC/Clang-compatible C++17 compiler. The committed Python and C++ blob hashes were matched to the locally replayed sources. All 208 coefficients in f^2-f vanished exactly; 12,653 coefficient monomials were expanded and denominators cleared by 48. The intentionally corrupted projector was rejected. Arithmetic overflow is an ERROR, not a successful verification. The original scalar/Chern and sphere checkers were also replayed successfully. This proves finite identities, not universal theorem statements.
 
 No new Lean build or repository-wide CI was run. The latest checked formal-repository head remains `5c92c4d014bbe4148e024e345ef73b5fc60767c5`; consult that repository for its independently scoped endpoints and correspondence records. Do not infer formal coverage of these new files from predecessor builds or Git signatures.
 
-The compact proof is the main entry point for further expert review. The
+The direct-quotient proof is the main entry point for further expert review. The
 geometric reduced-norm theorem and the integral order-four commutator formula
 form a separate independent branch. The remaining human/formal checks should
 follow the exact dependency edges, especially quotient-category section

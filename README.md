@@ -20,6 +20,10 @@ for all nonzero d,a and arbitrary B. The actual symbol algebra is a commutative 
 
 **Infinite-centre intrinsic compression.** [The intrinsic extension](docs/universal-frontier-audit-2026-10-31.md) removes the embedded-field hypothesis: an infinite centre and finite intrinsic anchor dimension suffice, even when ordinary dimensions are infinite. Central localization preserves the entire intrinsic quotient category.
 
+**Beyond global dimension bounds.** [Finite-data compression](docs/finite-data-compression-2026-10-31.md) passes the scalar identity through eligible simple stages, further Ore-domain localizations, and ultraproducts. It proves ALL anchors in the existing simple Noetherian Nagata differential example, whose coordinate anchor has intrinsic dimension at least omega. It also covers arbitrary-index Weyl algebras and unbounded-dimension Weyl ultraproducts; no global Noetherianity is assumed for these applications.
+
+**Exact marked width.** [The independent Picard theorem](docs/marked-picard-obstruction-2026-10-31.md) gives width two exactly when a coefficient line has trivial square, and otherwise three. [The higher-rank theorem](docs/marked-width-k0-classification-2026-10-31.md) classifies every coefficient idempotent over smooth integral finite-type characteristic-zero bases by rank and one K0 equality. Explicit surface and Bott examples have local width two and global width three: unconditional gluing at the local minimum is false.
+
 ## Corollaries, sharp boundaries and explicit geometry
 
 - [Independent primitive-polynomial compression](docs/primitive-polynomial-compression-2026-10-31.md) and [one-shot splitting of induced bundles](docs/one-shot-induced-bundle-splitting-2026-10-31.md), without universal Stafford or rank-preservation inputs.
@@ -31,6 +35,7 @@ for all nonzero d,a and arbitrary B. The actual symbol algebra is a commutative 
 - [Explicit Bott operator ideal](docs/explicit-bott-ideal-2026-10-31.md), with [full expanded verifier](research/verify_bott_full_certificate.py) and [exact C++ multiplication](research/bott_full_square.cpp).
 - [Two displayed Bott generators](docs/two-bott-generators-2026-10-31.md), of operator orders zero and 46, with [exact anchor and packing verification](research/verify_bott_two_generators.py).
 - [Sharp rank-one boundary](docs/sharp-rank-one-boundary-2026-10-31.md): I+R is free while I is not; rank-one cancellation is false in general.
+- [Exact marked gluing certificate](research/verify_marked_picard_gluing.py): chart identities, primitive polynomial pairing and correction sources of orders zero and sixteen, with negative controls.
 - [Sphere differential-frame certificate](research/verify_sphere_frame.py).
 
 The main new notes contain written proofs from explicit upstream inputs and separate scoped model cross-reviews. No independent human review, new Lean verification, or historical priority is claimed. Exact symbolic verification of the Bott/sphere and polynomial-matrix certificates is separate from verification of the universal statements. The field case of many Stafford corollaries is classical. [Bellamy's printed Question 7.3 endpoint](docs/bellamy-endpoint-correction-2026-10-31.md) is excluded by a short classical dimension argument; the intended remaining existence problem is still open here.

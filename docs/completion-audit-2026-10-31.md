@@ -5,6 +5,8 @@
 **Later-pass update.** Sections 1-6 below retain the earlier execution record.
 Their statements that two explicit Bott generators and model cross-review
 were absent have since been superseded by the precise results in Section 7.
+Section 8 records the subsequent direct-quotient simplification, closure of
+the nonfinite example, and exact marked-width classification.
 The unrestricted universal problems and human/formal verification gates
 remain open at the scopes stated in PLAN.md.
 
@@ -170,4 +172,87 @@ the root-stride check is not presented as its formal proof. No Lean build
 was run in this pass. These finite verifications do not certify the
 categorical dimension argument, historical novelty, analytic usefulness,
 or universal efficiency.
+
+## 8. Renewed completion: direct descent, nonfinite anchors and exact marked width
+
+Baseline for this pass: `876cdd816a2bffd1226d6b5a78ebc25a2ce03123`.
+The shorter core proof was synced through the GitHub connector in
+`368dba0e149306831b4593b7a9783000486d6429`. Later integration checkpoints
+are recorded in Git history; PLAN remains the sole live frontier.
+
+### Completed results
+
+1. [Direct auxiliary-quotient descent](direct-quotient-descent-2026-10-31.md)
+   removes the colon comparison and activated-pencil lemma from both the
+   simple-ring and infinite-centre intrinsic proofs. The auxiliary test
+   makes fd epic modulo Q=dR+gdLR. For a nonzero central field scalar,
+   Q is contained in dR+(f+lambda g)dR. Ordinary pencils therefore supply
+   the next strict dimension drop. For a nonunit integral central scalar,
+   the intervening kernel is centrally annihilated and disappears in the
+   intrinsic category. The new complete proof is approximately 1,150 words.
+2. [Finite-data compression](finite-data-compression-2026-10-31.md) proves
+   the scalar identity for rings locally containing eligible simple stages.
+   It supplies ALL anchors in the pre-existing simple Noetherian Nagata
+   differential example, even though R/xR has intrinsic dimension at least
+   omega. The proof gives the actual localized Laurent coefficient stages,
+   their differential simplicity, their operator embeddings and their
+   finite-dimensional symbol rings. No arbitrary-ordinal theorem is used.
+3. The same note proves Ore-domain localization and ultraproduct closure,
+   with explicit witness orders, and treats arbitrary-index Weyl algebras.
+   Module conclusions retain the Ore condition. Classical finite-Weyl
+   projective and stable-range results transfer by their finite data.
+4. [The direct Picard theorem](marked-picard-obstruction-2026-10-31.md)
+   completely determines width for rank-one coefficient idempotents in
+   M_2(A_1(C)), C any commutative Q-domain: two iff L tensor L is trivial,
+   otherwise three. The explicit surface uv=z(1-z) has local width two and
+   global width three. Its transition function has infinite Picard order.
+   Two global correction sources are displayed, of orders zero and sixteen.
+5. [The K0 classification](marked-width-k0-classification-2026-10-31.md)
+   treats arbitrary-rank coefficient idempotents over smooth integral
+   finite-type characteristic-zero C. The width is the rank lower bound
+   away from integer equality. At n=qr it is q iff q[L]=n[C] in K0(C),
+   otherwise q+1. Its extra dependencies are global affine comparison,
+   Weyl cancellation and Quillen filtered K-theory. The original rank-two
+   Bott projector has width three globally and two locally, detected by
+   its second Chern class. No full K0 computation is asserted.
+
+### Review and exact verification
+
+The integrating agent and a second agent checked the direct quotient
+inclusion, epic-cokernel argument, preservation of old tests and intrinsic
+central-kernel replacement. The finite-data note received two scoped
+cross-reviews, including the actual Nagata stage exhaustion, Ore fraction
+orders, unbounded Weyl projectives, uniform-simplicity ultraproduct argument
+and strict ideal chains. The Picard theorem received a separate model
+reading and the integrating review of its chart units, split surjection,
+Hom-module action and reconstruction order. The higher-rank composition was
+checked against the stated comparison/cancellation interfaces and the
+primary filtered K-theory statement. No unsupported implication was found
+within those reviewed scopes.
+
+The integrating agent replayed `research/verify_marked_picard_gluing.py`
+using SymPy 1.14.0. It passed the idempotent, both chart inverse numerators,
+both marked diagonalizations and local certificates, the primitive
+coefficient witness, three polynomial pairing identities, both integral
+correction maps and their exact orders. Its three corrupted identities
+were rejected. The Picard nontriviality, universal generation and K0
+classification remain written proofs; they are not inferred from these
+finite calculations. Earlier successful certificate replays remain recorded
+in Section 7; they were not all rerun merely for this integration.
+
+### Remaining universal boundary
+
+The finite-centre proof still needs a nonzero good pencil parameter.
+Finite linear algebra alone does not guarantee one. An explicit cyclic
+Noetherian Weyl module also shows that an ordinary pencil on the whole
+module can have zero as its only generating parameter, so finite-length
+strata cannot simply be omitted. These are limitations of proof routes,
+not counterexamples to unrestricted torsion absorption.
+
+The nonfinite Nagata example is now resolved for every anchor, and marked
+coefficient-idempotent width is completely classified in the stated scopes.
+Unrestricted non-FBN-prime TA, general limit attainment, and arbitrary
+noncentral marked comparison remain open. Unconditional gluing at locally
+minimal marked width is false. No new Lean build, human-review completion,
+historical-priority claim or public release follows from this pass.
 

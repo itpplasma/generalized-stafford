@@ -273,6 +273,12 @@ coordinate; no identity at an arbitrary regular anchor is asserted.
 
 ## Appendix. An intrinsic anchor of nonfinite ordinal dimension
 
+**Subsequent closure.** The [finite-data theorem](finite-data-compression-2026-10-31.md#3-all-anchors-in-the-intrinsically-infinite-nagata-example)
+now proves the same-divisor identity for ALL nonzero anchors in the rings
+S and R below, by constructing eligible finite operator stages. The
+nonfinite intrinsic-dimension calculation in this appendix remains valid;
+the new proof bypasses it and is not limited to coordinate anchors.
+
 Write $\operatorname{Kdim}$ for Gabriel–Rentschler dimension, the deviation of the
 submodule lattice. The following example shows that the coordinate
 argument also covers actual nonfinite ordinal anchors in simple
@@ -362,3 +368,4 @@ Goldie-torsion modules to their quotient category by $\mathcal U$
 does not change this dimension: the anchor is intrinsically nonfinite.
 The rational specialization of (11)–(13) nevertheless applies. No exact
 value $\omega$ or criticality of $X$ is required or asserted.
+

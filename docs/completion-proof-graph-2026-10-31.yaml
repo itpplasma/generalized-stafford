@@ -1,10 +1,11 @@
-version: 2
+version: 3
 date: '2026-10-31'
 role: supplemental dependency inventory; PLAN.md is the sole live status authority
 baseline: 23a24b558e82988229e94507261de64016e43a09
+renewed_pass_baseline: 876cdd816a2bffd1226d6b5a78ebc25a2ce03123
 no_new_lean: true
 independent_human_review: false
-model_review: scoped independent readings and cross-reviews; see completion audit Section 7
+model_review: scoped independent readings and cross-reviews; see completion audit Sections 7-8
 nodes:
   - id: torsion-finite-strata
     source: relative-full-ore-2026-10-30.md
@@ -56,6 +57,43 @@ nodes:
     inputs: [commutative Q-algebra, primitive polynomial in one Weyl coordinate]
     mechanisms: [finite-support simple modules, exponent separation, Dixmier coefficient descent]
     does_not_depend_on: [compact-simple-ring-affine, universal-TA, artinian-exchange-input]
+  - id: finite-data-local-simple
+    source: finite-data-compression-2026-10-31.md
+    status: complete_written_proof_with_model_cross_review
+    depends_on: [compact-simple-ring-affine]
+    inputs: every finite subset lies in an eligible embedded simple stage
+    allows: [global non-Noetherianity, no global dimension bound, singular nonzero tails]
+    regularity: global regularity reflects into each embedded stage; no forward-preservation assumption
+    excludes: automatic existence of eligible stages in arbitrary simple Noetherian rings
+  - id: domain-ore-and-ultraproduct-closure
+    source: finite-data-compression-2026-10-31.md
+    status: complete_written_proof_with_model_cross_review
+    inputs: Ore domains satisfying the all-anchor affine scalar identity
+    conclusion: further Ore localization and ultraproducts preserve the scalar identity and torsion consequences
+    simplicity: ultraproduct simplicity follows from uniform scalar certificates
+    excludes: arbitrary product preservation or arbitrary matrix-colimit rank claims
+  - id: nonfinite-intrinsic-all-anchors
+    source: finite-data-compression-2026-10-31.md
+    status: complete_written_proof_with_model_cross_review
+    depends_on: [finite-data-local-simple, filtered-finite-dimension-adapter]
+    upstream_files: [integral-coefficient-compression.md]
+    actual_stages: finite Laurent coefficient localizations with diagonal derivation; differential Ore and Weyl extensions
+    conclusion: all anchors in the simple Noetherian Nagata differential example satisfy the affine identity
+    intrinsic_anchor_dimension: at least omega
+    excludes: an arbitrary-ordinal induction theorem
+  - id: infinite-weyl-finite-data-transfer
+    source: finite-data-compression-2026-10-31.md
+    status: written_corollaries_with_model_cross_review
+    depends_on: [finite-data-local-simple]
+    upstream_files: [compact-corollaries-2026-10-31.md, weyl-stable-range-2026-10-31.md]
+    conclusion: arbitrary-index Weyl algebras have finite torsion cyclicity, rank-plus-one generation, stable range two and K0=Z
+    classical_inputs: finite-Weyl stable freeness and freeness in rank at least two
+  - id: whole-module-pencil-obstruction
+    source: finite-data-compression-2026-10-31.md
+    status: exact_written_counterexample_with_model_cross_review
+    ring: second Weyl algebra in characteristic zero
+    conclusion: Noetherian cyclic torsion modules cannot replace finite-length strata in the pencil lemma
+    excludes: counterexample to torsion absorption
   - id: azumaya-polynomial-norm
     source: geometric-audit-2026-10-31.md
     status: written_sharp_equivalence_with_model_cross_review
@@ -95,6 +133,41 @@ nodes:
     depends_on: [central-row-three-shears]
     inputs: [m*1_C=0, P+C free, rank(P) >= 2]
     conclusion: m direct copies of P are free
+  - id: marked-picard-obstruction
+    source: marked-picard-obstruction-2026-10-31.md
+    status: complete_written_proof_with_model_cross_review
+    depends_on: [primitive-polynomial-cyclic-column]
+    inputs: rank-one coefficient idempotent in M2(C); C a commutative Q-domain
+    formula: anchored width is two iff the coefficient line has trivial tensor square; otherwise three
+    example: smooth surface uv=z(1-z) has local width two and global width three
+    correction_orders: [0, 16]
+    script: ../research/verify_marked_picard_gluing.py
+    does_not_depend_on: [universal-TA, matrix-residue-cancellation, marked-width-k0]
+  - id: marked-width-k0
+    source: marked-width-k0-classification-2026-10-31.md
+    status: written_composition_with_scoped_model_review
+    depends_on: [marked-picard-obstruction, matrix-residue-cancellation]
+    upstream_files: [global-projective-comparison.md, projective-anchored-width.md, relative-cancellation-2026-10-31.md]
+    classical_input: Quillen filtered K-theory; hypotheses verified for gr R=C[t,xi]
+    inputs: C smooth integral finite type in characteristic zero; constant-rank coefficient idempotent
+    formula: rank lower bound away from integer equality; at n=qr width q iff q[L]=n[C] in K0(C), otherwise q+1
+  - id: bott-marked-width
+    source: marked-width-k0-classification-2026-10-31.md
+    status: written_corollary_of_verified_class_and_width_theorem
+    depends_on: [marked-width-k0]
+    upstream_files: [explicit-bott-ideal-2026-10-31.md]
+    script: ../research/verify_bott_stabilization.py
+    conclusion: original rank-two coefficient Bott projector has local width two and global width three
+    obstruction: second Chern number of two copies is two
+    does_not_depend_on: [bott-full-square, universal-TA]
+  - id: unconditional-minimal-marked-gluing
+    status: false_with_explicit_counterexamples
+    depends_on: [marked-picard-obstruction, bott-marked-width]
+    source: marked-picard-obstruction-2026-10-31.md
+  - id: unrestricted-marked-comparison
+    status: open
+    source: projective-anchored-width.md
+    missing: arbitrary singular-image and noncentral marked comparison outside the explicit interfaces
   - id: bott-two-explicit-generators
     source: two-bott-generators-2026-10-31.md
     status: written_construction_and_finite_exact_certificate_replayed
@@ -168,5 +241,5 @@ nodes:
   - id: transfinite-intrinsic-descent
     status: open
     upstream_files: [intrinsic-obstruction-dimension.md, controlled-lifting-frontier.md, projection-lifting-descent.md]
-    missing: controlled integral activation with actual termination beyond finite intrinsic bounds
+    missing: controlled integral improvement or attained uniform bound for rings without an independent producer
 
