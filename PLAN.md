@@ -45,6 +45,21 @@ its passing composition and intended-reader review. Its free abelian
 examples of arbitrary nonzero rank include non-Noetherian bilateral Ore
 domains with sharp bounds at every finite module rank; those sharpness
 claims remain separate from the division-coefficient extension.
+The [integral coefficient theorem](docs/integral-coefficient-compression.md)
+uses an exact affine coefficient criterion over every unital ring S.
+Its algebra D_S contains all divided-power operators, commuting with S.
+A full tail a means D_S a D_S=D_S and may be singular. For any finite
+family of coordinate powers x^(m_i), m_i>=1, offsets B_i and full tails a_i,
+one H gives 1=x^(m_i) U_i+(B_i+H a_i)x^(m_i) V_i for every i.
+Every finitely generated coordinate-torsion right module C is generated
+in each prescribed coset v+Ca. For every finitely generated right D_S-module,
+coordinate localization changes the minimum generator count by at most
+one, and that uniform additive one is sharp for nonzero S. No field,
+Noetherianity or dimension bound is required. For a Q-algebra S this is
+the ordinary Weyl algebra; in positive characteristic D_S is a different
+algebra, so no ordinary positive-characteristic Weyl theorem follows.
+The core, module consumer and intrinsic-anchor example have separate
+passing mathematical audits; full composition and intended-reader review pass.
 A new
 [finite-coefficient descent theorem](docs/finite-coefficient-descent.md)
 removes all Noetherianity and central-dimension assumptions for Azumaya
@@ -1173,18 +1188,26 @@ retained over an infinite common constant field. These are finite statements
 inside one ring, with no arbitrary-factor lifting or global prime gluing.
 In positive characteristic density remains an explicit hypothesis.
 Dependent-central systems outside that hypothesis, nonconstant Lie–Rinehart
-structure coefficients, cocycle twists and integral Weyl descent remain
-outside this extension. Compression when density fails is still open here.
+structure coefficients and cocycle twists remain outside this extension.
+Compression when density fails is still open here.
 The older commutative transcendence-degree criterion remains valid,
 including for dependent diagonal data.
 
-The differential application detects the unit through a nilpotent socle,
-rather than independent diagonal entries. It gives polynomial H with
-rational U,V; it does not descend to the unlocalized Weyl identity with
-polynomial H. Thus the integral Weyl, global and symplectic arguments
-retain their own hypotheses and proofs. These producers do not establish
-compression for all simple rings with finite centre. General controlled
-lifting and noncentral marked gluing remain separate questions.
+The rational differential application detects the unit through a nilpotent
+socle and gives polynomial H with rational U,V. The separate
+[integral coordinate theorem](docs/integral-coefficient-compression.md#4-coordinate-identities-and-a-finite-common-correction)
+now supplies the unlocalized identity at powers of the chosen coordinate,
+by coefficient extraction and integer interpolation rather than dimension
+descent. Its ordinary Weyl specialization allows arbitrary Q-algebra
+coefficients. The [appendix](docs/integral-coefficient-compression.md#appendix-an-intrinsic-anchor-of-nonfinite-ordinal-dimension)
+gives an actual simple bilateral Noetherian domain whose coordinate anchor
+has nonfinite intrinsic ordinal dimension and is nevertheless covered.
+No exact ordinal value or criticality is asserted, and retention of arbitrary
+old germ tests lies outside the coordinate result. Compression at arbitrary
+regular anchors, transfinite intrinsic descent and unrestricted C1 remain
+open. The global and symplectic arguments retain their own hypotheses and
+proofs; general controlled lifting, noncentral marked gluing and compression
+for all simple finite-centre rings remain separate questions.
 
 [Prime-boundary compression](docs/prime-boundary-compression.md) applies
 to a prime right Noetherian ring R with an infinite central field. For
