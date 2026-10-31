@@ -787,47 +787,55 @@ nodes:
   - id: gst-classical-patch-generator-cover
     statement: >-
       Imported Goodearl patch compactness and continuity of normalized Goldie
-      ranks give strict-count local margins. Right fully bounded Noetherian
-      factors have generic regularity and locally constant ranks. Together
-      with finite classical prime-chain dimension, these are the classical
-      Warfield finite-cover ingredients used to isolate maximum-cost primes.
+      ranks give strict-count local margins over right Noetherian rings.
+      Right fully bounded Noetherian factors have field-free generic regularity
+      and locally constant ranks. At support centres of finite remaining chain
+      height, these give the classical Warfield finite-cover ingredients;
+      no global finite-height hypothesis is used.
     depends_on: []
     source: stratified-generation.md
   - id: gst-stratified-generation
     statement: >-
-      For left and right Noetherian R with an infinite central field, finite
-      classical prime-chain dimension cldim R, and finite integer right module
-      dimension of every nonzero regular principal quotient in each prime factor,
-      every finitely generated M satisfies mu_R(M) at most the supremum over
-      primes P with faithful fibre M/MP of lambda_P(M)+cldim(R/P), with empty
-      supremum zero. Here rho_P is normalized Goldie rank; lambda_P is its
-      ceiling when R/P is right fully bounded Noetherian and floor(rho_P)+1
-      otherwise. Fully bounded means every essential right ideal of each prime
-      factor contains a nonzero two-sided ideal. The weaker strict count over
-      all primes follows. This FBN-only specialization makes no numerical-equality refinement.
-    depends_on: [gst-prime-affine-cosets, gst-finite-prime-fusion, gst-classical-patch-generator-cover]
+      The all-prime specialization of intrinsic-spectrum generation holds for
+      right Noetherian R in any characteristic, assuming local torsion absorption
+      (TA) at non-FBN prime factors. The faithful-fibre cost uses classical
+      prime-chain dimension cldim(R/P), allowing infinity, and the ceiling of
+      normalized Goldie rank at FBN factors or the strict count elsewhere.
+      The finite-dimension numerical-equality ceiling gives a sharper bound.
+      The earlier bilateral infinite-central-field finite-height theorem with
+      finite integer dimensions of regular principal quotients is a corollary.
+      For commutative Noetherian rings all factors are FBN, giving
+      Forster--Swan in arbitrary characteristic, including finite and mixed
+      characteristic; finite support cost suffices even with unbounded
+      ambient height.
+    depends_on: [gst-intrinsic-spectrum-generation]
     source: stratified-generation.md
   - id: gst-stratified-finite-module-dimension
     statement: >-
       Finite integer right Gabriel--Rentschler dimension of a bilateral
-      Noetherian ring supplies the stratified theorem's classical-dimension and
-      prime-factor principal-quotient hypotheses. Exhaustive nonnegative filtrations
-      with commutative Noetherian symbols of finite integer dimension suffice;
+      Noetherian ring with an infinite central field supplies the selected
+      prime-factor torsion-absorption hypotheses and finite classical height.
+      Exhaustive nonnegative filtrations with commutative Noetherian symbols
+      of finite integer dimension over an infinite central field suffice;
       PBW therefore gives the theorem for U(g) of every finite-dimensional Lie
       algebra g over a characteristic-zero field. Simplicity is unnecessary.
-    depends_on: [gst-stratified-generation, gst-finite-krull-producer]
+    depends_on: [gst-stratified-generation, gst-finite-krull-producer, gst-stratified-local-torsion-producers]
     source: stratified-generation.md
   - id: gst-right-only-affine-operations
     statement: >-
-      For prime right Noetherian A with an infinite central field, common right
-      denominators produce integral orthogonal products without left clearing.
-      If every nonzero regular principal quotient has finite integer right module
-      dimension, every coset a+NJ of a finitely generated module N of normalized
-      Goldie rank below one, with J a nonzero ideal, contains y with ordinary
-      annihilator of N/yA nonzero. Maximal localized cyclic length is selectable
-      without the dimension assumption. These local operations fuse over finite
-      prime families by corrections preserving earlier fibres exactly.
-    depends_on: [gst-prime-singular-compression]
+      For prime right Noetherian A, common right denominators produce integral
+      orthogonal products without left clearing. Assume torsion absorption (TA):
+      every finitely generated Goldie-torsion C, offset x in C and nonzero
+      possibly singular e in A admit h in C with Ann_A(C/(x+he)A) nonzero,
+      using ordinary two-sided annihilators. Then every coset a+NJ with J a
+      nonzero ideal and N finitely generated of normalized Goldie rank below
+      one contains y with Ann_A(N/yA) nonzero.
+      Actual rank-one exchange selects maximal localized cyclic length in every
+      a+(NJ)sigma, for regular sigma, without (TA), a field or a dimension
+      hypothesis, and without assuming N embeds in its localization.
+      Right boundedness supplies (TA) at FBN factors without a field.
+      Finite-prime corrections preserve earlier fibre elements exactly.
+    depends_on: []
     source: stratified-generation.md
   - id: gst-finite-top-rank-support
     statement: >-
@@ -840,11 +848,12 @@ nodes:
     source: stratified-generation.md
   - id: gst-numerical-equality-cost
     statement: >-
-      On a finite-height patch-closed prime subset X, let d_X(P) be remaining
-      chain height. At a prime P with finite Kdim(R/P)=d_X(P), finite top-rank
-      support removes the integral-rank torsion exceptions and gives a strict
-      cost drop at proper descendants near P using the ceiling local count.
-      This does not assume FBN or unrestricted ceiling semicontinuity.
+      On any patch-closed prime subset X, let d_X(P) be the extended numerical
+      supremum of finite chain lengths above P. At a prime with finite
+      Kdim(R/P)=d_X(P), finite top-rank support removes the integral-rank
+      torsion exceptions and gives strict cost drop at proper descendants near P
+      using the ceiling local count. No global finite height, FBN assumption
+      or unrestricted ceiling semicontinuity is used.
     depends_on: [gst-finite-top-rank-support, gst-right-only-affine-operations, gst-classical-patch-generator-cover]
     source: stratified-generation.md
   - id: gst-right-primitive-patch-closure
@@ -856,30 +865,71 @@ nodes:
       right Jacobson dimension of that factor.
     depends_on: []
     source: stratified-generation.md
+  - id: gst-stratified-local-torsion-producers
+    statement: >-
+      Selected non-FBN prime right Noetherian factors satisfy (TA) if each
+      has its own infinite central field and finite integer right module
+      dimensions for every nonzero regular principal quotient. Those fields
+      need not agree or lift to R. A separate field-free producer is a simple
+      right Noetherian domain whose nonzero principal quotients all have
+      finite length: regular full right Ore compression gives C=(x+he)A.
+      Neither producer imposes conditions on selected FBN factors.
+    depends_on: [gst-prime-affine-cosets, gst-field-free-relative-source]
+    source: stratified-generation.md
+  - id: gst-finite-support-cost-descent
+    statement: >-
+      For fixed finitely generated M, a patch-closed detector X of its simple quotients
+      and the intrinsic local counts, finite faithful-fibre cost bounds all
+      support heights. Patch compactness and strict neighbourhood cost drop
+      isolate finitely many maximum-cost primes. Local affine operations
+      and finite-prime fusion give x with b_X(M/xR)<=b_X(M)-1 at positive
+      finite cost. Quotient faithful support, simple-quotient support and
+      cost cannot increase; X and its count branches remain fixed.
+      Nonzero quotients have simple quotients and positive cost, so finite
+      integer cost drives generation without global finite height.
+    depends_on: [gst-right-only-affine-operations, gst-numerical-equality-cost, gst-classical-patch-generator-cover]
+    source: stratified-generation.md
+  - id: gst-module-primitive-detector
+    statement: >-
+      For finitely generated M, Sigma(M), its zero-ordinary-annihilator fibre spectrum,
+      is patch-closed and contains Pi(M), the annihilators of simple quotients.
+      Thus X_M, the patch closure of Pi(M), lies in every patch-closed detector
+      X intersect Sigma(M). The intrinsic cost satisfies b_(X_M)(M)<=b_X(M):
+      losing an equality ceiling when shrinking a detector is paid by its
+      integer height drop, and infinite heights cause no difficulty.
+      X_M stays fixed through quotient induction and needs (TA) only at its
+      own non-FBN factors.
+    depends_on: []
+    source: stratified-generation.md
   - id: gst-intrinsic-spectrum-generation
     statement: >-
-      Let R be right Noetherian with an infinite central field and X a patch-closed
-      prime subset containing all right primitive ideals, of finite chain height.
-      Only for P in X with R/P not right FBN require finite integer right module
-      dimension of every nonzero regular principal quotient. Every finitely
-      generated M then satisfies mu_R(M) at most the supremum of h_P(M)+d_X(P)
-      over P in X whose fibre M/MP has zero ordinary annihilator over R/P, with
-      empty supremum zero. Here d_X is remaining chain height and h_P is the
-      ceiling of normalized Goldie rank when R/P is right FBN or has finite
-      Kdim(R/P)=d_X(P), and floor of that rank plus one otherwise.
-      The all-prime and right Jacobson spectra are canonical specializations;
-      the latter bound is at least as strong when both apply.
-    depends_on: [gst-right-only-affine-operations, gst-numerical-equality-cost, gst-classical-patch-generator-cover, gst-right-primitive-patch-closure]
+      Let R be right Noetherian in any characteristic, fix finitely generated M, and let
+      X be patch-closed containing Pi(M), the annihilators of simple quotients
+      of M. Assume (TA) only at selected non-FBN factors. Then mu_R(M)<=b_X(M),
+      where b_X is the supremum of h_P(M)+d_X(P) over X intersect Sigma(M),
+      Sigma means zero ordinary annihilator of M/MP, and d_X is the numerical
+      supremum of finite chain lengths, allowing infinity. The count h_P is
+      the ceiling of normalized Goldie rank at FBN factors or at finite
+      Kdim(R/P)=d_X(P), and its floor plus one otherwise. Empty cost is zero;
+      infinite cost gives only the trivial bound. Finite nonzero cost is an
+      attained positive integer and drives induction through quotients of M.
+      No central field or global finite-height assumption is made. All-prime
+      and right Jacobson versions retain their own heights and these ceilings.
+      The canonical module detector has no larger cost. (TA) is an explicit
+      local rank-zero premise, not a proof of unrestricted C1.
+    depends_on: [gst-finite-support-cost-descent, gst-module-primitive-detector, gst-right-primitive-patch-closure]
     source: stratified-generation.md
   - id: gst-right-finite-module-dimension-generation
     statement: >-
-      Finite integer right module Krull dimension of right Noetherian R with an
-      infinite central field supplies the intrinsic-spectrum theorem's height
-      and selected-factor hypotheses. Exhaustive nonnegative filtrations with
-      commutative Noetherian symbols of finite integer dimension suffice, hence
-      U(g) for every finite-dimensional Lie algebra g in characteristic zero.
-      Neither simplicity nor left Noetherianity is assumed by the theorem.
-    depends_on: [gst-intrinsic-spectrum-generation, gst-finite-krull-producer]
+      Finite integer right module Krull dimension of right Noetherian R with
+      an infinite central field supplies local (TA) for the intrinsic-spectrum
+      theorem and bounds chain height. Exhaustive nonnegative filtrations with
+      commutative Noetherian symbols of finite integer dimension over an
+      infinite central field suffice, hence U(g) for every finite-dimensional
+      Lie algebra g in characteristic zero. Neither simplicity nor left
+      Noetherianity is assumed. These remain sufficient producer hypotheses,
+      not hypotheses of the abstract finite-cost theorem.
+    depends_on: [gst-intrinsic-spectrum-generation, gst-finite-krull-producer, gst-stratified-local-torsion-producers]
     source: stratified-generation.md
   - id: gst-stratified-prescribed-right-tails
     statement: >-

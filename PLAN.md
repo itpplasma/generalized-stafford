@@ -21,12 +21,18 @@ projective comparison. Four scoped mathematical audits and an independent
 final composition review pass. Its finite-type inputs retain right
 Noetherianity and selected principal-quotient dimension hypotheses on the
 fixed graded algebra; these conditions are not imposed on the final base.
-The earlier written results establish a generator bound for right Noetherian
-rings with an infinite central field on any patch-closed prime spectrum
-containing all right primitive ideals and of finite chain height. Only selected factors
-that are not right fully bounded Noetherian require finite integer dimensions
-of nonzero regular principal quotients.
-Finite integer right module Krull dimension is sufficient. A separate
+The [stratified generator theorem](docs/stratified-generation.md) now assumes
+only right Noetherianity and local torsion absorption at selected prime
+factors that are not right fully bounded Noetherian. The patch-closed test
+spectrum need only detect simple quotients of the fixed module. No central
+field or global finite height is assumed; finite support cost gives the
+numerical bound. Height removal and the field-free local operations have
+separate passing mathematical audits, and independent final composition
+review passes.
+Infinite central fields and finite integer dimensions of regular principal
+quotients remain one concrete producer of the local absorption hypothesis.
+Finite integer right module Krull dimension, together with an infinite
+central field, is sufficient. A separate
 [affine projective comparison theorem](docs/affine-projective-comparison.md)
 gives the sharp uniform strict rank bound over simple right Noetherian
 rings under the same field and regular-principal-quotient conditions,
@@ -613,71 +619,104 @@ in the theorem below.
 
 ## 4. Generation on a primitive-detecting prime spectrum
 
-[Stratified generation](docs/stratified-generation.md) now has right-sided
-local operations, numerical-equality ceilings and a right Jacobson refinement.
-The complete written theorem has an independent mathematical model audit.
-Let R be right Noetherian with an infinite central field. Select a
-patch-closed subset X of the two-sided prime spectrum
-containing every right primitive ideal, the annihilator of a simple
-right module. Assume finite chain height in X; write d_X(P) for the
-greatest number of strict inclusions in a chain in X starting at P.
-For every P in X whose factor A_P=R/P is not right fully bounded
-Noetherian (right FBN), require each nonzero regular principal quotient
-of A_P to have finite integer right Gabriel--Rentschler dimension.
-No principal-quotient dimension hypothesis is needed at FBN factors or
-at primes outside X, and finite ambient module dimension is unnecessary.
+[Stratified generation](docs/stratified-generation.md) now separates the
+local torsion input from the global finite-cost argument. Height removal
+and the field-free rank operations and local absorption interface have
+separate passing mathematical audits, and the assembled theorem has
+passed independent final composition review. The earlier
+field-and-finite-height theorem retains its audit.
 
-For a finitely generated right module M set N_P=M/MP. Write
-Q_P=Q(A_P)=M_(s_P)(D_P), its Goldie quotient, with D_P a division ring,
-and define
+Let R be right Noetherian, in any characteristic, and fix a finitely
+generated right module M. Let Pi(M) be the annihilators of its simple
+quotients. Select a patch-closed subset X of the two-sided prime spectrum
+containing Pi(M); containing every right primitive ideal is sufficient.
+For P in X, let d_X(P) be the supremum of lengths of finite strict prime
+chains in X starting at P, with value in the nonnegative integers or
+infinity. This is a numerical supremum, not an ordinal height.
+
+Write A_P=R/P. The local hypothesis is **torsion absorption (TA)**:
+for every finitely generated Goldie-torsion A_P-module C, every offset
+x in C and every nonzero e in A_P, there is h in C with
+
+    Ann_(A_P)(C/(x+he)A_P) != 0.
+
+Goldie-torsion means C tensor_(A_P) Q(A_P)=0; Ann is the ordinary
+two-sided annihilator, and e may be singular. Assume (TA) only at the
+selected factors A_P that are not right fully bounded Noetherian
+(right FBN). Right FBN means right Noetherian with every essential right
+ideal of every prime factor containing a nonzero two-sided ideal;
+essential means meeting every nonzero right ideal nontrivially.
+FBN torsion absorption and all rank-selection operations need no field.
+Over a simple factor, (TA) is exactly C=(x+he)A_P, the prescribed-coset
+torsion premise of [affine projective comparison](docs/affine-projective-comparison.md).
+This shared local input does not supply marked global gluing.
+
+For N_P=M/MP, write Q_P=Q(A_P)=M_(s_P)(D_P), its Goldie quotient,
+where D_P is a division ring and s_P is a positive integer. Define
 
     rho_P(M)=length_(Q_P)(N_P tensor_(A_P) Q_P)/s_P,
     Sigma(M)={P:Ann_(A_P)(N_P)=0}.
 
-The faithful-fibre spectrum Sigma includes faithful rank-zero fibres;
-it is not just positive-rank support or simple-quotient support.
-A ring is right fully bounded Noetherian (right FBN) if it is right
-Noetherian and every essential right ideal of each prime factor contains
-a nonzero two-sided ideal. Essential means meeting every nonzero right
-ideal nontrivially. Put h_P=ceil(rho_P) when A_P is right FBN or when
-Kdim(A_P)=d_X(P) is a finite integer, and h_P=floor(rho_P)+1 otherwise.
-Then, with empty supremum zero,
+Length is composition length. The faithful-fibre spectrum Sigma(M)
+includes faithful rank-zero fibres and differs from Pi(M). Put
+h_P=ceil(rho_P) when A_P is right FBN or when its right
+Gabriel--Rentschler module dimension Kdim(A_P)=d_X(P) is a finite
+integer, and h_P=floor(rho_P)+1 otherwise. Then
 
-    mu_R(M) <= sup_{P in X intersect Sigma(M)} [h_P(M)+d_X(P)].
+    mu_R(M) <= b_X(M),
+    b_X(M)=sup_{P in X intersect Sigma(M)} [h_P(M)+d_X(P)],
 
-For all two-sided primes, d_X(P)=cldim(R/P), the classical prime-chain
-dimension. This proves the historical numerical-equality ceiling branch
-under the stated principal-quotient and field hypotheses, including
-non-FBN factors. The right Jacobson spectrum, consisting of primes equal
-to the intersection of the right primitive ideals above them, is exactly
-their patch closure. Choosing it as X replaces classical dimension by
-right Jacobson chain dimension and gives a bound at least as strong.
-Right primitive ideals are not replaced by maximal two-sided ideals.
+with empty supremum zero and finite+infinity=infinity. Infinite cost
+gives only the trivial bound. For nonzero M with finite cost, the
+supremum is a positive attained maximum. Finite cost bounds all support
+heights and all quotient costs. The proof keeps X and the count branches
+fixed through quotients of M, whose simple-quotient and faithful-fibre
+spectra can only shrink, and inducts on this finite integer cost.
+No global bound on prime-chain height is required.
 
-[Prime affine generation](docs/prime-affine-generation.md) supplies
-ordinary-unfaithful quotients in every prescribed coset x+MJ whenever
-the normalized rank is below one and J is a nonzero ideal. Its torsion
-input permits singular nonzero affine tails. Finite-prime fusion in full
-module cosets preserves earlier fibre elements exactly. The global proof
-uses classical patch continuity, FBN local constancy and finite top-rank
-support at dimension-equality factors to reduce only finitely many
-maximum-cost primes at each step. Thus primewise compatibility
-with the torsion boundary is closed at this scope; fixed-last-source
-deletion at positive rank is not required. Common right denominators give
-the integral orthogonal products in the positive-rank affine operation;
-neither left Noetherianity nor left denominator clearing is needed.
+The canonical module detector X_M, the patch closure of Pi(M), lies in
+X intersect Sigma(M) and gives b_(X_M)(M)<=b_X(M), requiring (TA) only
+at its own non-FBN factors. Shrinking X can lose a numerical-equality
+ceiling, but the height decrease pays for the possible extra count.
+Taking all primes gives d_X(P)=cldim(R/P), the classical prime-chain
+dimension. The right Jacobson spectrum, the patch closure of all right
+primitive ideals, gives its own remaining chain height and a bound at
+least as strong. Both retain the same FBN and finite-equality ceiling
+branches in the generalized scope. Right primitive ideals are not
+replaced by maximal two-sided ideals.
 
-Finite integer Kdim R is a sufficient hypothesis for the theorem.
-An exhaustive nonnegative filtration with commutative Noetherian symbols
-of finite integer dimension supplies it. In particular, every enveloping
-algebra U(g) of a finite-dimensional Lie algebra g over a characteristic-zero
-field satisfies the theorem, including nonsimple noncentral examples.
-The theorem recovers the commutative Forster--Swan formula and the strict
-simple-ring count. Earlier bilateral comparison theorems remain valid at
-their stronger hypotheses; the separate tensor-localization proof retains
-its own fibre and principal-quotient hypotheses. The new theorem asserts ordinary
-generation, without Stafford38's prescribed-power restrictions or a
-marked projective complement.
+The local positive-rank construction uses only common right denominators
+and (TA) for its final rank-zero quotient. Actual rank-one exchanges
+select maximal localized cyclic length without a field, even in cosets
+with prescribed regular right tails. Finite-prime fusion preserves earlier
+fibre elements exactly. Classical patch continuity, field-free FBN local
+constancy and finite top-rank support at finite dimension-equality factors
+isolate the finitely many maximum-cost primes. Prescribed offsets beta_i
+and right factors s_i regular modulo every selected prime survive:
+any finite q>=b_X(M) admits M=sum_i(beta_i+y_i s_i)R, with the displayed
+right multiplication order. The additive set M s_i is not a submodule.
+
+A concrete producer of (TA) is that each selected non-FBN factor has
+its own infinite central field and every nonzero regular principal
+quotient has finite integer right module Krull dimension. The fields
+need not agree or lift to R. A separate field-free producer is a simple
+right Noetherian domain whose nonzero principal quotients all have
+finite length, by full-Ore finite-length torsion compression.
+Neither producer is required at FBN factors.
+Finite integer Kdim R together with an infinite central field remains
+sufficient, as do exhaustive nonnegative filtrations with commutative
+Noetherian symbols of finite integer dimension over an infinite central
+field. Thus enveloping algebras of finite-dimensional Lie algebras in
+characteristic zero remain examples, including nonsimple noncentral ones.
+
+For commutative Noetherian rings all factors are FBN. The theorem therefore
+recovers Forster--Swan in arbitrary characteristic, including finite and
+mixed characteristic; finite cost on the module support suffices even
+when the ambient spectrum has unbounded height. Simple non-Artinian
+factors satisfying (TA) retain the strict rank count. Earlier bilateral
+comparison and tensor-localization results retain their own hypotheses.
+This theorem proves generation with the stated affine constraints,
+not Stafford38's prescribed-power restrictions or marked comparison.
 
 ## 5. The remaining mathematical frontier
 
@@ -716,10 +755,12 @@ to the classical generator bound. The stratified proof uses patch
 continuity instead; the obstruction refutes neither C1 nor relative
 compression.
 
-The remaining generality questions are selected non-FBN prime factors
-with infinite-dimensional regular principal quotients, arbitrary ordinal
-heights and higher-dimensional compression without an infinite central
-field. Full-Ore finite source selection now requires no central field;
+Unrestricted C1 remains open because (TA) is not known for arbitrary
+non-FBN prime factors. The global generator argument no longer requires
+finite global height or a central field: finite numerical support cost
+suffices once (TA) is supplied. Arbitrary-ordinal controlled lifting and
+higher-dimensional compression without an infinite central field remain
+separate frontiers. Full-Ore finite source selection now requires no central field;
 its ordered-localization formulation also needs no Noetherianity, and
 right Noetherian ordinal Krull strata supply its compatibility condition.
 The finite-length principal-quotient compression case likewise needs no
@@ -734,9 +775,10 @@ dimension bound. Its own colon is contained in the new generating ideal,
 but activation of that newly produced colon was not a fixed input test.
 Joint-germ completion retains its separate fixed-auxiliary formula;
 its finite-layer outputs likewise do not supply strict descent.
-Neither finite ambient module dimension nor left Noetherianity remains a
-requirement of the new theorem. Positive-rank deletion using only a
-specified last source remains open, separately from the full-coset theorem
+Neither finite ambient module dimension, finite global chain height,
+a central field nor left Noetherianity is a hypothesis of the abstract
+stratified theorem. Its local (TA) premise remains explicit. Positive-rank
+deletion using only a specified last source remains open, separately from the full-coset theorem
 used above.
 
 [Anchor-preserving operators](docs/anchor-idealizer-boundary.md) do not
@@ -1186,8 +1228,11 @@ exhaustive residues, exact localized counts and stable-finiteness sharpness.
 Its final written composition has also passed independent mathematical
 review. These audits retain the finite-type graded theorem and its precise
 adapter hypotheses as inputs.
-Human review, new Lean verification, semantic correspondence and
-originality remain open. Imported density, localization
+For the generalized stratified theorem, height removal and field-free
+rank operations with the local (TA) interface have separate passing audits,
+and final combined composition review passes. Its local absorption premise
+is not a proof of unrestricted C1. Human review, new Lean verification,
+semantic correspondence and originality remain open. Imported density, localization
 and Warfield--Goodearl generation retain their attribution in
 [literature/SOURCES.md](literature/SOURCES.md). In the scalar Weyl
 specialization, the fixed-anchor identity with zero offset and right

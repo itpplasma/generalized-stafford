@@ -1,28 +1,33 @@
 # Generation on a primitive-detecting prime spectrum
 
 Generator number is bounded by normalized Goldie rank plus remaining
-prime-chain height on any patch-closed prime spectrum containing all
-right primitive ideals. The local count is a ceiling at fully bounded
-factors and at factors whose finite module Krull dimension equals that
-height; elsewhere it is the least integer strictly greater than rank.
-Under the infinite-central-field and principal-quotient hypotheses stated
-below, right Noetherianity suffices.
+prime-chain height on any patch-closed prime spectrum detecting the
+simple quotients of the given module. The local count is a ceiling at
+fully bounded factors and at factors whose finite module Krull dimension
+equals that height; elsewhere it is the least integer strictly greater than rank.
+Right Noetherianity and local torsion absorption at selected factors
+that are not right fully bounded Noetherian (FBN) suffice; no global
+field or finite-height hypothesis is needed.
+The bound is informative when its support cost is finite.
 
 ## 1. The theorem
 
 All rings are unital, all modules are unital right modules, and all ideals
 are two-sided unless a side is specified. Let $R$ be right Noetherian
-and contain an infinite field $k$ in its centre. Put
+and fix a finitely generated right $R$-module $M$. Put
 $Y=\operatorname{Spec}_2(R)$, the set of proper two-sided prime ideals.
 For an ideal $I$, write $V(I)=\{P\in Y:I\subseteq P\}$ and
 $W(I)=Y\setminus V(I)$. Give $Y$ its patch topology, in which
 Zariski-closed sets and compact Zariski-open sets are closed and open.
-Let $X\subseteq Y$ be patch-closed and contain every **right primitive
-ideal**, meaning the annihilator of a simple right $R$-module.
+Let $\Pi(M)$ be the annihilators of simple quotient modules of $M$,
+and let $X\subseteq Y$ be patch-closed with $\Pi(M)\subseteq X$.
+A **right primitive ideal** is the annihilator of a simple right
+$R$-module; containing all such ideals is sufficient but unnecessary.
 
-Assume the numbers of strict inclusions in finite chains in $X$ are
-bounded by a finite integer $c$. For $P\in X$, let $d_X(P)$ be the
-greatest length of such a chain starting at $P$. Then
+For $P\in X$, let $d_X(P)\in\mathbb Z_{\geq0}\cup\{\infty\}$ be the
+supremum of the numbers of strict inclusions in finite chains in $X$
+starting at $P$. A finite value is a greatest chain length. Whenever
+$d_X(P)<\infty$,
 
 $$
  P\subsetneq Q,\quad P,Q\in X
@@ -35,15 +40,12 @@ ideal contains a nonzero two-sided ideal. A right Noetherian ring is
 **right fully bounded Noetherian**, abbreviated **right FBN**, if each
 of its prime factors is right bounded.
 
-Write $A_P=R/P$. For every $P\in X$ for which $A_P$ is not right FBN,
-assume that every nonzero regular principal quotient $A_P/aA_P$ has
-finite integer right Gabriel–Rentschler Krull dimension. Regular means
-that multiplication on either side is injective. Write
-$\operatorname{Kdim}$ for this module dimension, defined by deviation
-of the submodule lattice, and set $\operatorname{Kdim}(0)=-\infty$.
-It is distinct from prime-chain dimension. No finite dimension of $R$,
-or of a prime factor outside $X$, is assumed. At right FBN selected
-factors no principal-quotient dimension hypothesis is required.
+Write $A_P=R/P$. Regular means that multiplication on either side is
+injective. Write $\operatorname{Kdim}$ for right Gabriel–Rentschler module
+dimension, defined by deviation of the submodule lattice, and set
+$\operatorname{Kdim}(0)=-\infty$.
+It is distinct from prime-chain dimension. No finite dimension of $R$
+or of every selected prime factor is assumed.
 
 For a finitely generated right $R$-module $M$ and $P\in Y$, put
 $N_P(M)=M/MP$. Write its factor ring's classical Goldie quotient as
@@ -81,35 +83,44 @@ $$
                          [h_P(M)+d_X(P)],                          \tag{4}
 $$
 
-with empty supremum zero. Here
+with empty supremum zero and $n+\infty=\infty$ for nonnegative integers
+$n$. Thus $b_X(M)\in\mathbb Z_{\geq0}\cup\{\infty\}$. Here
 $\operatorname{Ann}_A N=\{a\in A:Na=0\}$ is the ordinary two-sided
 annihilator. The zero module over a nonzero ring is unfaithful.
 A nonzero rank-zero fibre may be faithful and belongs to $\Sigma(M)$.
-This differs from the simple-quotient support
-$\Pi(M)=\{\operatorname{Ann}_R S:S\text{ is a simple quotient of }M\}$.
+This differs from the simple-quotient support $\Pi(M)$.
+
+A prime right Noetherian ring $A$ has **torsion absorption (TA)** if,
+for every finitely generated right $A$-module $C$ with
+$C\otimes_AQ(A)=0$, every offset $x\in C$ and every $0\ne e\in A$,
+there is $h\in C$ such that
+$\operatorname{Ann}_A(C/(x+he)A)\ne0$. The tail $e$ may be singular;
+the annihilator is the ordinary two-sided annihilator, not a localized
+annihilator. Assume (TA) for each $A_P$ with $P\in X$ that is not
+right FBN. A sufficient field-and-dimension producer is given in Section 7.
 
 **Theorem.** With these hypotheses, the least number $\mu_R(M)$ of
-generators of every finitely generated right $R$-module $M$ satisfies
+generators of the fixed module $M$ satisfies
 
 $$
                              \mu_R(M)\leq b_X(M).                   \tag{5}
 $$
 
-For $M\ne0$, the supremum in (4) is a positive finite attained maximum.
-An equality-branch faithful fibre can have count zero, but its total
-cost is positive. The zero ring, if considered separately, has only
-its zero unital module and requires zero generators.
+If $b_X(M)=\infty$, (5) is immediate from finite generation. If
+$M\ne0$ and $b_X(M)<\infty$, the supremum in (4) is a positive
+attained maximum. An equality-branch faithful fibre can have count
+zero, but its total cost is positive. The zero ring, if considered
+separately, has only its zero unital module and requires zero generators.
 
-The theorem uses dimension only for regular principal quotients at
-selected non-FBN primes and for those factors satisfying the finite
-equality in (3). A sufficient finite ambient module-dimension
-hypothesis and the all-prime and right Jacobson specializations follow
-below.
+The theorem consumes (TA) only for local compression, and uses module
+dimension only at the finite equality factors in (3). The field and
+principal-quotient conditions giving a concrete producer of (TA), and
+the all-prime and right Jacobson specializations, follow below.
 
 ## 2. The local affine operations are right-sided
 
-Let $A$ be prime right Noetherian with an infinite central field and
-write $Q=Q(A)\cong M_s(D)$. For a finitely generated $A$-module $N$ put
+Let $A$ be prime right Noetherian and write $Q=Q(A)\cong M_s(D)$.
+For a finitely generated $A$-module $N$ put
 $V=N\otimes_AQ$ and $\rho_A(N)=\operatorname{length}_Q(V)/s$.
 A module with $V=0$ is called **Goldie-torsion**.
 No injectivity of $N\to V$ is assumed.
@@ -121,20 +132,17 @@ $J$. Since $BJ\subseteq B\cap J$, the ideal $J$ is essential as a
 right ideal. Goldie's essential-right-ideal criterion supplies a regular
 element $j\in J$. In particular, $JQ=Q$.
 
-The compression input is the
-[singular-tail torsion theorem](prime-affine-generation.md#2-torsion-compression-in-a-prescribed-coset):
-under the regular-principal-quotient hypothesis on $A$, every finitely
-generated Goldie-torsion module $C$, every $a\in C$, and every
-$0\ne e\in A$ admit $h\in C$ such that
+The sole compression input is (TA): every finitely generated
+Goldie-torsion module $C$, every $a\in C$, and every $0\ne e\in A$
+admit $h\in C$ such that
 
 $$
                  \operatorname{Ann}_A(C/(a+he)A)\ne0.               \tag{6}
 $$
 
-That theorem, including its compression proof, requires only right
-Noetherianity. We derive here the positive-rank affine consequence
-using only right denominators, retaining that principal-quotient
-hypothesis through (8).
+We derive its positive-rank affine consequence using only right
+denominators. The concrete singular-tail theorem supplying (6) under
+additional hypotheses is stated separately in Section 7.
 
 Suppose $0<t=\operatorname{length}_Q V<s$, fix $a\in N$ and a
 nonzero ideal $J$, and choose $j\in J$ regular. Choose orthogonal
@@ -210,26 +218,37 @@ $$
                     \min\{s,\operatorname{length}_Q V\}.           \tag{9}
 $$
 
-This assertion requires no principal-quotient dimension hypothesis.
-If $\operatorname{length}_QV\geq s$, choose a generator $v$ of a
-summand $Q_Q$ in $V$, clear a right denominator to write $v=nc^{-1}$,
-and put $u=nj\in NJ$. Then $u=vcj$ in $V$, so $uQ=vQ$.
-Semisimplicity gives a $Q$-linear map $p:V\to Q$ with $p(u)=1$.
-For $\alpha=p(a)$, the matrix $\alpha+z1_Q$ is invertible for all
-but at most $s$ central scalars $z\in k$. Indeed, singularity supplies
-a nonzero eigenvector with central eigenvalue $-z$ in the right
-$D$-space $D^s$. Eigenspaces for distinct central eigenvalues are
-independent, as applying the operator minus one eigenvalue to a
-shortest dependence shows; their total dimension is at most $s$.
-Choose an admissible $z$. Then $p((a+uz)Q)=Q$, while the cyclic
-module $(a+uz)Q$ is a quotient of $Q$, proving length exactly $s$.
+In fact (9) holds in every additive coset $a+(NJ)\sigma$ for a
+prescribed regular $\sigma\in A$, without (TA), a field, or a dimension
+hypothesis. Write $\bar n$ for the image of $n\in N$ in $V$.
+Every nonzero $A$-submodule $T$ of a $Q$-module is faithful: a nonzero
+ideal annihilating it would contain a regular element, which acts
+invertibly on the ambient module.
 
-If $0<\operatorname{length}_QV\leq s$, choose a cyclic generator
-$v$ of $V$ and obtain $u\in NJ$ with $uQ=V$ in the same way.
-For the surjection $f:Q\to V$, $f(1)=u$, choose $\beta$ with
-$f(\beta)=a$ and a central $z$ such that $\beta+z1_Q$ is invertible.
-Then $a+uz=f(\beta+z1_Q)$ generates $V$. If $V=0$, (9) is automatic.
-All these equalities involving localized elements take place in $V$.
+We first construct a rank-one separator. Given $0\ne v$ in a
+$Q$-module and $0\ne q\in Q$, there is $c\in A$ such that $cQ$ is
+simple and $vcq\ne0$. Right-clear a primitive idempotent to obtain
+$c_0=E_1t\in A$ with $t$ regular. The module $T=vAc_0A$ is nonzero,
+since otherwise the nonzero ideal $Ac_0A$ would kill $vA$. It is
+faithful. If $vac_0bq=0$ for all $a,b\in A$, right-clearing $q$ to
+$0\ne qd\in A$ would give a nonzero annihilator of $T$. Hence some
+$c=ac_0b$ works. The module $(ac_0)Q$ is a nonzero simple image of
+$c_0Q$, and $cQ$ is its nonzero submodule, so $cQ$ is simple.
+
+Start with any actual $y\in a+(NJ)\sigma$. Put $W=\bar yQ$ and
+$F:Q\to V$, $F(q)=\bar yq$. If
+$\operatorname{length}_QW<\min\{s,\operatorname{length}_QV\}$,
+choose $0\ne v_0\in\ker F$ and $u\in NJ$ with $\bar u\notin W$;
+such $u$ exists because $(NJ)Q=V$. Apply the separator in $V/W$
+to $\bar u+W$ and $q=\sigma v_0\ne0$. Set $b=uc\sigma\in(NJ)\sigma$
+and $B(q)=\bar bq$. Its image is simple, meets $W$ trivially, and
+$B(\ker F)=\bar bQ$, since $B(v_0)\notin W$. Thus
+$\bar bQ=(F+B)(\ker F)\subseteq\operatorname{im}(F+B)$ and
+$W\subseteq\operatorname{im}(F+B)$, giving
+$\operatorname{im}(F+B)=W\oplus\bar bQ$.
+Replacing $y$ by $y+b$ increases its cyclic length by one and stays
+in the prescribed coset. Finite repetition proves (9); if $V=0$ it
+is immediate. No injectivity of $N\to V$ or fractional lift is used.
 
 Finally, over a right bounded prime ring, every finitely generated
 Goldie-torsion module $C$ is unfaithful. The right annihilator of
@@ -237,8 +256,9 @@ each generator contains a regular element, is therefore essential,
 and contains a nonzero ideal $I_i$. The ordered product
 $I_1\cdots I_r$ is nonzero by primality and lies in every $I_i$.
 It kills all generators, and two-sidedness makes it kill $C$.
-The assertion includes $C=0$. In particular, faithful finitely
-generated modules over such a ring have positive rank.
+The assertion includes $C=0$ and supplies (TA) with $h=0$.
+In particular, faithful finitely generated modules over such a ring have
+positive rank.
 
 ## 3. Finite-dimensional factors and finite top-rank support
 
@@ -357,8 +377,8 @@ of ring to a quotient preserve the submodule lattices used here. ∎
 gives patch compactness of $Y$, a neighbourhood basis
 $V(P)\cap W(I)$ with $I\supsetneq P$, and patch continuity of
 $P\mapsto\rho_P(M)$ for finitely generated modules over right
-Noetherian rings. We prove that each $P\in X\cap\Sigma(M)$ has
-a patch neighbourhood $U_P\subseteq V(P)$ satisfying
+Noetherian rings. We prove that each $P\in X\cap\Sigma(M)$ with
+$d_X(P)<\infty$ has a patch neighbourhood $U_P\subseteq V(P)$ satisfying
 
 $$
  Q\in (U_P\cap X)\setminus\{P\}
@@ -442,15 +462,20 @@ $M/MQ$, since $M(H+Q)\subseteq MP+MQ=MQ$. Thus the neighbourhood
 misses $\Sigma(M)$. This includes $H=R$ when $M=MP$.
 Since $X$ is closed, $X\cap\Sigma(M)$ is patch-compact.
 
-If $M$ has $n$ generators, $0\leq\rho_P(M)\leq n$ by localizing
-a surjection $R^n\to M$. All costs lie in
-$\{0,\ldots,n+1+c\}$. Every cost on $X\cap\Sigma(M)$ is positive.
+If $b_X(M)=\infty$, (5) is immediate. Assume henceforth that
+$B=b_X(M)<\infty$. Every support height is then finite, so Section 4
+applies at every support centre. For each quotient $C$ of $M$, fibre
+surjections give $\Sigma(C)\subseteq\Sigma(M)$ and
+$h_P(C)\leq h_P(M)$, as in (19). Thus $b_X(C)\leq B$ with the same
+fixed $X$ and count branches; all its support costs lie in
+$\{0,\ldots,B\}$. Every cost on $X\cap\Sigma(M)$ is positive.
 The strict branch has positive count. Faithful FBN fibres have
 positive rank by Section 2. A remaining equality-branch cost zero
 would force $d_X(P)=0=\operatorname{Kdim}A_P$ and $\rho_P(M)=0$.
 The ring $A_P$ is then simple Artinian and has no nonzero rank-zero
 module, contradicting faithfulness. Thus nonempty support has a
-positive finite attained maximum $b_X(M)$.
+positive attained maximum $b_X(M)$. The same holds for every nonzero
+quotient with nonempty faithful support.
 
 Let $E(M)$ be its maximum-cost primes. Every neighbourhood in (15)
 meets $E(M)$ in at most its centre $P$. A finite subcover of the
@@ -471,9 +496,8 @@ In every remaining case, (9) removes exactly $s_P$ localized
 composition factors and decreases normalized rank by one. Both
 $\lceil u-1\rceil=\lceil u\rceil-1$ and
 $\lfloor u-1\rfloor+1=\lfloor u\rfloor$ decrease the selected
-count by one. Prime factors inherit right Noetherianity and the
-same infinite central field. The principal-quotient hypothesis,
-needed for (8), was imposed on every selected non-FBN factor;
+count by one. Prime factors inherit right Noetherianity. Assumption
+(TA), needed for (8), was imposed on every selected non-FBN factor;
 the FBN operation uses only (9) and right boundedness.
 Thus all local hypotheses hold.
 
@@ -529,19 +553,19 @@ cost was already at most $b_X(M)-1$ and cannot increase. Thus
 
 $$
                   b_X(M/xR)\leq b_X(M)-1
-                       \quad\text{if }b_X(M)\geq1.                 \tag{20}
+                       \quad\text{if }1\leq b_X(M)<\infty.         \tag{20}
 $$
 
 Only maximum-cost primes were treated. The support inclusion in (19)
 excludes new faithful primes, so this lowers the global invariant
 even when the rest of the spectrum is infinite.
 
-Finally, a nonzero finitely generated $M$ has a simple quotient $S$.
+Finally, a nonzero finitely generated module has a simple quotient $S$.
 A chain of proper submodules has proper union, since otherwise
 one member contains a finite generating set; Zorn's lemma supplies
 a maximal submodule. Its primitive annihilator
-$P=\operatorname{Ann}_R S$ belongs to $X$. The map $M\to S$
-factors through $M/MP$, whose annihilator is zero over $R/P$
+$P=\operatorname{Ann}_R S$ belongs to $\Pi(M)\subseteq X$. The map
+$M\to S$ factors through $M/MP$, whose annihilator is zero over $R/P$
 because its quotient $S$ is faithful. Thus $P\in X\cap\Sigma(M)$
 and its cost is positive. We have
 
@@ -550,7 +574,10 @@ $$
                                                                     \tag{21}
 $$
 
-Induct on the nonnegative integer $b_X(M)$. The base case is (21).
+Every quotient $C$ of the fixed $M$ satisfies
+$\Pi(C)\subseteq\Pi(M)\subseteq X$, so the same nonzero detection
+applies to $C$. Induct on the nonnegative integer cost within this
+quotient family, keeping $X$ fixed. The base case is (21).
 For positive $b_X(M)$, use (20), generate $M/xR$ with at most
 $b_X(M)-1$ elements by induction, lift them, and adjoin $x$.
 Every quotient is finitely generated, and all preceding arguments
@@ -559,7 +586,7 @@ apply with the same ring and spectrum. This proves (5). ∎
 ### Prescribed offsets and regular right tails
 
 The same bound permits prescribed offsets and right factors. Retain all
-hypotheses of Section 1, let $q\geq b_X(M)$, and prescribe
+hypotheses of Section 1, let $q\geq b_X(M)$ be an integer, and prescribe
 $\beta_1,\ldots,\beta_q\in M$ and $s_1,\ldots,s_q\in R$ whose
 images are regular in every $R/P$ with $P\in X$. Then there are
 $y_1,\ldots,y_q\in M$ such that
@@ -570,7 +597,7 @@ $$
 
 For $q=0$ the assertion is $M=0$. The additive set $Ms_j$ need not
 be an $R$-submodule. We prove the stronger one-step assertion that, if
-$b_X(M)>0$, every $\beta\in M$ and such $s$ admit
+$0<b_X(M)<\infty$, every $\beta\in M$ and such $s$ admit
 
 $$
  x\in\beta+Ms,\qquad b_X(M/xR)\leq b_X(M)-1.                       \tag{T2}
@@ -579,12 +606,8 @@ $$
 Only the local selection and finite fusion in Section 5 change.
 Use the notation $A,Q,N,V$ of Section 2, a nonzero ideal $J$ of $A$,
 a regular $j\in J$, and the image $s$ of the prescribed factor.
-The maximal localized cyclic length in (9) can be selected in every
-additive coset $\beta+(NJ)s$: if $v=nc^{-1}$ generates the chosen
-maximal cyclic summand, use $u=njs$. Its localized span is still
-$uQ=vQ$, since $c,j,s$ are units in $Q$. The same finite central
-pencil therefore selects the required cyclic length without leaving
-$\beta+(NJ)s$.
+The rank-one exchange proving (9) already selects maximal localized
+cyclic length in every additive coset $\beta+(NJ)s$.
 
 For a non-FBN factor with $0<t=\operatorname{length}_QV<s_Q$,
 write $Q=M_{s_Q}(D)$ and choose orthogonal primitive idempotents
@@ -633,9 +656,9 @@ After the quotient becomes zero, additional slots are arbitrary.
 ## 6. All primes and right Jacobson primes
 
 The **classical dimension** $\operatorname{cldim}R$ is the supremum
-of the lengths of finite chains in $Y$. If it is finite, take $X=Y$.
-Then $d_Y(P)=\operatorname{cldim}(R/P)$. Under the principal-quotient
-hypothesis at every non-FBN prime factor, (5) gives the all-prime
+of the lengths of finite chains in $Y$, allowing infinity. Take $X=Y$;
+then $d_Y(P)=\operatorname{cldim}(R/P)$. Under (TA) at every non-FBN
+prime factor, (5) gives the all-prime
 bound with a ceiling whenever $R/P$ is right FBN or has finite
 integer module dimension equal to $\operatorname{cldim}(R/P)$,
 and the strict count otherwise.
@@ -683,9 +706,9 @@ $$
 $$
 
 Write $\operatorname{Jdim}_r$ for chain dimension on this spectrum.
-When it is finite, $X=\operatorname{JSpec}_r(R)$ is admissible and
+Then $X=\operatorname{JSpec}_r(R)$ is admissible and
 $d_X(P)=\operatorname{Jdim}_r(R/P)$ for $P\in X$. Subject only to
-the principal-quotient assumptions at its non-FBN factors, (5) gives
+(TA) at its non-FBN factors, (5) gives
 
 $$
  \mu_R(M)\leq
@@ -698,11 +721,12 @@ $\operatorname{Kdim}(R/P)=\operatorname{Jdim}_r(R/P)$. Right primitive
 ideals have not been replaced by maximal two-sided ideals, and no
 identification with a central Jacobson spectrum is assumed.
 
-To compare with the all-prime bound when classical dimension is
-finite, put $\delta(P)=\operatorname{cldim}(R/P)$ and let $H_P$
-be the all-prime count in (3), with height $\delta(P)$. At $P\in X$,
+More generally, compare two patch-closed detectors $X\subseteq Z$ of
+$\Pi(M)$. Put $\delta(P)=d_Z(P)$ and let $H_P$ be the count in (3)
+computed with $Z$. At $P\in X$,
 $d_X(P)\leq\delta(P)$. If these heights agree, their counts agree.
-If $d_X(P)<\delta(P)$, the integer height gap is at least one,
+If $\delta(P)=\infty$, the cost comparison is immediate. Otherwise,
+if $d_X(P)<\delta(P)$, the integer height gap is at least one,
 whereas $h_P-H_P\leq1$, since both counts lie between
 $\lceil\rho_P\rceil$ and $\lceil\rho_P\rceil+1$. Therefore
 
@@ -710,12 +734,40 @@ $$
                     h_P(M)+d_X(P)\leq H_P(M)+\delta(P).             \tag{25}
 $$
 
-Taking suprema over the smaller faithful support shows that the
-bound on $X$, including (24), is at least as strong as the all-prime
-bound. It also improves the bound in (22): for that comparison both
-the selected count and the height can only decrease.
+Taking suprema gives $b_X(M)\leq b_Z(M)$. For $Z=Y$, this shows
+that (24), or any other admissible detector bound, is at least as
+strong as the all-prime bound. It also improves the bound in (22):
+for that comparison both the selected count and the height can only
+decrease.
+
+In particular the canonical module detector
+$X_M=\overline{\Pi(M)}^{\mathrm{patch}}$ lies in $X\cap\Sigma(M)$:
+every simple quotient is faithful over its prime factor, so
+$\Pi(M)\subseteq\Sigma(M)$, and both containing sets are patch-closed.
+Thus $\mu_R(M)\leq b_{X_M}(M)\leq b_X(M)$. The theorem on $X_M$
+needs (TA) only at its own non-FBN factors. This detector stays fixed
+through the quotient induction; no hypotheses are inferred outside it.
 
 ## 7. Finite ambient dimension and filtered applications
+
+**Concrete local producer corollary.** The theorem holds if each selected
+non-FBN factor $A_P$ contains an infinite central field of its own and
+each nonzero regular principal quotient $A_P/aA_P$ has finite integer
+right Gabriel–Rentschler dimension. The
+[singular-tail torsion theorem](prime-affine-generation.md#2-torsion-compression-in-a-prescribed-coset)
+supplies (TA) at each such factor. Its proof requires only right
+Noetherianity together with these field and principal-quotient hypotheses.
+The fields need not agree or lift to $R$. Selected FBN factors require
+neither a field nor a principal-quotient condition.
+
+Another sufficient producer is a simple right Noetherian domain $A$ in which
+every $A/dA$ with $d\ne0$ has finite length. Its nonzero elements
+form a regular full right Ore set, where full means $AeA=A$ for every
+nonzero $e$. Thus the
+[field-free finite-length torsion theorem](relative-full-ore-2026-10-30.md#31-finite-source-selection-without-a-central-field)
+gives $C=(x+he)A$ for every finitely generated Goldie-torsion $C$,
+every $x\in C$ and every nonzero $e\in A$, and therefore (TA), without
+a field hypothesis.
 
 **Corollary.** A right Noetherian ring containing an infinite central
 field and having finite integer right Gabriel–Rentschler dimension
@@ -765,9 +817,9 @@ affine requirements.
 
 ## 8. Classical formula comparisons and simple factors
 
-For a commutative Noetherian ring containing an infinite field and of
-finite classical dimension, take $X=Y$. Every prime factor is right FBN.
-The Goldie
+For any commutative Noetherian ring, take $X=Y$. Every prime factor is
+right FBN, so the local absorption assumptions are vacuous in arbitrary
+characteristic, including finite and mixed characteristic. The Goldie
 quotient is $\kappa(P)=\operatorname{Frac}(R/P)$ and the normalized
 rank is the integer $\dim_{\kappa(P)}(M\otimes_R\kappa(P))$.
 A finite module over the domain $R/P$ is faithful exactly when
@@ -784,12 +836,14 @@ $$
  [\dim_{\kappa(P)}(M\otimes_R\kappa(P))+\dim(R/P)].                   \tag{26}
 $$
 
-If right Jacobson dimension is finite, that specialization uses its
-chain height and the same local count. These formula identifications
-retain the present theorem's hypotheses; they do not assert all
-classical versions under their original weaker hypotheses.
+The right Jacobson specialization uses its chain height and the same
+local count. Neither formula needs bounded height outside the support:
+a finite value of its displayed supremum suffices for a finite bound,
+even if the ambient prime spectrum has unbounded height. An infinite
+supremum gives only the trivial bound.
 
-When $R$ has finite integer right module dimension, put
+Under the theorem's local hypotheses, when $R$ has finite integer right
+module dimension, put
 $m_P=\operatorname{Kdim}(R/P)$ and $\delta(P)=\operatorname{cldim}(R/P)$.
 Then $\delta(P)\leq m_P$. If they agree, the all-prime count is a
 ceiling. If they differ, the integer difference pays for the possible
@@ -808,10 +862,11 @@ number of generators and asserts no corresponding stable refinement.
 Classical prime-chain height has not been substituted for module
 Krull dimension in Stafford's theorem.
 
-For a simple non-Artinian right Noetherian ring with the field and
-principal-quotient hypotheses, the only prime is zero and its height
-is zero. Such a ring is not right FBN: otherwise each regular element
-would generate an essential right ideal containing a nonzero ideal,
+For a simple non-Artinian right Noetherian ring satisfying (TA), for
+example under the concrete producer hypotheses of Section 7, the only
+prime is zero and its height is zero. Such a ring is not right FBN:
+otherwise each regular element would generate an essential right ideal
+containing a nonzero ideal,
 hence the whole simple ring. All regular elements would be units,
 making the ring equal to its simple Artinian Goldie quotient.
 Nor can its module dimension be zero, since dimension zero is
@@ -839,10 +894,11 @@ The finite-cover method, the FBN local-constancy input, and their
 generation applications are classical and attributed above.
 The lower-rank ordinary-annihilator compression in (6)–(8) and
 the finite top-rank support argument supply the additional local
-operations used here. This written theorem does not remove the
-regular-principal-quotient hypothesis at selected non-FBN factors
-or the infinite-central-field hypothesis, extend the induction to
-arbitrary ordinal heights, or prove fixed-last-source deletion or
-marked projective comparison. Human review, formal verification,
+operations used here. The abstract theorem assumes (TA); it does not
+prove it for arbitrary non-FBN factors or remove the field and
+regular-principal-quotient hypotheses from the singular-tail producer.
+Extended chain suprema do not constitute an induction on arbitrary
+ordinal heights. No fixed-last-source deletion or marked projective
+comparison is proved. Human review, formal verification,
 agreement between a formal and written statement, and historical
 originality remain separate questions.
