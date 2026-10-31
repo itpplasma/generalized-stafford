@@ -1192,6 +1192,14 @@ affine source nor exact interpolation. The remaining input is an integral
 affine family escaping the exceptional set after its target is fixed, or a
 bound available before denominator preparation; this choice remains open.
 
+[Exact cyclicity descent](docs/centroid-source-boundary.md#5-cyclicity-after-a-field-extension-need-not-descend)
+is false even for finite-centre, non-right-FBN domains that remain prime
+and right Noetherian after every coefficient-field extension. An explicit
+Goldie-torsion module needs two generators over the original ring but becomes
+cyclic after extending coefficients from F_3 to F_9. Its ordinary two-sided
+annihilator is nonzero, so this refutes neither (TA) nor descent restricted
+to faithful residual modules.
+
 [The noncentral localization boundary](docs/noncentral-localization-boundary.md)
 shows that no full right Ore localization of U(sl_2(k)), the enveloping
 algebra of the three-dimensional special linear Lie algebra over a

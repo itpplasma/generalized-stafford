@@ -2293,3 +2293,31 @@ nodes:
       whole Ext group commutes with localization or that a lift exists.
     depends_on: [gst-finite-presentation-lift-criterion]
     source: projection-lifting-descent.md#4-central-local-global-lifting-for-one-fixed-endomorphism
+  - id: gst-finite-centre-cyclicity-descent-boundary
+    statement: >-
+      Let k=F_3, P=k[x^(+/-1),y^(+/-1)], sigma(x)=x^2y, sigma(y)=xy,
+      and R=P[t;sigma][s;tau], with tau restricted to P equal to sigma
+      and tau(t)=t. This is a prime right Noetherian domain with centre k,
+      right Gabriel-Rentschler Krull dimension at most four, and not right
+      fully bounded Noetherian: the proper essential right ideal (x-1)R
+      contains no nonzero two-sided ideal. Every coefficient-field extension
+      of R is again a prime right Noetherian domain of dimension at most
+      four; all nonzero regular principal quotients therefore have finite
+      integer dimension. Let pi:R->A=k[u,v]/(u^2+v^2-1) send x,y to 1
+      and t,s to u,v. The module M=(u-1,v) in A, acted on through pi,
+      is finitely generated Goldie-torsion, killed by the regular x-1,
+      and has Ann_R(M)=ker pi nonzero. For K=F_9=k(i), i^2=-1, putting
+      z=u+iv gives A tensor_k K=K[z,z^(-1)] and M tensor_k K=(z-1).
+      A hypothetical principal generator of M over A would have the form
+      c z^n(z-1), c in K nonzero and n an integer. Galois invariance forces
+      z^(2n+1)=-c^2, impossible for integer n.
+      Hence mu_R(M)=2 whereas mu_(R tensor_k K)(M tensor_k K)=1, also
+      after further extension to the algebraic closure. This refutes
+      unrestricted exact cyclicity descent despite geometric primeness,
+      Noetherianity and finite centre. M is infinite-dimensional over k,
+      outside classical finite-dimensional cyclicity-descent hypotheses.
+      Every quotient of M is already ordinarily unfaithful, so neither
+      torsion absorption nor descent for faithful residual modules is
+      refuted; no simple-ring or originality conclusion follows.
+    depends_on: []
+    source: centroid-source-boundary.md#5-cyclicity-after-a-field-extension-need-not-descend

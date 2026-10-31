@@ -220,3 +220,96 @@ descent. The remaining selection condition is an integral affine family
 rich enough to avoid the exceptional set after its target is fixed, or a
 bound fixed before denominator preparation. No unrestricted torsion
 absorption or failure of a particular recursive output is established here.
+
+## 5. Cyclicity after a field extension need not descend
+
+Finite generation over a finite-centre prime Noetherian ring does not make
+cyclicity descend from a field extension. The module below already has a
+nonzero ordinary two-sided annihilator: it refutes neither torsion absorption nor descent
+restricted to faithful residual modules. Write $\mu_S(N)$ for the least
+number of generators of a right $S$-module $N$.
+
+Let $k=\mathbb F_3$, $P=k[x^{\pm1},y^{\pm1}]$, and define
+
+$$
+ \sigma(x)=x^2y,\quad \sigma(y)=xy,\qquad
+ R=P[t;\sigma][s;\tau],\quad \tau|_P=\sigma,\quad\tau(t)=t.
+$$
+
+The convention is $ta=\sigma(a)t$ and $sb=\tau(b)s$; in particular
+$st=ts$. The exponent matrix $B=\begin{pmatrix}2&1\\1&1\end{pmatrix}$
+has determinant one, so both twists are automorphisms. Leading terms and
+the skew-polynomial Noetherian theorem make $R$ a right Noetherian domain,
+hence prime. Its right Gabriel–Rentschler Krull dimension is at most four:
+[Goodearl–Lenagan (1984), printed p.112](https://msp.org/pjm/1984/114-1/pjm-v114-n1-p06-s.pdf)
+bounds each automorphic skew-polynomial extension by the coefficient-ring
+dimension plus one, starting here with $\operatorname{Kdim}P=2$.
+Thus every nonzero regular principal quotient has finite integer dimension.
+
+To compute the centre, write an element uniquely as
+$\sum_{i,j\ge0}p_{ij}t^is^j$, with $p_{ij}\in P$. Commutation with $x$
+gives $p_{ij}(\sigma^{i+j}(x)-x)=0$. The eigenvalues of $B$ are
+$(3\pm\sqrt5)/2$, so no nonzero power fixes a nonzero exponent vector.
+Only $i=j=0$ remains. A central element in $P$ is $\sigma$-invariant;
+its finite exponent support must be permuted by $B$, hence is contained
+in zero. Therefore $Z(R)=k$. Exponents here are integers, not residues
+modulo three.
+
+Membership in $E=(x-1)R$ is coefficientwise divisibility by $x-1$, so
+$E$ is proper. It is essential: any two nonzero right ideals in a right
+Noetherian domain meet. Indeed, $aR\cap bR=0$ would
+make $bR,abR,a^2bR,\ldots$ an infinite direct sum, a contradiction.
+If a two-sided ideal $I\subseteq E$ contains $\sum p_{ij}t^is^j$, then
+$t^nI\subseteq E$ forces $\sigma^{-n}(x-1)\mid p_{ij}$ for every $n\ge0$.
+These binomials are irreducible in the Laurent unique-factorization domain
+$P$, because their exponent vectors are primitive. They are pairwise
+nonassociate: association would give $B^m(1,0)=\pm(1,0)$ for some $m\ne0$,
+which the eigenvalues exclude. Thus all $p_{ij}=0$ and $I=0$.
+So $R$ is not right bounded, hence not right fully bounded Noetherian
+(right FBN). The same construction over any field extension remains a
+prime right Noetherian domain of dimension at most four; in particular
+this holds over $\mathbb F_9$ and $\overline{\mathbb F}_3$.
+
+There is a surjection $\pi:R\to A=k[u,v]/(u^2+v^2-1)$ sending
+$x,y$ to $1$ and $t,s$ to $u,v$: augmentation $P\to k$ is
+$\sigma$-invariant. Put $M=(u-1,v)\subseteq A$, with action through $\pi$.
+The nonzero regular element $x-1$ annihilates $M$, so
+$M\otimes_R Q(R)=0$, where $Q(R)$ is the classical quotient division ring:
+$m\otimes q=m(x-1)\otimes(x-1)^{-1}q=0$. Thus $M$ is Goldie-torsion.
+
+Put $K=\mathbb F_9=k(i)$ with $i^2=-1$, and use subscripts $K$ for
+extension of scalars from $k$ to $K$. For $z=u+iv$ one has
+
+$$
+ A_K=K[z,z^{-1}],\qquad
+ u=\frac{z+z^{-1}}2,\quad v=\frac{z-z^{-1}}{2i},\qquad M_K=(z-1).
+$$
+
+The inverse formulas follow from $(u+iv)(u-iv)=1$. For the ideal equality,
+$z-1=(u-1)+iv$, while $u-1=(z-1)^2/(2z)$ and
+$v=(z-1)(z+1)/(2iz)$. Faithful field extension embeds $A$ in this Laurent
+domain, so $A$ is a domain. If $M=gA$, then over $K$ necessarily
+$g=cz^n(z-1)$ for $c\in K^\times$, $n\in\mathbb Z$. The nontrivial
+Galois automorphism sends $c$ to $c^3$ and $z$ to $z^{-1}$, but fixes $g$.
+Cancelling $z-1$ gives $z^{2n+1}=-c^2$, impossible in a Laurent polynomial
+ring. Hence $M$ is not principal. Since $\pi$ is onto,
+$\mu_R(M)=2$, whereas $\mu_{R_K}(M_K)=1$, also after further extension
+to the algebraic closure.
+
+This nonzero ideal is faithful over the domain $A$, so
+$\operatorname{Ann}_R M=\ker\pi\ne0$. Its two-generator cost lies on the
+proper commutative prime quotient $A$, despite $Z(R)=\mathbb F_3$.
+Every quotient of $M$ is already annihilated by $\ker\pi$; torsion absorption
+therefore asks for no further reduction here. Generation over that quotient
+is a separate part of [stratified generation](stratified-generation.md#1-the-theorem).
+
+[Lenstra, Section 5, printed pp.16–19](https://arxiv.org/pdf/1703.07273)
+assumes finite-dimensional modules over the base field on p.16; descending
+cyclicity is on p.17, and Noether–Deuring summand descent on pp.18–19.
+For right modules apply the source to the opposite algebra. Here $A$ is
+infinite-dimensional over $k$, as its extension is a Laurent polynomial ring,
+and multiplication by a nonzero element of $M$ embeds $A$ in $M$.
+Finite generation over $R$ does not supply that missing dimension hypothesis.
+Likewise [central excision for a fixed lift](projection-lifting-descent.md#4-central-local-global-lifting-for-one-fixed-endomorphism)
+solves a fixed linear equation; it does not descend the nonlinear choice of
+a module generator under a field extension.
