@@ -2,15 +2,16 @@
 
 ## Compact abstract entry point
 
-The [compact simple-ring proof](compact-simple-ring-proof-2026-10-31.md)
+The [direct-quotient simple-ring proof](direct-quotient-descent-2026-10-31.md)
 now gives a broader entry point to this dossier. If R is simple right
 Noetherian over an infinite central field, d is regular, and R/dR has finite
 integer right Krull dimension, then for every nonzero a and every B,
 
     1=dU+(B+Ha)dV.
 
-The proof keeps d fixed and uses finite torsion-category strata, an activated
-pencil and an explicit colon subquotient. It proves the singular-tail case
+The proof keeps d fixed and uses finite torsion-category strata and ordinary
+scalar pencils. Its auxiliary quotient directly supplies the dimension bound,
+so no colon comparison or activated-pencil lemma is needed. It proves the singular-tail case
 internally. No filtration or symbol-domain assumption is needed for this
 abstract statement. The [filtered lattice comparison](core-audit-2026-10-31.md#2-an-elementary-filtered-dimension-comparison)
 supplies its finiteness hypothesis even when the actual symbols have zero

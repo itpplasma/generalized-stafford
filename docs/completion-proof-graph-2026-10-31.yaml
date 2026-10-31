@@ -11,12 +11,12 @@ nodes:
     status: inherited_categorical_input_reread
     scope: regular Ore torsion category, finite critical filtrations, exact dimension quotients and section functors
   - id: compact-simple-ring-affine
-    source: compact-simple-ring-proof-2026-10-31.md
+    source: direct-quotient-descent-2026-10-31.md
     status: complete_written_proof_with_scoped_model_cross_review
     depends_on: [torsion-finite-strata]
     inputs: [simple right Noetherian ring, infinite central field, regular anchor d, finite integer Kdim(R/dR)]
     affine_tail: any nonzero element, possibly singular
-    mechanisms: [escape, finite pencils, singular prime separator, colon subquotient, fixed-anchor two-call induction]
+    mechanisms: [escape, ordinary finite pencils, singular prime separator, direct auxiliary quotient, fixed-anchor two-call induction]
     excludes: [singular anchors, arbitrary finite centres, arbitrary ordinal anchor dimension]
   - id: filtered-finite-dimension-adapter
     source: core-audit-2026-10-31.md

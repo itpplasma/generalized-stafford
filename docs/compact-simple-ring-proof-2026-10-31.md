@@ -1,5 +1,11 @@
 # A fixed-anchor Stafford theorem for simple rings
 
+The [direct-quotient proof](direct-quotient-descent-2026-10-31.md) now proves
+the same theorem more briefly. It uses the auxiliary quotient directly and
+ordinary scalar pencils, removing the colon comparison and activated-pencil
+lemma. This earlier complete proof is retained for its explicit interfaces
+and consequences; its theorem has not been withdrawn.
+
 31 October 2026. This is a written proof, not a Lean verification or a
 historical-priority claim. All modules are right modules. An element is
 regular if multiplication on either side is injective. Krull dimension means

@@ -18,17 +18,20 @@ The current completion record is [completion audit](docs/completion-audit-2026-1
 
 ### 2.1 Compact simple-ring theorem and filtered specializations
 
-The [compact proof](docs/compact-simple-ring-proof-2026-10-31.md) treats a
+The [direct-quotient proof](docs/direct-quotient-descent-2026-10-31.md) treats a
 simple right Noetherian ring R over an infinite central field. For a regular
 anchor d with finite integer Kdim(R/dR), every nonzero affine tail a and
 every offset B admit
 
     1 = d U + (B + H a) d V.
 
-The compact proof establishes the singular-tail case internally, using a
-prime-ring separator while retaining the regular anchor. Its complete
-argument is approximately 1,600 words, with named standard categorical
-inputs. The [core audit](docs/core-audit-2026-10-31.md) gives the separate
+The proof establishes the singular-tail case internally, using a prime-ring
+separator while retaining the regular anchor. The auxiliary quotient itself
+supplies the next dimension bound; ordinary pencils suffice. The colon
+comparison and activated-pencil lemma of the [previous compact proof](docs/compact-simple-ring-proof-2026-10-31.md)
+are unnecessary. The complete argument, including its infinite-centre
+intrinsic extension, is approximately 1,150 words, with named standard
+categorical inputs. The [core audit](docs/core-audit-2026-10-31.md) gives the separate
 filtered adapter and details the older full-Ore/intrinsic interfaces.
 If every regular principal quotient has finite integer dimension, every
 finite Goldie-torsion module is cyclic and every right ideal is two-generated.
