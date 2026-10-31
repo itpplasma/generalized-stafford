@@ -10,7 +10,7 @@ The programme has a common scalar-compression mechanism, a simple-ring same-divi
 
 **Written proof is not the same as independent verification.** The current pass added separate model audits and cross-reviews of the core, intrinsic, and elementary geometric arguments. Their exact scopes are in [core audit](docs/core-audit-2026-10-31.md), [intrinsic extension](docs/universal-frontier-audit-2026-10-31.md), and [geometric audit](docs/geometric-audit-2026-10-31.md). The matrix-residue cancellation proof and its Artinian exchange interface were also reread in this pass. These checks are not human review or a new Lean proof. No historical priority or publication claim follows.
 
-**Unrestricted torsion absorption (TA), unrestricted C1, and arbitrary-ordinal intrinsic descent are NOT proved.** All anchors in the explicit intrinsically nonfinite Nagata differential example are now covered by a separate finite-stage theorem. Rank-one cancellation and unconditional gluing at locally minimal marked width are FALSE in general: see Section 5.
+**Unrestricted torsion absorption (TA), unrestricted C1, and exact compression at arbitrary ordinal dimension are NOT proved.** All anchors in the explicit intrinsically nonfinite Nagata differential example are now covered by a separate finite-stage theorem. Rank-one cancellation and unconditional gluing at locally minimal marked width are FALSE in general: see Section 5.
 
 The current completion record is [completion audit](docs/completion-audit-2026-10-31.md). The new dependency inventory is [completion proof graph](docs/completion-proof-graph-2026-10-31.yaml); the original [core graph](docs/proof-graph.yaml) retains its own scope.
 
@@ -131,7 +131,7 @@ arbitrary Noetherian ring admits eligible stages.
 ### 2.6 Field-free affine extraction at arbitrary ordinal dimension
 
 The [affine ordinal-length theorem](docs/affine-ordinal-length-2026-10-31.md)
-proves a new-to-this-dossier refinement of Brookfield's classical maximal-length
+proves a refinement, added in this pass, of Brookfield's classical maximal-length
 cyclic-submodule argument. For every finitely generated Goldie-torsion module C
 over ANY nonzero simple right Noetherian ring, every x in C and every nonzero a,
 there is h in C such that
@@ -163,6 +163,40 @@ of ordinal arithmetic, finite termination, multiplication order, faithful
 sections and integral witness selection. The small PBW checker passes its
 ordered identities and four negative controls. No Lean build, human review,
 or historical-priority claim is supplied by this result.
+
+### 2.7 Finite critical-factor reduction and countable counterexamples
+
+The [critical-factor theorem](docs/cyclic-critical-reduction-2026-10-31.md)
+gives an exact finite architecture for the unrestricted problem. For a fixed
+nonzero simple right Noetherian ring R, the full scalar identity is equivalent
+to the zero-offset test
+
+    I contains a regular element, R/I is nonzero critical, t!=0
+        ==> exists H: I+HtR=R.
+
+The module R/I is ALREADY CYCLIC. This asks for a generator in a prescribed
+source image, not ordinary cyclicity. Every finite Goldie-torsion module
+has a finite filtration with cyclic critical factors, and the ordered
+extension formula z=c+ka, zb=kab assembles these tests into full affine
+compression. ACC makes this assembly finite even at arbitrary ordinal
+dimension. There is no remaining independent transfinite-termination gate
+in THIS architecture; the critical source test itself remains UNPROVED.
+
+A separate theorem proves the prime TA analogue, replacing equality by
+nonzero ideal containment and keeping the ordered annihilator product IJ.
+Any actual failure of a critical source test gives an actual failure of
+the original scalar target with B=0 and ANY regular d in I. The note also
+proves an A_1 counterexample to requiring the successful source to come
+from an idealizer endomorphism; that is not a target counterexample.
+
+The [countable-reflection theorem](docs/countable-counterexample-reflection-2026-10-31.md)
+shows that any simple-ring or prime-TA counterexample has a countable
+counterexample subring with the same d,a,B, preserving right Noetherianity,
+regularity, and the exact centre when it is finite. Its finitely generated modules have
+countable ordinal dimension. The proof supplies right-ideal contraction
+and additional witnesses for failure of TA; arbitrary subring restriction
+would not suffice. Neither theorem supplies a finite integer dimension
+bound, a critical source certificate, or an unrestricted counterexample.
 
 ## 3. Completed corollaries and geometric certificates
 
@@ -266,7 +300,14 @@ All-divided-power results in characteristic p are not statements about ordinary 
 
 ## 5. Exact remaining frontier and false targets
 
-**Open U1: arbitrary-prime TA and unrestricted C1.** The first missing implication is a scalar certificate dR+HadR containing a nonzero two-sided ideal for arbitrary non-FBN prime factors, with the required regular anchor and nonzero tail. Existing field/intrinsic-dimension/coordinate producers do not supply it in full generality. The completed global assembly is conditional on that local input.
+**Open U1: arbitrary-prime TA and unrestricted C1.** The first unsupported
+input in the new finite architecture is the cyclic-critical source test of
+Section 2.7. For simple R it asks I+HtR=R; for prime R it asks for a nonzero
+two-sided ideal inside I+HtR, whenever I contains a regular element and
+R/I is critical. Existing field/intrinsic-dimension/coordinate producers do
+not supply it in full generality. Its proved finite assembly is equivalent
+to the original regular-anchor scalar criterion, including singular tails
+and arbitrary offsets. No critical source assumption is silently asserted.
 
 **Open U2: exact transfinite intrinsic descent and finite-centre activation.**
 Section 2.6 now gives field-free affine extraction of full ordinal length
@@ -310,6 +351,11 @@ six defining relations, 64 generator-triple associativity controls and four
 rejected incorrect-order/certificate controls passed. The proof of the
 universal ordinal-length result is the written argument, independently
 model-audited, not the finite checker.
+
+The cyclic-critical equivalences and countable-reflection construction
+also received separate model audits of their actual arguments. They are
+written results, not new Lean endpoints. The scalar target and prime TA
+remain open; no universal proof or target counterexample was committed.
 
 The new full certificate command is:
 

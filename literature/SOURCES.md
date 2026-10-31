@@ -1020,3 +1020,18 @@ Goodearl--Warfield appendix endpoint, were checked in this pass, but the
 complete texts were not newly accessible through those endpoints. Their
 older recorded primary-source audits above are retained with their dates;
 metadata or a paywalled preview is not recorded as a fresh full-text read.
+
+The [cyclic-critical reduction](../docs/cyclic-critical-reduction-2026-10-31.md)
+uses only the classical critical-submodule existence theorem and ACC for
+its finite filtration. A recent primary use of that existence fact is
+K. A. Brown, P. A. A. B. Carvalho and J. Matczuk, *Critical and injective
+modules over skew polynomial rings*, J. Pure Appl. Algebra 227 (2023),
+107441, introductory Section 1.2:
+<https://eprints.gla.ac.uk/299319/2/299319.pdf>.
+The source cites McConnell--Robson Lemma 6.2.10. The new note includes the
+minimal-dimension/deviation proof and the complete extension calculation;
+the cited critical theory supplies no prescribed-tail generation theorem.
+The countable-reflection note is a direct witness-closure construction in
+the style of elementary-substructure arguments. Its precise simple and TA
+applications are proved there; no originality of the general closure
+method is claimed.
