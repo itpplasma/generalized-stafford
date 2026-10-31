@@ -52,6 +52,28 @@ The upper bounds retain their upstream proof dependencies. The lower stable-rang
 
 ## 3. Completed corollaries and geometric certificates
 
+### Independent constructive branch now incorporated
+
+The commits after the previous consolidation supplied a separate short proof
+route. [Primitive polynomial compression](docs/primitive-polynomial-compression-2026-10-31.md)
+proves explicit exponent-separated cyclic generators over every commutative
+Q-algebra. [One-shot induced-bundle splitting](docs/one-shot-induced-bundle-splitting-2026-10-31.md)
+uses it to split an induced rank-r bundle as R^(r-1)+I and to give two
+generators of the residual projective ideal. This route does not consume
+the universal filtered theorem, arbitrary-prime TA, relative rank exchange,
+or the arbitrary-coefficient generator theorem.
+
+[Three-shear completion](docs/commutator-completion-2026-10-31.md) completes
+every central unimodular row of length at least three over A_1(C), for any
+commutative ring C, using inverse matrices of operator order at most four.
+The formula is functorial in the row and its specified Bezout witness.
+[The classical-limit note](docs/semiclassical-frame-boundary-2026-10-31.md)
+proves that a genuinely nonclassical frame cannot extend regularly across
+hbar=0; the displayed construction has poles of order at most four after
+inverting hbar. Positive-metric finite-order unitary maps have order zero.
+These conclusions have direct algebraic proofs; no claim of optimal frame
+order or historical priority is made.
+
 - [x] Write the compact Bellamy and module-theoretic deductions with exact hypotheses.
 - [x] Supply relative splitting and cancellation in the division-residue case.
 - [x] Extend cancellation to matrix residues and fibrewise lower bounds, including arbitrary Azumaya Weyl coefficients.
@@ -60,10 +82,13 @@ The upper bounds retain their upstream proof dependencies. The lower stable-rang
 - [x] Establish the general-manifold forward application: stably equivalent bundles of rank >=2 become equivalent by finite differential matrices after one auxiliary Weyl pair. Differentiation is in the auxiliary variable; no pointwise frame, unitary map, or PDE-order preservation is asserted.
 - [x] Give an explicit rank-one operator ideal carrying the Bott second Chern class, independent of universal Stafford inputs.
 - [x] Expand and verify the entire order-six Bott projector square, including a negative control.
+- [x] Display two explicit Bott ideal generators, of orders zero and 46, with an exact polynomial-anchor certificate; see [two generators](docs/two-bott-generators-2026-10-31.md).
+- [x] Give a universal order-four central-row completion, with explicit inverse and coefficient-base-change formulas.
+- [x] Prove induced-bundle splitting and positive-rank K0 realization independently of the general cancellation/localization package.
 - [x] Replace the impossible unrestricted rank-one cancellation target by an explicit counterexample.
 - [ ] Independent review of the new proof compositions and of their exact upstream interfaces.
 - [ ] Full historical comparison and paper-to-Lean correspondence for the new scope.
-- [ ] Efficient general construction, uniform order bounds, and two EXPLICIT generators of the Bott ideal (four are currently displayed).
+- [ ] Efficient general construction and useful order bounds beyond the completed central-row and explicit Bott cases.
 
 [Relative Serre splitting](docs/relative-serre-splitting-2026-10-31.md), [division-residue cancellation](docs/relative-cancellation-2026-10-31.md), and [Weyl stable range](docs/weyl-stable-range-2026-10-31.md) remain valid scoped predecessors. Their statements withholding matrix-residue or varying-rank results describe those proofs, not an open gap after Section 2.3.
 
@@ -101,8 +126,19 @@ The new full certificate command is:
 
     python3 research/verify_bott_full_certificate.py
 
+A fresh replay on 31 October also passed
+`verify_short_completion.py`, `verify_bott_two_generators.py`,
+`verify_bott_stabilization.py` and `check_relative_full_ore.py`.
+The latter reports 1,052 exact assertions. The sphere completion checker
+verifies both inverse products, tangency and projector reconstruction at
+order four. The two-generator checker verifies the polynomial anchor,
+annihilator divisibility, exponent stride and displayed orders; generation
+still uses the written polynomial cyclic-column theorem. Relevant negative
+controls were rejected. These are scoped finite checks, not universal proofs.
+
 It uses Python 3.10+, SymPy, and a GCC/Clang-compatible C++17 compiler. The committed Python and C++ blob hashes were matched to the locally replayed sources. All 208 coefficients in f^2-f vanished exactly; 12,653 coefficient monomials were expanded and denominators cleared by 48. The intentionally corrupted projector was rejected. Arithmetic overflow is an ERROR, not a successful verification. The original scalar/Chern and sphere checkers were also replayed successfully. This proves finite identities, not universal theorem statements.
 
 No new Lean build or repository-wide CI was run. The latest checked formal-repository head remains `5c92c4d014bbe4148e024e345ef73b5fc60767c5`; consult that repository for its independently scoped endpoints and correspondence records. Do not infer formal coverage of these new files from predecessor builds or Git signatures.
 
 Next mathematical review should follow the dependency edges in the completion graph: the exact finite-family exchange premise, opposite torsion input, transverse-column construction, and nonflat good-open descent. Next novelty review should compare Stafford's 1977/1978/1981 work, Warfield/Goodearl, Bass/Serre, and constructive Stafford literature. Do not count classical corollaries as independent discoveries. No publication or public release is authorized by this status update.
+

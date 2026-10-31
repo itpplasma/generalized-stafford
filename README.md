@@ -18,10 +18,13 @@ for all nonzero d,a and arbitrary B. The actual symbol algebra is a commutative 
 
 ## Corollaries, sharp boundaries and explicit geometry
 
+- [Independent primitive-polynomial compression](docs/primitive-polynomial-compression-2026-10-31.md) and [one-shot splitting of induced bundles](docs/one-shot-induced-bundle-splitting-2026-10-31.md), without universal Stafford or rank-preservation inputs.
+- [Universal three-shear central-row completion](docs/commutator-completion-2026-10-31.md): explicit inverse differential matrices of order at most four over every commutative coefficient ring; [functoriality and classical-limit obstruction](docs/semiclassical-frame-boundary-2026-10-31.md).
 - [Compact structural corollaries](docs/compact-corollaries-2026-10-31.md): small presentations, rank bounds, splitting, cancellation and K-theory consequences with their exact hypotheses.
 - [Relative Serre splitting](docs/relative-serre-splitting-2026-10-31.md) and [one-variable differential stabilization](docs/relative-cancellation-2026-10-31.md).
 - [Affine PBW twisted differential operators](docs/twisted-differential-corollaries-2026-10-31.md).
 - [Explicit Bott operator ideal](docs/explicit-bott-ideal-2026-10-31.md), with [full expanded verifier](research/verify_bott_full_certificate.py) and [exact C++ multiplication](research/bott_full_square.cpp).
+- [Two displayed Bott generators](docs/two-bott-generators-2026-10-31.md), of operator orders zero and 46, with [exact anchor and packing verification](research/verify_bott_two_generators.py).
 - [Sharp rank-one boundary](docs/sharp-rank-one-boundary-2026-10-31.md): I+R is free while I is not; rank-one cancellation is false in general.
 - [Sphere differential-frame certificate](research/verify_sphere_frame.py).
 
@@ -34,3 +37,4 @@ The main new notes contain written proofs from explicit upstream inputs. No new 
 The preceding [full plan](PLAN.history-through-2026-10-31-corollary-planning.md) and [README](docs/README.history-through-2026-10-31-execution.md) are preserved byte-for-byte. Their unfinished matrix-residue/constant-rank restrictions are superseded only by the precise new notes, not by an unqualified universal claim. No original proof source or companion manuscript was replaced.
 
 Apache-2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
