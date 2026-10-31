@@ -9,10 +9,21 @@ and the linked proof notes. Historical plans are evidence, not competing
 frontiers. Commit and push completed mathematical checkpoints regularly.
 
 The objective is a simpler, more general theory explaining Stafford
-compression and its interaction with global module generation. The present
-written results establish a generator bound for right Noetherian rings with
-an infinite central field on any patch-closed prime spectrum containing
-all right primitive ideals and of finite chain height. Only selected factors
+compression and its interaction with global module generation. A new
+[finite-coefficient descent theorem](docs/finite-coefficient-descent.md)
+removes all Noetherianity and central-dimension assumptions for Azumaya
+Weyl algebras over arbitrary nonzero commutative Q-algebras, and for fixed
+simple nondegenerate quantum tori with Azumaya coefficients over arbitrary
+nonzero commutative algebras over their coefficient field. It gives full
+right Ore localization, exact normalized localized generator counts, the sharp global
+one-additional-generator bound, prescribed affine slots and marked
+projective comparison. Four scoped mathematical audits and an independent
+final composition review pass. Its finite-type inputs retain right
+Noetherianity and selected principal-quotient dimension hypotheses on the
+fixed graded algebra; these conditions are not imposed on the final base.
+The earlier written results establish a generator bound for right Noetherian
+rings with an infinite central field on any patch-closed prime spectrum
+containing all right primitive ideals and of finite chain height. Only selected factors
 that are not right fully bounded Noetherian require finite integer dimensions
 of nonzero regular principal quotients.
 Finite integer right module Krull dimension is sufficient. A separate
@@ -44,9 +55,11 @@ Its component arguments and the assembled theorem and Weyl corollary
 have independent mathematical model audits; the quantum-torus application
 has a separate independent structural and consumer-interface audit.
 Localization and exact normalized generator counts need no dimension
-bound or infinite field. Integral generation retains
-an infinite central field in the ring and finite integer dimensions
-of the selected principal right quotients.
+bound or infinite field. In that earlier graded theorem, integral generation
+retains an infinite central field in the ring and finite integer dimensions
+of selected principal right quotients. In the two classes above, these
+dimension conditions need hold only in finite-type models; the coefficient
+field already supplies an infinite central field.
 The separate unit-approximation and bilateral torsion affine theorems retain
 their own hypotheses; no left Ore condition or central field is required by
 the rank-exchange consumer.
@@ -464,6 +477,64 @@ gives overhead one using 1+x_1, without (K).
 Earlier [crossed-product generation and its attribution](docs/crossed-products.md#relation-to-earlier-generation-theorems)
 remain separate; this application uses the common graded proof.
 
+### Arbitrary centres by finite coefficient descent
+
+[Generation over arbitrary centres](docs/finite-coefficient-descent.md)
+removes Noetherianity of C and any dimension condition on C or the selected
+principal quotients of R in the following two classes. For R=A_n(B), n>=1,
+C is any nonzero commutative Q-algebra and B any Azumaya C-algebra. For
+R=A tensor_k B, A is the fixed simple nondegenerate quantum torus just
+specified, C is any nonzero commutative k-algebra and B any Azumaya
+C-algebra. The fixed quantum parameters force k infinite. Four scoped
+mathematical audits and an independent final composition review pass.
+
+The abstract transfer fixes a simple unital Z-graded k-algebra A with centre
+k and a positive-degree nonzero homogeneous tau. It assumes A tensor_k L
+is a domain for every field extension L/k and A tensor_k E is right
+Noetherian for every finitely generated commutative k-algebra E. Its
+integral conclusions further require k infinite and the selected condition
+(K) for every nonzero such E and every Azumaya E-algebra B_E: each nonzero
+R_E/uR_E, R_E=A tensor_k B_E, has finite integer right module Kdim whenever
+u is invertible in every closed-fibre classical quotient. These are
+conditions on every finite-type model, not on the final arbitrary C or R.
+Weyl and the fixed quantum torus supply them by the finite-dimensional-base
+arguments above. No corresponding assertion is made for every graded A
+or arbitrary quantizations.
+
+For these arbitrary bases, every prime coefficient fibre is simple right
+Goldie; its quotient Q_p=M_(g_p)(D_p) need not come from a Noetherian fibre.
+Normalized lengths length_(Q_p)(V)/g_p are invariant under residue-field
+extension, even when g_p changes. Faithful finite coefficient models of B
+and finite matrices need no flatness of C over a model. Normalized matrix
+rank thresholds are open on all of Spec E. A finite principal-open cover
+and a coefficient identity summing to one force an enlarged model wholly
+into any good open whose pullback contains all maximal ideals of C.
+
+For an arbitrary finitely generated M, finitely many actual relations at
+each fibre give an open cover of Spec C. Quasi-compactness selects a finite
+list, producing a finitely presented cover M' onto M with the same global
+maximum k(M')=k(M). Individual fibre lengths need not agree; no arbitrary
+module descent or central flatness is asserted. This preserves the global
+bound while transferring finite-type generation and prescribed affine slots.
+
+With U, T, Q_m and k(M) defined as above, U is regular on both sides, full
+and right Ore, every residue T to Q_m is onto with kernel mT, and these
+residues exhaust all simple right T-modules. The exact formula for mu_T,
+k(M)<=mu_R(M)<=k(M)+1, and all q>=k(M)+1 prescribed affine slots hold.
+The displayed marked identity and its maximum
+ell=max_m ceil((n_m-r_m+g_m)/t_m) also hold whenever all t_m>0,
+with arbitrary offsets and the written right multiplication order. Its
+cost remains one whole free column g_m. Stable direct finiteness descends
+from finite models and proves sharpness: R^z direct_sum R/(1+tau)R has
+k=z and mu_R=z+1 for every z>=0; in the Weyl case R/x_1R also works.
+Localization, its exact count and sharpness use no selected dimension
+condition or infinite-field premise in the abstract transfer.
+
+The earlier Noetherian-base theorem and its dimension-conditional integral
+corollaries remain independent valid inputs. This closes central-family
+generation in the stated classes; unrestricted C1, noncentral gluing and
+arbitrary-ordinal controlled lifting remain separate frontiers. Human review and formal verification remain open.
+
 The [quaternion example](docs/azumaya-rank-frontier.md#2-ordinary-composition-rank-need-not-be-open)
 remains an obstruction to unweighted rank openness: over Q[t,t^(-1)],
 the algebra generated by i,j with i^2=-1, j^2=t and ij=-ji has identity
@@ -614,7 +685,9 @@ The global Weyl benchmark, tensor-class theorem, Azumaya Weyl result
 and stratified bound have written proofs within their stated hypotheses.
 The common graded Azumaya theorem and shortened Weyl corollary also
 have complete written arguments and independent mathematical composition
-review within their stated hypotheses. Unrestricted C1 remains open.
+review within their stated hypotheses. The arbitrary-centre extension also
+has four passing scoped audits and independent final composition review;
+its central-family conclusion does not settle unrestricted C1.
 
 [Prime-boundary compression](docs/prime-boundary-compression.md) applies
 to a prime right Noetherian ring R with an infinite central field. For
@@ -1105,6 +1178,14 @@ The second application to simple quantum tori with Azumaya coefficients
 has an independent audit of its structural hypotheses, arbitrary field
 extensions and Noetherian bases, finite-dimensional-base implication (K),
 consumer interface and 1+x_1 sharpness.
+The arbitrary-centre descent has four independent scoped mathematical audits:
+field-extension normalized ranks, faithful Azumaya models and all-prime rank
+openness; finite-presentation transfer, actual-relation covers and finite-type
+adapters; marked projectives with whole-column costs; and localization,
+exhaustive residues, exact localized counts and stable-finiteness sharpness.
+Its final written composition has also passed independent mathematical
+review. These audits retain the finite-type graded theorem and its precise
+adapter hypotheses as inputs.
 Human review, new Lean verification, semantic correspondence and
 originality remain open. Imported density, localization
 and Warfield--Goodearl generation retain their attribution in
@@ -1120,12 +1201,14 @@ The [formal repository PLAN](https://github.com/itpplasma/generalized-stafford-f
 remains the authority for executable verification. Its existing
 commutative-symbol, finite-deviation/at-most-omega fixed-anchor and
 conditional projective-width results are not verification of these new
-nonsimple tensor, graded Azumaya or its Weyl and quantum-torus applications,
+nonsimple tensor, graded Azumaya, arbitrary-centre descent or their Weyl
+and quantum-torus applications,
 singular-tail, bounded-torsion or stratified theorems.
 Lean belongs only there;
 implement audited lemmas with a separate semantic correspondence check.
-[docs/proof.md](docs/proof.md) and [docs/proof-graph.yaml](docs/proof-graph.yaml)
-retain their baseline scope. Stafford38's prescribed-source refinement
+[docs/proof.md](docs/proof.md) retains its baseline proof scope;
+[docs/proof-graph.yaml](docs/proof-graph.yaml) records the written dependencies,
+not executable verification. Stafford38's prescribed-source refinement
 and the earlier Stafford repositories remain independent.
 
 Run `python3 research/check_relative_full_ore.py` for the recorded 1,052

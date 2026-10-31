@@ -1328,6 +1328,143 @@ nodes:
       or unrestricted C1; no left Ore or global splitting is required.
     depends_on: [gst-graded-azumaya-integral-consumers, gst-azumaya-weyl-generator-equality]
     source: azumaya-weyl-generation.md
+  - id: gst-finite-coefficient-models
+    statement: >-
+      Fix simple unital Z-graded A with centre k and nonzero positive-degree
+      homogeneous tau. Assume A tensor_k L is a domain for every field
+      extension L/k and A tensor_k E is right Noetherian for every finite-type
+      commutative k-algebra E. Over arbitrary nonzero commutative C/k,
+      finite projective Azumaya B, its multiplication and canonical-map inverse,
+      positive-rank certificate, and prescribed finite matrices descend to
+      an actual finite-type subalgebra E of C. Every R_E=A tensor_k B_E
+      embeds in R=A tensor_k B and is right Noetherian. No C/E flatness
+      or descent of arbitrary finitely generated modules is asserted.
+    depends_on: []
+    source: finite-coefficient-descent.md
+  - id: gst-field-extension-normalized-lengths
+    statement: >-
+      Under the finite-coefficient hypotheses, all field fibres F_L are
+      simple right Goldie by finite-model Ore equations and finite splitting.
+      Their quotients Q_L=M_(g_L)(D_L) embed in Q_K for K/L. Extension is
+      exact and multiplies every finite composition length and g_L by the
+      same positive integer. Thus length/g is invariant, including matrix
+      image and cokernel lengths. Splitting B_L gives g_L dividing its
+      degree s; g_L itself need not be invariant.
+    depends_on: [gst-finite-coefficient-models]
+    source: finite-coefficient-descent.md
+  - id: gst-all-prime-normalized-rank-openness
+    statement: >-
+      Under the finite-coefficient hypotheses, normalized matrix-image
+      upper thresholds are open on all Spec E and pull back to arbitrary
+      Spec C. Gaussian certificates at every prime on etale splitting
+      charts and finite clopen degree loci prove this assertion. If the
+      pullback of a good open contains MaxSpec C, it contains Spec C;
+      quasi-compactness and an identity sum c_i f_i=1 force an enlarged
+      finite model E[c_i] wholly into that open. No maximal-ideal
+      contraction rule or Noetherianity of Spec C is used.
+    depends_on: [gst-field-extension-normalized-lengths, gst-tensor-rank-preservation, gst-right-central-ideal-ore]
+    source: finite-coefficient-descent.md
+  - id: gst-global-maximum-finite-relation-cover
+    statement: >-
+      For finitely generated right M over arbitrary-centre R, put
+      k(M)=max_m ceil(length_(Q_m)(M tensor_R Q_m)/g_m). From any
+      R^p onto M, finitely many actual kernel relations suffice at each
+      maximal fibre. Their open good loci cover Spec C; a finite subcover
+      yields a finitely presented cover M' onto M with k(M')=k(M).
+      Only global maxima agree, not necessarily individual fibre lengths.
+      No finite generation of the kernel or central flatness is used.
+    depends_on: [gst-all-prime-normalized-rank-openness]
+    source: finite-coefficient-descent.md
+  - id: gst-arbitrary-centre-integral-affine-generation
+    statement: >-
+      Additionally assume k infinite and, for every nonzero finite-type
+      E/k and Azumaya B_E, each nonzero selected R_E/uR_E has finite
+      integer right Gabriel--Rentschler dimension, where u is invertible
+      in all closed-fibre quotients. Good-open forcing transfers the
+      finite-type theorem at maximum at most k(M). Every finite right
+      R-module satisfies k(M)<=mu_R(M)<=k(M)+1, and any q>=k(M)+1
+      prescribed slots beta_i+z_i a_i, a_i in U, can generate it.
+      These finite-type hypotheses impose no Noetherianity or selected
+      principal-quotient dimension condition on final C or R.
+    depends_on: [gst-global-maximum-finite-relation-cover, gst-graded-azumaya-integral-consumers]
+    source: finite-coefficient-descent.md
+  - id: gst-arbitrary-centre-marked-projectives
+    statement: >-
+      Additionally assume k infinite and selected finite-integer (K) at
+      every finite-type Azumaya model. Descend a projective
+      P=eR^L and its corner endomorphisms. Normalized projective rank is
+      locally constant; the normalized marked-rank inequalities define
+      all-prime opens. Good-open forcing bounds the model's marked
+      maximum by ell. With n_m=length(P_m), r_m=length(im d_m),
+      t_m=length(im(a_m d_m))>0 and ell=max_m ceil((n_m-r_m+g_m)/t_m),
+      arbitrary b_j admit id_P=dv_0+sum_j(b_j+h_j a)dv_j. The whole-column
+      cost g_m and exact factor order remain; dP need not split or be
+      projective. A smaller model maximum is padded by zero v_j.
+    depends_on: [gst-all-prime-normalized-rank-openness, gst-graded-azumaya-integral-consumers]
+    source: finite-coefficient-descent.md
+  - id: gst-arbitrary-centre-full-ore-localization
+    statement: >-
+      Under the finite-coefficient hypotheses, let U be the elements of R
+      invertible in all closed-fibre Q_m. Every finite list of U-elements
+      belongs to some good finite model's U_E; every U_E maps into U.
+      Regularity, finite fullness identities and right Ore equations
+      descend through these embedded models. Thus U is regular on both
+      sides, full and right Ore, and T=RU^(-1) is their directed union.
+      Actual-element finite covers extend packing to arbitrary right ideals,
+      proving T onto Q_m with kernel mT and exhaustive simple residues.
+      No infinite field or selected dimension premise is used here.
+    depends_on: [gst-all-prime-normalized-rank-openness, gst-graded-azumaya-localization, gst-graded-azumaya-prelocal-packing]
+    source: finite-coefficient-descent.md
+  - id: gst-arbitrary-centre-localized-generator-equality
+    statement: >-
+      Every finite right T-module N has
+      mu_T(N)=max_m ceil(length_(Q_m)(N tensor_T Q_m)/g_m).
+      Finite fractional presentations descend to good models and common
+      right column denominators make their matrices integral. All-prime
+      good-open forcing preserves the global ceiling bound. For arbitrary
+      finite N, a finite cover by actual fractional relation lists gives
+      a finitely presented cover with the same global maximum. Right exact
+      base change suffices; neither T Noetherianity nor flatness of T
+      over T_E is assumed.
+    depends_on: [gst-arbitrary-centre-full-ore-localization, gst-global-maximum-finite-relation-cover, gst-graded-azumaya-generator-equality]
+    source: finite-coefficient-descent.md
+  - id: gst-arbitrary-centre-stable-finiteness-sharpness
+    statement: >-
+      Square matrix one-sided inverse identities over R descend to an
+      embedded right Noetherian finite model; hence R is stably directly
+      finite and finite free modules are Hopfian. With t=1+tau, homogeneous
+      width proves R/tR nonzero and t lies in U. For every z>=0,
+      R^z direct_sum R/tR has normalized maximum z and exactly z+1
+      generators. No Hopficity of arbitrary finite modules, selected
+      dimension condition or infinite-field premise is asserted or used.
+    depends_on: [gst-finite-coefficient-models, gst-arbitrary-centre-full-ore-localization]
+    source: finite-coefficient-descent.md
+  - id: gst-arbitrary-centre-azumaya-weyl
+    statement: >-
+      For A=A_n(Q), n>=1, ordered monomials and the grading supply the
+      finite-coefficient hypotheses over every finite-type E/Q. Such E
+      has finite dimension and the Weyl adapter gives
+      Kdim_(R_E) R_E<=dim E+2n, supplying selected (K). Thus over any
+      nonzero commutative Q-algebra C and Azumaya C-algebra B, all full
+      Ore, exhaustive-residue, exact localized, sharp global generation,
+      prescribed affine and whole-column marked conclusions hold for
+      R=A_n(B). Neither C nor R must be Noetherian; no final dimension
+      condition is imposed. Sharpness also uses R/x_1R.
+    depends_on: [gst-azumaya-weyl-graded-hypotheses, gst-azumaya-weyl-finite-dimension, gst-arbitrary-centre-integral-affine-generation, gst-arbitrary-centre-marked-projectives, gst-arbitrary-centre-localized-generator-equality, gst-arbitrary-centre-stable-finiteness-sharpness]
+    source: finite-coefficient-descent.md
+  - id: gst-arbitrary-centre-fixed-quantum-torus
+    statement: >-
+      Fix the radical-zero simple quantum torus A of rank d>=2 over k,
+      with fixed q_ij in k*. Its hypotheses force k infinite. Ordered
+      Laurent monomials and skew-Laurent iteration give the finite-model
+      assumptions; Kdim_(R_E) R_E<=dim E+d supplies selected (K).
+      All arbitrary-centre localization, exact localized, sharp global,
+      affine and marked conclusions hold for A tensor_k B over any nonzero
+      commutative k-algebra C and Azumaya C-algebra B. No final
+      Noetherianity or dimension condition remains. This includes no
+      varying-parameter, rank-zero or arbitrary-quantization assertion.
+    depends_on: [gst-graded-quantum-torus-hypotheses, gst-graded-quantum-torus-finite-dimension, gst-arbitrary-centre-integral-affine-generation, gst-arbitrary-centre-marked-projectives, gst-arbitrary-centre-localized-generator-equality, gst-arbitrary-centre-stable-finiteness-sharpness]
+    source: finite-coefficient-descent.md
   - id: gst-unit-diagonal-approximation
     statement: >-
       For a regular right Ore localization T=RS^(-1), assume every b in T
