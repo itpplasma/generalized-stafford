@@ -58,6 +58,12 @@ one, and that uniform additive one is sharp for nonzero S. No field,
 Noetherianity or dimension bound is required. For a Q-algebra S this is
 the ordinary Weyl algebra; in positive characteristic D_S is a different
 algebra, so no ordinary positive-characteristic Weyl theorem follows.
+A [separate one-variable field theorem](docs/coordinate-compression-boundaries.md#3-fields-in-positive-characteristic-a-finite-length-reason)
+proves 1=dU+(B+Ha)dV at every regular d in D_k, for every B and nonzero a,
+when k is any field of characteristic p>0. Regular principal quotients
+have finite ordinary length; the existing finite-top theorem supplies
+prescribed-coset compression, and the generator comparison holds for
+localization at the entire regular Ore set.
 The core, module consumer and intrinsic-anchor example have separate
 passing mathematical audits; full composition and intended-reader review pass.
 A new
@@ -1203,11 +1209,22 @@ coefficients. The [appendix](docs/integral-coefficient-compression.md#appendix-a
 gives an actual simple bilateral Noetherian domain whose coordinate anchor
 has nonfinite intrinsic ordinal dimension and is nevertheless covered.
 No exact ordinal value or criticality is asserted, and retention of arbitrary
-old germ tests lies outside the coordinate result. Compression at arbitrary
-regular anchors, transfinite intrinsic descent and unrestricted C1 remain
-open. The global and symplectic arguments retain their own hypotheses and
-proofs; general controlled lifting, noncentral marked gluing and compression
-for all simple finite-centre rings remain separate questions.
+old germ tests lies outside the coordinate result. The
+[entire coordinate-torsion category](docs/coordinate-compression-boundaries.md#1-the-entire-coordinate-torsion-category)
+has a coefficient model, but arbitrary regular-anchor quotients need not.
+The [Euler quotient](docs/coordinate-compression-boundaries.md#2-exactly-which-anchors-have-a-coordinate-parent)
+has no coordinate parent in any Weyl presentation, yet its displayed
+unit-tail, zero-offset scalar identity holds. The positive-characteristic
+field theorem above uses a separate finite ordinary-length argument.
+Over general coefficients, [a full regular anchor](docs/coordinate-compression-boundaries.md#4-general-coefficients-a-full-regular-anchor-can-fail)
+can fail the exact identity and belong to no full right Ore set. Its
+quotient has a nonzero ordinary annihilator, so this is no counterexample
+to torsion absorption or C1. The positive extension remains a field result.
+Torsion absorption at arbitrary prime factors, transfinite intrinsic descent
+and unrestricted C1 remain open. The global and symplectic arguments retain
+their own hypotheses and proofs; general controlled lifting, noncentral
+marked gluing and compression for all simple finite-centre rings remain
+separate questions.
 
 [Prime-boundary compression](docs/prime-boundary-compression.md) applies
 to a prime right Noetherian ring R with an infinite central field. For
