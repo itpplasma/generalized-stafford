@@ -309,6 +309,192 @@ and novelty audits over introducing a new Stafford descent for these items.
 (v) all remaining Bellamy problems visibly labelled open. Only then
 promote these corollaries into the publication outline.
 
+## Compact corollary harvest beyond Bellamy (31 October 2026)
+
+**Editorial objective.** Find worthwhile consequences of the ALREADY
+available S1, torsion-compression, rank, cancellation, and localization
+theorems. Prefer a beautiful three-line corollary to a new 30-page
+generalization. These items are *work to write/audit*, not new proof
+claims. Maintain explicit assumptions and distinguish classical Stafford
+facts, new scope of application, and genuinely new mathematical content.
+
+### P0 — one-paragraph consequences of the same S1 mechanism
+
+Base hypotheses for items 1–6: $R$ is a (right) Ore domain with S1,
+meaning $1=du+Hdv$ for every nonzero $d$. When a conclusion needs a
+left counterpart, assume bilateral Ore and S1 in $R^{op}$ as specified
+in [rank consequences](docs/rank-consequences.md). For the main filtered
+class these follow from the common theorem on the ring and its opposite.
+For two-generation of *every* ideal additionally assume right Noetherianity.
+Do not silently apply these assertions to nonsimple rings such as U(g).
+
+1. - [ ] **A cyclic presentation with at most two defining relations
+   for every finite torsion module.** Torsion cyclicity gives
+   $M\cong R/I$ with $I\neq0$ a right ideal; S1 plus Noetherianity
+   gives $I=pR+qR$. Thus
+   $R^2\xrightarrow{(p,q)}R\to M\to0$ is a finite presentation:
+   one generator, at most two relations. This is a particularly clear
+   exact normal form for algebraic differential/difference systems, for
+   holonomic AND nonholonomic torsion modules. It does NOT bound the
+   orders of $p,q$, produce them algorithmically, or assert that
+   $R^2\to R$ is injective. Contrast with the known computational
+   Stafford and Leykin results for Weyl algebras.
+
+2. - [ ] **Free-by-cyclic-torsion normal form for EVERY finite module.**
+   Choose $r=\operatorname{rank}_R(M)$ elements lifting a basis over the
+   Ore quotient division ring. Their right $R$-span is free of rank $r$
+   (localize a relation), and the quotient is finite torsion and hence
+   cyclic. Record the short exact sequence
+   $0\to R^r\to M\to R/I\to0$, where $I$ is a nonzero right ideal
+   or $R$ for a zero quotient. This is a normal form, NOT an assertion
+   that the extension splits, nor a classification of its Ext class.
+
+3. - [ ] **Exact free-or-one-extra-generator dichotomy.**
+   For a finite module of Ore rank $r$, $\mu_R(M)\in\{r,r+1\}$
+   (for nonzero rank-zero torsion modules, $\mu_R(M)=1$).
+   Moreover $\mu_R(M)=r$ iff $M\cong R^r$, since the $r$
+   localized basis columns have no nonzero integral relation.
+   Emphasize this is a *sharp dichotomy* for each module, not a
+   claim every module requires the extra generator. Reuse
+   [rank consequences, Section 1](docs/rank-consequences.md#1-localization-facts-and-retained-generators).
+
+4. - [ ] **Dimension-independent unimodular-row completion.**
+   The existing stable-range proof completes every surjective row
+   $R^n\to R$ with $n\ge3$ to an invertible matrix. Equivalently
+   its kernel is free of rank $n-1$; explicitly cite
+   [rank consequences, Section 3](docs/rank-consequences.md#3-completion-of-unimodular-rows-and-stable-freeness).
+   Distinguish row completion for $n\ge3$ from the unsupported
+   two-entry case or claims about elementary $K_1$ stability.
+
+5. - [ ] **Two-by-two idempotent model for projective modules.**
+   Under the bilateral hypotheses for splitting, every finite
+   projective $P$ of rank $r\ge1$ is $R^{r-1}\oplus I$ for a
+   projective right ideal $I$ of rank one. If $R$ is right Noetherian
+   then $I$ is two-generated, so a surjection $R^2\to I$ splits;
+   hence $I\cong eR^2$ for some idempotent $e\in M_2(R)$.
+   Conclude $P\cong R^{r-1}\oplus eR^2$.
+   This represents **all finite projectives** using one rank-one
+   two-by-two idempotent plus free summands, NOT that all are free
+   or that idempotents are unique.
+
+6. - [ ] **Rank-two cancellation and stable equivalence as actual
+   isomorphism.** With the precise opposite-S1 hypotheses, for
+   projectives of rank $r\ge2$, equality in $K_0(R)$ implies
+   isomorphism. Combine with rank-one splitting to write
+   $K_0(R)^+=\{0\}\cup\{\alpha:\operatorname{rank}\alpha>0\}$
+   and realize every positive-rank class by $R^{r-1}\oplus I$.
+   The positive cone statement follows by adding a projective
+   complement and applying rank-one splitting. Recover the
+   rank-at-least-two stably-free-implies-free theorem as the
+   special case $[P]=r[R]$.
+   Link the already written
+   [differential stabilization note](docs/differential-stabilization-2026-10-30.md).
+   **Priority check:** compare exact hypotheses and originality against
+   Stafford's earlier Serre/cancellation results and standard K-theory;
+   this is a short consequence, not a stand-alone new proof.
+
+### P1 — short named applications, separate from the core proof
+
+7. - [ ] **One theorem for globally constrained differential variables.**
+   For smooth integral affine X of characteristic zero, combine
+   Quillen's classical $K_0(\mathcal O(X))\cong K_0(D(X))$ comparison
+   with item 6 to obtain, for algebraic bundles E,F of the same rank
+   $r\ge2$, equality of their $K_0(X)$ classes iff there are
+   mutually inverse finite-order algebraic differential operators
+   on their section spaces. The conditional proof and a checked
+   explicit tangent-field certificate for $S^2$ already live in
+   [differential stabilization](docs/differential-stabilization-2026-10-30.md).
+   This requires a *separate exact correspondence audit*, especially
+   side conventions and K-theory transport. No claim of novelty or
+   of preserving adjoints, PDE order, Sobolev norms, boundaries or
+   equivariance. Keep the sphere example illustrative, not a
+   general algorithm.
+
+8. - [ ] **Uniform low-rank consequences across operator geometries.**
+   Give ONE comparison table with verified hypotheses for:
+   Weyl algebras; smooth affine D(X); simple conic symplectic
+   quantizations; simple Laurent/Euler or crossed-product operators;
+   mixed difference-differential systems; and the distinct
+   arbitrary-coefficient divided-power class. Point to the specific
+   S1 producer in each case. For nonsimple/Azumaya coefficient
+   families, instead state their *relative localization plus one*
+   result, NOT a universal claim of torsion cyclicity or two-generation
+   of every ideal. Make no positive-characteristic claim for the
+   ordinary Weyl algebra on the strength of all-divided-power proofs.
+
+9. - [ ] **Morita-invariant obstruction, not Morita-invariant raw
+   generator numbers.** Repackage existing [scalar criterion,
+   Section 5](docs/scalar-compression.md#5-morita-invariance)
+   as a short categorical observation: prime Goldie local TA
+   passes to Morita equivalent rings, and therefore the local
+   hypothesis of the stratified theorem can be verified in a
+   convenient Morita model. Do not assert that ordinary generator
+   numbers, prescribed free-column widths or projective complements
+   are Morita invariant. Present as a useful existing producer, not
+   a solution of arbitrary-prime TA.
+
+10. - [ ] **One sharp localization formula, with proper scope.**
+   Package $k(M)\le\mu_R(M)\le k(M)+1$ and the exact localized
+   generator count for the verified tensor/Azumaya/graded classes.
+   Explain that the additive one is independent of coefficient
+   Krull dimension and number of differential variables where
+   the specific theorem proves this. Include one actual sharp
+   example, with denominator/Noetherianity assumptions correctly
+   transcribed; do NOT extrapolate to all Noetherian rings.
+   Compare to classical Forster--Swan and Warfield bounds.
+
+### P2 — one additional lemma or small calculation, only if cheap
+
+11. - [ ] **Minimal constructive certificates for small examples.**
+   Use the existing effective Weyl algorithms and sphere verifier to
+   produce a few *exact* one-generator/two-relation or unimodular-row
+   certificates on explicitly presented modules, with an independent
+   algebraic replay. Do not launch a general constructive theory,
+   complexity theorem or large benchmark campaign as a prerequisite
+   for publication.
+
+12. - [ ] **Relative simplicity corollary.** Where the separate
+   canonical-quantization simplicity dossiers already verify
+   simplicity for specific groups, invoke the filtered Stafford
+   corollary immediately. Keep Losev's full canonical-simplicity
+   conjecture and Bellamy Q7.1–Q7.6 open outside the respective
+   checked cases. A simple infinite-dimensional algebra has no
+   nonzero finite-dimensional unital modules (faithfulness would
+   embed it into a finite-dimensional matrix algebra); this basic
+   consequence is classical and needs no new theorem.
+
+### Deliberate exclusions and completion gates
+
+Do NOT claim: all projectives free; rank-one cancellation; free
+resolutions of length one; bounds on differential operator order;
+holonomic characteristic-support or GK-dimension classification;
+primitive-ideal classification; general K_1 stabilization; all
+quantizations simple; non-affine/global-sheaf D-module analogues;
+or full TA for arbitrary non-FBN prime rings. Mark these separately
+if they ever become targets.
+
+- [ ] Produce a compact corollary note (ideally 3–5 pages) using the
+  same *one* rank-consequence proof map and links to the source
+  lemmas; no duplication of the long source/filtered descent.
+- [ ] State the precise ring, handedness, finiteness and localization
+  assumptions *for each item*, and test edge cases rank zero,
+  rank one and division rings.
+- [ ] Check each item against classical Stafford, Bass, Serre,
+  Quillen, Coutinho–Holland, Leykin, Quadrat–Robertz and
+  the Bellamy 2026 survey, labelling **classical corollary**
+  versus **new ring class / stronger hypotheses** versus
+  **actual new mathematical consequence**.
+- [ ] Keep generalized proof verification separate from the
+  formally checked Stafford38, Global Stafford and Symplectic
+  Stafford endpoints; independent human review and paper–Lean
+  correspondence remain prerequisites to publication claims.
+
+**Success criterion:** a reader can see on one page how S1, cyclic
+torsion and prime-spectrum/relative localization control yield the
+important consequences. If a proposed corollary needs substantial new
+descent, move it to an independent research lane instead of expanding
+the unified proof.
+
 ## 1. Relative compression: the common input
 
 [Relative full-Ore compression](docs/relative-full-ore-2026-10-30.md),
