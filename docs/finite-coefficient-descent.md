@@ -410,3 +410,116 @@ All conclusions therefore hold over every nonzero commutative \(k\)-algebra
 varying-parameter root-of-unity specializations, and the separate case of a
 finite base field with only the final centre infinite are outside the integral
 scope stated here.
+
+## 9. Prime torsion absorption over domain centres
+
+For a prime right Goldie ring \(R\), write \(Q(R)\) for its classical
+right quotient. Say that \(R\) has **torsion absorption** if every finite
+right module \(E\) with \(E\otimes_RQ(R)=0\), every \(\beta\in E\)
+and every nonzero \(a\in R\) admit \(h\in E\) such that
+\[
+ \operatorname{Ann}_R\bigl(E/(\beta+ha)R\bigr)\ne0.                  \tag{TA-C}
+\]
+Here \(\operatorname{Ann}_R(V)=\{r\in R:Vr=0\}\) is the ordinary
+two-sided annihilator; the tail \(a\) may be singular. This is the local
+compression property consumed by the
+[prime-spectrum generation theorem](stratified-generation.md#1-the-theorem).
+That theorem retains its additional hypotheses, including right Noetherianity.
+
+**Central model transfer.** Let \(R\) be prime right Goldie and let
+\(C\) be a commutative central subring. Suppose every finite subset of
+\(R\) lies in an embedded model \(R_i\), where \(C_i\subseteq C\)
+is a central subring of \(R_i\), and the natural map
+\(R_i\otimes_{C_i}C\to R\) is an isomorphism.
+Assume each selected \(R_i\) is prime right Goldie and has torsion
+absorption. Then \(R\) has torsion absorption.
+
+One sufficient, separate premise on these models is that each \(R_i\)
+is prime right Noetherian, contains an infinite central field, and has
+finite integer \(\operatorname{Kdim}(R_i/dR_i)\) for every nonzero such
+quotient with \(d\) regular. The
+[prime singular-tail theorem](prime-affine-generation.md#2-torsion-compression-in-a-prescribed-coset)
+then supplies their torsion absorption. Assumption 3 of Section 1 bounds only
+selected closed-fibre-full quotients and does not by itself supply this premise.
+
+**Proof.** Let \(e_1,\ldots,e_p\) generate \(E\). Goldie torsion and
+the right Ore localization kernel criterion give regular \(d_j\in R\)
+with \(e_jd_j=0\). Write \(\beta=\sum_j e_jb_j\). Choose one embedded
+model containing \(a\), all \(d_j\) and all \(b_j\). Each \(d_j\)
+is regular in \(R_i\): a zero-divisor equation there is the same equation
+in \(R\). Also \(a\ne0\) in \(R_i\). Put
+\[
+ N_i=\bigoplus_{j=1}^p R_i/d_jR_i,\qquad
+ \beta_i=\sum_j(1+d_jR_i)b_j\in N_i.
+\]
+Every \(d_j\) becomes invertible in \(Q(R_i)\), so \(N_i\) is finite
+Goldie-torsion. Its actual defining relations give a surjection
+\(N_i\otimes_{R_i}R\twoheadrightarrow E\) carrying \(\beta_i\) to
+\(\beta\). Thus no finite presentation of \(E\) is needed.
+
+Torsion absorption over \(R_i\) gives \(h_i\in N_i\) and a nonzero
+ideal \(I_i\) annihilating \(V_i=N_i/(\beta_i+h_i a)R_i\).
+Every \(r\in R\) has an expression \(r=\sum_\ell r_\ell c_\ell\)
+with \(r_\ell\in R_i\) and \(c_\ell\in C\). For \(u\in I_i\),
+\(ru=\sum_\ell(r_\ell u)c_\ell\in I_iR\); hence \(I_iR\) is
+two-sided and is nonzero by injectivity of \(R_i\to R\). Moreover,
+\[
+ (v\otimes r)u=\sum_\ell v(r_\ell u)\otimes c_\ell=0
+ \quad(v\in V_i),
+\]
+so \((V_i\otimes_{R_i}R)I_iR=0\). Right exactness and the preceding
+surjection give a surjection from this extended residual onto
+\(E/(\beta+ha)R\), where \(h\) is the image of \(h_i\otimes1\).
+Thus its annihilator contains \(0\ne I_iR\), proving (TA-C). No flatness
+of \(C\) over \(C_i\) was used. The case \(E=0\) is immediate. ∎
+
+**Domain-centre applications.** Let \(C\) be any commutative integral
+domain over \(\mathbb Q\), let \(B\) be Azumaya over \(C\), and let
+\(R=A_n(B)\), \(n\geq1\). Then \(R\) is prime right Goldie and
+has torsion absorption. The same assertion holds for \(R=A\otimes_kB\),
+where \(A\) is the fixed nondegenerate quantum torus of Section 8,
+\(C\) is any commutative integral \(k\)-algebra and \(B\) is Azumaya
+over \(C\). Neither \(C\) nor \(R\) must be Noetherian or have finite
+module Krull dimension.
+
+**Proof.** Set \(K=\operatorname{Frac}(C)\), \(\Sigma=C\setminus\{0\}\)
+and \(F=R\otimes_CK=R\Sigma^{-1}\). The \(C\)-module \(R\) is a
+direct sum of copies of the finite projective module \(B\), so it is
+\(C\)-torsionfree and \(R\to F\) is injective. In either fixed family
+\(A_K\) is simple by Section 2 and right Noetherian by the Weyl filtration
+or the iterated automorphic skew-Laurent presentation. Since \(B_K\) is central
+simple and finite dimensional, \(F=A_K\otimes_KB_K\) is simple by the
+tensor-simplicity result of Section 2, and is right Noetherian because it
+is finite as a right \(A_K\)-module. Hence \(F\) is prime right Goldie.
+
+Every nonzero ideal of \(R\) stays nonzero under central localization,
+so simplicity of \(F\) implies primality of \(R\). Exact central
+localization preserves direct sums of nonzero right ideals; their numbers
+of summands are therefore bounded by the right uniform dimension of \(F\).
+For every subset \(X\subseteq R\), injectivity gives
+\[
+ \operatorname{ann}_F(X)=\operatorname{ann}_R(X)\Sigma^{-1},\qquad
+ \operatorname{ann}_F(X)\cap R=\operatorname{ann}_R(X),
+\]
+where \(\operatorname{ann}\) denotes the right annihilator. Indeed,
+\(x(r/c)=0\) is equivalent to \(xr=0\). Ascending right-annihilator
+chains stabilize after localization and hence before it. Thus \(R\)
+is prime right Goldie. Clearing a central denominator also shows that
+\(r\in R\) is regular exactly when its image in \(F\) is regular.
+Consequently \(Q(R)=Q(F)\): every regular \(u/c\in F\) has
+\(u\) regular in \(R\) and inverse \(cu^{-1}\in Q(R)\), and every
+regular element of \(R\) is invertible in \(Q(F)\).
+
+Section 3 gives embedded finite-type domain models \(C_i\subseteq C\),
+Azumaya \(B_i/C_i\), and \(R_i=A\otimes_kB_i\) capturing any finite
+family. Each \(R_i\) is prime by the preceding argument and right
+Noetherian by Section 3. Section 8 gives
+\(\operatorname{Kdim}_{R_i}R_i\leq\dim C_i+2n\) in the Weyl case and
+\(\operatorname{Kdim}_{R_i}R_i\leq\dim C_i+d\) in the quantum case,
+by the filtered Weyl argument and the cited Goodearl--Lenagan theorem.
+These finite ambient bounds control every regular principal quotient,
+not only the selected closed-fibre-full ones. The fixed coefficient field
+is infinite. The prime singular-tail theorem therefore gives torsion
+absorption at each model, and central model transfer proves (TA-C) over \(R\).
+This uses neither closed-fibre torsion cyclicity nor a dimension bound on
+the final base. ∎

@@ -703,6 +703,22 @@ need not agree or lift to R. A separate field-free producer is a simple
 right Noetherian domain whose nonzero principal quotients all have
 finite length, by full-Ore finite-length torsion compression.
 Neither producer is required at FBN factors.
+
+The [central model transfer](docs/finite-coefficient-descent.md#9-prime-torsion-absorption-over-domain-centres)
+also supplies (TA) for Azumaya Weyl algebras over arbitrary domain
+Q-algebras, and for quantum tori with fixed nondegenerate parameters
+over k and Azumaya coefficients over arbitrary domain k-algebras.
+Embedded central base-change models capture actual regular annihilators
+of torsion generators, the offset and the nonzero, possibly singular tail.
+Their all-regular principal quotients have finite integer Kdim; selected
+closed-fibre-full (K) alone would not suffice. The final ring is prime
+right Goldie by its simple Noetherian generic central fibre, and the
+transferred residual has a nonzero ordinary two-sided annihilator.
+No final Noetherianity or dimension bound is used for (TA). The transfer
+and applications have independent mathematical and composition audits.
+Stratified generation still requires ambient right Noetherianity; this
+supplies neither arbitrary-factor (TA) nor controlled lifting.
+
 Finite integer Kdim R together with an infinite central field remains
 sufficient, as do exhaustive nonnegative filtrations with commutative
 Noetherian symbols of finite integer dimension over an infinite central

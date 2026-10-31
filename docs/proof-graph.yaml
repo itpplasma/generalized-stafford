@@ -1515,6 +1515,29 @@ nodes:
       varying-parameter, rank-zero or arbitrary-quantization assertion.
     depends_on: [gst-graded-quantum-torus-hypotheses, gst-graded-quantum-torus-finite-dimension, gst-arbitrary-centre-integral-affine-generation, gst-arbitrary-centre-marked-projectives, gst-arbitrary-centre-localized-generator-equality, gst-arbitrary-centre-stable-finiteness-sharpness]
     source: finite-coefficient-descent.md
+  - id: gst-central-model-prime-torsion-absorption
+    statement: >-
+      Section 9: let R be prime right Goldie with central commutative C.
+      Suppose every finite subset lies in an embedded prime right Goldie R_i with
+      central C_i subset C and natural isomorphism R_i tensor_(C_i) C -> R.
+      If every model has torsion absorption (TA), so does R: each finitely
+      generated Goldie-torsion E, offset beta and nonzero possibly singular a admit
+      h with Ann_R(E/(beta+ha)R) nonzero, the ordinary two-sided annihilator.
+      Capture actual regular annihilators and use a finite diagonal
+      torsion cover; central extension preserves a nonzero annihilator
+      ideal without flatness. This applies to Azumaya Weyl algebras over
+      arbitrary domain Q-algebras, and quantum tori with fixed nondegenerate
+      parameters over a field k and Azumaya coefficients over arbitrary domain
+      k-algebras. The simple right Noetherian generic central fibre proves
+      prime right Goldie status and Q(R)=Q(F), where F=R tensor_C Frac(C).
+      Finite-type models have
+      finite integer dimensions for all regular principal quotients, supplying (TA)
+      by prime singular-tail compression; selected closed-fibre-full (K)
+      alone would not suffice. Final R needs no Noetherianity or dimension
+      bound for (TA); stratified generation retains right Noetherianity.
+      No unrestricted C1 or controlled-lifting conclusion follows.
+    depends_on: [gst-finite-coefficient-models, gst-prime-affine-cosets, gst-azumaya-weyl-finite-dimension, gst-graded-quantum-torus-finite-dimension]
+    source: finite-coefficient-descent.md
   - id: gst-unit-diagonal-approximation
     statement: >-
       For a regular right Ore localization T=RS^(-1), assume every b in T
