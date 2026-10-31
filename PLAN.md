@@ -25,9 +25,10 @@ argument gives maximum closed-fiber Goldie rank plus one globally, with
 no central-dimension or semilocality cost. A new abstract affine theorem
 retains arbitrary offsets and regular right factors using either unit
 approximation and right torsion compression, or left and right torsion
-compression over a bilateral Ore localization. Exact dual columns
-then give dimension-independent marked comparison when the primitive
-denominators are also left Ore.
+compression over a bilateral Ore localization. Rank-preserving matrix
+corrections now give dimension-independent marked comparison using each
+closed fibre's own rank capacity. One actual column absorbs the remaining
+torsion; no left Ore or left Noetherian hypothesis is needed.
 Unrestricted C1 and comparison beyond these hypotheses, human review
 and formal verification remain open.
 
@@ -742,25 +743,47 @@ matrix and noncentral gluing. The finite-order example obstructs one
 primitive-column construction, not comparison itself.
 
 [Global affine comparison](docs/global-projective-comparison.md) now applies
-to the tensor class in Section 2, additionally assuming that S is left Ore.
-Left Noetherianity of R is sufficient: apply the right-sided tensor
-localization theorem to the opposite ring. No separate finiteness of dim C
-is needed beyond the selected principal-quotient hypothesis. Let P be finite
-projective and d,a its endomorphisms. At each closed division fiber put
-n_m=rank(P_m), r_m=rank(d_m), t_m=rank(a_m d_m). Suppose
-t=min_m t_m>0, and put kappa=max_m(n_m-r_m). Every prescribed offset
-tuple of length ell admits the integral affine identity above when
+to the tensor class in Section 2, with no left Ore or left Noetherian
+hypothesis. No separate finiteness of dim C is needed beyond the selected
+right principal-quotient hypothesis. Let P be finite projective and d,a its
+endomorphisms. At each closed division fibre put n_m=dim_(D_m)(P_m),
+r_m=rank(d_m), and t_m=rank(a_m d_m). Suppose every t_m>0. Every
+prescribed offset tuple of length ell admits the integral affine identity
+above when
 
-    ell=ceil((kappa+1)/t).
+    ell=max_m ceil((n_m-r_m+1)/t_m).
 
-Repeated support separation inside exact kernels constructs t actual
-columns x_i in dP with separated localized duals. A common left denominator
-makes these duals integral: Z_i a x_l=c delta_il with c in S. Each affine
-endomorphism realizes t prescribed generator choices. The abstract affine
-theorem fills ell*t slots, using mu_T((P/dP) tensor_R T)=kappa, and a
-section of the resulting epimorphism gives the identity. No injectivity,
-projectivity of dP or localized freeness is assumed. Weyl, quantum and
-filtered tensor adapters inherit this result under their stated hypotheses.
+The [uniform rank-preservation theorem](docs/tensor-rank-preservation.md)
+uses finite Gaussian charts, fractions relative to arbitrary subsets of
+closed fibres and eventual polynomial units. For every integral finite
+matrix Q, column u and row v, the update Q+u tau^N v preserves every
+closed-fibre rank for all sufficiently large integers N. A kernel vector
+detected by v and a column u outside the old image force rank to increase
+at the chosen fibre. This lemma requires only a field k, a domain A containing
+an element tau transcendental over k, a nonzero commutative Noetherian
+k-algebra C, right Noetherianity of R=A tensor_k C and domain closed
+fibres. It needs no simplicity, centre equality, infinite field,
+principal-quotient dimension or left Ore hypothesis.
+
+For comparison, matrix support separation supplies one actual column
+x in dP and Z:P to R with Zax=c in S. Reserve this column in the last
+block. The remaining columns have capacity ell*t_m-1 in fibre m.
+Integral rank-one corrections preserve all ranks and increase one
+deficient rank; descending chains of finitely many closed rank loci
+force termination. Right torsion compression then fills the reserved
+column without changing its exact kernel. A section of the resulting
+epimorphism gives the identity. No affine-slot packing, left denominator
+clearing, injectivity, projectivity of dP or localized freeness is needed.
+Weyl, quantum and filtered tensor adapters inherit the result under their
+stated hypotheses.
+
+The earlier uniform bound ceil((kappa+1)/t), with
+kappa=max_m(n_m-r_m) and t=min_m t_m, remains a valid corollary.
+The separate full-frame construction still gives t actual columns and
+separated localized duals; making all these duals integral requires the
+additional left Ore hypothesis. Left Noetherianity suffices for that
+hypothesis by the opposite tensor theorem. This stronger full-frame
+input is unnecessary for the new comparison proof.
 
 For the Weyl class over coefficients of finite Krull dimension j, the
 older bound ell=ceil(b_X(P/dP)/t), hence ell=ceil((kappa+j+1)/t), remains
@@ -773,20 +796,15 @@ Separated central-adic layers still prove closed-to-generic Weyl rank
 comparison, but neither that comparison nor prime-height induction is
 needed for the new tensor bound.
 
-The central-dimension term has therefore been removed from marked tensor
-comparison as well as ordinary generation. The next varying-profile target is
-
-    ell=max_m ceil((n_m-r_m+1)/t_m).
-
-It agrees with the current bound when n_m is constant and t_m=r_m.
-For singular a, the separate extrema can occur on different fibers; the
-missing step is constrained matrix completion using each fiber's own
-capacity. Scalar stable range one does not supply that step. The semilocal
-matrix theorem can be sharper because it retains separate component
-capacities. This target and unrestricted noncentral marked comparison
-remain open. Ordinary generator counts alone do not imply the new affine
-theorem; unit approximation and prescribed-coset torsion compression
-supply the additional constraints.
+Marked tensor comparison therefore retains each fibre's own capacity,
+without a central-dimension term. The separate extrema in the older
+uniform bound can occur on different fibres; the variable-capacity
+bound resolves this loss, including singular a. A sharp optimum for
+every varying profile is not asserted. The remaining comparison frontier
+is beyond the stated tensor and torsion hypotheses, including
+unrestricted noncentral gluing and capacities below realizable column
+costs. Ordinary generator counts or scalar stable range one alone do not
+supply those comparisons.
 
 These are closed-residue ranks. The old Goldie marked-image equality
 criteria do not extend to them: over Q[epsilon]/(epsilon^2), the map
@@ -811,9 +829,10 @@ dimension-independent global Weyl bound,
 prescribed-right-tail spectrum generation and global Weyl comparison,
 the two-sided polynomial matrix pivot and right-Noetherian tensor localization,
 unit approximation, the one-sided and bilateral abstract affine consumers,
-the left torsion split-frame construction and dimension-independent tensor
-comparison, the source-class extension, the Lorenz width example,
-prime-boundary compression, noncentral localization boundary,
+the left torsion split-frame construction, uniform tensor rank preservation
+and variable-capacity tensor comparison, the source-class extension,
+the Lorenz width example, prime-boundary compression,
+noncentral localization boundary,
 concrete Weyl/quantum applications, filtered adapters and partial lifting have
 independent mathematical model audits at their stated scopes.
 Human review, new Lean verification, semantic correspondence and

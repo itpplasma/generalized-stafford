@@ -412,6 +412,19 @@ nodes:
     statement: For a domain A containing an element t transcendental over k and a commutative k-algebra C, the finite right k[t]-span of any finite support is free over the polynomial principal ideal domain; shifts of this basis give a primitive element in every right ideal of A tensor_k C with unit content.
     depends_on: []
     source: tensor-content-generation.md
+  - id: gst-tensor-rank-preservation
+    statement: >-
+      Over any field k, let A be a k-algebra domain containing an element tau
+      transcendental over k, C a nonzero commutative Noetherian k-algebra,
+      and R=A tensor_k C right Noetherian with domain closed coefficient
+      fibres. Every finite integral Q,u,v has rank(Q_m+u_m tau^N v_m) at least rank Q_m at every closed
+      fibre for all sufficiently large N. A detected kernel vector and u_m
+      outside the old image force a strict increase at that fibre. Finite
+      Gaussian charts, arbitrary-subset relative right Ore fractions and
+      eventual polynomial units prove the result without simplicity, centre
+      equality, an infinite field, a dimension bound or left Ore.
+    depends_on: [gst-tensor-support-separation, gst-right-central-ideal-ore]
+    source: tensor-rank-preservation.md
   - id: gst-tensor-primitive-ore
     statement: For a nonzero commutative Noetherian k-algebra C, if A is simple with centre an infinite field k, contains a transcendental element, A tensor_k C is right Noetherian, and all maximal coefficient fibres are domains, content extraction and support separation give regular full primitive right Ore denominators. Left Noetherianity is unnecessary.
     depends_on: [gst-tensor-density, gst-tensor-support-separation, gst-right-central-ideal-ore]
@@ -916,11 +929,13 @@ nodes:
     statement: >-
       Under the tensor primitive-localization hypotheses, positive minimum
       closed division-fibre rank t of ad on a finite projective P gives t
-      actual columns x_i in dP with separated localized duals. Repeated
-      exact-kernel projection and matrix support separation prove residue
-      capacity without flat reduction. If S is also left Ore, a common
-      left denominator gives integral Z_i a x_l=c delta_il. Left
-      Noetherianity of R suffices by applying the tensor theorem to R^op.
+      actual columns x_i in dP with separated localized duals. Its first
+      step already gives an actual x in dP and integral Z with Zax=c in S,
+      without left Ore. Repeated exact-kernel projection and matrix support
+      separation prove residue capacity without flat reduction. If S is
+      also left Ore, a common left denominator gives integral
+      Z_i a x_l=c delta_il. Left Noetherianity of R suffices by applying the
+      tensor theorem to R^op.
     depends_on: [gst-tensor-matrix-pivot, gst-tensor-localization-structure]
     source: global-projective-comparison.md
   - id: gst-global-weyl-exact-dual-frame
@@ -942,20 +957,23 @@ nodes:
     source: global-projective-comparison.md
   - id: gst-global-tensor-affine-comparison
     statement: >-
-      Under the tensor generation hypotheses and the additional left Ore
-      condition on S, let P be finite projective, kappa its maximum closed
-      division-fibre cokernel rank for d and t the minimum positive closed
-      rank of ad. Any prescribed offset tuple of length ceil((kappa+1)/t)
-      admits the integral affine anchored identity. No central-dimension
-      term, injectivity, projectivity of dP or localized freeness is needed.
-      A sharp optimum for every varying profile is not asserted.
-    depends_on: [gst-tensor-affine-generation, gst-global-tensor-exact-dual-frame, gst-relative-affine-column-packing]
+      Under the tensor generation hypotheses, let P be finite projective
+      with closed division-fibre ranks n_m=dim P_m, r_m=rank d_m and
+      t_m=rank(a_m d_m)>0. Any prescribed offset tuple of length
+      max_m ceil((n_m-r_m+1)/t_m) admits the integral affine anchored
+      identity. Rank-preserving integral updates fill each fibre's own
+      capacity; one actual exact column reserves a right torsion slot.
+      No left Ore, left Noetherianity, central-dimension term, injectivity,
+      projectivity of dP or localized freeness is needed. The older uniform
+      bound is a corollary; optimality for every varying profile is not asserted.
+    depends_on: [gst-tensor-rank-preservation, gst-global-tensor-exact-dual-frame, gst-tensor-localization-structure, gst-relative-source-coset-absorption]
     source: global-projective-comparison.md
   - id: gst-global-weyl-affine-comparison
     statement: >-
       Over Weyl algebras of positive rank with commutative Noetherian
       Q-coefficients of finite Krull dimension, the tensor comparison gives
-      ceil((kappa+1)/t) affine blocks together with the original d block.
+      max_m ceil((n_m-r_m+1)/t_m) affine blocks, for all t_m>0, together
+      with the original d block. The older uniform bound is a corollary.
       Nonlocal, singular and nonreduced coefficients are allowed. Finite
       coefficient dimension supplies principal-quotient finiteness and
       contributes no term to the bound.
