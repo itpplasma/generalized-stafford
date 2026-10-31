@@ -15,19 +15,26 @@ both local torsion absorption and exact prescribed-coset compression.
 One pair calculation and ordered ideal products recover all finite torsion modules
 and offsets; the equivalence itself needs no Noetherianity, field or
 dimension assumption. Scalar certificates remain an input, not a theorem
-for arbitrary prime factors. A new
-[rational shift construction](docs/amenable-shift-compression.md) supplies
-exact compression over any field for the untwisted crossed product of
-an infinite amenable group acting by left translation on independent
-rational variables. A finite two-matrix argument combines independent
-conjugates of one fresh variable with disjoint-support packing in Følner
-sets. Its scalar identity needs no Ore, domain or Noetherian hypothesis
-and includes nonzero singular tails. Under any regular right Ore
-localization it gives exact prescribed-coset torsion cyclicity and the
-one-additional-generator bound. Free abelian groups of arbitrary nonzero
-rank give simple bilateral Ore domains, including non-Noetherian examples,
-with centre the chosen field and sharp bounds at every finite module rank.
-The component audits and final composition and intended-reader review pass.
+for arbitrary prime factors. The
+[division-coefficient rational shift argument](docs/division-shift-compression.md)
+extends the coefficient field to any division ring D. An infinite amenable
+group fixes D and left-shifts commuting central independent variables.
+A dimension count and one differentiation step give a coordinate vector
+in the sum of a matrix column space and a generic diagonal multiple
+of another; disjoint-support packing in Følner sets supplies the required
+ranks. Its scalar identity includes nonzero singular tails and needs
+no Ore, domain or Noetherian hypothesis.
+The ring is simple with centre Z(D), the centre of D. Under any chosen
+regular right Ore localization the scalar consumer gives exact
+prescribed-coset torsion cyclicity and the one-additional-generator bound.
+The coefficient algebra, generic diagonal and shift-consumer arguments
+have passing scoped audits; final written composition and intended-reader
+review also pass.
+The [field-coefficient theorem](docs/amenable-shift-compression.md) retains
+its passing composition and intended-reader review. Its free abelian
+examples of arbitrary nonzero rank include non-Noetherian bilateral Ore
+domains with sharp bounds at every finite module rank; those sharpness
+claims remain separate from the division-coefficient extension.
 A new
 [finite-coefficient descent theorem](docs/finite-coefficient-descent.md)
 removes all Noetherianity and central-dimension assumptions for Azumaya
@@ -150,10 +157,13 @@ compression and the one-additional-generator bound above. No field,
 dimension or Noetherianity is needed for this equivalence or generator
 lifting. The dimensional producers retain their own hypotheses.
 
-[Rational shift compression](docs/amenable-shift-compression.md) is a
-separate producer. Let k be any field, G any infinite amenable discrete
-group, K=k(x_g:g in G) the rational function field in independent variables,
-and R=K crossed with G under the untwisted action rho_g(x_h)=x_(gh).
+[Division-coefficient rational shift compression](docs/division-shift-compression.md)
+is a separate producer whose component audits, final composition and
+intended-reader review pass. Let D be any division ring, G any infinite
+amenable discrete group, and K=D(x_g:g in G) the division ring of fractions
+of the polynomial ring in commuting central independent variables. Let
+R=K crossed with G under the untwisted action fixing D and satisfying
+rho_g(x_h)=x_(gh).
 For every regular d and every nonzero, possibly singular a in R, there
 are U,V in R and one fresh variable H=x_v such that
 
@@ -163,23 +173,36 @@ The two finite relation matrices represent multiplication by d and ad.
 Regularity gives full column rank for the first; disjoint translates of
 the nonzero support of ad give a positive rank fraction for the second.
 A Følner set makes the sum of their ranks exceed the number of rows.
-Independent conjugates of H then force one coordinate vector into the
-combined column space. The combined matrix need not have full row rank.
-This proves the scalar law without Ore, domain or Noetherian assumptions.
-The same ring is simple with centre k, including when k is finite.
+For n>=1 rows over any division ring, independent central diagonal
+variables already force a coordinate vector into the combined right
+column space whenever the two ranks sum to at least n. If that space is
+proper, the two summands have a nonzero intersection; differentiation
+in one diagonal variable isolates a nonzero coordinate, whose inverse
+is multiplied on the right. The combined matrix need not have full row
+rank. This is a classical matroid-union consequence over fields; the
+direct proof works over division rings in every characteristic and makes
+no novelty claim. Independent conjugates of H supply its variables.
+Fresh-variable independence is proved by clearing common left denominators.
+The scalar law needs no Ore, domain or Noetherian assumption. The same
+ring is simple with centre Z(D), with no finite-dimensionality assumption
+on D over its centre.
 
 For any regular right Ore set S in this R, every finitely generated
 S-torsion C, offset x in C and nonzero tail a admit h in C with
 C=(x+ha)R. The common scalar consumer gives all offsets B in
 1=dU+(B+Ha)dV for d in S and the generator bound above with T=RS^(-1);
 H in this offset identity need not be a single variable. No full-regular-set
-Ore assertion is used here. If R is a domain, the classical Følner
-dimension count gives bilateral Ore. If G is infinite polycyclic-by-finite,
-R is bilateral Noetherian and simple Goldie, so its full regular set is
-bilateral Ore. This includes the zero-divisor example G=Z times C_2,
-where C_2 is the cyclic group of order two.
+Ore assertion is used here. If R is a domain, separate left and right
+Følner dimension counts give bilateral Ore, without an anti-involution
+of D. If G is infinite polycyclic-by-finite, R is bilateral Noetherian
+and simple Goldie, so its full regular set is bilateral Ore with simple
+Artinian quotient Q. The generator bound then uses mu_Q, since Q need
+not be a division ring. This includes the zero-divisor example
+G=Z times C_2, where C_2 is the cyclic group of order two.
 
-For G=direct sum_(i in I) Z with any nonempty set I, R is a bilateral
+The separate [field-coefficient theorem](docs/amenable-shift-compression.md#5-free-abelian-groups-of-arbitrary-rank)
+retains the following sharpness result. For D=k a field and
+G=direct sum_(i in I) Z with any nonempty set I, R is a bilateral
 Ore domain and is left or right Noetherian exactly when I is finite.
 Writing Q for its division ring of fractions and
 rank_R M=dim_Q(M tensor_R Q), every finite module rank r has an example
@@ -904,10 +927,16 @@ review within their stated hypotheses. The arbitrary-centre extension also
 has four passing scoped audits and independent final composition review;
 its central-family conclusion does not settle unrestricted C1.
 
-The rational shift theorem supplies finite-centre examples through a
-different finite mechanism: its decisive input is a fresh variable with
-enough independent conjugates, together with Følner support estimates.
-The next structural question is which other actions supply those inputs.
+The rational shift mechanism combines a fresh variable with independent
+conjugates and Følner support estimates. Its generic diagonal step now
+needs only a dimension count and differentiation, and the audited
+extension allows arbitrary division coefficients fixed by the shifts.
+Its final composition and intended-reader review pass. The older
+commutative transcendence-degree criterion remains valid and can also
+treat dependent diagonal data. The next structural question is which
+other actions supply the required independence and support estimates;
+no arbitrary-action, cocycle, differential-operator or generic module-mixing
+application has been established here.
 This does not establish compression for all simple rings with finite
 centre. Standard Weyl algebras have only scalar units, so this diagonal
 construction does not automatically recover the Weyl, global or symplectic
@@ -1466,6 +1495,17 @@ examples have separate passing audits. The assembled rational shift note
 has passed composition and intended-reader review. Disjoint-support Følner packing
 and the amenable-domain Ore argument retain their classical attribution
 in that note; no originality conclusion follows from the comparison.
+The division-coefficient extension has separate passing audits for the
+generic central diagonal, coefficient division ring and exact centre,
+and shift application with its chosen-Ore consumers and sufficient Ore
+hypotheses. A further passing audit verifies the shorter matrix proof by
+intersection and differentiation for n>=1 over every division ring in
+every characteristic. The assembled division-coefficient note has passed
+final composition and intended-reader review. Its field diagonal construction
+is attributed to classical matroid union; no novelty claim follows for the matrix lemma
+or its division-ring extension. The field-only arbitrary-rank sharpness
+result remains independently recorded; no division-valued non-Noetherian
+chain or sharpness extension has been promoted.
 Human review, new Lean verification,
 semantic correspondence and originality remain open. Imported density, localization
 and Warfield--Goodearl generation retain their attribution in

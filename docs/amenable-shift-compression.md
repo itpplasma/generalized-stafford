@@ -1,5 +1,9 @@
 # Compression in rational shift crossed products
 
+For arbitrary division coefficients, see the
+[division-coefficient extension](division-shift-compression.md), including
+a central-diagonal lemma with the non-strict rank threshold.
+
 Let $k$ be any field and $G$ any infinite amenable discrete group. Put
 
 $$

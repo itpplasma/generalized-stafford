@@ -1663,6 +1663,47 @@ nodes:
       the corresponding left statements.
     depends_on: [gst-amenable-rational-shift-compression]
     source: amenable-shift-compression.md#5-free-abelian-groups-of-arbitrary-rank
+  - id: gst-generic-division-diagonal
+    statement: >-
+      Let E be any division ring, n>=1, and A,C finite matrices with n
+      rows over E. For independent commuting central variables z_i and
+      F=E(z_1,...,z_n), rank A+rank C>=n implies that some coordinate
+      column lies in the right column space of [A,diag(z)C] over F.
+      Ranks are right column ranks. If the combined space is proper,
+      the summands have a nonzero intersection; an E-fixing partial
+      derivation isolates e_i v_i, and right multiplication by v_i^(-1)
+      gives e_i. This holds in every characteristic, with zero block
+      widths allowed, and does not assert full row rank. The rank-only
+      threshold is sharp. Over fields this is a classical matroid-union
+      consequence; no matrix novelty is asserted. The separate commutative
+      transcendence-degree criterion remains available for dependent data.
+    depends_on: []
+    source: division-shift-compression.md#2-a-generic-central-diagonal
+  - id: gst-division-rational-shift-compression
+    statement: >-
+      For any division ring D and infinite amenable discrete group G, let
+      K=D(x_g:g in G) be the Ore division ring of commuting central
+      independent variables, and R=K crossed with G under untwisted left
+      shifts fixing D. Fresh central variables embed over every finite-variable
+      coefficient division subring by common left-denominator clearing. R is simple
+      with centre Z(D), with no finite dimension over its centre assumed.
+      For every regular d and nonzero possibly singular a in R, finite
+      Folner supports and disjoint-support packing give 1=dU+HadV with
+      H one fresh variable. The final group unit remains on the right.
+      This scalar law needs no Ore, domain or Noetherian hypothesis on R.
+      For any regular right Ore set S and T=RS^(-1), every finitely
+      generated S-torsion C, offset x and nonzero tail a admit h with
+      C=(x+ha)R. Every finitely generated right M satisfies
+      mu_T(M tensor_R T)<=mu_R(M)<=mu_T(M tensor_R T)+1. All scalar
+      offsets 1=dU+(B+Ha)dV follow for d in S, with no single-variable
+      requirement on H. If R is a domain, separate left and right Folner
+      dimension counts give bilateral Ore. Infinite polycyclic-by-finite
+      G gives bilateral Noetherian simple Goldie R and full regular
+      bilateral Ore localization Q, with the bound using mu_Q for its
+      possibly nondivision simple Artinian quotient. No arbitrary-G
+      full-regular Ore or division-coefficient sharpness assertion is made.
+    depends_on: [gst-generic-division-diagonal, gst-ideal-family-scalar-equivalence, gst-fixed-anchor-exact-compression]
+    source: division-shift-compression.md
   - id: gst-full-corner-scalar-descent
     statement: >-
       Let R be a nonzero unital ring such that for every regular d and
