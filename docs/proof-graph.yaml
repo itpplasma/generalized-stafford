@@ -446,7 +446,9 @@ nodes:
       Over any field k, let A be a k-algebra domain containing an element tau
       transcendental over k, C a nonzero commutative Noetherian k-algebra,
       and R=A tensor_k C right Noetherian with domain closed coefficient
-      fibres. Every finite integral Q,u,v has rank(Q_m+u_m tau^N v_m) at least rank Q_m at every closed
+      fibres. Finite integral matrix ranks have open integer upper-threshold
+      loci on the closed coefficient spectrum. Every finite integral Q,u,v
+      has rank(Q_m+u_m tau^N v_m) at least rank Q_m at every closed
       fibre for all sufficiently large N. A detected kernel vector and u_m
       outside the old image force a strict increase at that fibre. Finite
       Gaussian charts, arbitrary-subset relative right Ore fractions and
@@ -880,9 +882,12 @@ nodes:
   - id: gst-topological-finite-fibre-extraction
     statement: >-
       For arbitrary unital R with simple Artinian residue maps to
-      A_x=M_(g_x)(D_x), assume 1<=g_x<=G, a nonempty Noetherian
-      rank-test space X and open composition-rank-at-least loci for finite
-      integral matrices. Every submodule of a finite free or finite
+      A_x=M_(g_x)(D_x), choose positive integer weights w_x with
+      w_x g_x<=G for one finite integer G, and assume a nonempty Noetherian
+      rank-test space X. For every finite integral matrix Q and integer i,
+      require the locus where w_x length_(A_x)(im Q_x)>=i to be open.
+      Neither weights nor matrix sizes need be locally constant.
+      Every submodule of a finite free or finite
       projective R-module has a finite list with exactly the same residue
       spans at every x. Quasi-compact open rank thresholds supply the list;
       no ring Noetherianity, integral finite generation or flat residue
@@ -931,8 +936,10 @@ nodes:
   - id: gst-artinian-rank-exchange-selection
     statement: >-
       Let R be nonzero unital, S regular right Ore and T=RS^(-1), with
-      surjective residues A_x=M_(g_x)(D_x), 1<=g_x<=G, indexed by a
-      nonempty Noetherian space with open composition-rank loci. Assume
+      surjective residues A_x=M_(g_x)(D_x), positive integer weights w_x
+      with w_x g_x<=G for one finite integer G, indexed by a nonempty
+      Noetherian space. Require open integer upper-threshold loci for
+      w_x length_(A_x)(im Q_x) for every finite integral matrix Q. Assume
       each finite family of integral triples Q_j,u_j,v_j admits one h
       in S preserving every rank of Q_j+u_j h v_j at every x. Finite
       rank-one separation in the right orders and the common coefficient
@@ -940,6 +947,10 @@ nodes:
       T-modules, every finite T-module N has mu_T(N) equal to
       max_x ceil(length_(A_x)(N tensor_T A_x)/g_x). Neither torsion
       compression nor exact saturation of S is used for this equality.
+      The weights enter termination and finite fibre extraction, not the
+      ordinary composition lengths in the generator and comparison bounds.
+      With g_x=1 the separate division theorem needs only single-triple
+      preservation.
     depends_on: [gst-topological-finite-fibre-extraction]
     source: artinian-rank-exchange.md
   - id: gst-artinian-rank-exchange-integral-consumers
@@ -964,9 +975,9 @@ nodes:
     statement: >-
       For fixed s>=1 and the scalar tensor-localization hypotheses on
       R_0=A tensor_k C, R=M_s(R_0) and T=M_s(T_0) supply bounded exhaustive
-      simple Artinian residues M_s(D_m), open ranks and saturated regular
-      full right Ore denominators S=R intersect T^times. Flattening and
-      successive diagonal powers give finite-family rank preservation;
+      simple Artinian residues M_s(D_m), open ranks with weights w_m=1
+      and saturated regular full right Ore denominators S=R intersect T^times.
+      Flattening and successive diagonal powers give finite-family rank preservation;
       one common exponent is not asserted. Finite integer dimensions of
       selected scalar principal quotients imply the matrix selected
       dimensions: q^(-1)=V(u I_s)^(-1) gives qV=u I_s and R/qR is a
@@ -975,6 +986,56 @@ nodes:
       optimal matrix bound is asserted.
     depends_on: [gst-tensor-localization-structure, gst-tensor-rank-preservation, gst-relative-affine, gst-relative-generation]
     source: artinian-rank-exchange.md
+  - id: gst-semilocal-right-ore-free-column-comparison
+    statement: >-
+      Let R contain an infinite central field, S be regular right Ore and
+      T=RS^(-1) be semilocal with T/Jac(T)=product_i A_i, a finite
+      product with A_i=M_(g_i)(D_i), D_i division and g_i>=1.
+      Prescribed regular-tail right torsion compression for S extends to
+      Omega=R intersect T^times, a saturated regular right Ore set with
+      the same localization. Finite central pencils supply finite-family
+      rank preservation on the finite discrete residue space with weights
+      one. For finite projective P and endomorphisms d,a with positive
+      t_i=length(im(a_i d_i)), every prescribed offset tuple admits the
+      affine anchored identity with max_i ceil((n_i-r_i+g_i)/t_i) affine
+      blocks, where P_i=P tensor_R A_i, n_i=length(P_i) and
+      r_i=length(im d_i). No left Ore or ring Noetherianity is required.
+      This is the free-column f=1 branch;
+      the general idempotent branch retains its bilateral hypotheses.
+    depends_on: [gst-artinian-rank-exchange-integral-consumers]
+    source: artinian-rank-exchange.md
+  - id: gst-azumaya-ordinary-rank-openness-obstruction
+    statement: >-
+      The quaternion Azumaya algebra of degree two over Q[t,t^(-1)],
+      generated by i,j with i^2=-1, j^2=t and ij=-ji, has division fibres
+      at every negative rational t and
+      split fibre M_2(Q) at t=1. For every positive Weyl rank n, its
+      closed classical quotient fibres give the identity ordinary
+      composition rank one at those negative points and two at t=1.
+      The rank-at-least-two locus on the maximal spectrum is not open.
+      Thus ordinary composition-rank openness is not automatic for
+      Azumaya Weyl families; the conditional exchange theorem is unaffected.
+    depends_on: []
+    source: azumaya-rank-frontier.md
+  - id: gst-azumaya-weighted-rank-openness
+    statement: >-
+      Let C be a nonzero finite-type commutative Q-algebra, B an Azumaya
+      C-algebra of constant degree s and R=A_n(B), n>=1. At a maximal
+      ideal m write B tensor_C (C/m)=M_(g_m)(Delta_m), with central
+      division Delta_m of dimension e_m^2 over C/m. The Schur index e_m
+      is a positive integer and e_m g_m=s. For the closed classical
+      quotient Q_m=M_(g_m)(D_(Delta_m)), where D_(Delta_m) is the quotient
+      division ring of A_n(Delta_m), let H_m be the image of an integral
+      matrix H over Q_m. Every finite such H has
+      open integer upper-threshold loci for e_m length_(Q_m)(im H_m).
+      Etale splitting, exact quotient extension and descent prove this
+      without reducedness or smoothness of C. This supplies only weighted
+      rank openness; global regular right Ore localization, exhaustive
+      simple residues, finite-family corrections, full-rank right-ideal
+      packing and right torsion compression remain separate unproved inputs.
+      No generator bound for this family follows.
+    depends_on: [gst-tensor-rank-preservation]
+    source: azumaya-rank-frontier.md
   - id: gst-unit-diagonal-approximation
     statement: >-
       For a regular right Ore localization T=RS^(-1), assume every b in T

@@ -18,23 +18,32 @@ and let
  \rho_x:T\longrightarrow A_x=M_{g_x}(D_x)
 \]
 
-be surjective ring maps, where \(D_x\) is a division ring and
-\(1\leq g_x\leq G\) for one finite integer \(G\). All modules are
-right modules, matrices act on columns, and products retain their written
-order. Write \(M_T=M\otimes_R T\), \(M_x=M\otimes_R A_x\), and
+be surjective ring maps, where \(D_x\) is a division ring. Choose
+positive integers \(w_x\) with \(w_xg_x\leq G\) for one finite integer
+\(G\). All modules are right modules, matrices act on columns, and
+products retain their written order. Write \(M_T=M\otimes_R T\),
+\(M_x=M\otimes_R A_x\), and
 \(\ell_x(V)=\operatorname{length}_{A_x}V\). Thus
 \(\ell_x(A_x)=g_x\), while a simple \(A_x\)-module has length one.
 An integral matrix has entries in \(R\). For such a matrix \(Q\), put
-\(r_x(Q)=\ell_x(\operatorname{im}Q_x)\). Assume:
+\(r_x(Q)=\ell_x(\operatorname{im}Q_x)\) and
+\(\sigma_x(Q)=w_xr_x(Q)\). Assume:
 
 * For every finite integral matrix \(Q\) and every integer \(i\),
-  the locus \(\{x:r_x(Q)\geq i\}\) is open.
+  the locus \(\{x:\sigma_x(Q)\geq i\}\) is open.
 * **Finite-family rank preservation.** For every finite family of integral
   matrices \(Q_j\), matching columns \(u_j\) and matching rows \(v_j\),
   there is one \(h\in S\) such that
   \[
    r_x(Q_j+u_jhv_j)\geq r_x(Q_j)\qquad\text{for every }x,j. \tag{1}
   \]
+
+The weights are fixed at each point, so (1) equivalently preserves all
+weighted ranks \(\sigma_x\). It is still the same finite-family
+hypothesis. Neither the weights nor the matrix sizes need be locally
+constant. All numerical bounds below use ordinary composition lengths;
+the weights enter only termination and finite fibre extraction.
+Taking \(w_x=1\) recovers ordinary composition-rank openness.
 
 These hypotheses give the strict exchange lemma in Section 3. For the
 module-generation conclusions also assume that every simple right
@@ -151,10 +160,13 @@ image and lies outside the old image. The identity \(Q=Q'-ab\) then
 puts the old image inside the new one. The dimension increases exactly
 one, proving (7); no nonzero singular matrix is inverted.
 
-For a fixed matrix size with \(p\) rows, all ranks are at most \(pG\).
+For a fixed matrix size with \(p\) rows, weighted ranks satisfy
+\(0\leq\sigma_x(Q)\leq pw_xg_x\leq pG\).
 For each threshold \(0\leq i<pG\), the closed sets
-\(Z_i(Q)=\{x:r_x(Q)\leq i\}\) decrease under (7), at least one
-strictly. Each descending chain stabilizes by Noetherianity of \(X\).
+\(Z_i(Q)=\{x:\sigma_x(Q)\leq i\}\) decrease under (7).
+At the chosen point the weighted rank increases by \(w_x>0\), so
+the threshold \(i=\sigma_x(Q)<pG\) decreases strictly.
+Each descending chain stabilizes by Noetherianity of \(X\).
 There are finitely many threshold indices, so a sequence supplying (7)
 at every failure must terminate.
 
@@ -173,14 +185,18 @@ list \(H\) in \(K\), regard \(H\) as an integral column matrix. For
 \(1\leq i\leq pG\), the open set
 
 \[
- U_i=\bigcup_H\{x:r_x(H)\geq i\}
+ U_i=\bigcup_H\{x:\sigma_x(H)\geq i\}
 \]
 
 is quasi-compact, since \(X\) is Noetherian. Finitely many lists cover
-each \(U_i\); combine their columns into \(J\). At every fibre the
-image of \(K\) has finite length and is spanned by some finite list
-there. The chosen \(J\) attains every rank threshold attained by such
-a list, so its image equals the image of \(K\). This also applies to
+each \(U_i\); combine their columns into \(J\). At a fixed \(x\),
+let \(K[x]\) be the \(A_x\)-span of the image of \(K\) and put
+\(l_x=\ell_x(K[x])\). Finite length supplies a finite list spanning
+\(K[x]\). If \(l_x>0\), then \(x\in U_{w_xl_x}\), so the chosen
+\(J\) satisfies \(w_xr_x(J)\geq w_xl_x\). Its image lies in
+\(K[x]\); positivity of \(w_x\) gives equality of ordinary lengths
+and hence equality of the submodules. If \(l_x=0\), equality is
+immediate. This also applies to
 submodules of a finite projective module through a split embedding in
 \(R^p\). It asserts equality of residue images, not finite generation
 of \(K\) or flatness of the residue maps.
@@ -359,7 +375,8 @@ Flatten a block matrix over \(R\) into a scalar matrix over \(R_0\).
 The Morita functor \(V\mapsto Ve_{11}\) identifies the composition
 rank of its matrix residue with the division rank of its flattened
 residue. [Uniform tensor rank preservation](tensor-rank-preservation.md)
-therefore supplies open rank loci. It also proves (1), as follows.
+therefore supplies open rank loci, giving the weighted hypothesis with
+\(w_{\mathfrak m}=1\). It also proves (1), as follows.
 For each triple \((Q_j,u_j,v_j)\), let \(U_{ji}\) be internal scalar
 column \(i\) of the flattened \(u_j\), and \(V_{ji}\) internal scalar
 row \(i\) of the flattened \(v_j\). Starting with
@@ -397,12 +414,123 @@ apply as well, with right torsion compression proved in its prescribed
 order. Scalar comparison and Morita transfer can yield sharper
 bounds in this model; its role here is to supply the abstract inputs.
 
-## 8. Scope
+## 8. Semilocal right Ore localizations
 
-The consumers require no left Ore condition, central field or
+Suppose \(R\) contains an infinite central field \(k\), and let
+\(S\) be a multiplicative set containing \(1\), consisting of elements
+regular on both sides and satisfying the right Ore condition. Put
+
+\[
+ T=RS^{-1},\qquad J=\operatorname{Jac}(T),\qquad
+ T/J\cong\prod_{i=1}^h A_i,\qquad A_i=M_{g_i}(D_i),
+ \quad 1\leq h<\infty.
+\]
+
+Assume right torsion compression for \(S\): every finitely generated
+\(C\) with \(C_T=0\), every \(b\in C\) and every \(s\in S\)
+admit \(y\in C\) with \(C=(b+ys)R\). Here each \(D_i\) is a
+division ring and \(g_i\geq1\). For a finitely generated projective
+\(P\) and \(d,a\in\operatorname{End}_R(P)\), write
+\(P_i=P\otimes_R A_i\), and put
+
+\[
+ n_i=\operatorname{length}_{A_i}P_i,\quad
+ r_i=\operatorname{length}_{A_i}(\operatorname{im}d_i),\quad
+ t_i=\operatorname{length}_{A_i}(\operatorname{im}(a_i d_i))>0,
+ \qquad
+ m=\max_i\left\lceil\frac{n_i-r_i+g_i}{t_i}\right\rceil.
+\]
+
+**Corollary.** For arbitrary prescribed
+\(B_1,\ldots,B_m\in\operatorname{End}_R(P)\), there are
+\(H_1,\ldots,H_m,U_0,\ldots,U_m\) in that endomorphism ring with
+
+\[
+ \operatorname{id}_P=dU_0+\sum_{j=1}^m(B_j+H_ja)dU_j.       \tag{10}
+\]
+
+Neither left Ore nor Noetherianity of \(R\) is required. The column
+cost is \(g_i\), including when \(0<t_i<g_i\).
+
+To prove the corollary, first saturate the denominators. Set
+\(\Omega=R\cap T^\times\). Units lift modulo \(J\): if \(z\in T\)
+is a unit modulo \(J\), a lift \(y\) of its inverse has
+\(zy,yz\in1+J\). Then \(y(zy)^{-1}\) is a right inverse and
+\((yz)^{-1}y\) a left inverse of \(z\); they coincide. Consequently
+
+\[
+ \Omega=\{e\in R:\rho_i(e)\in A_i^\times\text{ for every }i\},
+\]
+
+where \(\rho_i:T\to A_i\) is the quotient projection.
+The set \(\Omega\) is multiplicative, contains \(S\), and consists
+of elements regular on both sides in \(R\). Given \(e\in\Omega\)
+and \(r\in R\), write \(e^{-1}r=vs^{-1}\), with \(v\in R\),
+\(s\in S\). Then \(rs=ev\), proving right Ore for \(\Omega\).
+The map \(R\Omega^{-1}\to T\) is onto since \(S\subseteq\Omega\),
+and injective since a fraction \(re^{-1}\) with zero image has
+\(r=0\). Thus it has the same localization and torsion modules.
+
+Compression extends with the prescribed offset and order. For
+\(e\in\Omega\), write \(e^{-1}=vs^{-1}\), so \(ev=s\in S\).
+Apply compression to offset \(bv\) and tail \(s\) to obtain
+
+\[
+ C=(bv+ys)R=((b+ye)v)R\subseteq(b+ye)R\subseteq C.
+\]
+
+Hence \(C=(b+ye)R\), exactly as required for \(\Omega\).
+
+For completeness, a finite-dimensional central pencil over any division
+ring has only finitely many parameters that lower rank. Indeed, let
+\(U,V:E\to F\) be maps of finite-dimensional right \(D\)-spaces,
+where \(k\subseteq Z(D)\), and suppose \(U\) injective. A left
+inverse \(L\) gives \(L(U+\lambda V)=I+\lambda W\), with
+\(W=LV\). For \(\lambda\in k^\times\), failure of injectivity
+forces the central eigenvalue \(-\lambda^{-1}\) of \(W\).
+Distinct central eigenspaces are independent: from
+\(\sum_jx_j=0\), \(Wx_j=x_j\mu_j\) with distinct \(\mu_j\), apply
+\(\prod_{j\ne i}(W-\mu_jI)\) to get
+\(x_i\prod_{j\ne i}(\mu_i-\mu_j)=0\), hence \(x_i=0\).
+There are therefore at most \(\dim_D E\) such eigenvalues. Zero is
+not an exceptional parameter. For arbitrary \(Q:E\to F\), restrict
+to a complement of \(\ker Q\) and obtain
+\(\operatorname{rank}_D(Q+\lambda V)\geq\operatorname{rank}_D Q\)
+outside a finite set.
+
+Now take the finite discrete space \(X=\{1,\ldots,h\}\), weights
+\(w_i=1\), and \(G=\max_i g_i\). It is Noetherian and all rank
+loci are open. The central field \(k\) stays central in \(T\) and
+embeds in each \(A_i\), where it acts by central scalar matrices.
+For every finite family \((Q_j,u_j,v_j)\), the exact Morita functor
+\((- )e_{11}\) in each \(A_i\) identifies composition ranks with
+division-ring ranks. Apply the pencil result to
+\(Q_{j,i}+\lambda u_{j,i}v_{j,i}\). Only finitely many scalars are
+excluded over all \((i,j)\); an infinite \(k\) supplies one common
+\(\lambda\in k^\times\). Then \(\lambda1_R\in\Omega\)
+supplies the common element in (1). Membership in the original \(S\)
+is unnecessary.
+
+Every simple right \(T\)-module is killed by \(J\) and factors
+through one \(A_i\). Saturation and torsion compression for
+\(\Omega\) were proved above. Thus all hypotheses of (5) hold with
+\(S\) replaced by \(\Omega\), giving (10). Its maximum is finite
+because a projective frame of size \(L\) gives \(n_i\leq Lg_i\)
+and \(t_i\geq1\).
+
+This is the free-column case \(f=1\) of
+[semilocal comparison](semilocal-projective-comparison.md#1-the-comparison-theorem).
+That note's proof for a general idempotent \(f\), including a common
+primitive column of cost one, retains its bilateral Ore and stated
+torsion hypotheses. The corollary does not construct such a column.
+
+## 9. Scope
+
+The abstract consumers require no left Ore condition, central field or
 Noetherianity of \(R\). Finite fibre extraction replaces finite relation
-and kernel generators; bounded \(g_x\), open rank loci and the
-Noetherian topology remain inputs to this proof. The exchange
+and kernel generators; bounded weighted capacities \(w_xg_x\), open
+weighted rank loci and the Noetherian topology remain inputs to this
+proof. The exchange
 and pairing steps do not use exhaustive simple residues or torsion
 compression; residue detection uses the former, and only the final
 integral slot uses the latter. Saturation (4) is used to produce (8).
@@ -412,6 +540,8 @@ has the weaker single-triple preservation input. Section 7 supplies a
 concrete bounded matrix class. The abstract theorem itself requires no
 global Morita presentation or lift of primitive idempotents; it retains
 the stated finite-family input for general matrix residues.
+That producer uses \(w_x=1\); no new geometric producer of weighted
+rank openness is supplied here.
 
 For normalized residue rank \(\varrho_x=\ell_x(M_x)/g_x\), (3) gives
 \(\mu_R(M)\leq\max_x\lceil\varrho_x\rceil+1\). It does not give

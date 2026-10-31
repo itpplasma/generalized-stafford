@@ -25,9 +25,10 @@ torsion generation for every nonzero tail, including singular tails.
 A [relative rank-exchange principle](docs/relative-rank-exchange.md)
 gives both prescribed affine generation and marked projective comparison
 with each division fibre's own capacity. Its [matrix-residue extension](docs/artinian-rank-exchange.md)
-treats bounded simple Artinian fibres. The original ring need not be
-Noetherian: a Noetherian space of open rank tests extracts finitely many
-relations and kernel elements with the same images in every fibre.
+treats simple Artinian fibres with bounded weighted sizes. The original
+ring need not be Noetherian: a Noetherian space of open rank tests
+extracts finitely many relations and kernel elements with the same images
+in every fibre.
 The other inputs are a regular right Ore localization and integral
 rank-preserving corrections, with a finite-family condition for matrix
 residues. These already determine every finite localized module's generator
@@ -724,8 +725,16 @@ of successful corrections is assumed.
 
 The choice f=1 is always available, with c_i the matrix sizes of A_i,
 and works for every positive t_i, including t_i<c_i: the reserved cost
-is paid across all blocks. This choice needs only regular right factors
-in S in the torsion property. When f_i is primitive in every component,
+is paid across all blocks. A separate
+[free-column corollary](docs/artinian-rank-exchange.md#8-semilocal-right-ore-localizations)
+proves this bound assuming only regular right Ore denominators, an
+infinite central field and prescribed regular-tail right torsion
+compression. Saturating to the integral units Omega=R intersect T^times
+preserves the localization and that torsion property; finite central pencils supply
+the common rank-preserving coefficient. No left Ore condition or
+Noetherianity is needed for this branch. The general idempotent branch
+above retains its bilateral Ore and stated torsion hypotheses.
+When f_i is primitive in every component,
 c_i=1 gives the sharper formula. A finite order over the two-point
 localization of Q[z], with residue Q times Q times M_2(Q), has no such
 common primitive choice: primitiveness in the first two factors forces
@@ -794,8 +803,14 @@ for arbitrary noncentral localizations.
 
 [Simple Artinian rank exchange](docs/artinian-rank-exchange.md) extends this
 mechanism to surjective residues A_x=M_(g_x)(D_x), where each D_x is a
-division ring and 1<=g_x<=G for a finite G. Keep the nonempty Noetherian
-space X, regular right Ore S and open composition-rank loci. For every
+division ring. Choose positive integer weights w_x with w_x g_x<=G
+for one finite integer G. Keep the nonempty Noetherian space X and
+regular right Ore S. For an integral matrix Q, let r_x(Q) be the
+composition length of its image over A_x and put sigma_x(Q)=w_x r_x(Q).
+Require the loci {x:sigma_x(Q)>=i} to be open for every such Q and
+every integer i. Neither w_x nor g_x must be locally constant. The
+weights enter termination and finite fibre extraction; all generator
+and comparison bounds below use ordinary composition lengths. For every
 finite family of matrices Q_j, matching columns u_j and rows v_j, require
 one h in S preserving all ranks of Q_j+u_j h v_j at every x. This shared
 coefficient is used before choosing a rank-one separator; the division
@@ -829,7 +844,8 @@ Matrix tensor families provide these inputs: for fixed s>=1, take
 R=M_s(A tensor_k C) under the scalar tensor-localization hypotheses of
 Section 2 and T=M_s(T_0), where T_0 is that scalar localization. The
 saturated set S of integral units of T is regular full right Ore; its
-closed residues M_s(D_m) exhaust simple modules and have open ranks.
+closed residues M_s(D_m) exhaust simple modules and have open ranks
+with weights w_m=1.
 Flattening matrices and successively choosing diagonal powers
 h=diag(t^(N_1),...,t^(N_s)) gives the finite-family preservation property.
 One common exponent is not asserted. If the scalar selected principal
@@ -842,8 +858,33 @@ This producer verifies the abstract mechanism rather than a new optimal
 matrix bound; scalar comparison with Morita transfer can be sharper here.
 The integral generator bound is max_x ceil(rho_x)+1 for normalized length
 rho_x=length(M_x)/g_x. It does not give max_x(floor(rho_x)+1) at nonintegral
-ranks. Primitive cost-one gluing, unbounded matrix sizes and structural
+ranks. Primitive cost-one gluing, unbounded weighted sizes and structural
 producers for general noncentral residue families remain open.
+
+[Azumaya Weyl rank openness](docs/azumaya-rank-frontier.md) supplies one
+geometric input beyond global matrix presentations. Let C be a nonzero
+finite-type commutative Q-algebra, B an Azumaya C-algebra of constant
+degree s>=1 (étale locally a matrix algebra of size s), and R=A_n(B),
+the Weyl algebra of positive Weyl rank n. At a closed point m write
+B tensor_C (C/m)=M_(g_m)(Delta_m), where Delta_m is a
+central division algebra of dimension e_m^2 over C/m. The positive
+integer e_m is its Schur index and e_m g_m=s. The closed Weyl quotient
+is Q_m=M_(g_m)(D_(Delta_m)), where D_(Delta_m) is the quotient division
+ring of A_n(Delta_m). For every integral matrix H, let H_m be its image
+over Q_m. The weighted rank
+e_m length_(Q_m)(im H_m) has open integer upper-threshold loci on
+MaxSpec(C); étale splitting and descent prove this without reducedness
+or smoothness of C. Ordinary composition rank need not be open: over
+Q[t,t^(-1)], the quaternion algebra generated by i,j with i^2=-1,
+j^2=t and ij=-ji has identity rank one at every negative rational
+specialization and rank two at t=1; its rank-at-least-two locus is not open.
+
+This proves weighted openness only. For this Azumaya family, global
+regular right Ore localization, exhaustive simple residues,
+finite-family rank-preserving corrections, full-rank right-ideal
+packing and right torsion compression remain unproved. No generator
+bound or application of the conditional exchange theorem to this
+family follows yet.
 
 [Global affine comparison](docs/global-projective-comparison.md) now applies
 to the tensor class in Section 2, with no left Ore or left Noetherian
@@ -935,8 +976,10 @@ unit approximation, the one-sided and bilateral abstract affine consumers,
 the left torsion split-frame construction, uniform tensor rank preservation
 and variable-capacity tensor comparison, abstract relative rank exchange
 with its localized generator equality and tensor adapter, topological finite
-fibre extraction without ring Noetherianity, bounded simple Artinian rank
-exchange and its matrix tensor producer,
+fibre extraction without ring Noetherianity, bounded weighted simple
+Artinian rank exchange and its matrix tensor producer, its semilocal
+right-Ore free-column corollary, the quaternion obstruction to ordinary
+rank openness and Schur-index weighted openness for Azumaya Weyl families,
 the source-class extension,
 the Lorenz width example, prime-boundary compression,
 noncentral localization boundary,

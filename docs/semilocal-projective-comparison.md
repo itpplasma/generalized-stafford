@@ -127,6 +127,32 @@ regular-tail property. If \(T=M_s(L)\) for a local ring \(L\), take
 under the additional field hypothesis used here. That predecessor also
 has a field-free conditional formulation, which remains separate.
 
+**Right Ore free-column theorem.** The case \(f=1\) also holds under
+a separate set of hypotheses: let \(R\) contain an infinite central
+field \(k\), let \(S\) be a multiplicative set containing \(1\) of
+elements regular on both sides satisfying only the right Ore condition,
+and suppose \(T=RS^{-1}\) has
+\(T/\operatorname{Jac}(T)=\prod_{i=1}^h M_{g_i}(D_i)\), with
+\(1\leq h<\infty\), division rings \(D_i\) and \(g_i\geq1\).
+Assume that for every finitely generated right
+\(R\)-module \(C\) with \(C_T=0\), every \(b\in C\) and every
+\(s\in S\), there is \(y\in C\) such that \(C=(b+ys)R\).
+For finitely generated projective \(P\), arbitrary \(d,a\) and prescribed
+\(B_j\), identity (2) then holds with
+
+$$
+ \ell=\max_i\left\lceil\frac{n_i-r_i+g_i}{t_i}\right\rceil,
+ \qquad t_i>0,
+$$
+
+using the ordinary composition lengths defined above. This requires
+neither left Ore nor Noetherianity of \(R\), and allows \(t_i<g_i\).
+The [finite-residue Artinian argument](artinian-rank-exchange.md#8-semilocal-right-ore-localizations)
+proves this theorem using only right fractions, after saturating \(S\)
+to \(R\cap T^\times\). Sections 2--6 below prove the general
+idempotent theorem under its bilateral Ore hypothesis; their
+left-fraction steps and the primitive-column bound retain that input.
+
 ## 2. Residue orders and integral perturbations
 
 Put \(\mathfrak p_i=\ker(R\to A_i)\) and
@@ -649,6 +675,9 @@ all blocks, requiring only \(t_i>0\). It does not produce a primitive
 column in every semilocal ring or give independent ordinal controlled
 lifting. General matrix residues over nonsemilocal centers remain outside
 this proof; the separate [global tensor theorem](global-projective-comparison.md)
-treats its stated division-fibre class. Bilateral Ore and the infinite
-central field are retained. Historical priority, human review and formal
+treats its stated division-fibre class. The general idempotent theorem
+retains bilateral Ore and the infinite central field. The separate
+[free-column theorem](artinian-rank-exchange.md#8-semilocal-right-ore-localizations)
+requires only right Ore, with cost \(g_i\) and prescribed regular-tail
+torsion compression. Historical priority, human review and formal
 verification remain separate, as recorded in [the live plan](../PLAN.md).
