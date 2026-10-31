@@ -1250,26 +1250,28 @@ ring. A joint choice of the auxiliary correction and its coefficient
 remains open; the example refutes only choosing the coefficient after
 an arbitrary valid correction.
 
-[Integral head lifting](docs/projection-lifting-descent.md#3-integral-compression-from-the-two-lifting-tests)
-puts scalar and projection activation under one conditional criterion.
-It assumes a left-regular d, torsion-domain membership of X=R/dR,
-a finite-length colon target, fdL in dR and the stated joint-generation
-condition. For the adjoint head map rho_0, an activating head endomorphism
-must preserve its integral image and have zero marked class in the additive
-group K/Kd, where K=ker rho_0. These exact lifting tests come from the
-standard free-presentation calculation. A semisimple head supplies an
-activating complement projection in every characteristic; its integral lift
-remains an additional requirement. Over an infinite central field, scalar
-head endomorphisms lift automatically, and the existing activated pencil
-is epic outside finitely many scalars. The resulting coefficient h has
-hd in dR, preserves the affine source class and kills the new quotient in
-the chosen Gabriel category. This conditional core uses no Noetherian,
-Ore, Krull-dimension or central-field hypothesis. Strict dimension descent
-separately needs the target bound and a quotient-monotone dimension detected
-by that category. The two tests can fail independently for prescribed
-projections; those examples do not rule out every choice. Jointly choosing
-the source and activating endomorphism while retaining the auxiliary
-dimension bound and all previous tests remains open.
+[Integral head lifting](docs/projection-lifting-descent.md#3-conditional-compression-of-an-arbitrary-module)
+now applies to arbitrary right modules X over a unital ring R, within a
+hereditary torsion category.
+The exact quotient functor F must give a finite-length residual target,
+and the relation and joint-generation hypotheses remain explicit.
+An activating head endomorphism with an actual integral lift T combines
+v,u in X into z=v+T(u), kills F(X/zR), and retains a prescribed
+additive affine class b+Xa for b in X and a in R. A semisimple head supplies an activating projection,
+without supplying its lift. For finitely presented X, generator-image
+membership and vanishing of a marked additive relation class are exact
+lifting tests; the actual extension group uses relation-compatible rows
+when the presentation matrix is not injective. A fixed global target
+endomorphism can be lifted if and only if its equation lifts at every
+maximal ideal of any central base ring. This standard presentation and
+Hom-localization calculation needs neither a Noetherian base nor ring
+finiteness over it; it does not glue unrelated local projections.
+The cyclic integral correction and scalar activation over an infinite
+central field remain specializations. The module core needs no finite
+presentation, Noetherian, Ore, dimension or field hypothesis. Dimension
+descent separately requires its detector and target bound. Joint source
+and activating-endomorphism choice, auxiliary dimension control and
+preservation of old tests remain open.
 
 A [separate right-completion example](docs/anchor-idealizer-boundary.md#6-a-right-completion-output-can-retain-the-top-obstruction)
 satisfies every stated finite-layer output condition, including the

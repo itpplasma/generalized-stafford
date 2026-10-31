@@ -2218,36 +2218,78 @@ nodes:
     source: projection-lifting-descent.md#1-the-exact-cyclic-lifting-criterion
   - id: gst-conditional-projection-integral-compression
     statement: >-
-      Let R be unital, d left-regular, X=R/dR in a hereditary torsion
-      category T of right R-modules, F:T->C an exact Gabriel quotient,
-      and G:C->T its fully faithful right-adjoint section. For f,g,L in R
-      with fdL in dR, set K_0={s:gds in dR} and J=dR+fdK_0.
-      Assume V=F(R/J) has finite length and
-      F(R/(dR+fdR+gdLR))=0. Put H=V/rad(V) and let rho_0:X->G(H)
-      be adjoint to the canonical epimorphism F(X)->V->H.
-      With q=1+dR, set v_H=rho_0(qfd), u_H=rho_0(qgd). Choose p in
-      End_C(H) such that v_H+G(p)(u_H) is categorically epic. Require,
-      for n=rho_0(q) and K=ker rho_0, that G(p)(n) lies in rho_0(X)
-      and, for y above that value, yd+Kd=0 in the additive group K/Kd.
-      Only this chosen activating endomorphism must lift. The assumed head
-      epicity and superfluous finite-length radical give h in R with hd in dR,
-      J contained in I'=dR+(f+hg)dR and F(R/I')=0. If f is in B+Ra
-      and g in Ra for specified B,a in R, then f+hg remains in B+Ra.
-      A projection onto a complement of the categorical cyclic image of
-      v_H, with that image as kernel, always supplies an activating
-      candidate; its lift is still tested. If k is an infinite subfield
-      of Z(R), with induced k-linear quotient and section, p=lambda id_H
-      lifts by T=lambda id_X for every lambda in k. The choice y=q lambda
-      has yd=0. The activated pencil is epic outside finitely many lambda,
-      recovering scalar activation without constructing any auxiliary g
-      or preserving old tests. All F arguments are subquotients of X.
-      This conditional core has no Noetherian, Ore, Krull-dimension or
-      central-field hypothesis.
-      Separately, a dimension delta non-increasing on quotients, with
-      delta(R/J)<=e and the detector property delta(Y)<=e and F(Y)=0
-      implying delta(Y)<e on the relevant quotients, gives delta(R/I')<e.
-      It does not construct the auxiliary source or chosen lift, preserve
-      previously imposed tests, or supply the auxiliary dimension bound.
-      No unrestricted torsion absorption or all-ordinal result follows.
-    depends_on: [gst-cyclic-image-and-extension-lift-criterion]
-    source: projection-lifting-descent.md#3-integral-compression-from-the-two-lifting-tests
+      Let R be unital, T a hereditary torsion category of right R-modules,
+      F:T->C an exact Gabriel quotient, and G:C->T its fully faithful
+      right-adjoint section. Let X be any object of T, v,u in X, L in R,
+      K_0=ann_R(u), and J=vK_0, a submodule. Assume V=F(X/J) has finite
+      length, vL is in J, and F(X/(vR+uLR))=0. Put H=V/rad(V) and let
+      rho_0:X->G(H) be adjoint to the canonical epimorphism F(X)->V->H.
+      Write v_H=rho_0(v), u_H=rho_0(u). Choose p in End_C(H) such that
+      v_H+G(p)(u_H) is categorically epic, and require an actual integral
+      T_0 in End_R(X) with rho_0 T_0=G(p)rho_0. Then z=v+T_0(u) satisfies
+      J contained in zR and F(X/zR)=0. If v is in b+Xa and u in Xa for
+      specified b in X and a in R, then z remains in b+Xa; Xa is only
+      an additive subgroup. No endomorphism of X/J is required.
+      A complement projection supplies an activating candidate in every
+      characteristic, not its lift. Finite presentation of X makes the
+      optional two lifting tests explicit, without entering the core law.
+      For X=R/dR in T, q=1+dR, v=qfd, u=qgd and fdL in dR, set
+      K_0={s:gds in dR}, J_R=dR+fdK_0. Every T_0(q)=qh has hd in dR,
+      and the conclusion becomes J_R contained in I'=dR+(f+hg)dR and
+      F(R/I')=0. If f is in B+Ra and g in Ra, then f+hg stays in B+Ra,
+      with module tail X(ad); no regularity of d is needed here.
+      Over an infinite field k in Z(R), with induced k-linear quotient
+      and section, lambda id_H lifts by lambda id_X and the activated
+      pencil is epic outside finitely many lambda in k. All F arguments
+      are subquotients of X. The core needs no finite presentation,
+      Noetherian, Ore, dimension or field hypothesis. Cyclic dimension
+      descent separately needs a quotient-monotone delta, delta(R/J_R)<=e
+      and a detector delta(Y)<=e and F(Y)=0 implying delta(Y)<e, to give
+      delta(R/I')<e. No auxiliary source, dimension bound, old-test
+      preservation, numerical generator bound or universal vanishing follows.
+    depends_on: [gst-finite-presentation-lift-criterion]
+    source: projection-lifting-descent.md#3-conditional-compression-of-an-arbitrary-module
+  - id: gst-finite-presentation-lift-criterion
+    statement: >-
+      Let R be any unital ring, R^m --D--> R^n --pi--> X->0 a finite
+      presentation with D an n-by-m matrix acting on columns on the left,
+      e_i the free basis columns, q_i=pi(e_i), rho:X->W right R-linear,
+      N=rho(X), K=ker rho, and
+      p in End_R(W). A lift T in End_R(X) with rho T=p rho exists exactly
+      when p(rho(q_i)) lies in N for every i and, after choosing lifts
+      Y=(y_1,...,y_n) of those values, [YD]=0 in the additive group
+      K^m/(K^nD). This class is choice-independent; K^nD need not be an
+      R-submodule and D need not be injective. Put
+      Z_D(K)={z in K^m:za=0 for all a in ker D}. Standard presentation
+      calculation identifies Ext^1_R(X,K) with Z_D(K)/(K^nD), embedded
+      in the larger additive quotient. Once image membership holds, the
+      pullback E_p={(x,y):rho(y)=p(rho(x))} has positive marked class [YD].
+      If D is injective the numerator is all K^m. For D=(d) this recovers
+      the cyclic additive K/Kd test, and left-regular d gives the full
+      extension group K/Kd; without regularity the relation-compatible
+      numerator remains. These are standard Hom/extension calculations,
+      not a vanishing or universal lifting theorem.
+    depends_on: []
+    source: projection-lifting-descent.md#1-lifting-through-a-finite-presentation
+  - id: gst-fixed-map-central-excision
+    statement: >-
+      Let R be unital, C any commutative unital ring with a unital map
+      C->Z(R), X finitely presented over R, W any right R-module, rho:X->W
+      right R-linear, and p in End_R(W) fixed globally. The equation rho T=p rho has a lift
+      T in End_R(X) if and only if it has a lift after central localization
+      at every maximal ideal of C. Finite presentation gives
+      S^(-1)Hom_R(X,W)=Hom_(R_S)(X_S,W_S), and likewise for End_R(X),
+      for every multiplicative S in C, writing R_S,X_S,W_S for central
+      localizations. The class [p rho] in the C-module
+      coker(End_R(X)->Hom_R(X,W)), with map T->rho T, vanishes exactly
+      when all its maximal localizations vanish. On a finite central cover
+      c_i generating the unit ideal, clear local lift equations to
+      rho B_i=c_i^(n_i)p rho with B_i in End_R(X), n_i>=0; choosing b_i
+      with sum b_i c_i^(n_i)=1 gives T=sum b_i B_i. Maximal-local solutions
+      extend to principal neighborhoods, yielding such a finite cover.
+      Neither C Noetherian nor R or W finite over C is required. This
+      standard Hom-localization excision solves one fixed global equation;
+      it neither glues unrelated local projections nor asserts that the
+      whole Ext group commutes with localization or that a lift exists.
+    depends_on: [gst-finite-presentation-lift-criterion]
+    source: projection-lifting-descent.md#4-central-local-global-lifting-for-one-fixed-endomorphism
