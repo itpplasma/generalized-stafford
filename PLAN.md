@@ -22,14 +22,18 @@ rings under the same field and regular-principal-quotient conditions,
 without assuming that the image is projective or split. Its abstract
 consumer needs only a simple right Goldie ring and prescribed-coset
 torsion generation for every nonzero tail, including singular tails.
-A single [relative rank-exchange principle](docs/relative-rank-exchange.md)
-now gives both prescribed affine generation and marked projective comparison
-with each division fibre's own capacity. Its structural assumptions concern
-a regular right Ore localization, division-ring residues indexed by a
-Noetherian space, open matrix rank loci and integral rank-preserving
-corrections. They already imply that every finite localized module's
-generator number equals its maximum residue dimension. Prescribed-coset
-right torsion compression supplies the last integral slot in both consumers.
+A [relative rank-exchange principle](docs/relative-rank-exchange.md)
+gives both prescribed affine generation and marked projective comparison
+with each division fibre's own capacity. Its [matrix-residue extension](docs/artinian-rank-exchange.md)
+treats bounded simple Artinian fibres. The original ring need not be
+Noetherian: a Noetherian space of open rank tests extracts finitely many
+relations and kernel elements with the same images in every fibre.
+The other inputs are a regular right Ore localization and integral
+rank-preserving corrections, with a finite-family condition for matrix
+residues. These already determine every finite localized module's generator
+number from its normalized residue lengths. Prescribed-coset right torsion
+compression supplies the last integral slot. The marked matrix bound pays
+the length of one whole free column; it does not assert primitive cost one.
 The scalar-extension class of simple domains supplies these hypotheses,
 so its global bounds need no central-dimension term or semilocality.
 The separate unit-approximation and bilateral torsion affine theorems retain
@@ -757,7 +761,7 @@ finite-order example obstructs one primitive-column construction,
 not comparison itself.
 
 [Relative rank exchange](docs/relative-rank-exchange.md) separates a common
-selection principle from its concrete producers. Let R be right Noetherian,
+selection principle from its concrete producers. Let R be a nonzero unital ring,
 S a regular right Ore set and T=R[S^(-1)]. Suppose all maximal right ideals
 of T are kernels of surjective maps to division rings D_x, indexed by a
 nonempty Noetherian space X, and S consists exactly of the integral elements
@@ -776,11 +780,70 @@ exchange gives arbitrary prescribed affine generators with one spare
 residue-generator slot and the marked comparison bound below. One actual
 column reserves that spare slot for the final torsion correction.
 Neither a left Ore condition nor a central field is a consumer hypothesis.
+Noetherianity of R is also unnecessary. Every submodule of a finite free
+module has a finite list with the same span in every fibre: open rank
+thresholds have finite subcovers in the Noetherian space X. Applied to
+relations and exact dual kernels, this gives fixed finite test matrices
+without assuming those submodules finitely generated or residue reduction
+flat. The concrete tensor adapter retains its own right Noetherian hypothesis.
 Rank preservation implies scalar unit approximation, so it is not claimed
 to weaken that scalar property. The independent unit-approximation and
 bilateral torsion consumers retain their scopes. Verifying these structural
 axioms in the tensor class does not settle unrestricted C1 or supply them
 for arbitrary noncentral localizations.
+
+[Simple Artinian rank exchange](docs/artinian-rank-exchange.md) extends this
+mechanism to surjective residues A_x=M_(g_x)(D_x), where each D_x is a
+division ring and 1<=g_x<=G for a finite G. Keep the nonempty Noetherian
+space X, regular right Ore S and open composition-rank loci. For every
+finite family of matrices Q_j, matching columns u_j and rows v_j, require
+one h in S preserving all ranks of Q_j+u_j h v_j at every x. This shared
+coefficient is used before choosing a rank-one separator; the division
+theorem needs only its weaker single-triple condition. If every simple
+T-module factors through some A_x, then, writing length for composition
+length over A_x,
+
+    mu_T(N)=max_x ceil(length(N tensor_T A_x)/g_x).
+
+This holds for every finitely generated T-module N without torsion
+compression or saturation of S. For a finitely generated R-module M,
+put k(M)=max_x ceil(length(M tensor_R A_x)/g_x). Prescribed-coset right
+torsion compression gives arbitrary affine generators beta_i+y_i s_i
+for every q>=k(M)+1. For marked comparison, additionally require S to
+consist exactly of the integral elements invertible in every A_x. For a
+finite projective P and endomorphisms d,a, set n_x=length(P_x),
+r_x=length(im d_x), and t_x=length(im(a_x d_x))>0 at every x.
+Every prescribed offset tuple admits the anchored affine identity with
+
+    ell=max_x ceil((n_x-r_x+g_x)/t_x)
+
+affine blocks and the retained d block. One free column is reserved across
+all blocks. Its exact integral kernel has adjustable length ell t_x-g_x;
+a finite list with the same fibre images supplies the rank tests. Updating
+every H_j by Y Z_j preserves that kernel and absorbs the torsion quotient.
+Individual t_x may be below g_x. The consumer needs no ring Noetherianity,
+left Ore condition, central field, global Morita presentation or primitive
+idempotent lift.
+
+Matrix tensor families provide these inputs: for fixed s>=1, take
+R=M_s(A tensor_k C) under the scalar tensor-localization hypotheses of
+Section 2 and T=M_s(T_0), where T_0 is that scalar localization. The
+saturated set S of integral units of T is regular full right Ore; its
+closed residues M_s(D_m) exhaust simple modules and have open ranks.
+Flattening matrices and successively choosing diagonal powers
+h=diag(t^(N_1),...,t^(N_s)) gives the finite-family preservation property.
+One common exponent is not asserted. If the scalar selected principal
+quotients have finite integer dimension, right-clearing a matrix inverse
+gives qV=u I_s and makes R/qR a quotient of R/(u I_s)R. Matrix Morita
+equivalence then supplies the selected dimensions and full-Ore torsion
+compression, with no left denominator clearing.
+
+This producer verifies the abstract mechanism rather than a new optimal
+matrix bound; scalar comparison with Morita transfer can be sharper here.
+The integral generator bound is max_x ceil(rho_x)+1 for normalized length
+rho_x=length(M_x)/g_x. It does not give max_x(floor(rho_x)+1) at nonintegral
+ranks. Primitive cost-one gluing, unbounded matrix sizes and structural
+producers for general noncentral residue families remain open.
 
 [Global affine comparison](docs/global-projective-comparison.md) now applies
 to the tensor class in Section 2, with no left Ore or left Noetherian
@@ -871,7 +934,9 @@ the two-sided polynomial matrix pivot and right-Noetherian tensor localization,
 unit approximation, the one-sided and bilateral abstract affine consumers,
 the left torsion split-frame construction, uniform tensor rank preservation
 and variable-capacity tensor comparison, abstract relative rank exchange
-with its localized generator equality and tensor adapter,
+with its localized generator equality and tensor adapter, topological finite
+fibre extraction without ring Noetherianity, bounded simple Artinian rank
+exchange and its matrix tensor producer,
 the source-class extension,
 the Lorenz width example, prime-boundary compression,
 noncentral localization boundary,

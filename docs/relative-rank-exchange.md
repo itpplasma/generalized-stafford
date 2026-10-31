@@ -8,7 +8,7 @@ already follow from rank preservation alone.
 
 ## 1. Hypotheses and conventions
 
-Let R be a nonzero unital right Noetherian ring. Let S be a multiplicative
+Let R be a nonzero unital ring. Let S be a multiplicative
 set containing 1, consisting of elements regular on both sides, and
 satisfying the right Ore condition. Put T=RS^(-1), so R embeds in T.
 Let X be a nonempty Noetherian topological space, with surjective ring
@@ -66,6 +66,23 @@ zero of uz choose i with (z_i)_x!=0. Apply RP to scalar Q=uz,
 column 1 and row z_i, and replace u by u+h e_i^t. The new scalar
 at that fibre is h_x(z_i)_x!=0. Termination gives uAv in S.
 
+**Finite fibre extraction.** Every submodule W of R^p has a finite list
+of actual elements whose images span the same subspace as W in every
+D_x^p. For a finite list H in W, let H also denote its column matrix,
+and put
+
+    U_i=union_H {x:rank H_x>=i},       1<=i<=p.
+
+These sets are open, hence quasi-compact because X is Noetherian.
+For each i choose finitely many such rank loci covering U_i and combine
+all their columns into one list J. At a fixed x, the image span of W
+is spanned by a finite list from W, since it lies in D_x^p. If its
+dimension is j>0, the cover of U_j makes J_x attain dimension at
+least j. Containment gives equality of the spans; dimension zero is
+immediate. For p=0 use the empty list. A split free frame transfers
+the assertion to every submodule of a finitely generated projective
+module. The selected list need not generate W over R.
+
 ## 3. Prescribed generators and the localized count
 
 Let M be a finitely generated right R-module and put
@@ -76,8 +93,9 @@ there are y_1,...,y_q in M such that
 
     M=sum_(i=1)^q (beta_i+y_i s_i)R.                 (1)
 
-Choose a presentation M=R^p/K and a finite generating list of K,
-which exists by right Noetherianity; let J be its column matrix.
+Choose a presentation M=R^p/K. Finite fibre extraction supplies a
+finite list in K with the same relation image in every fibre; let J
+be its column matrix. It need not generate K over R.
 Lift beta_i to b_i in R^p and initialize z_i=0 for i<q.
 Let Q have as columns the relation list
 and b_i+z_i s_i for i<q. At a deficient fibre rank Q_x<p put
@@ -133,7 +151,7 @@ Then xi is in dP and
     Za xi=c,          Fa xi=1,        cF=Z_T.        (4)
 
 This makes one dual integral by construction, using only right Ore.
-Put K=dP intersect ker(Za); it is finitely generated. Right fractions
+Put K=dP intersect ker(Za). Right fractions
 give K_T=dP_T intersect ker(Fa): if z s^(-1) in dP_T is killed by
 Fa, then Za z=0 in T, hence in R. On dP_T the map
 E(z)=z-xi Fa z is a projection onto K_T.
@@ -168,14 +186,16 @@ all quantities are integers with t_x>=1. The same conclusion holds
 for any larger ell. No projectivity or splitting of dP is required.
 
 Use xi,Z,c,F,K from Section 4 and write pi:P -> M=P/dP.
-Starting with H_j=0, put
+Finite fibre extraction in the frame of P supplies a finite list in K
+whose residue spans equal those of K at every x. Let K_0 be its
+generated R-submodule. Starting with H_j=0, put
 
     N(H)=sum_(j<ell) pi(B_j+H_j a)dP
-                         +pi(B_ell+H_ell a)K.
+                         +pi(B_ell+H_ell a)K_0.
 
-Fix actual finite generating lists of dP and K. Form Q(H) over R
+Fix actual finite generating lists of dP and K_0. Form Q(H) over R
 by applying iota to the dP list, then to the corrected dP lists
-for j<ell, then to the corrected K list for j=ell. At a deficient
+for j<ell, then to the corrected K_0 list for j=ell. At a deficient
 fibre rank Q(H)_x<n_x choose subspaces W_x in V_x and W'_x in
 the residue image of K on which a_x is injective, of dimensions
 t_x and t_x-1 respectively. Equation (5) supplies the latter choice.
@@ -201,10 +221,11 @@ while preserving all ranks. Termination gives full rank n_x everywhere,
 so residue detection yields (M/N(H))_T=0. The fibre subspaces used
 to find w were never lifted to global submodules or arbitrary maps.
 
-Fix the resulting H^0 and let C=M/N(H^0). Apply RTC with the class
+Fix the resulting H^0 and let C=M/N(H^0), a finitely generated quotient
+of P. Apply RTC with the class
 b of pi(B_ell+H_ell^0 a)xi and c in S, obtaining C=(b+yc)R.
 Lift y to ytilde in P and let Y:R -> P send 1 to ytilde.
-Replace H_ell^0 by H_ell^0+YZ. On K this changes nothing since
+Replace H_ell^0 by H_ell^0+YZ. On K_0 this changes nothing since
 ZaK=0; on xi it adds ytilde c since Za xi=c. Thus dP and all
 corrected dP images generate P. The corresponding epimorphism
 P^(ell+1) -> P splits because P is projective. Its section has
@@ -212,6 +233,12 @@ components U_0,...,U_ell, proving (7). If P/dP=0, d alone has a
 right inverse, independently of the positive-capacity hypotheses.
 
 ## 6. Scope and tensor specialization
+
+The abstract argument needs neither Noetherianity of R nor a central
+field. Noetherianity of the rank topology supplies the finite test lists.
+Saturation of S by nonzero residues is used for primitive pairing and
+the projective comparison; rank exchange and the generator conclusions
+need only that elements of S have nonzero residues.
 
 RP is a sufficient condition; necessity is not asserted. It implies
 scalar unit approximation: for b=r t^(-1) in T and s in S apply RP
@@ -221,7 +248,8 @@ Thus r+hst is in S and b+hs=(r+hst)t^(-1) is a unit of T.
 
 Under the hypotheses of [content localization](tensor-content-generation.md#1-hypotheses-and-statements),
 take X=Max C, primitive S and the closed division residues D_m.
-That localization supplies the residue hypotheses, and
+Those concrete hypotheses retain right Noetherianity of R. The
+localization supplies the residue hypotheses, and
 [tensor rank preservation](tensor-rank-preservation.md) supplies the
 open rank loci and RP with h=tau^N in S. With the stated additional
 principal-quotient dimension hypotheses, [right torsion compression](bounded-torsion-compression.md#5-specializations-and-a-nonprime-example)

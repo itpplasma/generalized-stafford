@@ -877,9 +877,21 @@ nodes:
       M s_i is not treated as a submodule.
     depends_on: [gst-intrinsic-spectrum-generation, gst-right-only-affine-operations]
     source: stratified-generation.md
+  - id: gst-topological-finite-fibre-extraction
+    statement: >-
+      For arbitrary unital R with simple Artinian residue maps to
+      A_x=M_(g_x)(D_x), assume 1<=g_x<=G, a nonempty Noetherian
+      rank-test space X and open composition-rank-at-least loci for finite
+      integral matrices. Every submodule of a finite free or finite
+      projective R-module has a finite list with exactly the same residue
+      spans at every x. Quasi-compact open rank thresholds supply the list;
+      no ring Noetherianity, integral finite generation or flat residue
+      reduction is inferred.
+    depends_on: []
+    source: artinian-rank-exchange.md
   - id: gst-relative-rank-exchange-selection
     statement: >-
-      Let R be right Noetherian, S regular right Ore and T=RS^(-1).
+      Let R be nonzero unital, S regular right Ore and T=RS^(-1).
       Suppose all maximal right ideals of T are kernels of surjective
       division-ring residue maps indexed by a nonempty Noetherian space X, S is exactly the
       integral elements nonzero in every residue, matrix rank-at-least
@@ -887,8 +899,10 @@ nodes:
       all residue ranks of Q+uhv at least those of Q. Finite rank exchange
       gives primitive matrix pairing and mu_T(N) equal to the maximum
       residue dimension for every finite T-module N, without torsion
-      compression, left Ore or a central field.
-    depends_on: []
+      compression, ring Noetherianity, left Ore or a central field.
+      Finite fibre extraction supplies a finite relation list with the
+      actual relation image at every residue.
+    depends_on: [gst-topological-finite-fibre-extraction]
     source: relative-rank-exchange.md
   - id: gst-relative-rank-exchange-affine-generation
     statement: >-
@@ -908,10 +922,59 @@ nodes:
       prescribed affine anchored identity with ell blocks whenever
       ell t_x is at least dim P_x-rank d_x+1 for every x. Primitive
       pairing supplies one actual column and integral dual; its exact
-      kernel reserves the torsion slot. No left Ore, image projectivity,
-      localized freeness or flat residue reduction is assumed.
+      kernel reserves the torsion slot. A finite list with the same kernel
+      residue spans gives fixed rank tests without ring Noetherianity.
+      No left Ore, image projectivity, localized freeness or flat residue
+      reduction is assumed.
     depends_on: [gst-relative-rank-exchange-selection]
     source: relative-rank-exchange.md
+  - id: gst-artinian-rank-exchange-selection
+    statement: >-
+      Let R be nonzero unital, S regular right Ore and T=RS^(-1), with
+      surjective residues A_x=M_(g_x)(D_x), 1<=g_x<=G, indexed by a
+      nonempty Noetherian space with open composition-rank loci. Assume
+      each finite family of integral triples Q_j,u_j,v_j admits one h
+      in S preserving every rank of Q_j+u_j h v_j at every x. Finite
+      rank-one separation in the right orders and the common coefficient
+      give strict integral rank exchange. If these residues exhaust simple
+      T-modules, every finite T-module N has mu_T(N) equal to
+      max_x ceil(length_(A_x)(N tensor_T A_x)/g_x). Neither torsion
+      compression nor exact saturation of S is used for this equality.
+    depends_on: [gst-topological-finite-fibre-extraction]
+    source: artinian-rank-exchange.md
+  - id: gst-artinian-rank-exchange-integral-consumers
+    statement: >-
+      Under the Artinian rank-exchange hypotheses with exhaustive simple
+      residues, assume every finite S-torsion C admits C=(b+ys)R for every
+      b in C and s in S. Every
+      finite R-module M has arbitrary prescribed affine generators in q
+      slots whenever q>=max_x ceil(length(M_x)/g_x)+1. If S is exactly
+      the integral elements invertible in every residue, finite projective
+      P and endomorphisms d,a with t_x=length(im(a_x d_x))>0 admit every
+      prescribed affine anchored identity with
+      max_x ceil((length(P_x)-length(im d_x)+g_x)/t_x) affine blocks.
+      A whole free column across all blocks costs g_x; its exact kernel
+      and a finite fibre-spanning list preserve previous generation.
+      No ring Noetherianity, left Ore, field, global Morita presentation
+      or primitive-idempotent lift is assumed. Primitive cost one and the
+      strict floor bound at nonintegral normalized rank do not follow.
+    depends_on: [gst-artinian-rank-exchange-selection]
+    source: artinian-rank-exchange.md
+  - id: gst-artinian-matrix-tensor-producer
+    statement: >-
+      For fixed s>=1 and the scalar tensor-localization hypotheses on
+      R_0=A tensor_k C, R=M_s(R_0) and T=M_s(T_0) supply bounded exhaustive
+      simple Artinian residues M_s(D_m), open ranks and saturated regular
+      full right Ore denominators S=R intersect T^times. Flattening and
+      successive diagonal powers give finite-family rank preservation;
+      one common exponent is not asserted. Finite integer dimensions of
+      selected scalar principal quotients imply the matrix selected
+      dimensions: q^(-1)=V(u I_s)^(-1) gives qV=u I_s and R/qR is a
+      quotient of R/(u I_s)R. Relative full-Ore compression then supplies
+      the prescribed regular-tail torsion input. No left Ore or new
+      optimal matrix bound is asserted.
+    depends_on: [gst-tensor-localization-structure, gst-tensor-rank-preservation, gst-relative-affine, gst-relative-generation]
+    source: artinian-rank-exchange.md
   - id: gst-unit-diagonal-approximation
     statement: >-
       For a regular right Ore localization T=RS^(-1), assume every b in T
