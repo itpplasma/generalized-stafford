@@ -66,6 +66,26 @@ prescribed-coset compression, and the generator comparison holds for
 localization at the entire regular Ore set.
 The core, module consumer and intrinsic-anchor example have separate
 passing mathematical audits; full composition and intended-reader review pass.
+A [full divided-power theorem](docs/full-divided-power-compression.md)
+covers R=D_C(n), the algebra of all divided-power operators in any finite
+number n>=1 of variables over a nonzero commutative F_p-algebra C,
+for every prime p. Primitive finite-level determinants, equivalently
+regularity in every coefficient
+residue-field algebra, describe the largest full right Ore set S_prim,
+even among competing sets not assumed regular. This set is itself
+bilateral regular Ore. Every d in S_prim, full possibly singular a and
+offset B admit 1=dU+(B+Ha)dV. Every selected full right Ore set inherits
+prescribed-coset generation of finitely generated torsion modules and
+the localized minimum-generator bound with one additional generator,
+without finite presentation. The additive one is uniformly sharp for
+S_prim via R/x_1R; no sharpness for every selected set or identification
+with Goldie rank is asserted. An ambient free-frame lemma and uniform
+all-prime corank estimates prove the scalar identity in a finite-type
+coefficient model retaining determinant-content and fullness witnesses.
+Thus no Noetherianity or dimension bound remains on C. Four scoped
+mathematical audits and complete composition and intended-reader review
+pass. This uses all divided powers; the arbitrary noncommutative
+coefficient coordinate theorem retains its separate scope.
 A new
 [finite-coefficient descent theorem](docs/finite-coefficient-descent.md)
 removes all Noetherianity and central-dimension assumptions for Azumaya
@@ -1219,7 +1239,17 @@ field theorem above uses a separate finite ordinary-length argument.
 Over general coefficients, [a full regular anchor](docs/coordinate-compression-boundaries.md#4-general-coefficients-a-full-regular-anchor-can-fail)
 can fail the exact identity and belong to no full right Ore set. Its
 quotient has a nonzero ordinary annihilator, so this is no counterexample
-to torsion absorption or C1. The positive extension remains a field result.
+to torsion absorption or C1. The
+[full divided-power theorem](docs/full-divided-power-compression.md)
+now covers arbitrary nonzero commutative F_p-algebras and n>=1 variables
+at precisely the primitive-determinant denominators eligible for a full
+right Ore set. This denominator characterization is not an if-and-only-if
+criterion for a separate scalar identity or universal torsion absorption.
+Arbitrary noncommutative coefficient anchors beyond the coordinate result,
+general-denominator characteristic-zero or mixed-characteristic extensions,
+a common correction for arbitrary finite denominator families and marked
+projective comparison remain outside this theorem. No ordinary
+positive-characteristic Weyl conclusion follows.
 Torsion absorption at arbitrary prime factors, transfinite intrinsic descent
 and unrestricted C1 remain open. The global and symplectic arguments retain
 their own hypotheses and proofs; general controlled lifting, noncentral
@@ -1911,8 +1941,8 @@ remains the authority for executable verification. Its existing
 commutative-symbol, finite-deviation/at-most-omega fixed-anchor and
 conditional projective-width results do not verify the new nonsimple tensor,
 graded Azumaya, arbitrary-centre descent, rational shift, generic mixing,
-orbit-density, rational differential or finite-coalgebra compression
-theorems, their stated applications,
+orbit-density, rational differential, finite-coalgebra or full divided-power
+compression theorems, their stated applications,
 or the singular-tail, bounded-torsion or stratified
 theorems.
 Lean belongs only there;
