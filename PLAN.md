@@ -242,6 +242,70 @@ There is NO new independent model audit, human review, Lean build or
 historical-priority claim. The unrestricted critical source test and
 arbitrary-prime TA remain open.
 
+### 2.9 Exact corner transfer for prime torsion absorption
+
+The [corner-transfer theorem](docs/corner-transfer-torsion-absorption-2026-10-31.md),
+committed at `fbddd25c4f46dfd11b6908976953723075141077`, proves for every
+prime right Noetherian R and every NONZERO idempotent e that
+
+    TA(R) if and only if TA(eRe).
+
+The corner need not be full. Consequently TA is equivalent over R,
+M_n(R), and End_R(P) for every nonzero finitely generated projective P,
+not just progenerators. For simple rings this gives Morita invariance of
+the exact regular-anchor, arbitrary-nonzero-tail identity. The simple
+projective consequence already follows from the earlier projective
+comparison; it is not claimed as a new historical result.
+
+The forward proof uses the padded regular anchor d+(1-e) and an actual
+corner-supported tail; these make factor-by-factor compression valid.
+The reverse proof proves finite generation and torsion of Ce, then chooses
+c=ertse!=0 and reconstructs z=x+yrt with zse=xse+yc. Its nonzero
+annihilating ideal is RJR. No left Noetherianity, central field, ordinal
+bound, or unproved section-endomorphism lift is used. A separate refinement
+chooses the projective correction to factor through R and constructs the
+actual nonzero ideal in the endomorphism ring.
+
+This is transfer of a UNIVERSALLY QUANTIFIED PROPERTY, not descent of an
+isolated diagonal-amplified certificate. The finite-centre extension
+certificates do not yet supply the padded-anchor, singular-tail inputs
+needed for that inference. Nor is every simple right Noetherian ring
+known here to be a corner or Morita equivalent to a covered crossed product.
+The unrestricted scalar identity and prime TA remain OPEN.
+
+### 2.10 Concurrent source-selection and normalization results
+
+The [Noetherian crossed-product corollary](docs/noetherian-field-crossed-products-2026-10-31.md)
+removes a separate amenability hypothesis from Section 2.8 when the crossed
+product is right Noetherian: finite uniform dimension gives the strong
+rank condition, and the cited Kropholler--Lorensen theorem forces the
+grading group to be amenable. Faithful action on a FIELD remains essential
+to the supplied producer. This does not classify arbitrary simple rings.
+
+The [additive Amitsur-source theorem](docs/additive-rank-source-selection-2026-10-31.md)
+at `ce580a5f0cdd583b365736ff611654a8824f5c37` proves simultaneous affine
+source selection in finite-length Gabriel quotient objects without a
+central field. It also gives actual common-source certificates when the
+principal quotient has a finite semisimple head. Its exact Weyl negative
+control shows why arbitrary noncentral source selection does not replace
+the containment-preserving final scalar step of the direct descent.
+Its 495-check report belongs to that separate execution; no fresh replay
+of its checker is asserted by the corner-transfer pass.
+
+The [principal-square extension note](docs/principal-square-extension-route-2026-10-31.md)
+separates ordinary cyclicity of (R/dR)^2 from a generator with first
+coordinate 1+dR and the prescribed affine second coordinate. Its extension
+calculation identifies the missing normalization, rather than assuming it.
+The [ideal-exchange note](docs/ideal-exchange-2026-10-31.md) proves offset
+recovery and finite avoidance, but no universal ascending exchange follows
+from ACC alone. These independent notes retain their own proof scopes.
+
+The first unsupported implication in the finite critical-factor route
+remains I containing a regular element, R/I critical and t!=0 implying
+I+HtR=R for some H. In the prime case the desired conclusion is nonzero
+ideal containment. None of the new transfer, finite-source or normalization
+results asserts that implication without additional hypotheses.
+
 ## 3. Completed corollaries and geometric certificates
 
 ### Independent constructive branch now incorporated
@@ -395,6 +459,16 @@ by the coefficient-idempotent classification.
 **Open applications, not short corollaries:** Bellamy's support, leaf, simple-module existence and Ext questions, general canonical simplicity, and full QIso/PIso retain their independent research scopes. There is one precise correction: [the inclusive top endpoint printed in Question 7.3 is impossible already for Weyl algebras](docs/bellamy-endpoint-correction-2026-10-31.md), since a simple A_n-module has GK dimension at most 2n-1. This elementary endpoint obstruction does not solve the intended remaining existence problem. No Hodge, Jacobian, Dixmier, Langlands or physical-duality conclusion is asserted. Older C2/C3, pole-order, quantization-simplicity and projective-width lanes remain recorded in the archived plan and their own proof notes; none is silently certified here.
 
 ## 6. Verification and next gates
+
+The corner-transfer checker `python3 research/check_corner_transfer.py`
+passed 43,742 exact assertions: 432 ordered Weyl matrix certificates,
+20,489 finite prime-matrix sandwich/reconstruction cases, five polynomial
+matrix-order ideal cases, and specified negative controls. Noncentral
+idempotent conjugations were checked. The proof-note and checker Git blob
+hashes matched the locally audited/tested sources after fetching the
+committed files. These are finite identity tests, not universal verification.
+The written corner theorem is self-audited only: no new independent model
+review, human review, Lean build, axiom audit or historical-priority claim.
 
 The multiaffine extension was checked with
 `python3 research/check_multiaffine_crossed_products.py` (Python 3 and SymPy).
