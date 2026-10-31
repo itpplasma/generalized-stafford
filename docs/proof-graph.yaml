@@ -2052,3 +2052,49 @@ nodes:
       or unrestricted C1.
     depends_on: [gst-orbit-density-classification, gst-orbit-density-compression]
     source: generic-mixing-compression.md#3-orbit-density-frobenius-and-algebraic-coefficients
+  - id: gst-finite-coalgebra-jet-compression
+    statement: >-
+      Let D be a division ring in any characteristic, C its centre, and
+      k a subfield of C. Let a finite-dimensional k-Lie algebra g act on D by
+      k-linear derivations, and an amenable discrete group G act on D by
+      k-automorphisms and on g by compatible k-Lie automorphisms. Put
+      R=(D # U_k(g)) crossed with G, untwisted, with ordinary enveloping
+      algebra. Assume mixed central jet density: for every finite nonempty
+      subset W of G and integer N>=0, the tuples (S(u)sigma_(w^(-1))(H))_(w,u), H in C,
+      are Zariski dense over C, where u is a PBW basis in degree <=N and
+      S is the antipode. Then every regular d and nonzero possibly singular
+      a in R admit 1=dU+HadV with H in C and U,V in R. Products of the dual
+      algebras of finite PBW coalgebras act coregularly with central matrices; nilpotence
+      and the common kernel of each maximal ideal put a group unit T^w
+      in every nonzero invariant right subspace after division extension.
+      Generic operator mixing, Folner support packing and PBW growth give
+      this subspace. One common RIGHT polynomial denominator is cleared
+      before evaluation at a central mixed jet; the final group inverse
+      stays on the right. No ambient domain, Noetherianity or Ore condition
+      is assumed and no simplicity is asserted from abstract jet density.
+      For any chosen regular right Ore set Sigma and T=R Sigma^(-1), exact
+      prescribed-coset torsion cyclicity holds for every nonzero tail and
+      finitely generated torsion module, and
+      mu_T(M tensor_R T)<=mu_R(M)<=mu_T(M tensor_R T)+1
+      for finitely generated right M. Pure group and rational coordinate
+      differential systems are adapters; the earlier polynomial-H
+      refinement in the rational differential case is retained separately.
+    depends_on: [gst-generic-division-operator-mixing, gst-ideal-family-scalar-equivalence, gst-fixed-anchor-exact-compression]
+    source: finite-coalgebra-compression.md#1-the-mixed-operator-ring-and-its-density-hypothesis
+  - id: gst-characteristic-zero-central-jet-density
+    statement: >-
+      In the finite-coalgebra setting over characteristic zero, suppose
+      a k-basis of g restricts to C-linearly independent derivations of
+      C=Z(D), and G acts faithfully on C. The restricted compatible field
+      action gives independent finite operators S(u)sigma_(w^(-1)) on C.
+      An invertible finite evaluation matrix maps a rational constant
+      grid to a Zariski-dense set, proving mixed central jet density.
+      Thus the finite-coalgebra scalar and conditional Ore conclusions
+      apply. Noncommuting Lie generators and noncommutative D are allowed;
+      the field action proof is used only on C. No analogous density
+      theorem from independence is asserted in positive characteristic,
+      nor a general simplicity theorem under the abstract density input.
+      Dependent central derivations, nonconstant Lie-Rinehart structure,
+      cocycle twists and unlocalized Weyl descent are outside this adapter.
+    depends_on: [gst-finite-coalgebra-jet-compression]
+    source: finite-coalgebra-compression.md#5-a-characteristic-zero-producer-of-central-mixed-jet-density

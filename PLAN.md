@@ -16,18 +16,20 @@ One pair calculation and ordered ideal products recover all finite torsion modul
 and offsets; the equivalence itself needs no Noetherianity, field or
 dimension assumption. Scalar certificates remain an input, not a theorem
 for arbitrary prime factors. A
-[generic finite-operator mixing theorem](docs/generic-mixing-compression.md)
-now gives one mechanism for orbit-dense amenable crossed products and
-rational differential operators. A dimension count and differentiation
-produce a nonzero operator orbit inside a sum of two subspaces. A finite
-algebra of operators, or all words of length at most one less than the
-vector-space dimension, makes that orbit invariant. The theorem works over
-any division ring in every characteristic, without finite dimension over
-its centre. Diagonal operators detect a coordinate; nilpotent operators
-on a truncated polynomial algebra detect its socle, the elements killed
-by its maximal ideal. These give the same ordered scalar identity and,
-under a chosen regular right Ore localization, exact prescribed-coset
-cyclicity and the one-additional-generator bound. The field finite-algebra
+[finite-coalgebra compression theorem](docs/finite-coalgebra-compression.md)
+now explains the group, differential and mixed constructions through one
+finite module that detects units. Generic finite-operator mixing produces
+a nonzero invariant subspace; the dual algebra's coregular action forces it
+to contain an actual ring unit. Diagonal and nilpotent socle arguments are
+the pure group and differential cases of this mechanism. For finite Lie
+systems and compatible amenable group actions over division coefficients
+in any characteristic, explicit density of mixed central jets gives the
+ordered scalar identity, including singular nonzero tails, without an
+ambient domain, Noetherian or Ore assumption.
+In characteristic zero, independence over the centre of the restricted
+Lie derivations and a faithful compatible action on the centre supply
+that density. The generic finite-operator
+lemma remains the shared linear-algebra input; its field finite-algebra
 case follows from the classical Flanders–Atkinson maximal-rank lemma.
 The orbit-density hypothesis now has a complete criterion in terms of
 field automorphisms and Frobenius. An explicit action on the algebraic
@@ -186,6 +188,59 @@ the finite-algebra conclusion follows from the classical Flanders–Atkinson
 maximal-rank kernel/image lemma. Coordinate projections recover the
 existing division-ring diagonal lemma; the regular representation of a
 commutative algebra gives an ideal, allowing nilpotent operators as well.
+
+[Finite-coalgebra compression](docs/finite-coalgebra-compression.md#1-the-mixed-operator-ring-and-its-density-hypothesis)
+combines group and differential directions. Let D be any division ring,
+C its centre, and k a subfield of C. Let g be a finite-dimensional k-Lie
+algebra acting on D by k-linear derivations delta_X. Let an amenable
+discrete group G act on D by k-automorphisms sigma_h and on g by k-Lie
+automorphisms, compatibly: sigma_h delta_X sigma_h^(-1)=delta_(h·X).
+Put R=(D # U_k(g)) crossed with G, untwisted, where U_k(g) is the ordinary
+universal enveloping algebra and Xd-dX=delta_X(d). The enveloping algebra
+is not replaced by a restricted quotient in positive characteristic.
+
+Assume mixed central jet density: for every finite nonempty subset W of G
+and integer N>=0, the map
+
+    H -> (S(u) sigma_(w^(-1))(H))_(w,u),   H in C,
+
+has Zariski-dense image over C. Here u ranges over a Poincare–Birkhoff–Witt
+(PBW) basis of enveloping degree at most N, and S is the antipode:
+S(X)=-X and S(uv)=S(v)S(u). The group action is applied first, then the
+indicated derivation operator. This is an explicit hypothesis in every
+characteristic. It gives, for every regular d and every nonzero, possibly
+singular a in R, the identity 1=dU+HadV with H in C and U,V in R.
+No domain, Noetherianity or Ore condition on R is needed, and simplicity
+of R is not asserted from this density hypothesis.
+
+The finite PBW spaces are coalgebras. Their convolution duals act by
+coregular matrices with central coefficients, meaning that the
+coproduct supplies the coefficient-action matrices. In each group block
+the dual maximal ideal is nilpotent, and its common kernel is the line
+of the PBW unit. Block projection and the last nonzero ideal power
+therefore put a group unit T^w in every nonzero invariant right subspace,
+including after the central rational division extension. This uses the
+coregular module, without identifying it with a regular module of its
+dual algebra. Følner support packing and PBW polynomial growth give the
+rank inequality even for singular ad: its action on a single group block
+is injective because the differential coefficient ring is a domain.
+The generic operator lemma supplies the invariant subspace. Clearing one
+common right polynomial denominator before evaluating the central mixed
+jet then realizes the certificate; the final group inverse stays on the
+right. Full target rank is unnecessary.
+
+In characteristic zero the density hypothesis follows if a k-basis of g
+restricts to C-linearly independent derivations of C and G acts faithfully
+on C. The field action on C supplies independent finite mixed operators
+and an invertible evaluation matrix. Its image of a rational constant
+grid is dense, so no assumption on the noncentral part of D is added.
+The Lie algebra may be noncommutative and D need not be a field.
+With g=0 the hypothesis is exactly orbit density. With trivial G and
+commuting coordinate derivations it includes rational differential
+compression. The earlier polynomial-H refinement in that rational case
+remains separate and valid; the common theorem only requires H in C.
+A chosen regular right Ore set gives the same all-nonzero-tail
+prescribed-coset torsion cyclicity and localized generator bound above.
 
 [Orbit-density compression](docs/generic-mixing-compression.md#2-central-orbit-density-in-amenable-crossed-products)
 uses the diagonal case. Let G be an amenable discrete group acting on D,
@@ -1042,10 +1097,16 @@ Z^2 action on the algebraic closure of F_p, for each prime p, supplies a
 dimension-two finite-centre example without transcendental coefficient
 variables.
 This classifies the sufficient density input; it does not make that
-input necessary for scalar compression. Compression when density fails,
-cocycle twists and general derivation systems remain outside these
-results. The older commutative transcendence-degree criterion remains
-valid, including for dependent diagonal data.
+input necessary for scalar compression. The finite-coalgebra theorem now
+also covers compatible finite Lie systems in characteristic zero when
+the restricted central derivations are independent and the centre action
+is faithful. In other characteristics its explicit mixed central jet
+density remains a hypothesis. Dependent central derivations, actions
+with nonconstant Lie–Rinehart structure coefficients, cocycle twists and
+integral Weyl descent remain outside this extension. Compression when
+the stated density hypotheses fail is still open here. The older
+commutative transcendence-degree criterion remains valid, including for
+dependent diagonal data.
 
 The differential application detects the unit through a nilpotent socle,
 rather than independent diagonal entries. It gives polynomial H with
@@ -1638,6 +1699,17 @@ composition and intended-reader review pass. Artin's classical
 additive-map reduction in Lang, and the finite-field and skew-Laurent
 dimension inputs, retain their attribution. No priority follows from the
 classification or this example.
+The finite-coalgebra theorem has two passing scoped proof audits covering
+the division-coefficient coregular action and unit detection, and the
+PBW/group rank packing, polynomial evaluation and conditional consumers.
+The characteristic-zero producer has passing field-action and central
+restriction audits. These retain ordinary enveloping algebras, central
+mixed jets, all nonzero tails including singular ones, and the final right
+factor order.
+The assembled finite-coalgebra note's composition and intended-reader
+review pass. No simplicity conclusion is promoted under the
+abstract density hypothesis, and no positive-characteristic density
+producer is inferred from independence alone.
 Human review, new Lean verification,
 semantic correspondence and originality remain open. Imported density, localization
 and Warfield--Goodearl generation retain their attribution in
@@ -1654,7 +1726,8 @@ remains the authority for executable verification. Its existing
 commutative-symbol, finite-deviation/at-most-omega fixed-anchor and
 conditional projective-width results do not verify the new nonsimple tensor,
 graded Azumaya, arbitrary-centre descent, rational shift, generic mixing,
-orbit-density or rational differential theorems, their stated applications,
+orbit-density, rational differential or finite-coalgebra compression
+theorems, their stated applications,
 or the singular-tail, bounded-torsion or stratified
 theorems.
 Lean belongs only there;
