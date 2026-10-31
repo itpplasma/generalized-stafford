@@ -368,6 +368,63 @@ their actual residual dimension e=0, fail (H_head) as well as (H).
 This excludes automatic finite head as a route to direct lifting;
 it does not refute controlled lifting or Stafford compression.
 
+### 3.2. Finite epic tests do not force the controlled dimension bound
+
+For the actual datum of Section 3, every finite list of admissible epic-germ
+tests admits a source satisfying all tests whose auxiliary quotient still
+has dimension at least one. Thus adding finitely many such tests cannot
+by itself force the dimension bound in (1), even when activation and the
+old tests are included.
+
+Retain R=A_3(k), with k of characteristic zero, d=x_1, a=1 and
+f=x_2 partial_1+(1/2)x_3 partial_1^2. As proved above,
+I=x_1R+x_2R+x_3R is proper, R/I is simple and e=0. Fix
+
+    L=x_1^2,    b=adL=x_1^3.
+
+Writing x=x_1 and D=partial_1, the Weyl relations give
+
+    f x^3=x [x_2(x^2D+3x)+(1/2)x_3(x^2D^2+6xD+6)],
+
+so fdL belongs to dR. Both L and b remain fixed below.
+
+Let T be any finite list of admissible tests (alpha,V,q,z,c) on H,
+at arbitrary ordered ordinal strata, requiring z+qHc to be epic. Here
+V has finite length, q is epic, z is arbitrary and c belongs to S,
+as in Section 1. For each test, the ordinary central epic-pencil lemma
+makes q(x_2-lambda)=qx_2-lambda q epic outside finitely many lambda in k.
+Choose lambda outside the union of these finite exceptional sets and put
+p=x_2-lambda. The modified tests (alpha,V,qp,z,c) are all admissible.
+
+Apply [finite source selection](relative-full-ore-2026-10-30.md#31-finite-source-selection-without-a-central-field)
+with source offset zero and source tail 1. It supplies K in R such that
+z+(qp)Kc is epic for every modified test. Therefore H=pK satisfies T,
+since
+
+    z+(qp)Kc=z+qHc.
+
+The order of the factors is unchanged. On the other hand Hb=pKb belongs
+to pR, so there is an ordinary surjection
+
+    R/(dR+HbR) ->> R/(x_1R+(x_2-lambda)R)=M_lambda.
+
+Section 3.1 proves Kdim M_lambda=1. Monotonicity under quotients gives
+Kdim R/(dR+HbR)>=1>e, which is the asserted failure of the controlled
+dimension bound for this selected source.
+
+The list T may include activation, namely the test
+(0,R/I,1+I,0,dL). An old test (alpha,V,q,z,c) on f+H becomes a test on H
+with offset z+qfc. Its modified germ is qp, while this offset stays fixed;
+the selected value is z+qfc+(qp)Kc=z+q(f+H)c. Consequently the construction
+retains activation and any prescribed finite list of old tests while its
+auxiliary quotient still has dimension at least one.
+
+This excludes an implication from finitely many admissible epic tests to
+the missing dimension bound. It does not exclude a good source satisfying
+the same tests, an exchange using additional integral information, or a
+construction choosing another L. Without old tests, for example,
+H=partial_1^3/6 gives Hb=1 modulo dR, hence a zero auxiliary quotient.
+
 ## 4. The remaining construction
 
 Finite critical filtrations give finite length at the current top

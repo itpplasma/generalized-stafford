@@ -402,6 +402,22 @@ nodes:
       controlled lifting nor Stafford compression.
     depends_on: [gst-controlled-lifting-boundary]
     source: controlled-lifting-frontier.md
+  - id: gst-controlled-lifting-finite-test-boundary
+    statement: >-
+      In the actual R=A_3(k) datum over any characteristic-zero field k,
+      with d=x_1, a=1, f=x_2 partial_1+(1/2)x_3 partial_1^2, e=0 and
+      fixed L=x_1^2, every finite list of admissible epic-germ tests at
+      ordered ordinal strata admits an actual source H=(x_2-lambda)K,
+      lambda in k and K in R, satisfying every test while
+      Kdim R/(x_1R+Hx_1^3R)>=1. This includes activation and arbitrary
+      finite shifted old-test lists on f+H. The ordinary quotient maps
+      onto M_lambda=R/(x_1R+(x_2-lambda)R), whose dimension is one.
+      Hence finite epic tests alone do not force the controlled integral
+      dimension bound. This refutes neither controlled lifting, an
+      exchange using additional integral information nor a construction
+      choosing another L.
+    depends_on: [gst-field-free-relative-source, gst-relative-source, gst-controlled-lifting-head-boundary]
+    source: controlled-lifting-frontier.md
   - id: gst-anchor-idealizer-activation-boundary
     statement: >-
       A simple bilateral Noetherian skew Laurent principal ideal domain

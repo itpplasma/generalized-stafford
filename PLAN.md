@@ -877,6 +877,14 @@ F_1(R/(x_1R+(x_2-lambda)R)), indexed by lambda in k, are nonzero,
 pairwise nonisomorphic simple objects. Thus neither finite higher length
 nor finite head is automatic. This refutes neither controlled lifting
 nor compression.
+Moreover, [finite epic tests](docs/controlled-lifting-frontier.md#32-finite-epic-tests-do-not-force-the-controlled-dimension-bound)
+cannot force the missing integral dimension bound in this datum. At the
+fixed L=x_1^2 and e=0, every finite list of admissible epic-germ tests,
+including activation and shifted old tests, admits an actual source
+H=(x_2-lambda)K with K in R such that
+Kdim R/(x_1R+Hx_1^3R)>=1. Thus these tests alone do not impose the
+controlled bound; this refutes neither controlled lifting, an exchange
+using additional integral information nor a construction choosing another L.
 Beyond the sufficient head condition, direct correction with the same
 affine tail, low-dimensional cokernel and retained tests is still missing.
 Well-founded minimality alone supplies neither it nor an all-ordinal proof.
