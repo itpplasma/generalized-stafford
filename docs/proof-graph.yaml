@@ -1037,19 +1037,157 @@ nodes:
       separately below. Ordinary unweighted openness remains false.
     depends_on: [gst-tensor-rank-preservation]
     source: azumaya-rank-frontier.md
+  - id: gst-graded-azumaya-fibres
+    statement: >-
+      Let k be any field, A a nonzero simple unital Z-graded k-domain
+      with centre k, and tau a nonzero homogeneous element of positive
+      degree. Assume A tensor_k L is a domain for every field extension
+      L/k. Let C be a nonzero commutative Noetherian k-algebra with
+      R0=A tensor_k C right Noetherian, B an Azumaya C-algebra and
+      R=A tensor_k B. Finite density extracts all two-sided ideals as
+      jR for ideals j of C. The ring R is right Noetherian and C-flat;
+      each closed fibre F_m=R/mR, m maximal in C, is simple right
+      Noetherian with classical
+      quotient Q_m=M_(g_m)(D_m), D_m division. The intrinsic Goldie size
+      g_m=length_(Q_m)(Q_m), with ordinary composition length, is not
+      assumed to be the coefficient matrix size. The Azumaya degree s(p), the square root of its locally free
+      rank at p, has finitely many constant-degree loci that are clopen
+      (both closed and open).
+    depends_on: []
+    source: graded-azumaya-generation.md
+  - id: gst-graded-azumaya-weighted-rank-openness
+    statement: >-
+      Under the graded Azumaya hypotheses, g_m divides s(m) and the
+      positive integer w_m=s(m)/g_m multiplies composition lengths under
+      extension to a splitting quotient M_(s(m))(D_L). Consequently every
+      integral matrix H has open thresholds for w_m length_(Q_m)(im H_m).
+      Finite affine etale charts f_j restrict to open jointly surjective
+      maps Y_j=f_j^(-1)(MaxSpec C) -> MaxSpec C, with Y_j contained in
+      MaxSpec C_j. The every-field domain hypothesis covers all closed
+      chart points, including those outside Y_j. No Jacobson, reducedness,
+      finite-dimension or field-infinitude hypothesis is needed.
+    depends_on: [gst-graded-azumaya-fibres, gst-tensor-rank-preservation]
+    source: graded-azumaya-generation.md
+  - id: gst-graded-azumaya-common-power-nondecrease
+    statement: >-
+      Under the graded Azumaya hypotheses, the least homogeneous degree
+      extends to a valuation on each split quotient division ring. Finite
+      scalar Gaussian certificates retain fixed inverse expressions and
+      equality witnesses, giving uniform valuation bounds on finitely many
+      charts. For every finite family of compatible integral triples
+      H_i,L_i,V_i, one N_0 works for every N>=N_0 and every closed fibre:
+      length(im(H_i+L_i(tau^N I)V_i))>=length(im H_i).
+      This is nondecrease, not equality. Every tau^N is invertible in all
+      Q_m. No Weyl structure, infinite field or dimension bound is used.
+    depends_on: [gst-graded-azumaya-weighted-rank-openness, gst-tensor-rank-preservation, gst-right-central-ideal-ore]
+    source: graded-azumaya-generation.md
+  - id: gst-graded-azumaya-prelocal-packing
+    statement: >-
+      Under the graded Azumaya hypotheses, put U={u in R whose images
+      in every Q_m are invertible}. Rank-one separators in the actual
+      right orders F_m lift integrally. Common-power nondecrease for their
+      finite family permits a strict increase at one deficient fibre
+      without decreasing any image length. Weighted open thresholds and
+      the bounded degrees s(m) terminate the process. Every finite right
+      ideal spanning every Q_m therefore meets U, before global
+      localization is constructed.
+    depends_on: [gst-graded-azumaya-common-power-nondecrease, gst-graded-azumaya-weighted-rank-openness]
+    source: graded-azumaya-generation.md
+  - id: gst-graded-azumaya-localization
+    statement: >-
+      Under the graded Azumaya hypotheses, U is multiplicative, regular
+      on both sides, full and right Ore. Finite coefficient-adic support
+      gives regularity. The central Rees argument extends the scalar
+      central-ideal right Ore lemma to semiprime right Goldie quotients;
+      prelocal packing then supplies global right Ore equations. Ideal
+      extraction gives fullness. For T=RU^(-1), each residue map is onto
+      Q_m with kernel mT, and every simple right T-module factors through
+      such a residue. No infinite field, dimension bound, left Ore,
+      global splitting or Morita equivalence to a domain is needed.
+    depends_on: [gst-graded-azumaya-fibres, gst-graded-azumaya-prelocal-packing, gst-right-central-ideal-ore]
+    source: graded-azumaya-generation.md
+  - id: gst-graded-azumaya-generator-equality
+    statement: >-
+      Under the graded Azumaya hypotheses, every finite right T-module
+      N has mu_T(N)=max_m ceil(length_(Q_m)(N tensor_T Q_m)/g_m), where
+      finite means finitely generated and mu is the minimum generator
+      number. Weighted openness, common-power nondecrease, saturation
+      and exhaustive simple residues supply Artinian rank exchange.
+      Weights govern termination; the displayed lengths are unweighted
+      composition lengths. Finite clopen degree decomposition assembles
+      localization and generator counts for arbitrary Azumaya degree.
+      No infinite field, principal-quotient dimension or torsion
+      compression is required.
+    depends_on: [gst-graded-azumaya-localization, gst-graded-azumaya-common-power-nondecrease, gst-artinian-rank-exchange-selection]
+    source: graded-azumaya-generation.md
+  - id: gst-graded-azumaya-integral-consumers
+    statement: >-
+      Under the graded Azumaya hypotheses, assume additionally that R
+      contains an infinite central field and every nonzero R/uR, u in U,
+      has finite integer right Gabriel--Rentschler dimension. The central
+      field need not be k; an infinite field in C suffices. Relative
+      full-Ore compression supplies prescribed-coset U-torsion generation.
+      For finite M put k(M)=max_m ceil(length(M tensor_R Q_m)/g_m).
+      Then k(M)<=mu_R(M)<=k(M)+1, and every q>=k(M)+1 prescribed affine
+      slots beta_i+z_i a_i, a_i in U, can generate M. For finite projective
+      P and endomorphisms d,a set n_m=length(P tensor_R Q_m),
+      r_m=length(im d_m), t_m=length(im(a_m d_m)). If every t_m>0,
+      arbitrary offsets b_j admit id_P=dv_0+sum_j(b_j+h_j a)dv_j with
+      ell=max_m ceil((n_m-r_m+g_m)/t_m) blocks. Products retain their
+      written order, and dP need not be projective or split. Finite clopen
+      degree decomposition assembles these identities. The free column
+      costs g_m, not one; ceilings cannot be replaced by floors at
+      nonintegral normalized rank. Finite dim C alone is not asserted
+      to imply the selected dimension condition for arbitrary A.
+    depends_on: [gst-graded-azumaya-generator-equality, gst-artinian-rank-exchange-integral-consumers, gst-relative-affine, gst-relative-generation]
+    source: graded-azumaya-generation.md
+  - id: gst-graded-azumaya-uniform-sharpness
+    statement: >-
+      Under the graded Azumaya hypotheses, t=1+tau has positive homogeneous
+      width, so R/tR is nonzero even if tau is a unit. Both multiplication
+      injections remain injective in closed fibres, hence t is in U.
+      Right exactness kills this quotient in every Q_m. For every integer
+      z>=0, M=R^z direct_sum R/tR has normalized ceiling
+      k(M)=max_m ceil(length(M tensor_R Q_m)/g_m)=z and
+      mu_R(M)=z+1, by the Hopfian property of the Noetherian module R^z.
+      Neither an infinite central field, selected principal-quotient
+      dimensions nor the integral generation upper bound is used.
+    depends_on: [gst-graded-azumaya-fibres]
+    source: graded-azumaya-generation.md
+  - id: gst-azumaya-weyl-graded-hypotheses
+    statement: >-
+      For any nonzero commutative Noetherian Q-algebra C and Azumaya
+      C-algebra B, take k=Q, A=A_n(Q), n>=1, tau=x_1 and R=A_n(B).
+      Coordinate commutators prove simplicity and centre Q; the ordered
+      monomial basis and polynomial total-degree symbols prove that
+      A tensor_Q L is a domain for every field extension L/Q. The grading
+      deg x_1=1, deg y_1=-1, all other generators degree zero, makes tau
+      homogeneous of positive degree. Polynomial symbols over C prove
+      A tensor_Q C right Noetherian. Thus the common graded hypotheses
+      hold, and Q supplies the infinite central field for integral use.
+      In the Weyl case, if B/mB=M_(g_m)(Delta_m) with Delta_m central
+      division of dimension e_m^2, the ordered monomials prove that
+      A_n(Delta_m) is a right Noetherian domain. Its quotient division
+      ring D_m gives exactly Q_m=M_(g_m)(D_m); the intrinsic g_m equals
+      the coefficient matrix size, and w_m=e_m on a degree-s piece.
+    depends_on: []
+    source: azumaya-weyl-generation.md
   - id: gst-azumaya-weyl-common-power-preservation
     statement: >-
-      Under the Azumaya weighted-openness hypotheses, the Weyl grading
+      The graded common-power theorem applies with k=Q, A=A_n(Q),
+      tau=x_1 and R=A_n(B), n>=1. Under the Azumaya weighted-openness
+      hypotheses, the Weyl grading
       with deg x_1=1 and deg y_1=-1 defines a lowest-term valuation on
       every closed division quotient. Finite scalar Gaussian certificates
       bound the valuations of all inverse entries uniformly on finitely
       many charts. Etale splitting and exact length multiplication by e_m
       then give one integer N_0 for every finite family of compatible
       integral triples H_i,L_i,V_i, such that every N>=N_0 preserves all
-      closed-fibre ranks of H_i+L_i(x_1^N I)V_i. Every x_1^N belongs to U,
+      closed-fibre image lengths of H_i+L_i(x_1^N I)V_i without decrease.
+      Every x_1^N belongs to U,
       the integral elements invertible in all Q_m. No finite dimension,
       global matrix splitting or left Ore condition is required.
-    depends_on: [gst-azumaya-weighted-rank-openness, gst-tensor-rank-preservation]
+    depends_on: [gst-azumaya-weyl-graded-hypotheses, gst-graded-azumaya-common-power-nondecrease, gst-azumaya-weighted-rank-openness]
     source: azumaya-weyl-generation.md
   - id: gst-azumaya-weyl-prelocal-packing
     statement: >-
@@ -1061,7 +1199,7 @@ nodes:
       the process. Thus every finite right ideal I with I Q_m=Q_m at
       every maximal m meets U. This uses local right orders only, before
       constructing the global localization.
-    depends_on: [gst-azumaya-weighted-rank-openness, gst-azumaya-weyl-common-power-preservation]
+    depends_on: [gst-graded-azumaya-prelocal-packing, gst-azumaya-weyl-common-power-preservation]
     source: azumaya-weyl-generation.md
   - id: gst-azumaya-weyl-localization
     statement: >-
@@ -1075,7 +1213,7 @@ nodes:
       Q_m with kernel mT, and every simple right T-module factors through
       one of these residues. No left Ore property or global Morita
       equivalence to a domain is asserted.
-    depends_on: [gst-azumaya-weyl-prelocal-packing, gst-right-central-ideal-ore]
+    depends_on: [gst-graded-azumaya-localization, gst-azumaya-weyl-prelocal-packing]
     source: azumaya-weyl-generation.md
   - id: gst-azumaya-weyl-generator-equality
     statement: >-
@@ -1086,7 +1224,7 @@ nodes:
       Length denotes ordinary composition length; the weights are used
       for termination only. No dimension or torsion-compression hypothesis
       is needed.
-    depends_on: [gst-azumaya-weyl-localization, gst-azumaya-weyl-common-power-preservation, gst-artinian-rank-exchange-selection]
+    depends_on: [gst-graded-azumaya-generator-equality, gst-azumaya-weyl-localization]
     source: azumaya-weyl-generation.md
   - id: gst-azumaya-weyl-finite-dimension
     statement: >-
@@ -1097,7 +1235,8 @@ nodes:
       right Gabriel--Rentschler Kdim_R R<=dim C+2n. Thus every nonzero
       R/uR has finite integer right dimension, including all u in U,
       without reducedness, smoothness or finite type of C. This is a
-      sufficient condition, not a premise of localized generator equality.
+      Weyl-specific sufficient condition, not a premise of localized generator
+      equality or a dimension assertion for arbitrary graded A.
     depends_on: []
     source: azumaya-weyl-generation.md
   - id: gst-azumaya-weyl-integral-consumers
@@ -1118,11 +1257,14 @@ nodes:
       including v_0, and ell=max_m ceil((n_m-r_m+g_m)/t_m) affine blocks.
       The modules R^z direct_sum R/x_1R have k=z and mu_R=z+1 for
       every integer z>=0, even without the dimension condition.
-      Singular and nonreduced bases are allowed. This does not give
-      primitive cost one or floor(rho)+1 at nonintegral normalized rank
+      These Weyl conclusions are corollaries of the graded theorem; Q
+      supplies its infinite central field. Finite clopen decomposition also
+      permits variable Azumaya degree. Singular and nonreduced bases are
+      allowed. This does not give primitive cost one or floor(rho)+1
+      at nonintegral normalized rank
       rho=max_m length_(Q_m)(M tensor_R Q_m)/g_m,
       or unrestricted C1; no left Ore or global splitting is required.
-    depends_on: [gst-azumaya-weyl-generator-equality, gst-artinian-rank-exchange-integral-consumers, gst-relative-affine, gst-relative-generation]
+    depends_on: [gst-graded-azumaya-integral-consumers, gst-azumaya-weyl-generator-equality]
     source: azumaya-weyl-generation.md
   - id: gst-unit-diagonal-approximation
     statement: >-
