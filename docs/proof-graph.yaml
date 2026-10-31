@@ -1943,3 +1943,69 @@ nodes:
       this older bound; it is not used by tensor affine comparison.
     depends_on: [gst-stratified-prescribed-right-tails, gst-global-weyl-exact-dual-frame, gst-weyl-closed-rank-specialization, gst-weyl-finite-dimension]
     source: global-projective-comparison.md
+  - id: gst-generic-division-operator-mixing
+    statement: >-
+      Let D be any division ring with centre C, n>=1, and E=D^n a right
+      vector space. Let q_i be a finite list of right D-linear operators
+      whose C-span contains the identity. For central independent z_i,
+      F=D(z_i), H=sum_i q_i z_i and fixed right D-subspaces U,V with
+      dim U+dim V>=n, U_F+HV_F contains the nonzero right orbit span
+      span_F{q_i v} for some nonzero v. Translation makes H invertible;
+      a nonzero intersection and ordered differentiation yield q_i v.
+      If the list spans a finite-dimensional unital C-operator algebra,
+      its orbit span is invariant. For any finite operator family, using
+      all words of length at most n-1, including the identity, also gives
+      a nonzero invariant right F-subspace, without finite C-dimension of
+      the generated algebra. This holds in every characteristic and with
+      finite centre. It does not assert irreducibility preservation under
+      scalar extension. Over fields the finite-algebra conclusion follows
+      from the classical Flanders-Atkinson maximal-rank lemma. Coordinate
+      projections recover the generic diagonal; the regular representation
+      of a commutative algebra gives a nonzero ideal, including with nilpotents.
+    depends_on: []
+    source: generic-mixing-compression.md#1-the-finite-operator-mixing-mechanism
+  - id: gst-orbit-density-compression
+    statement: >-
+      Let G be an amenable discrete group, finite or infinite, acting by
+      automorphisms sigma on a division ring D with centre C. Assume that
+      for every finite nonempty W in G and nonzero f in C[z_w:w in W],
+      some H in C makes f((sigma_(w^(-1))(H))_w) nonzero. Then the untwisted
+      crossed product R=D crossed with G is simple with centre C^G. For
+      every regular d and nonzero possibly singular a, 1=dU+HadV with
+      H in C and U,V in R. Folner ranks, disjoint-support packing and
+      the generic diagonal give a certificate; a common RIGHT polynomial
+      denominator is cleared before polynomial evaluation at an orbit tuple.
+      No domain, Ore or Noetherian hypothesis on R is imposed. Orbit density
+      follows from faithful action on C with an infinite fixed subfield,
+      or from infinite regular shifts on central rational variables over
+      any division coefficient ring, including finite fixed centre.
+      Faithfulness and infinite C alone do not suffice; Frobenius on an
+      algebraic closure of a finite field fails the orbit-density criterion.
+      Any chosen regular right Ore localization T=RS^(-1) gives exact
+      prescribed-coset cyclicity for every nonzero tail and the bound
+      mu_T(M tensor_R T)<=mu_R(M)<=mu_T(M tensor_R T)+1 for finitely
+      generated M. No arbitrary-G full regular Ore assertion is made.
+    depends_on: [gst-generic-division-operator-mixing, gst-ideal-family-scalar-equivalence, gst-fixed-anchor-exact-compression]
+    source: generic-mixing-compression.md#2-central-orbit-density-in-amenable-crossed-products
+  - id: gst-rational-differential-compression
+    statement: >-
+      Let k be any characteristic-zero field, s>=1 and K=k(x_1,...,x_s).
+      In the ring R of rational-coefficient differential operators with
+      commuting coordinate derivations, every nonzero d,a satisfy
+      1=dU+HadV with H in k[x_1,...,x_s] and U,V in R. Finite derivative
+      boxes supply the two matrix ranks. Reversing the box identifies
+      coefficient multiplication with generic multiplication in a truncated
+      polynomial algebra, whose unique socle line represents the operator
+      unit. Mixing gives a nonzero ideal and hence that line. Independent
+      polynomial jets realize the generic parameters; specialization of
+      their constants avoids finitely many rational denominators. For any
+      chosen regular right Ore S and T=RS^(-1), exact prescribed-coset
+      torsion cyclicity and mu_T(M tensor_R T)<=mu_R(M)<=mu_T(M tensor_R T)+1
+      follow for finitely generated modules. U,V need not have polynomial
+      coefficients: in the unlocalized Weyl algebra A_s(k), d=x_1 and a=1
+      keep dU+HadV in the proper right ideal x_1 A_s(k) for all U,V in
+      A_s(k) and polynomial H. This
+      result does not replace the integral Weyl proof. Leykin's rational
+      operator results retain their attribution; no priority is asserted.
+    depends_on: [gst-generic-division-operator-mixing, gst-ideal-family-scalar-equivalence, gst-fixed-anchor-exact-compression]
+    source: generic-mixing-compression.md#4-rational-differential-operators-and-polynomial-jets

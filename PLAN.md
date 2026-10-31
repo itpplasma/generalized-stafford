@@ -15,21 +15,22 @@ both local torsion absorption and exact prescribed-coset compression.
 One pair calculation and ordered ideal products recover all finite torsion modules
 and offsets; the equivalence itself needs no Noetherianity, field or
 dimension assumption. Scalar certificates remain an input, not a theorem
-for arbitrary prime factors. The
-[division-coefficient rational shift argument](docs/division-shift-compression.md)
-extends the coefficient field to any division ring D. An infinite amenable
-group fixes D and left-shifts commuting central independent variables.
-A dimension count and one differentiation step give a coordinate vector
-in the sum of a matrix column space and a generic diagonal multiple
-of another; disjoint-support packing in Følner sets supplies the required
-ranks. Its scalar identity includes nonzero singular tails and needs
-no Ore, domain or Noetherian hypothesis.
-The ring is simple with centre Z(D), the centre of D. Under any chosen
-regular right Ore localization the scalar consumer gives exact
-prescribed-coset torsion cyclicity and the one-additional-generator bound.
-The coefficient algebra, generic diagonal and shift-consumer arguments
-have passing scoped audits; final written composition and intended-reader
-review also pass.
+for arbitrary prime factors. A
+[generic finite-operator mixing theorem](docs/generic-mixing-compression.md)
+now gives one mechanism for orbit-dense amenable crossed products and
+rational differential operators. A dimension count and differentiation
+produce a nonzero operator orbit inside a sum of two subspaces. A finite
+algebra of operators, or all words of length at most one less than the
+vector-space dimension, makes that orbit invariant. The theorem works over
+any division ring in every characteristic, without finite dimension over
+its centre. Diagonal operators detect a coordinate; nilpotent operators
+on a truncated polynomial algebra detect its socle, the elements killed
+by its maximal ideal. These give the same ordered scalar identity and,
+under a chosen regular right Ore localization, exact prescribed-coset
+cyclicity and the one-additional-generator bound. The field finite-algebra
+case follows from the classical Flanders–Atkinson maximal-rank lemma.
+Separate component audits, final written composition and intended-reader
+review of the combined note pass.
 The [field-coefficient theorem](docs/amenable-shift-compression.md) retains
 its passing composition and intended-reader review. Its free abelian
 examples of arbitrary nonzero rank include non-Noetherian bilateral Ore
@@ -156,6 +157,80 @@ tails; this law implies fullness and gives exact prescribed-coset torsion
 compression and the one-additional-generator bound above. No field,
 dimension or Noetherianity is needed for this equivalence or generator
 lifting. The dimensional producers retain their own hypotheses.
+
+[Generic finite-operator mixing](docs/generic-mixing-compression.md#1-the-finite-operator-mixing-mechanism)
+is the common finite-dimensional input. Let D be any division ring, C its
+centre, and E=D^n a right vector space with n>=1. Let q_1,...,q_m be right
+D-linear operators whose C-linear span contains the identity, and let
+F=D(z_1,...,z_m) for commuting central independent variables. Put
+H=sum_i q_i z_i. If fixed right subspaces U,V of E have dimensions summing
+to at least n, then U_F+HV_F contains span_F{q_i v} for some nonzero v;
+the subscript F denotes the right span after extending scalars.
+A translation of the parameters proves H invertible. If the sum is proper,
+a nonzero intersection gives u=Hv. Writing partial_i for differentiation
+in z_i fixing D gives q_i v=partial_i u-H partial_i v inside that sum. All coefficients stay
+on the right, and no characteristic or finite-centre restriction is used.
+
+If the operators span a finite-dimensional unital C-algebra, their orbit
+span is invariant under that algebra. For any finite family of operators,
+using all words of length at most n-1, including the identity, also gives
+a nonzero invariant right F-subspace. The chain of word spans either
+stabilizes or reaches dimension n within n-1 steps. This second route
+needs no finite C-dimension of the generated operator algebra. For a field,
+the finite-algebra conclusion follows from the classical Flanders–Atkinson
+maximal-rank kernel/image lemma. Coordinate projections recover the
+existing division-ring diagonal lemma; the regular representation of a
+commutative algebra gives an ideal, allowing nilpotent operators as well.
+
+[Orbit-density compression](docs/generic-mixing-compression.md#2-central-orbit-density-in-amenable-crossed-products)
+uses the diagonal case. Let G be an amenable discrete group acting on D,
+with C=Z(D), and R=D crossed with G under the untwisted action sigma.
+Finite G is allowed. Assume orbit density: for every finite nonempty
+subset W of G and every nonzero polynomial f over C in variables z_w, some H
+in C makes f((sigma_(w^(-1))(H))_(w in W)) nonzero. Then R is simple with
+centre C^G, the elements of C fixed by G, and every regular d and every
+nonzero, possibly singular a satisfy 1=dU+HadV with H in C and U,V in R.
+This scalar theorem needs no domain, Ore or Noetherian hypothesis.
+Følner supports and packing supply the matrix ranks. Clearing one common
+right polynomial denominator before evaluating the orbit tuple preserves
+the finite certificate without evaluating arbitrary rational functions.
+
+Two sources of orbit density now unify the actions treated here. Faithful
+action on C suffices when the fixed field C^G contains an infinite
+subfield. Distinct field automorphisms give an invertible evaluation
+matrix, and the infinite fixed subfield supplies a dense grid. The central
+rational shifts below also have orbit density, including finite fixed
+centre, because fresh variables avoid every finite coefficient support.
+Faithfulness and infinite C alone are insufficient: Frobenius on an
+algebraic closure of a finite field gives a faithful cyclic action whose
+orbit pairs satisfy a nonzero polynomial. This is a failure of the density
+criterion, not a counterexample to scalar compression.
+
+[Rational differential compression](docs/generic-mixing-compression.md#4-rational-differential-operators-and-polynomial-jets)
+uses a different specialization of the same mixing theorem. For a
+characteristic-zero field k, integer s>=1, and K=k(x_1,...,x_s), let R be
+the differential-operator ring over K with commuting coordinate
+operators partial_i and partial_i f=f partial_i+partial f/partial x_i.
+Every nonzero d,a in R satisfy 1=dU+HadV with H in k[x_1,...,x_s] and
+U,V in R. Finite derivative boxes give the rank inequality. Reversing
+the box identifies generic jet multiplication with multiplication in a
+truncated polynomial algebra. Its unique socle line represents the
+operator unit, so the nonzero ideal supplied by mixing contains that
+unit. Polynomial jets realize the independent parameters, and specializing
+their constant coefficients avoids finitely many denominators.
+
+In each application, a chosen regular right Ore set S gives exact
+prescribed-coset cyclicity with every nonzero tail and the generator bound
+above for T=RS^(-1). Orbit density does not assert full regular Ore for
+arbitrary amenable crossed products; the existing domain and
+polycyclic-by-finite adapters retain their hypotheses. Polynomial H in
+the differential result does not make U,V polynomial. In the unlocalized
+Weyl algebra A_s(k), take d=x_1 and a=1. For all U,V in A_s(k) and
+polynomial H, dU+HadV lies in the proper right ideal x_1 A_s(k).
+The rational differential argument therefore
+does not replace the integral Weyl proof. Leykin's earlier rational
+operator results retain their attribution; no originality follows from
+the polynomial choice of H.
 
 [Division-coefficient rational shift compression](docs/division-shift-compression.md)
 is a separate producer whose component audits, final composition and
@@ -927,22 +1002,24 @@ review within their stated hypotheses. The arbitrary-centre extension also
 has four passing scoped audits and independent final composition review;
 its central-family conclusion does not settle unrestricted C1.
 
-The rational shift mechanism combines a fresh variable with independent
-conjugates and Følner support estimates. Its generic diagonal step now
-needs only a dimension count and differentiation, and the audited
-extension allows arbitrary division coefficients fixed by the shifts.
-Its final composition and intended-reader review pass. The older
-commutative transcendence-degree criterion remains valid and can also
-treat dependent diagonal data. The next structural question is which
-other actions supply the required independence and support estimates;
-no arbitrary-action, cocycle, differential-operator or generic module-mixing
-application has been established here.
-This does not establish compression for all simple rings with finite
-centre. Standard Weyl algebras have only scalar units, so this diagonal
-construction does not automatically recover the Weyl, global or symplectic
-proofs. Their module consequences share the scalar consumer when its
-hypotheses are independently supplied. General controlled lifting and
-noncentral marked gluing remain separate questions.
+The [generic mixing mechanism](docs/generic-mixing-compression.md) now
+includes finite operator families over arbitrary division rings,
+orbit-dense amenable crossed products, and rational differential operators.
+Orbit density unifies fresh central shifts and faithful centre actions
+with an infinite fixed subfield. It remains a sufficient hypothesis;
+faithfulness with infinite centre alone does not supply it. The next
+action question is which further systems realize the required generic
+operators. Arbitrary actions, cocycles and general derivation systems
+remain outside the proved scope. The older commutative transcendence-degree
+criterion remains valid, including for dependent diagonal data.
+
+The differential application detects the unit through a nilpotent socle,
+rather than independent diagonal entries. It gives polynomial H with
+rational U,V; it does not descend to the unlocalized Weyl identity with
+polynomial H. Thus the integral Weyl, global and symplectic arguments
+retain their own hypotheses and proofs. These producers do not establish
+compression for all simple rings with finite centre. General controlled
+lifting and noncentral marked gluing remain separate questions.
 
 [Prime-boundary compression](docs/prime-boundary-compression.md) applies
 to a prime right Noetherian ring R with an infinite central field. For
@@ -1506,6 +1583,17 @@ is attributed to classical matroid union; no novelty claim follows for the matri
 or its division-ring extension. The field-only arbitrary-rank sharpness
 result remains independently recorded; no division-valued non-Noetherian
 chain or sharpness extension has been promoted.
+The generic finite-operator theorem over division rings has a passing
+independent proof audit, including the finite-algebra and bounded-word
+invariance arguments. Orbit-density compression has separate passing
+matrix/evaluation and producer/consumer audits. The rational differential
+application has a passing proof audit, including the reverse-box socle
+coordinate, jet independence and specialization at constants. The combined
+note's final composition and intended-reader review pass.
+The field finite-algebra mixing statement follows from the classical
+Flanders–Atkinson lemma; the division-ring result carries no priority
+claim. Polynomial H in the rational differential application does not
+promote polynomial coefficients for U,V or replace the integral theorem.
 Human review, new Lean verification,
 semantic correspondence and originality remain open. Imported density, localization
 and Warfield--Goodearl generation retain their attribution in
@@ -1521,8 +1609,9 @@ The [formal repository PLAN](https://github.com/itpplasma/generalized-stafford-f
 remains the authority for executable verification. Its existing
 commutative-symbol, finite-deviation/at-most-omega fixed-anchor and
 conditional projective-width results do not verify the new nonsimple tensor,
-graded Azumaya, arbitrary-centre descent or rational shift theorems, their
-stated applications, or the singular-tail, bounded-torsion or stratified
+graded Azumaya, arbitrary-centre descent, rational shift, generic mixing,
+orbit-density or rational differential theorems, their stated applications,
+or the singular-tail, bounded-torsion or stratified
 theorems.
 Lean belongs only there;
 implement audited lemmas with a separate semantic correspondence check.
