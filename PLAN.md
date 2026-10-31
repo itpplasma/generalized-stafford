@@ -739,8 +739,13 @@ can saturate both bounds while passing a previous fixed-colon test;
 that example does not minimize q globally. No admissible exchange lowering
 the residual or auxiliary minimum has been constructed.
 
-The A_3 example has simple residual but non-Artinian F_1(R/dR),
-disproving automatic finite higher length without deciding its head.
+In the [third-Weyl example](docs/controlled-lifting-frontier.md#31-the-actual-higher-quotient-has-an-infinite-length-head),
+R=A_3(k) over any characteristic-zero field k has simple residual at e=0,
+but V=F_1(R/x_1R) has an infinite-length head. Its quotients
+F_1(R/(x_1R+(x_2-lambda)R)), indexed by lambda in k, are nonzero,
+pairwise nonisomorphic simple objects. Thus neither finite higher length
+nor finite head is automatic. This refutes neither controlled lifting
+nor compression.
 Beyond the sufficient head condition, direct correction with the same
 affine tail, low-dimensional cokernel and retained tests is still missing.
 Well-founded minimality alone supplies neither it nor an all-ordinal proof.

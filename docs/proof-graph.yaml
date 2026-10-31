@@ -390,6 +390,18 @@ nodes:
     statement: An explicit third-Weyl-algebra example has simple residual quotient but a non-Artinian higher Gabriel quotient, refuting automatic finite higher length.
     depends_on: []
     source: controlled-lifting-frontier.md
+  - id: gst-controlled-lifting-head-boundary
+    statement: >-
+      In the same R=A_3(k) example over every characteristic-zero field k,
+      the actual residual dimension is e=0 and V=F_1(R/x_1R) has an
+      infinite-length head. The quotients
+      F_1(R/(x_1R+(x_2-lambda)R)), indexed by lambda in k, are nonzero,
+      pairwise nonisomorphic simple objects in the Gabriel quotient of
+      the S-torsion category for S=R minus zero. Thus the finite-head
+      sufficient condition is not automatic. This refutes neither
+      controlled lifting nor Stafford compression.
+    depends_on: [gst-controlled-lifting-boundary]
+    source: controlled-lifting-frontier.md
   - id: gst-anchor-idealizer-activation-boundary
     statement: >-
       A simple bilateral Noetherian skew Laurent principal ideal domain
