@@ -16,6 +16,19 @@ One pair calculation and ordered ideal products recover all finite torsion modul
 and offsets; the equivalence itself needs no Noetherianity, field or
 dimension assumption. Scalar certificates remain an input, not a theorem
 for arbitrary prime factors. A new
+[rational shift construction](docs/amenable-shift-compression.md) supplies
+exact compression over any field for the untwisted crossed product of
+an infinite amenable group acting by left translation on independent
+rational variables. A finite two-matrix argument combines independent
+conjugates of one fresh variable with disjoint-support packing in Følner
+sets. Its scalar identity needs no Ore, domain or Noetherian hypothesis
+and includes nonzero singular tails. Under any regular right Ore
+localization it gives exact prescribed-coset torsion cyclicity and the
+one-additional-generator bound. Free abelian groups of arbitrary nonzero
+rank give simple bilateral Ore domains, including non-Noetherian examples,
+with centre the chosen field and sharp bounds at every finite module rank.
+The component audits and final composition and intended-reader review pass.
+A new
 [finite-coefficient descent theorem](docs/finite-coefficient-descent.md)
 removes all Noetherianity and central-dimension assumptions for Azumaya
 Weyl algebras over arbitrary nonzero commutative Q-algebras, and for fixed
@@ -136,6 +149,43 @@ tails; this law implies fullness and gives exact prescribed-coset torsion
 compression and the one-additional-generator bound above. No field,
 dimension or Noetherianity is needed for this equivalence or generator
 lifting. The dimensional producers retain their own hypotheses.
+
+[Rational shift compression](docs/amenable-shift-compression.md) is a
+separate producer. Let k be any field, G any infinite amenable discrete
+group, K=k(x_g:g in G) the rational function field in independent variables,
+and R=K crossed with G under the untwisted action rho_g(x_h)=x_(gh).
+For every regular d and every nonzero, possibly singular a in R, there
+are U,V in R and one fresh variable H=x_v such that
+
+    1=dU+HadV.
+
+The two finite relation matrices represent multiplication by d and ad.
+Regularity gives full column rank for the first; disjoint translates of
+the nonzero support of ad give a positive rank fraction for the second.
+A Følner set makes the sum of their ranks exceed the number of rows.
+Independent conjugates of H then force one coordinate vector into the
+combined column space. The combined matrix need not have full row rank.
+This proves the scalar law without Ore, domain or Noetherian assumptions.
+The same ring is simple with centre k, including when k is finite.
+
+For any regular right Ore set S in this R, every finitely generated
+S-torsion C, offset x in C and nonzero tail a admit h in C with
+C=(x+ha)R. The common scalar consumer gives all offsets B in
+1=dU+(B+Ha)dV for d in S and the generator bound above with T=RS^(-1);
+H in this offset identity need not be a single variable. No full-regular-set
+Ore assertion is used here. If R is a domain, the classical Følner
+dimension count gives bilateral Ore. If G is infinite polycyclic-by-finite,
+R is bilateral Noetherian and simple Goldie, so its full regular set is
+bilateral Ore. This includes the zero-divisor example G=Z times C_2,
+where C_2 is the cyclic group of order two.
+
+For G=direct sum_(i in I) Z with any nonempty set I, R is a bilateral
+Ore domain and is left or right Noetherian exactly when I is finite.
+Writing Q for its division ring of fractions and
+rank_R M=dim_Q(M tensor_R Q), every finite module rank r has an example
+requiring exactly r+1 generators. Every finitely generated right ideal
+containing a prescribed nonzero a is aR+bR; arbitrary ideals need not
+be finitely generated. These statements have corresponding left versions.
 
 [Morita invariance](docs/scalar-compression.md#5-morita-invariance)
 now makes ordinary torsion absorption (TA) intrinsic among prime right
@@ -854,6 +904,17 @@ review within their stated hypotheses. The arbitrary-centre extension also
 has four passing scoped audits and independent final composition review;
 its central-family conclusion does not settle unrestricted C1.
 
+The rational shift theorem supplies finite-centre examples through a
+different finite mechanism: its decisive input is a fresh variable with
+enough independent conjugates, together with Følner support estimates.
+The next structural question is which other actions supply those inputs.
+This does not establish compression for all simple rings with finite
+centre. Standard Weyl algebras have only scalar units, so this diagonal
+construction does not automatically recover the Weyl, global or symplectic
+proofs. Their module consequences share the scalar consumer when its
+hypotheses are independently supplied. General controlled lifting and
+noncentral marked gluing remain separate questions.
+
 [Prime-boundary compression](docs/prime-boundary-compression.md) applies
 to a prime right Noetherian ring R with an infinite central field. For
 regular d,a and finite integer Kdim(R/dR), every B admits H with
@@ -897,8 +958,9 @@ Noetherianity. Prime right Goldie rings with finite-length
 regular principal quotients now supply (TA) without a field, including
 all prime right Noetherian rings of module dimension at most one.
 The finite-length local theorem covers finite-length torsion modules
-and singular tails. Beyond that producer and the infinite-centre criterion,
-(TA) for higher-dimensional prime rings remains open.
+and singular tails. The rational shift construction supplies another
+family, including finite centres. Outside these producers, (TA) for
+higher-dimensional prime rings remains open.
 For general full-Ore sets with principal quotients of arbitrary finite
 integer Krull dimension, the remaining step is activated descent after
 constructing the colon ideal, which depends on the correction already chosen.
@@ -1396,6 +1458,14 @@ Noetherianity of the uniform producer and its module-dimension-at-most-one
 specialization. The assembled note and updated stratified producer have
 passed independent composition and intended-reader review. The simple
 finite-length specialization is attributed to Stafford (1982), Proposition 1.3.
+The rational shift construction has separate passing audits for its
+two-matrix transcendence criterion, amenable support and action inputs,
+and Ore-localization consumers and applications. Free abelian groups of
+arbitrary rank, their exact Noetherian dichotomy and sharp generator
+examples have separate passing audits. The assembled rational shift note
+has passed composition and intended-reader review. Disjoint-support Følner packing
+and the amenable-domain Ore argument retain their classical attribution
+in that note; no originality conclusion follows from the comparison.
 Human review, new Lean verification,
 semantic correspondence and originality remain open. Imported density, localization
 and Warfield--Goodearl generation retain their attribution in
@@ -1410,10 +1480,10 @@ comparison does not establish originality or human review.
 The [formal repository PLAN](https://github.com/itpplasma/generalized-stafford-formal/blob/main/PLAN.md)
 remains the authority for executable verification. Its existing
 commutative-symbol, finite-deviation/at-most-omega fixed-anchor and
-conditional projective-width results are not verification of these new
-nonsimple tensor, graded Azumaya, arbitrary-centre descent or their Weyl
-and quantum-torus applications,
-singular-tail, bounded-torsion or stratified theorems.
+conditional projective-width results do not verify the new nonsimple tensor,
+graded Azumaya, arbitrary-centre descent or rational shift theorems, their
+stated applications, or the singular-tail, bounded-torsion or stratified
+theorems.
 Lean belongs only there;
 implement audited lemmas with a separate semantic correspondence check.
 [docs/proof.md](docs/proof.md) retains its baseline proof scope;

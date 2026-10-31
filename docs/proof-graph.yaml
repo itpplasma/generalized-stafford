@@ -1614,6 +1614,55 @@ nodes:
       This does not replace the singular-tail quantifier in prime (TA).
     depends_on: [gst-ideal-family-scalar-equivalence]
     source: scalar-compression.md#2-regular-tails-and-exact-compression
+  - id: gst-two-matrix-transcendence-criterion
+    statement: >-
+      Let a nonzero unital ring B contain a commutative field K with subfield
+      K_0, with common identity. Suppose units u_i and finite lists v_j,w_l
+      satisfy dv_j=sum_i u_i A_ij, ew_l=sum_i u_i C_il and Hu_i=u_i z_i,
+      where the matrices A,C have n rows over K_0 and z_i lie in K. If
+      the transcendence degree of K_0(z_1,...,z_n) over K_0 exceeds
+      (n-rank A)+(n-rank C), then dB+HeB=B. Nullspace parameter counting
+      forces one coordinate vector into the columns of [A,diag(z)C], giving
+      a finite certificate; full row rank of this combined matrix is not
+      required. No Ore, domain or Noetherian hypothesis is used.
+    depends_on: []
+    source: amenable-shift-compression.md#1-the-finite-mechanism
+  - id: gst-amenable-rational-shift-compression
+    statement: >-
+      For any field k and infinite amenable discrete group G, let
+      K=k(x_g:g in G) have independent variables and let R=K crossed with G
+      under the untwisted left shifts rho_g(x_h)=x_(gh). For every regular d
+      and nonzero possibly singular a, 1=dU+HadV with H one fresh variable.
+      Finite Folner sets and disjoint-support packing make the sum of the
+      relation ranks for d and ad exceed the number of rows; independent conjugates
+      of H supply the criterion. R is simple with centre k. For any regular
+      right Ore S, every finitely generated S-torsion C, offset x and nonzero a admit h
+      with C=(x+ha)R, and every finitely generated right M has
+      mu_T(M tensor_R T)<=mu_R(M)<=mu_T(M tensor_R T)+1, T=RS^(-1).
+      All affine scalar offsets follow, without requiring H to remain one
+      variable. Scalar compression requires no Ore or Noetherianity. If R
+      is a domain, amenability gives bilateral Ore by the classical Folner
+      dimension count. Infinite polycyclic-by-finite G gives bilateral
+      Noetherian simple Goldie R, including G=Z times C_2 with zero divisors.
+    depends_on: [gst-two-matrix-transcendence-criterion, gst-ideal-family-scalar-equivalence, gst-fixed-anchor-exact-compression]
+    source: amenable-shift-compression.md
+  - id: gst-arbitrary-rank-rational-shift-sharpness
+    statement: >-
+      For any field k and nonempty set I, the preceding untwisted rational
+      shift ring with G=direct sum_(i in I) Z is a simple bilateral Ore
+      domain with centre k, left or right Noetherian exactly when I is
+      finite. Finite coordinate subgroups give the domain and Folner inputs;
+      exact cyclic quotient actions give strict ideal chains for infinite I.
+      For its division ring of fractions Q, rank_R M=dim_Q(M tensor_R Q)
+      satisfies rank_R M<=mu_R(M)<=rank_R M+1 for every finitely generated right M.
+      For every integer r>=0 and nonzero e in G, the nonzero cyclic torsion
+      C=R/(T^e-1)R makes M_r=R^r direct sum C have rank r and exactly r+1
+      generators, by stable direct finiteness inside matrices over Q.
+      Every finitely generated right ideal containing a prescribed nonzero
+      a is aR+bR; this is not an assertion about all ideals. Reversal gives
+      the corresponding left statements.
+    depends_on: [gst-amenable-rational-shift-compression]
+    source: amenable-shift-compression.md#5-free-abelian-groups-of-arbitrary-rank
   - id: gst-full-corner-scalar-descent
     statement: >-
       Let R be a nonzero unital ring such that for every regular d and
