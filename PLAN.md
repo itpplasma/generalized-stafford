@@ -174,6 +174,141 @@ universal torsion absorption or C1 conclusion follows.
 Unrestricted C1 and comparison beyond these hypotheses, human review
 and formal verification remain open.
 
+## Bellamy 2026: zero-new-proof corollary programme
+
+**Priority decision (31 October 2026).** Extract the simplest, most useful
+consequences already implied by the proved written Stafford identity before
+generalizing the proof again. This is a *packaging and independent-audit*
+workstream, not a new descent theorem. Keep proofs minimal: one filtered
+hypothesis check, one citation to the common S1 lemma, and a list of short
+module-theoretic consequences. State historical priority and formal-proof
+coverage separately. In particular, do not claim that our results solve
+Bellamy's geometric simple-module questions or Losev's simplicity conjecture.
+
+Primary source: G. Bellamy, *Module structure of Weyl algebras*,
+J. London Math. Soc. **113** (2026), e70373,
+https://doi.org/10.1112/jlms.70373 ;
+author text https://arxiv.org/html/2510.19344v2 .
+The specific prompts are Section 6 (Björk's two-generator question for
+D(X)), Section 3 (Stafford's Weyl module results), and the paragraph after
+Conjecture 7.5 (whether Stafford's results extend to simple quantizations).
+Bibliographic comparison remains open; this planning section is not a
+first-publication or priority claim.
+
+### A. Immediate corollaries: highest priority; no new core proof
+
+- [ ] **Björk's two-generator question, at the exact supported scope.**
+  For a smooth integral affine variety X over a characteristic-zero field,
+  put R=D_k(X). The independent structural checks in
+  [applications, Section 1](docs/applications.md#1-smooth-differential-operators-including-constants)
+  yield a simple bilateral Noetherian Ore domain with the filtered S1 law.
+  If X has positive dimension, every nonzero right ideal I of R is finite,
+  torsion-free and of Ore rank one. Apply
+  [rank consequences, Section 1](docs/rank-consequences.md#1-localization-facts-and-retained-generators)
+  directly:
+  \\(\\mu_R(I)\\le2\\).
+  Use the opposite ring for left ideals. In dimension zero, R is a field
+  and ideals are principal. Explicitly identify this with Bellamy Section
+  6 and Björk, Problem 2.10, while comparing prior published solutions.
+  *Not a new proof of the filtered theorem, and not a claim of priority.*
+
+- [ ] **Stafford structure for every *simple* filtered quantization of a
+  conic symplectic singularity.** If X is an irreducible conic affine
+  symplectic singularity over C and U is a *simple* filtered quantization
+  with actual gr U=C[X], then gr U is an affine commutative Noetherian
+  domain of finite Krull dimension. The filtration is exhaustive,
+  nonnegative, unital, and multiplicative; finite-dimensional filtration
+  pieces or F_0 U=C are unnecessary in the generalized theorem. By
+  [the common filtered theorem](docs/proof.md), U and U^op satisfy
+  the full affine identity for all nonzero d,a and all offsets B:
+  \\(1=dv+(B+Ha)dw\\).
+  For X a point treat U=C as the trivial division case. Derive the
+  consequences below by reference to the existing suffix, **without**
+  another proof of descent. This addresses Bellamy's *question after*
+  Conjecture 7.5, **conditional on simplicity**. It does NOT prove
+  Losev's Conjecture 7.5 that the canonical quantization is simple, and
+  does not include nonsimple quantizations automatically.
+
+- [ ] **One compact Stafford consequence package** under a bilateral
+  Ore-domain S1 hypothesis on both sides (checked automatically for the
+  preceding filtered examples): every finitely generated torsion right
+  module cyclic; every nonzero right ideal at most two-generated;
+  for a finite module of Ore rank r, at most r+1 generators; right stable
+  range at most two; finite torsion-free/projective rank-r modules have
+  the established free-plus-rank-one splitting at its precise scope;
+  stably free modules of rank at least two free; and cancellation of
+  finitely generated projective modules of rank at least two under the
+  precise opposite-S1 and bilateral Ore hypotheses. Reuse
+  [rank consequences](docs/rank-consequences.md) and
+  [filtered applications](docs/applications.md); cite which side is used.
+  Do not state that all projectives are free, that rank-one cancellation
+  holds, or that the results classify simple modules, Ext, or GK growth.
+
+- [ ] **Present the corollaries elegantly.** Aim for a single short
+  "Bellamy consequences" proposition/theorem with two named geometric
+  examples (D(X) and simple filtered quantizations), followed by the
+  existing rank/cancellation suffix. Avoid copying the lengthy filtered,
+  global-etale, or categorical proofs. Include a one-page implication
+  map from commutative symbol + simplicity to S1 to cyclicity/rank bounds.
+  Compare the wording with the existing Lean endpoints before presenting
+  an assertion as formally checked.
+
+### B. Already established or stronger Weyl statements: attribution first
+
+- [ ] State that the S38 Weyl case is included in the generalized
+  filtered identity; the separate
+  [Stafford38 formal proof](https://github.com/itpplasma/stafford38-formal)
+  also proves the **stronger fixed-source** certificate with the
+  Bernstein-degree power of a specified linear Weyl coordinate.
+  That power is *not* implied by an arbitrary-choice affine coefficient.
+- [ ] Contrast classical Stafford 1978 Theorem 3.1 (prescribed-tail
+  reduction of a three-generator ideal) and Theorems 3.7/3.9
+  (two-generation of torsion, rank-plus-one bound) with the stronger
+  cyclicity and generalized consequences. Attribute historical results;
+  do not describe an old corollary as newly discovered.
+- [ ] Include links to the formally verified main identities in
+  [Global Stafford](https://github.com/itpplasma/global-stafford-formal)
+  and [Symplectic Stafford](https://github.com/itpplasma/symplectic-stafford-formal),
+  and to the current
+  [generalized formal scope](https://github.com/itpplasma/generalized-stafford-formal).
+  The newest broad abstract producer and all new geometric adapters
+  are **not** covered by the existing generalized Lean verification.
+
+### C. Deeper optional corollaries: require a distinct hypothesis audit
+
+- [ ] Revisit [differential stabilization](docs/differential-stabilization-2026-10-30.md):
+  K_0(X) and differential equivalence in rank >=2 follow only after the
+  necessary splitting, cancellation, and classical filtered K-theory
+  comparisons are justified for each target. Keep this a separate
+  corollary/constructive programme, not a consequence of generator
+  bounds alone. Establish historical novelty before a major claim.
+- [ ] For every class of *canonical* quantizations for which simplicity
+  has been independently established, specialize the simple-quantization
+  corollary. Review the exceptional reflection-group simplicity dossiers
+  against Losev/LMM first; do not silently upgrade their scope to all
+  conic symplectic singularities.
+
+### D. Bellamy's open geometric questions: explicitly not easy corollaries
+
+Bellamy Q7.1 (characteristic support meets its associated open leaf),
+Q7.2 (which leaves admit quantization), Q7.3 (simple modules of every
+allowed GK dimension), Q7.4 (Ext finiteness), Losev Conjecture 7.5
+(canonical simplicity in general), and Q7.6 (full quantum/Poisson
+isomorphism groupoids) **remain separate research problems**.
+Module generator bounds do not solve any of them. Track Q7.6 in
+[itpplasma/qiso-piso](https://github.com/itpplasma/qiso-piso) and
+exceptional Kleinian work in
+[itpplasma/kleinian](https://github.com/itpplasma/kleinian), respecting
+their recorded partial/unfinished status. Prioritize independent correctness
+and novelty audits over introducing a new Stafford descent for these items.
+
+**Done criterion:** (i) exact hypothesis-to-corollary derivation checked,
+(ii) both handednesses and the zero-dimensional case addressed,
+(iii) every claim linked to the actual source proof or formal endpoint,
+(iv) Bellamy/Coutinho--Holland/Stafford/Björk prior art reviewed, and
+(v) all remaining Bellamy problems visibly labelled open. Only then
+promote these corollaries into the publication outline.
+
 ## 1. Relative compression: the common input
 
 [Relative full-Ore compression](docs/relative-full-ore-2026-10-30.md),
