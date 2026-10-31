@@ -2837,3 +2837,27 @@ nodes:
       and unrestricted torsion absorption or C1 are not proved here.
     depends_on: [gst-full-ore-tail-closure, gst-ideal-family-scalar-equivalence]
     source: scalar-compression.md#21-full-tails-and-torsion-kernels
+  - id: gst-bellamy-geometric-consequences
+    statement: >-
+      For a smooth integral affine algebra A over a characteristic-zero
+      field k, D_k(A), and for a simple filtered complex quantization U
+      of an irreducible conic affine symplectic singularity X with actual
+      gr U=C[X] and exhaustive increasing nonnegative unital multiplicative filtration,
+      the imported common filtered theorem gives bilateral Noetherian Ore
+      domains and the affine identity on both sides. Finite torsion modules
+      are cyclic; a finite ideal retains any specified nonzero generator
+      with one additional generator, and Noetherianity extends this bound
+      to all ideals in these examples. For finite modules of Ore rank r,
+      r<=mu<=r+1, with equality mu=r exactly for free modules. Prescribed
+      tails give triple reduction and stable range at most two; stably
+      free modules of rank at least two are free. Bilateral Ore and right
+      S1 give free-plus-rank-one splitting for r>=1; the remainder is an ideal only
+      for torsion-free modules, projective when the original is projective.
+      Opposite S1 gives cancellation of finite projective summands from
+      finite modules of rank at least two. The opposite ring gives the
+      left statements; dimension-zero differential and point quantization
+      cases are fields. Simplicity of U is assumed. No Losev simplicity,
+      geometric Bellamy-question solution, rank-one cancellation, freeness
+      of every projective, Lean verification or historical priority follows.
+    depends_on: [gst-affine, gst-opposite, gst-rank, gst-application-inputs]
+    source: bellamy-consequences.md

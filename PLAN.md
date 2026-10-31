@@ -176,6 +176,12 @@ and formal verification remain open.
 
 ## Bellamy 2026: zero-new-proof corollary programme
 
+The [written corollary note](docs/bellamy-consequences.md) now gives the
+differential-operator and simple-filtered-quantization consequences, with
+passing audits of their hypothesis checks and module-consumer composition.
+It imports the common filtered theorem. The checklists, prior-art comparison
+and separate human, formal and novelty gates below remain open.
+
 **Priority decision (31 October 2026).** Extract the simplest, most useful
 consequences already implied by the proved written Stafford identity before
 generalizing the proof again. This is a *packaging and independent-audit*
