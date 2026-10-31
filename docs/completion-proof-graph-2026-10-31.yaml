@@ -1,0 +1,69 @@
+version: 1
+date: '2026-10-31'
+role: supplemental dependency inventory; PLAN.md is the sole live status authority
+baseline: 23a24b558e82988229e94507261de64016e43a09
+no_new_lean_or_independent_review: true
+nodes:
+  - id: artinian-exchange-input
+    source: artinian-rank-exchange.md
+    status: inherited_written_input
+    obligations: [finite-family rank preservation, bounded weighted open rank tests, strict rank-one exchange]
+  - id: matrix-residue-unimodular-correction
+    source: artinian-cancellation-2026-10-31.md
+    status: written_conditional_derivation
+    depends_on: [artinian-exchange-input]
+    extra_inputs: [bilateral regular Ore, saturated denominators, left prescribed torsion compression]
+    rank_condition: length(P_x) >= 2*length(A_x) at every residue
+    removes: [division-residue restriction, constant-rank restriction, assumed freeness of localized complement]
+  - id: matrix-residue-cancellation
+    source: artinian-cancellation-2026-10-31.md
+    status: written_conditional_derivation
+    depends_on: [matrix-residue-unimodular-correction]
+    mechanism: explicit shears and a common projective complement
+  - id: azumaya-weyl-cancellation
+    source: artinian-cancellation-2026-10-31.md
+    status: written_conditional_derivation
+    depends_on: [matrix-residue-cancellation]
+    upstream_files: [graded-azumaya-generation.md, finite-coefficient-descent.md]
+    descent: normalized rank bound is open; finite coefficient witnesses force the whole model into that open
+  - id: azumaya-weyl-exact-stable-range
+    source: artinian-cancellation-2026-10-31.md
+    status: written_conditional_derivation
+    depends_on: [azumaya-weyl-cancellation]
+    upper_bound: free rank-two unimodular correction and opposite theorem
+    lower_bound: explicit Weyl row after quotient and matrix corner
+  - id: ungraded-geometric-families
+    source: geometric-family-compression-2026-10-31.md
+    status: written_conditional_derivation
+    upstream_files: [proof.md, tensor-content-generation.md, tensor-rank-preservation.md, scalar-compression.md, relative-serre-splitting-2026-10-31.md]
+    depends_on: [matrix-residue-cancellation]
+    symbol_conditions: commutative affine geometrically integral actual symbols in characteristic zero
+    final_base: arbitrary nonzero commutative coefficient algebra
+    excludes: [arbitrary parameter-varying commutation relations, arbitrary Azumaya twists of the filtered algebra]
+  - id: bott-full-square
+    source: explicit-bott-ideal-2026-10-31.md
+    status: finite_exact_certificate_replayed
+    scripts: [../research/verify_bott_full_certificate.py, ../research/bott_full_square.cpp]
+    polynomial_coefficients_checked: 208
+    monomials_in_projector: 12653
+    denominator: 48
+    negative_control: intentionally corrupted projector rejected
+    does_not_depend_on: [matrix-residue-cancellation, ungraded-geometric-families, universal-TA]
+  - id: rank-one-counterexample
+    source: sharp-rank-one-boundary-2026-10-31.md
+    status: direct_elementary_written_certificate
+    ideal: x^2*R + (x*p-1)*R
+    conclusion: I+R is isomorphic to R^2 but I is not isomorphic to R
+    consequence: unrestricted rank-one cancellation is false
+  - id: universal-TA
+    status: open
+    source: scalar-compression.md
+    missing: scalar producer for arbitrary non-FBN prime factors
+  - id: unrestricted-C1
+    status: open
+    source: stratified-generation.md
+    depends_on: [universal-TA]
+  - id: transfinite-intrinsic-descent
+    status: open
+    upstream_files: [intrinsic-obstruction-dimension.md, controlled-lifting-frontier.md, projection-lifting-descent.md]
+    missing: controlled integral activation with actual termination beyond finite intrinsic bounds
