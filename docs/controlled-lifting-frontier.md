@@ -749,11 +749,168 @@ dimension gives the first assertion. If the proper quotient dimensions
 of a lambda-critical C had a bound beta<lambda, it would give
 Kdim C<=beta+1<lambda, a contradiction. QED.
 
-Thus even a single limit-critical factor, if one occurs, has proper
-quotients with no common dimension bound below its own dimension. This
-is a conditional structural obstruction, not a construction of such a
-factor in a particular ring. The residuals permitted by an affine
-constraint may form a smaller family; their cofinality is not asserted.
+### 5.1. An actual limit-critical full-Ore anchor
+
+A limit-critical anchor does occur in the full-Ore setting. Write omega
+for the first infinite ordinal. The example below has an omega-critical
+cyclic S-torsion module R/dR and actual source residuals of every finite
+dimension. Their finite intersections
+retain the same two-relation cyclic presentation, while their total
+intersection returns the anchor. Thus Noetherianity, bounded presentation
+size and finite compatibility alone give no uniform bound below omega.
+The residuals permitted by an affine constraint may form a smaller
+family; their cofinality is not asserted.
+
+The coefficient domain is Nagata's block-localization construction; see
+[Stacks, Tag 02JC](https://stacks.math.columbia.edu/tag/02JC). We give its
+needed properties explicitly. Over the rational field Q, put
+
+    P=Q[z_(m,j):m>=1, 1<=j<=m],
+    p_m=(z_(m,1),...,z_(m,m)),
+    T=P minus union_(m>=1) p_m,
+    C=T^(-1)P,    n_m=p_m C,    c_m=z_(m,1) in C.
+
+Here the variables are independent and the m-th block has exactly m
+variables. Each p_m is prime, so T is multiplicative and C is a domain.
+A nonzero polynomial involves only finitely many blocks and belongs
+to only finitely many p_m.
+
+The maximal ideals of C are precisely n_m. To prove this, suppose an
+ideal J of P is contained in the union of the p_m but in none individually.
+Choose nonzero f in J. Finite prime avoidance supplies g in J outside
+the finitely many p_m containing f. Consequently f and g never both
+vanish modulo p_m. Among the finitely many blocks occurring in f or g,
+at most one rational scalar lambda per block makes f+lambda g vanish
+modulo p_m. Outside those blocks, a nonzero f+lambda g survives unchanged.
+Avoiding those scalars and the at most one scalar making f+lambda g=0
+therefore puts an element of J in T, a contradiction. Every ideal
+disjoint from T thus lies in some p_m. Since the p_m remain proper
+and pairwise incomparable after localization, the n_m are exactly the
+maximal ideals. A nonzero element of C belongs to only finitely many
+of them, by applying the same assertion to its numerator.
+
+Let K_m be the rational function field over Q in all variables outside
+block m. Localization gives
+
+    C_(n_m)=P_(p_m)
+      =K_m[z_(m,1),...,z_(m,m)]_(z_(m,1),...,z_(m,m)),
+
+so each local ring is regular Noetherian of dimension m. The ring C
+itself is Noetherian. Indeed, for a nonzero ideal I choose nonzero f in I.
+Only finitely many maximal ideals contain f. At each of these choose
+finitely many elements of I generating its localization. Together with
+f these generate I: they do so at the chosen maximal ideals, and f is
+a unit at every other maximal ideal. The quotient of I by their generated
+ideal has zero localization at every maximal ideal and hence is zero.
+
+For nonzero f, the Noetherian ring C/fC has only finitely many maximal
+ideals. At n_m containing f, its localization is a quotient of the
+regular local domain C_(n_m) by a nonzero element, so has dimension at
+most m-1. Thus C/fC has finite classical dimension. For commutative
+Noetherian rings of finite classical dimension, this is also their
+Gabriel--Rentschler module dimension; see
+[Goodearl--Warfield, Chapter 15](https://www.cambridge.org/core/books/abs/an-introduction-to-noncommutative-noetherian-rings/krull-dimension/B8AB25B87819F3D958ADAB4FD66CC36B).
+Every C/I with I nonzero consequently has finite module dimension.
+The zero quotient has the standing value -infinity.
+
+The element c_m belongs only to n_m. Its quotient is therefore local
+and equals its localization there:
+
+    C/c_m C
+      =C_(n_m)/c_m C_(n_m)
+      =K_m[z_(m,2),...,z_(m,m)]_(z_(m,2),...,z_(m,m)).
+
+Its module dimension is exactly m-1, with a field when m=1. These
+quotient dimensions are unbounded among the finite integers.
+On the other hand, every descending chain of ideals of C either
+reaches zero and stabilizes or has each consecutive factor embedded
+in C/I for a nonzero ideal I. Those factors have finite dimension,
+possibly with no common finite bound. The descending-chain criterion
+gives Kdim C<=omega; the quotients just displayed exclude every finite
+value. Hence Kdim C=omega, and C is omega-critical because every
+nonzero proper quotient has finite dimension.
+
+Now set R=A_1(C), with Weyl generators x,y satisfying yx-xy=1 and
+commuting with C, and put
+
+    S={x^j:j>=0},    d=x,    M=R/xR.
+
+Filter R by total degree in x,y, with coefficients in C of degree zero.
+Its associated graded ring is the Noetherian domain C[X,Y], where X,Y
+are the principal symbols of x,y. Thus R is a left and right Noetherian
+domain. Every denominator x^j is regular and full: its two-sided ideal
+contains (ad y)^j(x^j)=j!, where (ad y)(r)=yr-ry, and j! is a unit in C.
+To check right Ore, write r in ordered monomials x^a y^b with y-degree
+at most q.
+For N>=j+q, normal ordering r x^N leaves every x-exponent at least j,
+so r x^N belongs to x^jR. This is the required right Ore equation.
+
+The right module M identifies with C[y]. Its right y-action is
+multiplication by y and its right x-action is differentiation, with
+positive sign:
+
+    y^j x=x y^j+j y^(j-1),
+    (sum_j a_j y^j)x=sum_(j>=1) j a_j y^(j-1) in M.
+
+Its R-submodules are exactly I[y] for ideals I of C. For a submodule N,
+put I=N intersect C. If an element of N has top term c y^j, right
+multiplication by x^j gives j!c in N, so c lies in I. Then c y^j lies
+in N; subtract it and repeat to obtain all coefficients. Conversely
+each I[y] is stable under the right actions of C,x,y. This identifies
+the submodule lattice, including every quotient interval, with the
+ideal lattice of C. In particular
+
+    Kdim_R(M/I[y])=Kdim_C(C/I),
+    Kdim_R M=omega.
+
+Thus M is omega-critical. It is S-torsion, since sufficiently high
+powers of x kill each polynomial, and it is cyclic with generator 1+xR.
+There is no assumption that the coefficient domain C has finite
+Krull dimension or is finitely generated over Q.
+
+For each m take the actual source f_m=y c_m, with affine tail a=1 in S
+and offset B=0. Centrality of c_m gives
+
+    f_m d=y c_m x=x c_m y+c_m,
+    I_m=dR+f_m dR=xR+c_mR,
+    Kdim_R(R/I_m)=m-1.
+
+The principal coefficient ideals c_m C are pairwise comaximal, since
+no maximal ideal contains c_m and c_l for m!=l. For a nonempty finite
+set F of positive integers, let c_F=product_(m in F)c_m and f_F=y c_F.
+The submodule-lattice description and the Chinese remainder theorem give
+
+    intersection_(m in F) I_m=xR+c_F R=dR+f_F dR,
+    C/c_F C isomorphic to direct_sum_(m in F) C/c_m C,
+    Kdim_R R/(intersection_(m in F)I_m)=max_(m in F)(m-1)<omega.
+
+Every finite intersection therefore retains the same two-column
+presentation (d,f_F d) of a cyclic residual. Yet
+intersection_(m>=1)c_m C=0, because a nonzero element of C belongs to
+only finitely many n_m. The corresponding intersection of submodules
+c_m C[y] is zero coefficientwise. Consequently
+
+    intersection_(m>=1) I_m=xR,
+    Kdim_R R/(intersection_(m>=1)I_m)=omega.
+
+These are descending intersections, to which the ascending chain
+condition supplies no stabilization. The construction disproves an
+inference from Noetherianity, bounded presentation size and finite
+compatibility alone to a uniform smaller ordinal bound for all proper
+residuals. It does not establish cofinality of the minima over admissible
+affine-tail and epic-germ data. In fact the same anchor has the successful
+source f=y, since
+
+    1=yx-xy=x(-y)+f x,
+    xR+f xR=R.
+
+For tail a=1, offset zero and no tests, the minimum residual dimension
+is therefore -infinity, not one of the displayed cofinal finite values.
+This is neither a refutation of controlled lifting nor a counterexample
+to scalar compression. The attainment problem for the actual minima
+remains separate.
+
+### 5.2. Attainment still suffices
 
 There is a precise sufficient condition for extending the uniform
 argument. Use the full-denominator setting and admissible germ tests of

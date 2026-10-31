@@ -656,6 +656,24 @@ nodes:
       suffices, but is not established for actual correction data.
     depends_on: [gst-relative-source, gst-relative-colon]
     source: controlled-lifting-frontier.md
+  - id: gst-ordinal-anchor-cofinality-boundary
+    statement: >-
+      For Nagata's Noetherian Q-domain C with a block of m variables for
+      each m>=1, let R=A_1(C), yx-xy=1 and S={x^j:j>=0}. Then S is
+      regular full right Ore, and the anchor R/xR is cyclic, S-torsion
+      and omega-critical. For the first variable c_m of block m and
+      source f_m=y c_m, the actual residual R/(xR+f_m xR)=R/(xR+c_mR)
+      has dimension m-1. Nonempty finite intersections of these kernels retain
+      the same two-relation format with c_F=product_(m in F)c_m;
+      their residuals have dimension max_(m in F)(m-1). The total
+      intersection is xR and its residual has dimension omega. Thus
+      Noetherianity, bounded presentation size and finite compatibility
+      alone do not give a uniform bound below that limit. These are
+      selected residual dimensions, not affine/test datum minima:
+      f=y already gives xR+yxR=R. Neither controlled lifting nor torsion
+      absorption is refuted.
+    depends_on: []
+    source: controlled-lifting-frontier.md
   - id: gst-matrix-local-affine-comparison
     statement: >-
       Let S be bilateral regular Ore denominators with T=R[S^-1]=M_s(L),

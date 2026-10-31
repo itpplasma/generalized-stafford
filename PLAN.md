@@ -1315,7 +1315,23 @@ bounded-torsion extremal proof still needs a second uniform optimization.
 At limit ordinal dimension, a finite critical filtration does not supply
 a common upper bound below that limit for proper quotient dimensions:
 a limit-critical module has
-proper quotient dimensions cofinal below its own dimension. The uniform
+proper quotient dimensions cofinal below its own dimension.
+
+An [actual full-Ore model](docs/controlled-lifting-frontier.md#51-an-actual-limit-critical-full-ore-anchor)
+now supplies such an anchor. Over Nagata's Noetherian Q-domain C,
+R=A_1(C), with yx-xy=1 and S={x^j:j>=0}, has omega-critical R/xR.
+For m>=1, the sources f_m=y c_m, where c_m is the first variable in the
+m-variable coefficient block, give residuals R/(xR+f_m xR) of dimension m-1.
+Finite kernel intersections retain the same two-relation format, while
+their total intersection is xR and has omega-dimensional residual.
+Thus Noetherianity, bounded presentation size and finite compatibility
+alone do not give a uniform smaller bound. The source f=y gives
+xR+yxR=R, so these selected residual dimensions are not minima over
+admissible affine/test data. This refutes neither controlled lifting nor
+torsion absorption. The construction and product composition have
+independent passing mathematical model audits.
+
+The uniform
 argument does extend conditionally if the minimum residual dimensions
 over all affine/test data attain their supremum. Compactness with closed
 superlevel sets would ensure this, but no such property has been proved
