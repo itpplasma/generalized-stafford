@@ -198,6 +198,50 @@ and additional witnesses for failure of TA; arbitrary subring restriction
 would not suffice. Neither theorem supplies a finite integer dimension
 bound, a critical source certificate, or an unrestricted counterexample.
 
+### 2.8 Characteristic-free faithful field crossed products
+
+The [multiaffine crossed-product theorem](docs/multiaffine-crossed-products-2026-10-31.md)
+proves the exact affine identity for R=K*G, including K*-valued cocycle twists,
+whenever K is a FIELD of any characteristic and the amenable group G acts
+faithfully on K. For every regular d, nonzero possibly singular a, and B,
+there are H in K and U,V in R with
+
+    1=dU+(B+Ha)dV.
+
+One H works for every finite list of inputs, with separate U,V. No
+Noetherianity, dimension, domain, infinite-centre or full orbit-density
+assumption is used. Simplicity and Z(R)=K^G are proved. Under right
+Noetherianity, this gives prescribed-tail Goldie-torsion cyclicity, the
+critical source test, and two-generated right ideals for this class.
+
+The additional argument is restricted-degree Artin independence: distinct
+field embeddings separate every nonzero MULTIAFFINE polynomial, even when
+Frobenius relations obstruct full Zariski density. Generic affine-diagonal
+mixing has a nonzero multiaffine determinant minor as its denominator.
+Specializing this minor, rather than an arbitrary rational denominator,
+constructs an actual coefficient H in the original field. For a finite
+family, right-translated disjoint support frames keep the product of the
+minors multiaffine. Arbitrary division coefficients are NOT covered by
+this commutative-determinant argument.
+
+The note constructs R_p over the perfection of F_p(X,Y), with two commuting
+skew-Laurent generators acting by full and partial Frobenius. It is simple,
+bilateral Noetherian, a domain, has centre F_p and right Krull dimension
+two; its quotient by u-1 has dimension one. ALL anchors and affine inputs
+are covered although the old full orbit-density hypothesis fails. At p=2,
+d=1+u+v has an exact size-six adjugate certificate with H=X^4+Y^4.
+This is not merely a finite-length base case or a certificate over an
+extension of the original ring.
+
+The written proof was self-audited. Exact tests passed in 11 finite fields,
+all 3,600 specified size-two affine matrix cases over F_4, 1,000 seeded
+size-three cases over F_8, and the displayed rational-function certificate.
+108 F_4 cases reject every prime-field scalar while an orbit coefficient
+works. Wrong automorphism and falsely-central-coefficient controls fail.
+There is NO new independent model audit, human review, Lean build or
+historical-priority claim. The unrestricted critical source test and
+arbitrary-prime TA remain open.
+
 ## 3. Completed corollaries and geometric certificates
 
 ### Independent constructive branch now incorporated
@@ -331,6 +375,13 @@ anchor-preserving endomorphisms. Finite-field extension plus matrix
 amplification supplies diagonal coefficient data but not the singular corner
 tails required to descend a cyclic generator. Neither route closes U2.
 
+The multiaffine argument in Section 2.8 now resolves exact compression for
+faithful amenable FIELD crossed products, including Frobenius actions and
+finite centres, without dimension descent or scalar extension. This removes
+the former orbit-density restriction in that field-coefficient class; it
+does not prove field-free compression for arbitrary simple Noetherian rings,
+for arbitrary division-coefficient actions, or for arbitrary prime factors.
+
 **U3: coefficient-idempotent width CLOSED; arbitrary marked comparison OPEN.**
 The Picard/K0 criteria in Section 3 completely determine the width in their
 stated coefficient-idempotent classes. Unconditional gluing of the locally
@@ -344,6 +395,17 @@ by the coefficient-idempotent classification.
 **Open applications, not short corollaries:** Bellamy's support, leaf, simple-module existence and Ext questions, general canonical simplicity, and full QIso/PIso retain their independent research scopes. There is one precise correction: [the inclusive top endpoint printed in Question 7.3 is impossible already for Weyl algebras](docs/bellamy-endpoint-correction-2026-10-31.md), since a simple A_n-module has GK dimension at most 2n-1. This elementary endpoint obstruction does not solve the intended remaining existence problem. No Hodge, Jacobian, Dixmier, Langlands or physical-duality conclusion is asserted. Older C2/C3, pole-order, quantization-simplicity and projective-width lanes remain recorded in the archived plan and their own proof notes; none is silently certified here.
 
 ## 6. Verification and next gates
+
+The multiaffine extension was checked with
+`python3 research/check_multiaffine_crossed_products.py` (Python 3 and SymPy).
+The finite-field rank tests, exhaustive and seeded matrix tests, exact
+F_2(X,Y) determinant factorization, rational witness and cleared adjugate
+identity passed. Negative controls were rejected. These tests validate
+specified finite calculations, not the universal theorem; its evidence is
+the complete written proof and self-audit in Section 2.8's note.
+No independent model review or new formal verification was performed for
+that extension. Earlier audit and build records below keep their original
+scopes and must not be transferred to the new theorem.
 
 The renewed unrestricted-target pass additionally ran
 `python3 research/check_affine_ordinal_length.py`: exact A_2 PBW identities,
