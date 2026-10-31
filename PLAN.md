@@ -306,6 +306,45 @@ I+HtR=R for some H. In the prime case the desired conclusion is nonzero
 ideal containment. None of the new transfer, finite-source or normalization
 results asserts that implication without additional hypotheses.
 
+### 2.11 Finite-dimensional field-free width and the scalar-activation boundary
+
+The [finite-centre dimension note](docs/finite-centre-dimension-width-2026-10-31.md)
+proves a dimension-dependent affine theorem using the existing additive
+source selection, without any centre or characteristic assumption. For
+simple right Noetherian R and regular d with Kdim(R/dR)<=N<omega,
+arbitrary prescribed offsets B_i and nonzero, possibly singular tails a_i
+admit
+
+    1=dU+sum_(i=1)^(N+1) (B_i+H_i a_i)dV_i.
+
+For a finite family of anchors with the same dimension bound, the H_i
+can be shared at each slot while all offsets, tails and cofactors differ.
+If Kdim(R)=n>=1, n correction slots suffice. The proof uses genuinely
+increasing right ideals and kills one dimension level per slot. This is
+NOT the requested one-correction theorem; for quotient dimension one it
+has three summands, not two. The numerical generator bound has classical
+Stafford/Robson predecessors, and no historical novelty is asserted for
+this prescribed-slot refinement.
+
+The same note proves a scalar-budget bound by the sum of the head
+multiplicities of the finite targets. Over F_q, a budget less than q-1
+ensures a good nonzero scalar, but finite Krull dimension does not imply
+that bound. For EVERY prime power q an explicit simple bilateral
+Noetherian skew-Laurent DOMAIN of centre F_q and Krull dimension one
+has valid regular-anchor auxiliary data f,g,T,L=Td for which EVERY
+projective direction alpha*f+beta*g over F_q fails to generate, including
+g itself. The same anchor has a displayed successful unrestricted source.
+Thus this is a counterexample to fixed scalar-plane activation only,
+not to the finite-dimensional or unrestricted Stafford target. The
+construction does not exclude choosing a different source and its
+activating operation together.
+
+The written proof and self-audit are complete. The companion checker
+passed 687 exact assertions and reconstructs the committed GF(2^24)
+certificate. No independent review, Lean build, or new formal verification
+is claimed. The one-correction finite-dimensional case with finite centre
+remains OPEN outside the existing producers.
+
 ## 3. Completed corollaries and geometric certificates
 
 ### Independent constructive branch now incorporated
@@ -446,6 +485,14 @@ the former orbit-density restriction in that field-coefficient class; it
 does not prove field-free compression for arbitrary simple Noetherian rings,
 for arbitrary division-coefficient actions, or for arbitrary prime factors.
 
+**Finite-dimensional restriction still open.** Even imposing finite integer
+Kdim(R) does not yet prove the one-correction law at arbitrary finite
+centre. Section 2.11 gives the field-free multi-correction replacement
+and an all-q counterexample to a fixed scalar-plane activation lemma.
+It supplies neither a target counterexample nor a universal one-source
+certificate. These new conclusions do not alter the earlier infinite-centre,
+finite-length, crossed-product, or corner-transfer theorems.
+
 **U3: coefficient-idempotent width CLOSED; arbitrary marked comparison OPEN.**
 The Picard/K0 criteria in Section 3 completely determine the width in their
 stated coefficient-idempotent classes. Unconditional gluing of the locally
@@ -459,6 +506,18 @@ by the coefficient-idempotent classification.
 **Open applications, not short corollaries:** Bellamy's support, leaf, simple-module existence and Ext questions, general canonical simplicity, and full QIso/PIso retain their independent research scopes. There is one precise correction: [the inclusive top endpoint printed in Question 7.3 is impossible already for Weyl algebras](docs/bellamy-endpoint-correction-2026-10-31.md), since a simple A_n-module has GK dimension at most 2n-1. This elementary endpoint obstruction does not solve the intended remaining existence problem. No Hodge, Jacobian, Dixmier, Langlands or physical-duality conclusion is asserted. Older C2/C3, pole-order, quantization-simplicity and projective-width lanes remain recorded in the archived plan and their own proof notes; none is silently certified here.
 
 ## 6. Verification and next gates
+
+The finite-centre checker `python3 research/check_finite_centre_activation.py`
+passed 687 exact assertions: a reconstructed skew-Laurent certificate over
+GF(2^24), the actual Ore and second-call identities, rejection of every
+F_2-projective pencil direction, a successful source outside that plane,
+sharp scalar tests in eight finite fields, 480 seeded matrix-pencil checks,
+125 skew associativity checks, and specified incorrect-order/cofactor controls.
+The finite coefficient subring is NOT asserted simple; the infinite-ring
+properties and all-q statements are proved in the note. The committed
+certificate is replayed exactly. Only written proof and self-audit are
+claimed; no independent review or Lean verification is inferred from these
+finite computations.
 
 The corner-transfer checker `python3 research/check_corner_transfer.py`
 passed 43,742 exact assertions: 432 ordered Weyl matrix certificates,
