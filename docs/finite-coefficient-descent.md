@@ -426,52 +426,41 @@ compression property consumed by the
 [prime-spectrum generation theorem](stratified-generation.md#1-the-theorem).
 That theorem retains its additional hypotheses, including right Noetherianity.
 
+By the [scalar criterion](scalar-compression.md#3-prime-torsion-absorption),
+(TA-C) is equivalent to the following condition:
+\[
+ \text{for every regular }d\in R\text{ and }0\ne a\in R,\quad
+ dR+HadR\text{ contains a nonzero ideal for some }H\in R.          \tag{SC-C}
+\]
+The tail \(a\) is still allowed to be singular.
+
 **Central model transfer.** Let \(R\) be prime right Goldie and let
-\(C\) be a commutative central subring. Suppose every finite subset of
-\(R\) lies in an embedded model \(R_i\), where \(C_i\subseteq C\)
-is a central subring of \(R_i\), and the natural map
-\(R_i\otimes_{C_i}C\to R\) is an isomorphism.
-Assume each selected \(R_i\) is prime right Goldie and has torsion
-absorption. Then \(R\) has torsion absorption.
+\(C\) be a commutative central subring. Suppose every pair \(d,a\in R\)
+with \(d\) regular and \(a\ne0\) lies in an embedded unital subring
+\(R_i\) satisfying (SC-C) with \(R_i\) in place of \(R\).
+Suppose also \(R=R_iC\) for each selected model: every element of \(R\)
+is a finite sum of products \(r_\ell c_\ell\), with \(r_\ell\in R_i\)
+and \(c_\ell\in C\). Then \(R\) has torsion absorption.
 
 One sufficient, separate premise on these models is that each \(R_i\)
 is prime right Noetherian, contains an infinite central field, and has
 finite integer \(\operatorname{Kdim}(R_i/dR_i)\) for every nonzero such
 quotient with \(d\) regular. The
 [prime singular-tail theorem](prime-affine-generation.md#2-torsion-compression-in-a-prescribed-coset)
-then supplies their torsion absorption. Assumption 3 of Section 1 bounds only
-selected closed-fibre-full quotients and does not by itself supply this premise.
+then supplies their torsion absorption and hence their scalar criterion.
+Assumption 3 of Section 1 bounds only selected closed-fibre-full quotients
+and does not by itself supply this premise.
 
-**Proof.** Let \(e_1,\ldots,e_p\) generate \(E\). Goldie torsion and
-the right Ore localization kernel criterion give regular \(d_j\in R\)
-with \(e_jd_j=0\). Write \(\beta=\sum_j e_jb_j\). Choose one embedded
-model containing \(a\), all \(d_j\) and all \(b_j\). Each \(d_j\)
-is regular in \(R_i\): a zero-divisor equation there is the same equation
-in \(R\). Also \(a\ne0\) in \(R_i\). Put
-\[
- N_i=\bigoplus_{j=1}^p R_i/d_jR_i,\qquad
- \beta_i=\sum_j(1+d_jR_i)b_j\in N_i.
-\]
-Every \(d_j\) becomes invertible in \(Q(R_i)\), so \(N_i\) is finite
-Goldie-torsion. Its actual defining relations give a surjection
-\(N_i\otimes_{R_i}R\twoheadrightarrow E\) carrying \(\beta_i\) to
-\(\beta\). Thus no finite presentation of \(E\) is needed.
-
-Torsion absorption over \(R_i\) gives \(h_i\in N_i\) and a nonzero
-ideal \(I_i\) annihilating \(V_i=N_i/(\beta_i+h_i a)R_i\).
-Every \(r\in R\) has an expression \(r=\sum_\ell r_\ell c_\ell\)
-with \(r_\ell\in R_i\) and \(c_\ell\in C\). For \(u\in I_i\),
-\(ru=\sum_\ell(r_\ell u)c_\ell\in I_iR\); hence \(I_iR\) is
-two-sided and is nonzero by injectivity of \(R_i\to R\). Moreover,
-\[
- (v\otimes r)u=\sum_\ell v(r_\ell u)\otimes c_\ell=0
- \quad(v\in V_i),
-\]
-so \((V_i\otimes_{R_i}R)I_iR=0\). Right exactness and the preceding
-surjection give a surjection from this extended residual onto
-\(E/(\beta+ha)R\), where \(h\) is the image of \(h_i\otimes1\).
-Thus its annihilator contains \(0\ne I_iR\), proving (TA-C). No flatness
-of \(C\) over \(C_i\) was used. The case \(E=0\) is immediate. ∎
+**Proof.** Fix regular \(d\in R\) and \(0\ne a\in R\), and choose
+one such \(R_i\) containing them. Injectivity makes \(d\) regular in
+\(R_i\), and its scalar criterion supplies \(H_i\in R_i\) and a nonzero
+ideal \(K_i\subseteq R_i\) with \(K_i\subseteq dR_i+H_iadR_i\).
+The right ideal \(K_iR\) is nonzero. For \(k\in K_i\) and
+\(r=\sum_\ell r_\ell c_\ell\in R\), centrality gives
+\(rk=\sum_\ell(r_\ell k)c_\ell\in K_iR\); hence \(K_iR\) is two-sided.
+Moreover \(K_iR\subseteq dR+H_iadR\), proving (SC-C) and therefore
+(TA-C). This is the
+[central-spanning argument](scalar-compression.md#4-closure-under-central-spanning). ∎
 
 **Domain-centre applications.** Let \(C\) be any commutative integral
 domain over \(\mathbb Q\), let \(B\) be Azumaya over \(C\), and let

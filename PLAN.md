@@ -9,7 +9,13 @@ and the linked proof notes. Historical plans are evidence, not competing
 frontiers. Commit and push completed mathematical checkpoints regularly.
 
 The objective is a simpler, more general theory explaining Stafford
-compression and its interaction with global module generation. A new
+compression and its interaction with global module generation.
+A [common scalar criterion](docs/scalar-compression.md) now characterizes
+both local torsion absorption and exact prescribed-coset compression.
+One pair calculation and ordered ideal products recover all finite torsion modules
+and offsets; the equivalence itself needs no Noetherianity, field or
+dimension assumption. Scalar certificates remain an input, not a theorem
+for arbitrary prime factors. A new
 [finite-coefficient descent theorem](docs/finite-coefficient-descent.md)
 removes all Noetherianity and central-dimension assumptions for Azumaya
 Weyl algebras over arbitrary nonzero commutative Q-algebras, and for fixed
@@ -102,6 +108,22 @@ by members of S. The proof does not assume ambient simplicity or a
 domain. It retains finite admissible source tests inside the S-torsion
 category; its section objects are not obtained by applying the quotient
 functor to the usually nontorsion module R.
+
+The [elementary consumer](docs/scalar-compression.md#1-compression-modulo-a-family-of-ideals)
+works over any unital ring with a regular right Ore set S. Let F be a
+family of nonzero two-sided ideals containing R and closed under ordered
+products, and let A be a nonempty source class with AS contained in A.
+For every d in S and a in A, requiring dR+HadR to contain some I in F
+for some H is equivalent to its version with every offset B, anchored
+two-element fusion, and prescribed-coset absorption in every finite
+S-torsion module, with a residual quotient whose ordinary annihilator
+contains a member of F.
+For A=S and F={R}, the sole scalar input is, for every d in S,
+the fixed-anchor law 1=dU+HdV. Common right multiples recover all regular
+tails; this law implies fullness and gives exact prescribed-coset torsion
+compression and the one-additional-generator bound above. No field,
+dimension or Noetherianity is needed for this equivalence or generator
+lifting. The dimensional producers retain their own hypotheses.
 
 [Finite source selection](docs/relative-full-ore-2026-10-30.md#31-finite-source-selection-over-any-central-field)
 works in finitely many ordered exact Gabriel localizations of the category
@@ -641,7 +663,13 @@ x in C and every nonzero e in A_P, there is h in C with
     Ann_(A_P)(C/(x+he)A_P) != 0.
 
 Goldie-torsion means C tensor_(A_P) Q(A_P)=0; Ann is the ordinary
-two-sided annihilator, and e may be singular. Assume (TA) only at the
+two-sided annihilator, and e may be singular. By the
+[scalar equivalence](docs/scalar-compression.md#3-prime-torsion-absorption),
+(TA) is equivalent to requiring, for every regular d and every nonzero e,
+some H with dA_P+HedA_P containing a nonzero two-sided ideal.
+Every such ideal contains a regular element. This equivalence needs only
+a prime right Goldie factor and retains every singular tail; it does not
+produce (TA) for arbitrary non-FBN factors. Assume (TA) only at the
 selected factors A_P that are not right fully bounded Noetherian
 (right FBN). Right FBN means right Noetherian with every essential right
 ideal of every prime factor containing a nonzero two-sided ideal;
@@ -708,14 +736,19 @@ The [central model transfer](docs/finite-coefficient-descent.md#9-prime-torsion-
 also supplies (TA) for Azumaya Weyl algebras over arbitrary domain
 Q-algebras, and for quantum tori with fixed nondegenerate parameters
 over k and Azumaya coefficients over arbitrary domain k-algebras.
-Embedded central base-change models capture actual regular annihilators
-of torsion generators, the offset and the nonzero, possibly singular tail.
+Embedded models need capture only a regular d and a nonzero, possibly
+singular a. Their scalar certificates transfer by central spanning.
 Their all-regular principal quotients have finite integer Kdim; selected
 closed-fibre-full (K) alone would not suffice. The final ring is prime
-right Goldie by its simple Noetherian generic central fibre, and the
-transferred residual has a nonzero ordinary two-sided annihilator.
-No final Noetherianity or dimension bound is used for (TA). The transfer
-and applications have independent mathematical and composition audits.
+right Goldie by its simple Noetherian generic central fibre.
+More generally, [central scalar closure](docs/scalar-compression.md#4-closure-under-central-spanning)
+needs only each regular d and nonzero a to lie in an embedded unital
+scalar-criterion model R_i with R=R_iC for central commutative C.
+Extending a witnessing ideal K_i to K_iR proves the target scalar law.
+Neither source nor target must be Goldie for scalar closure; a prime
+right Goldie target then has (TA). No source central subring, tensor
+isomorphism or finite module data is required. The transfer and concrete
+applications retain independent mathematical and composition audits.
 Stratified generation still requires ambient right Noetherianity; this
 supplies neither arbitrary-factor (TA) nor controlled lifting.
 
@@ -1255,7 +1288,11 @@ adapter hypotheses as inputs.
 For the generalized stratified theorem, height removal and field-free
 rank operations with the local (TA) interface have separate passing audits,
 and final combined composition review passes. Its local absorption premise
-is not a proof of unrestricted C1. Human review, new Lean verification,
+is not a proof of unrestricted C1. The common ideal-family scalar
+equivalence, fixed-anchor exact specialization and conditional generator
+bound have an independent mathematical audit; a separate scalar audit
+also verifies the prime specialization and central-spanning closure.
+Human review, new Lean verification,
 semantic correspondence and originality remain open. Imported density, localization
 and Warfield--Goodearl generation retain their attribution in
 [literature/SOURCES.md](literature/SOURCES.md). In the scalar Weyl

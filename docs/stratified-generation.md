@@ -98,6 +98,10 @@ $\operatorname{Ann}_A(C/(x+he)A)\ne0$. The tail $e$ may be singular;
 the annihilator is the ordinary two-sided annihilator, not a localized
 annihilator. Assume (TA) for each $A_P$ with $P\in X$ that is not
 right FBN. A sufficient field-and-dimension producer is given in Section 7.
+Equivalently, [the scalar criterion](scalar-compression.md#3-prime-torsion-absorption)
+requires, for every regular $d\in A_P$ and every $0\ne a\in A_P$,
+some $H\in A_P$ such that $dA_P+HadA_P$ contains a nonzero ideal.
+The quantifier on $a$ includes singular elements.
 
 **Theorem.** With these hypotheses, the least number $\mu_R(M)$ of
 generators of the fixed module $M$ satisfies

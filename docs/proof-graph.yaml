@@ -287,7 +287,7 @@ nodes:
     source: relative-full-ore-2026-10-30.md
   - id: gst-relative-generation
     statement: Finite integer dimension of every nonzero principal S-quotient gives cyclic finitely generated S-torsion modules and at most one additional generator beyond Ore localization.
-    depends_on: [gst-relative-affine]
+    depends_on: [gst-relative-affine, gst-fixed-anchor-exact-compression]
     source: relative-full-ore-2026-10-30.md
   - id: gst-classical-polycentral-localization
     statement: Imported polycentral semiprime localization lifts the Ore condition from the quotient; the application uses centrally generated residue primes and Goldie localization.
@@ -790,7 +790,7 @@ nodes:
       y_i in x_i+MJ whose generated submodule has ordinary-unfaithful quotient.
       In the Goldie-torsion case, one element can have the form x+he for any
       prescribed nonzero e, including singular e, with only right Noetherianity.
-    depends_on: [gst-prime-singular-compression]
+    depends_on: [gst-prime-singular-compression, gst-ideal-family-scalar-equivalence]
     source: prime-affine-generation.md
   - id: gst-finite-prime-fusion
     statement: >-
@@ -851,7 +851,9 @@ nodes:
       hypothesis, and without assuming N embeds in its localization.
       Right boundedness supplies (TA) at FBN factors without a field.
       Finite-prime corrections preserve earlier fibre elements exactly.
-    depends_on: []
+      Equivalently, (TA) requires for every regular d and nonzero e some H
+      with dA+HedA containing a nonzero ideal, including singular tails e.
+    depends_on: [gst-ideal-family-scalar-equivalence]
     source: stratified-generation.md
   - id: gst-finite-top-rank-support
     statement: >-
@@ -1531,17 +1533,63 @@ nodes:
       varying-parameter, rank-zero or arbitrary-quantization assertion.
     depends_on: [gst-graded-quantum-torus-hypotheses, gst-graded-quantum-torus-finite-dimension, gst-arbitrary-centre-integral-affine-generation, gst-arbitrary-centre-marked-projectives, gst-arbitrary-centre-localized-generator-equality, gst-arbitrary-centre-stable-finiteness-sharpness]
     source: finite-coefficient-descent.md
+  - id: gst-ideal-family-scalar-equivalence
+    statement: >-
+      Let R be unital with regular right Ore S, and let F be a family of
+      nonzero two-sided ideals containing R and closed under ordered products.
+      For a nonempty source class A with AS contained in A, the scalar law
+      that for every d in S and a in A some H gives I subset dR+HadR for
+      some I in F is equivalent to its version with every affine offset B,
+      anchored fusion of every torsion pair, and prescribed-coset absorption
+      in every finite S-torsion module with a residual quotient whose ordinary
+      annihilator contains a member of F. One pair calculation and ordered
+      products I_(i-1)K_i preserve
+      the prescribed offset and right tail. No Noetherianity, field,
+      dimension, primality or fullness is required. For prime right Goldie R,
+      S the regular elements, A all nonzero elements and F all nonzero
+      ideals, this is exactly (TA); each witnessing ideal contains a regular
+      element. Every nonzero singular tail remains quantified. This is an
+      equivalence of hypotheses, not a producer of scalar certificates.
+    depends_on: []
+    source: scalar-compression.md#1-compression-modulo-a-family-of-ideals
+  - id: gst-fixed-anchor-exact-compression
+    statement: >-
+      For unital R and regular right Ore S, specialize to A=S and F={R}.
+      The scalar law is equivalent to requiring, for each d in S, some
+      H,U,V with 1=dU+HdV. A common right multiple in dR intersect adR
+      recovers all regular tails a in S; the law implies RdR=R for every d.
+      Equivalently every finite S-torsion C, offset x and a in S admit h
+      with C=(x+ha)R. Assuming these laws, ordinary denominator clearing
+      and one cyclic torsion quotient give mu_R(M)<=mu_T(M tensor_R T)+1
+      for every finite right M and T=RS^(-1). No Noetherianity, field or
+      dimension hypothesis is used by the equivalence or generator lifting.
+      This does not replace the singular-tail quantifier in prime (TA).
+    depends_on: [gst-ideal-family-scalar-equivalence]
+    source: scalar-compression.md#2-regular-tails-and-exact-compression
+  - id: gst-central-scalar-closure
+    statement: >-
+      For any nonzero unital R with central commutative C, suppose each pair
+      of a regular d and nonzero a lies in an embedded unital subring R_i
+      satisfying the scalar criterion, with R=R_iC as finite central sums.
+      A witnessing nonzero ideal K_i subset dR_i+H_iadR_i extends to K_iR,
+      which is nonzero,
+      two-sided and contained in dR+H_iadR, proving the target scalar law.
+      Neither source nor target needs primality or Goldie, Noetherianity,
+      field or dimension hypotheses. No source central subring, tensor
+      isomorphism, flatness or finite module capture is used.
+    depends_on: []
+    source: scalar-compression.md#4-closure-under-central-spanning
   - id: gst-central-model-prime-torsion-absorption
     statement: >-
       Section 9: let R be prime right Goldie with central commutative C.
-      Suppose every finite subset lies in an embedded prime right Goldie R_i with
-      central C_i subset C and natural isomorphism R_i tensor_(C_i) C -> R.
-      If every model has torsion absorption (TA), so does R: each finitely
+      Suppose every regular d and nonzero a lie in an embedded unital R_i
+      satisfying the scalar criterion with R=R_iC as finite central sums.
+      Then R has torsion absorption (TA): each finitely
       generated Goldie-torsion E, offset beta and nonzero possibly singular a admit
       h with Ann_R(E/(beta+ha)R) nonzero, the ordinary two-sided annihilator.
-      Capture actual regular annihilators and use a finite diagonal
-      torsion cover; central extension preserves a nonzero annihilator
-      ideal without flatness. This applies to Azumaya Weyl algebras over
+      Capture only d,a and extend a nonzero scalar witness K_i to K_iR;
+      no source Goldie property, C_i, tensor isomorphism or module data is
+      required. This applies to Azumaya Weyl algebras over
       arbitrary domain Q-algebras, and quantum tori with fixed nondegenerate
       parameters over a field k and Azumaya coefficients over arbitrary domain
       k-algebras. The simple right Noetherian generic central fibre proves
@@ -1552,7 +1600,7 @@ nodes:
       alone would not suffice. Final R needs no Noetherianity or dimension
       bound for (TA); stratified generation retains right Noetherianity.
       No unrestricted C1 or controlled-lifting conclusion follows.
-    depends_on: [gst-finite-coefficient-models, gst-prime-affine-cosets, gst-azumaya-weyl-finite-dimension, gst-graded-quantum-torus-finite-dimension]
+    depends_on: [gst-central-scalar-closure, gst-ideal-family-scalar-equivalence, gst-finite-coefficient-models, gst-prime-singular-compression, gst-azumaya-weyl-finite-dimension, gst-graded-quantum-torus-finite-dimension]
     source: finite-coefficient-descent.md
   - id: gst-unit-diagonal-approximation
     statement: >-
