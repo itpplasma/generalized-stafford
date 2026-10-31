@@ -38,7 +38,16 @@ review passes.
 Infinite central fields and finite integer dimensions of regular principal
 quotients remain one concrete producer of the local absorption hypothesis.
 Finite integer right module Krull dimension, together with an infinite
-central field, is sufficient. A separate
+central field, is sufficient. Independently,
+[finite-length prime absorption](docs/finite-length-prime-absorption.md)
+requires no field: prime right Goldie rings whose regular principal
+quotients all have finite length satisfy local torsion absorption.
+Consequently the stratified bound holds for every right Noetherian ring
+of right Gabriel--Rentschler module dimension at most one, with its exact
+test-spectrum and local-count conditions retained. The categorical and
+ring-theoretic arguments have separate passing audits; the assembled
+note and producer have passed independent composition and intended-reader
+review. A separate
 [affine projective comparison theorem](docs/affine-projective-comparison.md)
 gives the sharp uniform strict rank bound over simple right Noetherian
 rings under the same field and regular-principal-quotient conditions,
@@ -748,10 +757,34 @@ right multiplication order. The additive set M s_i is not a submodule.
 A concrete producer of (TA) is that each selected non-FBN factor has
 its own infinite central field and every nonzero regular principal
 quotient has finite integer right module Krull dimension. The fields
-need not agree or lift to R. A separate field-free producer is a simple
-right Noetherian domain whose nonzero principal quotients all have
-finite length, by full-Ore finite-length torsion compression.
-Neither producer is required at FBN factors.
+need not agree or lift to R. A separate
+[field-free local theorem](docs/finite-length-prime-absorption.md#1-the-local-finite-length-theorem)
+gives the (TA) conclusion for every finite-length Goldie-torsion module
+over any prime right Noetherian ring, with arbitrary offset and every
+nonzero, possibly singular tail. The quotient of the torsion category by locally
+ordinary-unfaithful modules has faithful cyclic section submodules.
+Annihilator separation and singular-tail escape complete one
+joint-germ test without a scalar pencil or finite additive avoidance.
+If every regular principal quotient of a prime right Goldie ring has
+finite length, the ring is automatically right Noetherian and every
+finitely generated Goldie-torsion module has finite length. Thus this
+[uniform producer](docs/finite-length-prime-absorption.md#3-principal-quotients-and-the-uniform-producer)
+supplies full (TA). It replaces the earlier simple-domain-only
+finite-length producer. Neither producer is required at FBN factors;
+the Morita transfer above remains another source of the same input.
+
+In particular, every right Noetherian R with Kdim(R_R)<=1 satisfies the
+[stratified bound without a field](docs/finite-length-prime-absorption.md#4-rings-of-module-dimension-at-most-one).
+Regular principal quotients have finite length, as do those of every
+prime factor R/P, whose module dimension is at most one. The uniform
+producer therefore supplies (TA) at all selected factors. There is no
+primality, semiprimeness or domain assumption on R. The exact patch-closed
+detector X containing Pi(M), the cost b_X(M) and all local count branches
+above remain unchanged; prime-chain heights are at most one.
+The simple Noetherian non-Artinian finite-length specialization is
+Stafford (1982), Proposition 1.3, printed p.74, as
+[attributed in the note](docs/finite-length-prime-absorption.md#5-attribution-and-scope);
+no originality claim is made.
 
 The [central model transfer](docs/finite-coefficient-descent.md#9-prime-torsion-absorption-over-domain-centres)
 also supplies (TA) for Azumaya Weyl algebras over arbitrary domain
@@ -834,7 +867,12 @@ separate frontiers. Full-Ore finite source selection now requires no central fie
 its ordered-localization formulation also needs no Noetherianity, and
 right Noetherian ordinal Krull strata supply its compatibility condition.
 The finite-length principal-quotient compression case likewise needs no
-Noetherianity.
+Noetherianity. Prime right Goldie rings with finite-length
+regular principal quotients now supply (TA) without a field, including
+all prime right Noetherian rings of module dimension at most one.
+The local theorem covers finite-length torsion modules and singular
+tails; it does not establish (TA) for arbitrary finitely generated
+torsion modules in higher-dimensional prime rings.
 For principal quotients of arbitrary finite integer Krull dimension,
 the remaining full-Ore step is activated descent after constructing
 the colon ideal, which depends on the correction already chosen.
@@ -1320,6 +1358,12 @@ also verifies the prime specialization and central-spanning closure.
 Full-corner scalar descent and Morita invariance of ordinary (TA),
 including the exact fixed-anchor domain consequence, have a separate
 independent mathematical audit.
+Finite-length prime absorption has separate passing categorical and
+ring-theoretic audits, including singular-tail completion, automatic
+Noetherianity of the uniform producer and its module-dimension-at-most-one
+specialization. The assembled note and updated stratified producer have
+passed independent composition and intended-reader review. The simple
+finite-length specialization is attributed to Stafford (1982), Proposition 1.3.
 Human review, new Lean verification,
 semantic correspondence and originality remain open. Imported density, localization
 and Warfield--Goodearl generation retain their attribution in

@@ -888,12 +888,60 @@ nodes:
       Selected non-FBN prime right Noetherian factors satisfy (TA) if each
       has its own infinite central field and finite integer right module
       dimensions for every nonzero regular principal quotient. Those fields
-      need not agree or lift to R. A separate field-free producer is a simple
-      right Noetherian domain whose nonzero principal quotients all have
-      finite length: regular full right Ore compression gives C=(x+he)A.
+      need not agree or lift to R. A separate field-free producer is any
+      prime right Goldie factor whose regular principal quotients all have
+      finite length: this recovers right Noetherianity and makes every
+      finitely generated Goldie-torsion module finite length, so the local
+      finite-length theorem supplies (TA), including every singular tail.
       Neither producer imposes conditions on selected FBN factors.
-    depends_on: [gst-prime-affine-cosets, gst-field-free-relative-source]
+    depends_on: [gst-prime-affine-cosets, gst-finite-length-prime-torsion-producer]
     source: stratified-generation.md
+  - id: gst-finite-length-prime-absorption
+    statement: >-
+      For nonzero prime right Noetherian R, every finite-length Goldie-torsion
+      C, offset x in C and nonzero possibly singular a in R admit h in C
+      with ordinary Ann_R(C/(x+ha)R) nonzero. Quotienting the torsion category
+      by locally ordinary-unfaithful modules gives faithful cyclic sections.
+      The annihilator-separation and basis construction, together
+      with singular-tail escape, complete one joint-germ test;
+      no central field, scalar pencil or finite additive avoidance is used.
+      Actual-source induction preserves the offset and right tail. For a
+      regular d with R/dR finite length, offset Bd+dR and tail ad give
+      nonzero ideal containment in dR+(B+Ha)dR. The simple Noetherian
+      non-Artinian finite-length specialization is Stafford (1982),
+      Proposition 1.3, not an originality claim.
+    depends_on: [gst-prime-joined-strata, gst-ordered-localization-source]
+    source: finite-length-prime-absorption.md#1-the-local-finite-length-theorem
+  - id: gst-finite-length-prime-torsion-producer
+    statement: >-
+      A nonzero prime right Goldie R with finite-length R/dR for every
+      regular d is right Noetherian: an ascending right-ideal union plus a
+      maximal disjoint complement is essential and contains a regular d;
+      stabilization modulo dR forces stabilization of the original chain.
+      Every finitely generated Goldie-torsion module is a finite sum of
+      images of these principal quotients, hence finite length, so local
+      absorption gives full (TA).
+      A right Noetherian ring with right Gabriel--Rentschler module dimension
+      Kdim(R_R)<=1 has finite-length regular principal quotients by the
+      powers-chain factors R/dR isomorphic to d^nR/d^(n+1)R.
+      Thus every prime right Noetherian ring of this dimension has (TA).
+      No field, domain or simplicity hypothesis is used.
+    depends_on: [gst-finite-length-prime-absorption]
+    source: finite-length-prime-absorption.md#3-principal-quotients-and-the-uniform-producer
+  - id: gst-stratified-module-dimension-one
+    statement: >-
+      Every right Noetherian R with Kdim(R_R)<=1 satisfies mu_R(M)<=b_X(M)
+      for each finitely generated right M and patch-closed set X of proper
+      two-sided primes containing the annihilators of its simple quotients.
+      Prime factors have module dimension at most one, so the field-free
+      finite-length producer supplies (TA) at every selected non-FBN factor.
+      The intrinsic spectrum theorem's exact detector, faithful-fibre cost,
+      FBN and finite numerical-equality ceiling branches remain unchanged;
+      prime-chain heights are at most one. No field, domain, semiprimeness
+      or global primality assumption is imposed. This supplies neither
+      higher-dimensional field-free (TA) nor marked projective comparison.
+    depends_on: [gst-finite-length-prime-torsion-producer, gst-intrinsic-spectrum-generation]
+    source: finite-length-prime-absorption.md#4-rings-of-module-dimension-at-most-one
   - id: gst-finite-support-cost-descent
     statement: >-
       For fixed finitely generated M, a patch-closed detector X of its simple quotients

@@ -764,14 +764,20 @@ Noetherianity together with these field and principal-quotient hypotheses.
 The fields need not agree or lift to $R$. Selected FBN factors require
 neither a field nor a principal-quotient condition.
 
-Another sufficient producer is a simple right Noetherian domain $A$ in which
-every $A/dA$ with $d\ne0$ has finite length. Its nonzero elements
-form a regular full right Ore set, where full means $AeA=A$ for every
-nonzero $e$. Thus the
-[field-free finite-length torsion theorem](relative-full-ore-2026-10-30.md#31-finite-source-selection-without-a-central-field)
-gives $C=(x+he)A$ for every finitely generated Goldie-torsion $C$,
-every $x\in C$ and every nonzero $e\in A$, and therefore (TA), without
-a field hypothesis.
+Another sufficient producer is a prime right Goldie factor $A_P$ whose
+every regular principal quotient $A_P/dA_P$ has finite composition
+length. This condition already forces right Noetherianity. The
+[field-free finite-length absorption theorem](finite-length-prime-absorption.md#3-principal-quotients-and-the-uniform-producer)
+then supplies (TA), including every nonzero singular tail. Neither a
+field nor a domain assumption is needed. In particular, if the global
+ring $R$ is right Noetherian with
+$\operatorname{Kdim}(R_R)\le1$, every prime factor meets this producer.
+Thus the theorem holds for every finitely generated $M$ and every
+patch-closed $X$ containing $\Pi(M)$, with its existing count branches;
+no primality or semiprimeness of $R$ is assumed. The
+[dimension-one argument](finite-length-prime-absorption.md#4-rings-of-module-dimension-at-most-one)
+also bounds its prime-chain heights by one. Higher-dimensional field-free
+activated descent and unrestricted (TA) remain open.
 
 **Corollary.** A right Noetherian ring containing an infinite central
 field and having finite integer right Gabriel–Rentschler dimension
