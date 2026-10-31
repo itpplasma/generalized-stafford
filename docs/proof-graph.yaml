@@ -2192,3 +2192,62 @@ nodes:
       exceptional set of the colon target determined by a later recursive output.
     depends_on: [gst-centroid-section-action-and-colon-repair]
     source: centroid-source-boundary.md#3-an-exact-weyl-colon-with-arbitrarily-many-bad-scalars
+  - id: gst-cyclic-image-and-extension-lift-criterion
+    statement: >-
+      Let R be any unital ring, d in R, X=R/dR, q=1+dR, rho:X->W a
+      right R-linear map, N=rho(X), K=ker rho and p in End_R(W).
+      An endomorphism T of X with rho T=p rho exists exactly when
+      p(rho(q)) lies in N and, for one y in X above that value,
+      yd+Kd=0 in the additive group K/Kd, with Kd={kd:k in K}.
+      The class is independent of the chosen y; no right R-module
+      structure on K/Kd is assumed. This elementary criterion needs no
+      regularity, finiteness or idempotence of p. If d is left-regular
+      (dr=0 implies r=0), the standard free presentation with map r->dr
+      identifies Ext^1_R(X,K) with K/Kd as additive groups. Once membership
+      holds, the pullback extension E_p={(x,y):rho(y)=p(rho(x))}
+      has marked class yd+Kd.
+      This is the usual projective-presentation calculation. In source
+      coordinates n=rho(q), A=ann_R(n), membership chooses b with nb=p(n),
+      and the second test is bd in dR+Ad, an additive subgroup.
+      Writing bd=dc+ad with a in A gives h=b-a, hd=dc and T(qr)=qhr.
+      Integral-image membership can fail with K=0 for a prescribed
+      coefficient-localization projection; a nonsplit cyclic anchor can
+      satisfy membership but have nonzero marked class for a prescribed
+      head projection. Neither example rules out every joint choice.
+    depends_on: []
+    source: projection-lifting-descent.md#1-the-exact-cyclic-lifting-criterion
+  - id: gst-conditional-projection-integral-compression
+    statement: >-
+      Let R be unital, d left-regular, X=R/dR in a hereditary torsion
+      category T of right R-modules, F:T->C an exact Gabriel quotient,
+      and G:C->T its fully faithful right-adjoint section. For f,g,L in R
+      with fdL in dR, set K_0={s:gds in dR} and J=dR+fdK_0.
+      Assume V=F(R/J) has finite length and
+      F(R/(dR+fdR+gdLR))=0. Put H=V/rad(V) and let rho_0:X->G(H)
+      be adjoint to the canonical epimorphism F(X)->V->H.
+      With q=1+dR, set v_H=rho_0(qfd), u_H=rho_0(qgd). Choose p in
+      End_C(H) such that v_H+G(p)(u_H) is categorically epic. Require,
+      for n=rho_0(q) and K=ker rho_0, that G(p)(n) lies in rho_0(X)
+      and, for y above that value, yd+Kd=0 in the additive group K/Kd.
+      Only this chosen activating endomorphism must lift. The assumed head
+      epicity and superfluous finite-length radical give h in R with hd in dR,
+      J contained in I'=dR+(f+hg)dR and F(R/I')=0. If f is in B+Ra
+      and g in Ra for specified B,a in R, then f+hg remains in B+Ra.
+      A projection onto a complement of the categorical cyclic image of
+      v_H, with that image as kernel, always supplies an activating
+      candidate; its lift is still tested. If k is an infinite subfield
+      of Z(R), with induced k-linear quotient and section, p=lambda id_H
+      lifts by T=lambda id_X for every lambda in k. The choice y=q lambda
+      has yd=0. The activated pencil is epic outside finitely many lambda,
+      recovering scalar activation without constructing any auxiliary g
+      or preserving old tests. All F arguments are subquotients of X.
+      This conditional core has no Noetherian, Ore, Krull-dimension or
+      central-field hypothesis.
+      Separately, a dimension delta non-increasing on quotients, with
+      delta(R/J)<=e and the detector property delta(Y)<=e and F(Y)=0
+      implying delta(Y)<e on the relevant quotients, gives delta(R/I')<e.
+      It does not construct the auxiliary source or chosen lift, preserve
+      previously imposed tests, or supply the auxiliary dimension bound.
+      No unrestricted torsion absorption or all-ordinal result follows.
+    depends_on: [gst-cyclic-image-and-extension-lift-criterion]
+    source: projection-lifting-descent.md#3-integral-compression-from-the-two-lifting-tests

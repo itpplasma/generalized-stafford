@@ -1250,6 +1250,27 @@ ring. A joint choice of the auxiliary correction and its coefficient
 remains open; the example refutes only choosing the coefficient after
 an arbitrary valid correction.
 
+[Integral head lifting](docs/projection-lifting-descent.md#3-integral-compression-from-the-two-lifting-tests)
+puts scalar and projection activation under one conditional criterion.
+It assumes a left-regular d, torsion-domain membership of X=R/dR,
+a finite-length colon target, fdL in dR and the stated joint-generation
+condition. For the adjoint head map rho_0, an activating head endomorphism
+must preserve its integral image and have zero marked class in the additive
+group K/Kd, where K=ker rho_0. These exact lifting tests come from the
+standard free-presentation calculation. A semisimple head supplies an
+activating complement projection in every characteristic; its integral lift
+remains an additional requirement. Over an infinite central field, scalar
+head endomorphisms lift automatically, and the existing activated pencil
+is epic outside finitely many scalars. The resulting coefficient h has
+hd in dR, preserves the affine source class and kills the new quotient in
+the chosen Gabriel category. This conditional core uses no Noetherian,
+Ore, Krull-dimension or central-field hypothesis. Strict dimension descent
+separately needs the target bound and a quotient-monotone dimension detected
+by that category. The two tests can fail independently for prescribed
+projections; those examples do not rule out every choice. Jointly choosing
+the source and activating endomorphism while retaining the auxiliary
+dimension bound and all previous tests remains open.
+
 A [separate right-completion example](docs/anchor-idealizer-boundary.md#6-a-right-completion-output-can-retain-the-top-obstruction)
 satisfies every stated finite-layer output condition, including the
 actual coefficient-selection condition, yet leaves a simple nonzero
