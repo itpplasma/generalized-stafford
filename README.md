@@ -1,5 +1,7 @@
 # Generalized Stafford
 
+**31 October corollary execution:** [research report and remaining gaps](docs/research-execution-2026-10-31.md). New written deductions include two-column presentations, relative Serre splitting and cancellation over supported Weyl coefficient rings, an affine twisted-differential-operator adapter, and an explicit rank-one operator ideal carrying the Bott class. The abstract deductions retain their stated upstream hypotheses; the Bott construction has its own finite exact certificate. No new Lean verification, independent review or historical priority is claimed. `PLAN.md` remains the live frontier authority.
+
 Private research dossier on Stafford compression and module generation.
 The main theorem bounds generators by normalized Goldie rank and prime-chain
 height for right Noetherian rings with an infinite central field. One may
@@ -132,6 +134,12 @@ originality, formal correspondence and the full constructive theorem remain
 separate obligations. [PLAN.md](PLAN.md) gives exact status, including the
 open constructive and intrinsic targets.
 
+- [Execution report: completed derivations, applications and still-open gaps](docs/research-execution-2026-10-31.md)
+- [Compact corollaries: two-column presentations, splitting, cancellation and K1](docs/compact-corollaries-2026-10-31.md)
+- [Relative Serre splitting and rank-one K0 realization after one Weyl pair](docs/relative-serre-splitting-2026-10-31.md)
+- [Relative cancellation and differential equivalence of stable bundles](docs/relative-cancellation-2026-10-31.md)
+- [Explicit Bott ideal and finite-order quadratic certificate](docs/explicit-bott-ideal-2026-10-31.md) ([exact checker](research/verify_bott_stabilization.py))
+- [Twisted differential operators: affine PBW and simplicity adapter](docs/twisted-differential-corollaries-2026-10-31.md)
 - [Differential stabilization and exact sphere-frame certificate](docs/differential-stabilization-2026-10-30.md) (conditional geometric classification; originality not established)
 - [Main theorem: generation on a primitive-detecting prime spectrum](docs/stratified-generation.md)
 - [Affine projective comparison, singular images and exact marked criteria](docs/affine-projective-comparison.md)
