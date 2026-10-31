@@ -20,15 +20,19 @@ Finite integer right module Krull dimension is sufficient. A separate
 gives the sharp uniform strict rank bound over simple bilateral
 Noetherian rings under the same field and regular-principal-quotient
 conditions, without assuming that the image is projective or split.
-For the stated scalar extensions of simple domains, a short matrix-pivot
-argument gives maximum closed-fiber Goldie rank plus one globally, with
-no central-dimension or semilocality cost. A new abstract affine theorem
-retains arbitrary offsets and regular right factors using either unit
-approximation and right torsion compression, or left and right torsion
-compression over a bilateral Ore localization. Rank-preserving matrix
-corrections now give dimension-independent marked comparison using each
-closed fibre's own rank capacity. One actual column absorbs the remaining
-torsion; no left Ore or left Noetherian hypothesis is needed.
+A single [relative rank-exchange principle](docs/relative-rank-exchange.md)
+now gives both prescribed affine generation and marked projective comparison
+with each division fibre's own capacity. Its structural assumptions concern
+a regular right Ore localization, division-ring residues indexed by a
+Noetherian space, open matrix rank loci and integral rank-preserving
+corrections. They already imply that every finite localized module's
+generator number equals its maximum residue dimension. Prescribed-coset
+right torsion compression supplies the last integral slot in both consumers.
+The scalar-extension class of simple domains supplies these hypotheses,
+so its global bounds need no central-dimension term or semilocality.
+The separate unit-approximation and bilateral torsion affine theorems retain
+their own hypotheses; no left Ore condition or central field is required by
+the rank-exchange consumer.
 Unrestricted C1 and comparison beyond these hypotheses, human review
 and formal verification remain open.
 
@@ -742,6 +746,32 @@ comparison at capacities below those costs, as well as unrestricted
 matrix and noncentral gluing. The finite-order example obstructs one
 primitive-column construction, not comparison itself.
 
+[Relative rank exchange](docs/relative-rank-exchange.md) separates a common
+selection principle from its concrete producers. Let R be right Noetherian,
+S a regular right Ore set and T=R[S^(-1)]. Suppose all maximal right ideals
+of T are kernels of surjective maps to division rings D_x, indexed by a
+nonempty Noetherian space X, and S consists exactly of the integral elements
+nonzero in every such residue. Require open rank-at-least loci for every
+finite integral matrix and the following rank-preservation property: for
+any integral matrix Q, matching column u and row v, some h in S satisfies
+
+    rank(Q_x+u_x h_x v_x)>=rank Q_x for every x in X.
+
+These hypotheses imply primitive matrix pairing and the equality
+mu_T(N)=max_x dim_(D_x)(N tensor_T D_x) for every finite T-module N,
+where mu_T denotes the least number of generators. No torsion-compression
+hypothesis enters this equality. If, in addition, every finite S-torsion
+module L admits L=(b+ys)R for arbitrary b in L and s in S, the same rank
+exchange gives arbitrary prescribed affine generators with one spare
+residue-generator slot and the marked comparison bound below. One actual
+column reserves that spare slot for the final torsion correction.
+Neither a left Ore condition nor a central field is a consumer hypothesis.
+Rank preservation implies scalar unit approximation, so it is not claimed
+to weaken that scalar property. The independent unit-approximation and
+bilateral torsion consumers retain their scopes. Verifying these structural
+axioms in the tensor class does not settle unrestricted C1 or supply them
+for arbitrary noncentral localizations.
+
 [Global affine comparison](docs/global-projective-comparison.md) now applies
 to the tensor class in Section 2, with no left Ore or left Noetherian
 hypothesis. No separate finiteness of dim C is needed beyond the selected
@@ -765,15 +795,14 @@ k-algebra C, right Noetherianity of R=A tensor_k C and domain closed
 fibres. It needs no simplicity, centre equality, infinite field,
 principal-quotient dimension or left Ore hypothesis.
 
-For comparison, matrix support separation supplies one actual column
-x in dP and Z:P to R with Zax=c in S. Reserve this column in the last
-block. The remaining columns have capacity ell*t_m-1 in fibre m.
-Integral rank-one corrections preserve all ranks and increase one
-deficient rank; descending chains of finitely many closed rank loci
-force termination. Right torsion compression then fills the reserved
-column without changing its exact kernel. A section of the resulting
-epimorphism gives the identity. No affine-slot packing, left denominator
-clearing, injectivity, projectivity of dP or localized freeness is needed.
+The tensor content-localization theorem identifies S with the elements
+nonzero in all closed division fibres and identifies every maximal right
+ideal of T with a residue kernel. The rank theorem gives open rank loci
+and supplies the abstract rank-preserving coefficient h=tau^N in S.
+Fullness of S and the selected principal-quotient dimensions give the
+prescribed-coset torsion property. These checks instantiate both abstract
+consumers; the [global comparison proof](docs/global-projective-comparison.md#3-verification-of-the-rank-exchange-hypotheses)
+now consists of this adapter and the bound's fibre inequalities.
 Weyl, quantum and filtered tensor adapters inherit the result under their
 stated hypotheses.
 
@@ -830,7 +859,9 @@ prescribed-right-tail spectrum generation and global Weyl comparison,
 the two-sided polynomial matrix pivot and right-Noetherian tensor localization,
 unit approximation, the one-sided and bilateral abstract affine consumers,
 the left torsion split-frame construction, uniform tensor rank preservation
-and variable-capacity tensor comparison, the source-class extension,
+and variable-capacity tensor comparison, abstract relative rank exchange
+with its localized generator equality and tensor adapter,
+the source-class extension,
 the Lorenz width example, prime-boundary compression,
 noncentral localization boundary,
 concrete Weyl/quantum applications, filtered adapters and partial lifting have

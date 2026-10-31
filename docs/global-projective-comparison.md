@@ -204,212 +204,63 @@ again a simple domain with centre \(k\) and transcendental element
 primitive set is exactly \(S\). Right Ore in the opposite ring is left Ore
 in \(R\). This argument uses no anti-involution of \(A\).
 
-## 3. Realizing generators inside the prescribed blocks
+## 3. Verification of the rank-exchange hypotheses
 
-Write \(M=P/dP\), with quotient map \(\pi:P\to M\), and put
-\(k_{\mathfrak m}=n_{\mathfrak m}-r_{\mathfrak m}\). Right exactness
-identifies \(M_{\mathfrak m}=M\otimes_R D_{\mathfrak m}\) with
-\(P_{\mathfrak m}/V_{\mathfrak m}\), where
-\(V_{\mathfrak m}=\operatorname{im}d_{\mathfrak m}\); thus its dimension
-is \(k_{\mathfrak m}\). Fix any integer \(\ell\) at least the bound in
-(1), so
+Apply the [relative rank-exchange theorem](relative-rank-exchange.md#1-hypotheses-and-conventions) with
+\(X=\operatorname{Max}C\), its Zariski topology, and the residue maps
+\(T\to D_{\mathfrak m}\) from Section 1. This space is nonempty and
+Noetherian. We verify its structural hypotheses and prescribed-coset
+right torsion compression separately.
+
+The [content-localization theorem](tensor-content-generation.md#3-regularity-ore-localization-and-division-residues)
+gives the regular right Ore set \(S\), the embedding \(R\subset T\),
+and all maximal right ideals \(\mathfrak mT=\ker(T\to D_{\mathfrak m})\).
+Moreover, an element of \(R\) has nonzero image in every
+\(D_{\mathfrak m}\) exactly when its content is contained in no maximal
+ideal of \(C\), equivalently when it belongs to \(S\).
+
+The [tensor rank-preservation theorem](tensor-rank-preservation.md)
+gives openness of every finite integral matrix rank-at-least locus and,
+for every integral matrix \(Q\), matching column \(u\) and row \(v\),
 
 $$
-                 \ell t_{\mathfrak m}-1\geq k_{\mathfrak m}
+ \operatorname{rank}(Q_{\mathfrak m}
+              +u_{\mathfrak m}\tau^N v_{\mathfrak m})
+       \geq\operatorname{rank}Q_{\mathfrak m}
+                  \qquad\text{for every }\mathfrak m
+$$
+
+for all sufficiently large integers \(N\). The element \(\tau^N\) has
+nonzero image in every coefficient fibre, since \(A\) embeds in each
+\(A_{\mathfrak m}\); hence \(\tau^N\in S\). Choosing one such power
+therefore supplies the abstract existential rank-preservation hypothesis,
+with the scalar factors in their written order.
+
+Finally, every \(s\in S\) is full, meaning \(RsR=R\), and each nonzero
+\(R/sR\) has finite integer right Krull dimension by Section 1. The
+[prescribed-coset right torsion theorem](bounded-torsion-compression.md#5-specializations-and-a-nonprime-example)
+therefore applies with the full source class \(S\): every finitely
+generated \(S\)-torsion module \(L\), every \(b\in L\), and every
+\(s\in S\) admit \(y\in L\) such that \(L=(b+ys)R\).
+This is exactly the remaining abstract torsion hypothesis.
+
+Write \(M=P/dP\). Right exactness gives
+\(\dim_{D_{\mathfrak m}}M_{\mathfrak m}
+=n_{\mathfrak m}-r_{\mathfrak m}\), without requiring flat residue
+reduction. Any integer \(\ell\) at least (1) satisfies
+
+$$
+ \ell t_{\mathfrak m}-1\geq n_{\mathfrak m}-r_{\mathfrak m}
                               \quad\text{for every }\mathfrak m. \tag{8}
 $$
 
-The [tensor rank-preservation theorem](tensor-rank-preservation.md)
-supplies two inputs for finite matrices \(Q\) over \(R\): every closed-fibre
-locus \(\{\mathfrak m:\operatorname{rank}Q_{\mathfrak m}\geq i\}\) is
-open, and for any integral column \(u\) and row \(v\),
-\(Q+u\tau^Nv\) has rank at least that of \(Q\) in every closed fibre for
-all sufficiently large integers \(N\). These statements use only right
-Ore constructions and retain the written order of the scalar factors.
-
-### One reserved column and its exact kernel fibres
-
-Choose generators \(g_1,\ldots,g_q\) of \(dP\) and a split frame
-\(\iota:P\to R^L\), \(p_0:R^L\to P\), with \(p_0\iota=\operatorname{id}_P\).
-The matrix \(Q_a=[\iota(ag_1)\ \cdots\ \iota(ag_q)]\) is nonzero in
-every closed coefficient fibre because \(t_{\mathfrak m}>0\). Its
-collective content is therefore \(C\). Matrix support separation, as in
-the first step of Section 2, gives an actual row \(u\) and column \(v\)
-over \(A\) such that \(c=uQ_av\in S\). Put
-
-$$
- x=\sum_{h=1}^q g_hv_h\in dP,\qquad Z=u\iota:P\to R,\qquad
- F=c^{-1}Z_T:P_T\to T.
-$$
-
-Then \(Zax=c\) in \(R\) and \(Fa_Tx=1\) in \(T\). Multiplication by
-\(c^{-1}\) is on the left in the scalar target and is right-linear.
-This construction requires no common left denominator.
-
-Let \(K=dP\cap\ker(Za)\), an actual finitely generated right
-\(R\)-module. Exact right Ore localization gives
-
-$$
- K_T=d(P_T)\cap\ker(Fa_T),\qquad
- E(z)=z-xFa_Tz\quad(z\in d(P_T)),
-$$
-
-where \(E\) is a projection onto \(K_T\). For every \(\mathfrak m\),
-residues of actual elements of \(K\) span exactly
-
-$$
- K_{\mathfrak m}=V_{\mathfrak m}\cap
-                         \ker(\bar F a_{\mathfrak m}).           \tag{9}
-$$
-
-Here the bar denotes reduction from \(T\) to \(D_{\mathfrak m}\), and
-\(K_{\mathfrak m}\) denotes this residue image, not an asserted injective
-tensor image. To prove the nontrivial inclusion, lift a vector on the
-right of (9) to \(z\in d(P_T)\). Since \(Fa_Tz\in\mathfrak mT\), the
-vector \(E(z)\in K_T\) has the same residue. Write it as \(ks^{-1}\)
-with \(k\in K\) and \(s\in S\). The residue of \(s\) is invertible, so
-that residue lies in the \(D_{\mathfrak m}\)-span of residues of \(K\).
-The reverse inclusion follows from \(ZaK=0\). This is a projection
-argument and does not tensor an injection through nonflat residue reduction.
-
-The restriction \(\bar F:a_{\mathfrak m}V_{\mathfrak m}\to D_{\mathfrak m}\)
-is onto, taking \(a_{\mathfrak m}x_{\mathfrak m}\) to \(1\), and its
-kernel is \(a_{\mathfrak m}K_{\mathfrak m}\). Consequently
-\(\dim a_{\mathfrak m}K_{\mathfrak m}=t_{\mathfrak m}-1\).
-Choose complements to the kernels of \(a_{\mathfrak m}\) in
-\(V_{\mathfrak m}\) and \(K_{\mathfrak m}\). Denote them by
-\(W_{\mathfrak m}\) and \(W'_{\mathfrak m}\); their dimensions are
-\(t_{\mathfrak m}\) and \(t_{\mathfrak m}-1\), and \(a_{\mathfrak m}\)
-is injective on both. These subspaces are used only in division fibres.
-They are neither lifted nor assumed projective over \(R\).
-
-### Rank-one corrections with the capacity of each fibre
-
-For a tuple \(H=(H_1,\ldots,H_\ell)\) of actual endomorphisms set
-
-$$
- N(H)=\sum_{j<\ell}\pi(B_j+H_ja)dP
-                      +\pi(B_\ell+H_\ell a)K\ \subseteq M.
-$$
-
-Fix finite generating lists for \(dP\) and \(K\). Let \(Q(H)\) be the
-finite matrix whose columns are the images under \(\iota\) of the first
-\(dP\) list, followed by its images under every \(B_j+H_ja\), \(j<\ell\),
-and the images of the \(K\) list under \(B_\ell+H_\ell a\). By (9) its
-closed-fibre image is
-
-$$
- \iota_{\mathfrak m}\left[V_{\mathfrak m}
-       +\sum_{j<\ell}(B_j+H_ja)_{\mathfrak m}V_{\mathfrak m}
-       +(B_\ell+H_\ell a)_{\mathfrak m}K_{\mathfrak m}\right].
-$$
-
-The split frame remains split on tensoring. Right exactness therefore
-identifies the cokernel inside \(P_{\mathfrak m}\) with
-\((M/N(H))\otimes_R D_{\mathfrak m}\).
-
-Start with \(H_j=0\). Suppose some fibre is deficient, meaning
-\(\operatorname{rank}Q(H)_{\mathfrak m}<n_{\mathfrak m}\). The corrected
-block map
-
-$$
- W_{\mathfrak m}^{\,\ell-1}\oplus W'_{\mathfrak m}\longrightarrow
- M_{\mathfrak m},\qquad
- (v_j)\longmapsto\sum_j\pi_{\mathfrak m}(B_j+H_ja)_{\mathfrak m}v_j
-$$
-
-has image of dimension strictly below \(k_{\mathfrak m}\) and domain
-dimension \(\ell t_{\mathfrak m}-1\geq k_{\mathfrak m}\). It has a
-nonzero kernel tuple \((v_j)\). Some \(a_{\mathfrak m}v_j\) is nonzero,
-since \(a_{\mathfrak m}\) is injective on every test subspace. Choose a
-nonzero coordinate \(\beta\) of \(\iota_{\mathfrak m}a_{\mathfrak m}v_j\).
-Here \(e_\alpha\) denotes a standard coordinate vector of \(R^L\).
-Choose a frame generator \(p_0e_\alpha\) whose residue lies outside
-the subspace in square brackets above. The frame generators span
-\(P_{\mathfrak m}\), so one exists.
-
-Represent each \(v_j\) using its fixed \(dP\) or \(K\) generating list.
-The sum of its corrected images lies in \(V_{\mathfrak m}\), because
-the tuple maps to zero in \(M_{\mathfrak m}\). Cancel that sum using
-the first \(dP\) block. The resulting single coefficient column \(w\)
-satisfies \(Q(H)_{\mathfrak m}w=0\).
-
-Replace \(H_j\) by
-
-$$
-             H_j+p_0E_{\alpha\beta}(\tau^N)\iota.                \tag{10}
-$$
-
-Here \(E_{\alpha\beta}(\tau^N)\) is the \(L\)-square matrix with entry
-\(\tau^N\) in position \((\alpha,\beta)\) and zero elsewhere. This
-changes \(Q(H)\) by exactly \(u_0\tau^Nv_0\), where
-\(u_0=\iota p_0e_\alpha\), and \(v_0\) is coordinate \(\beta\) of
-\(\iota a\) on the generating list in block \(j\), zero on every other
-block. In the selected fibre, \(v_{0,\mathfrak m}w\ne0\) and
-\(u_{0,\mathfrak m}\notin\operatorname{im}Q(H)_{\mathfrak m}\).
-
-For every \(N\geq0\), the updated matrix sends \(w\) to
-\(u_{0,\mathfrak m}\tau_{\mathfrak m}^N(v_{0,\mathfrak m}w)\).
-The scalar on the right of \(u_{0,\mathfrak m}\) is nonzero in the division
-ring: \(\tau_{\mathfrak m}\ne0\) because \(A\) embeds in its coefficient
-fibre. Its inverse shows that the new image contains \(u_{0,\mathfrak m}\).
-Subtracting the rank-one update on any input then shows that it contains
-the old image as well. Thus the rank increases by exactly one there.
-The rank-preservation theorem permits a sufficiently large \(N\) in (10)
-that also preserves the rank in every other closed fibre. All offsets
-\(B_j\) remain prescribed throughout.
-
-Repeat while a deficient fibre remains. For \(i=0,\ldots,L-1\) the sets
-
-$$
- Z_i(H)=\{\mathfrak m:\operatorname{rank}Q(H)_{\mathfrak m}\leq i\}
-$$
-
-are closed by rank-locus openness. Every update decreases all these sets,
-and decreases one strictly: a selected fibre of old rank \(r\) leaves
-\(Z_r(H)\). Each of these finitely many descending chains stabilizes in
-the Noetherian space \(\operatorname{Max}C\). Hence only finitely many
-updates occur, and at termination every fibre has rank \(n_{\mathfrak m}\).
-This uses the fixed frame size \(L\), without assuming \(n_{\mathfrak m}\)
-or any other rank is locally constant.
-
-### Right torsion compression and splitting
-
-For the terminal tuple \(H^0\), put \(C'=M/N(H^0)\). Its closed division
-fibres vanish, and \(C'_T=0\). Indeed, a nonzero finitely generated
-\(T\)-module has a simple quotient. Every simple quotient is isomorphic to
-\(T/\mathfrak mT=D_{\mathfrak m}\), since these are all maximal right
-ideals and are two-sided. Right exactness would then give a nonzero
-\(D_{\mathfrak m}\)-fibre, a contradiction. This detects the localized
-module at all maximal right ideals; it requires no semilocality.
-
-Thus \(C'\) is an actual finitely generated \(S\)-torsion module. Let \(b\)
-be the class of \(\pi(B_\ell+H_\ell^0a)x\) in \(C'\). The
-[prescribed-coset right torsion theorem](bounded-torsion-compression.md#5-specializations-and-a-nonprime-example),
-with the full primitive source class \(S\), gives \(y\in C'\) such that
-
-$$
-                            C'=(b+yc)R.
-$$
-
-It applies because every nonzero primitive principal quotient has finite
-integer right Krull dimension and all primitive elements are full. Lift
-\(y\) to \(\widetilde y\in P\), and let \(Y:R\to P\) send \(1\) to
-\(\widetilde y\). Replace \(H_\ell^0\) by \(H_\ell^0+YZ\). This leaves
-the entire \(K\) block unchanged, since \(ZaK=0\), and changes the reserved
-\(x\)-column by \(\widetilde y c\). Its class in \(C'\) is exactly \(b+yc\).
-Therefore the resulting corrected images, together with \(dP\), generate
-\(P\) integrally.
-
-The epimorphism \(P^{\ell+1}\to P\) with components \(d\) and
-\((B_j+H_ja)d\) splits because \(P\) is projective. Its section has
-components \(U_0,\ldots,U_\ell\), giving (2). If \(M=0\), \(d\) itself
-is onto and splits. If all \(k_{\mathfrak m}=0\), the first \(dP\) block
-already has full rank in every fibre, but the same torsion argument is
-still needed unless \(M=0\). Zero-dimensional \(W'_{\mathfrak m}\) and
-the case \(\ell=1\) require no change. This proves the theorem for every
-number of blocks at least (1), using only one exact column and right
-torsion compression.
+The [abstract marked comparison theorem](relative-rank-exchange.md#5-comparison-with-varying-fibre-capacities)
+now gives (2) for the prescribed \(B_j\). Its primitive-pairing argument
+supplies its one
+actual reserved column and integral dual; its exact-kernel projection
+and final right torsion correction require no left Ore condition.
+The independent multicolumn frame of Section 2 is unnecessary here.
+If \(M=0\), projectivity splits \(d\) directly, as in Section 1.
 
 ## 4. Consequences and scope
 

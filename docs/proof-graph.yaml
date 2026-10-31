@@ -843,6 +843,41 @@ nodes:
       M s_i is not treated as a submodule.
     depends_on: [gst-intrinsic-spectrum-generation, gst-right-only-affine-operations]
     source: stratified-generation.md
+  - id: gst-relative-rank-exchange-selection
+    statement: >-
+      Let R be right Noetherian, S regular right Ore and T=RS^(-1).
+      Suppose all maximal right ideals of T are kernels of surjective
+      division-ring residue maps indexed by a nonempty Noetherian space X, S is exactly the
+      integral elements nonzero in every residue, matrix rank-at-least
+      loci are open, and every finite integral Q,u,v admits h in S with
+      all residue ranks of Q+uhv at least those of Q. Finite rank exchange
+      gives primitive matrix pairing and mu_T(N) equal to the maximum
+      residue dimension for every finite T-module N, without torsion
+      compression, left Ore or a central field.
+    depends_on: []
+    source: relative-rank-exchange.md
+  - id: gst-relative-rank-exchange-affine-generation
+    statement: >-
+      Under the relative rank-exchange structural hypotheses, suppose every
+      finite S-torsion L admits L=(b+ys)R for every b in L and s in S.
+      Every finite R-module M then has q prescribed affine generators
+      beta_i+y_i s_i for arbitrary beta_i and s_i in S whenever q is at
+      least the maximum division-residue dimension plus one. The final
+      slot absorbs torsion after rank exchange fills all localized fibres.
+    depends_on: [gst-relative-rank-exchange-selection]
+    source: relative-rank-exchange.md
+  - id: gst-relative-rank-exchange-comparison
+    statement: >-
+      Under the relative rank-exchange structural hypotheses and
+      prescribed-coset right torsion compression, finite projective P
+      and endomorphisms d,a with t_x=rank(a_x d_x)>0 admit every
+      prescribed affine anchored identity with ell blocks whenever
+      ell t_x is at least dim P_x-rank d_x+1 for every x. Primitive
+      pairing supplies one actual column and integral dual; its exact
+      kernel reserves the torsion slot. No left Ore, image projectivity,
+      localized freeness or flat residue reduction is assumed.
+    depends_on: [gst-relative-rank-exchange-selection]
+    source: relative-rank-exchange.md
   - id: gst-unit-diagonal-approximation
     statement: >-
       For a regular right Ore localization T=RS^(-1), assume every b in T
@@ -966,7 +1001,7 @@ nodes:
       No left Ore, left Noetherianity, central-dimension term, injectivity,
       projectivity of dP or localized freeness is needed. The older uniform
       bound is a corollary; optimality for every varying profile is not asserted.
-    depends_on: [gst-tensor-rank-preservation, gst-global-tensor-exact-dual-frame, gst-tensor-localization-structure, gst-relative-source-coset-absorption]
+    depends_on: [gst-relative-rank-exchange-comparison, gst-tensor-rank-preservation, gst-tensor-localization-structure, gst-relative-source-coset-absorption]
     source: global-projective-comparison.md
   - id: gst-global-weyl-affine-comparison
     statement: >-
