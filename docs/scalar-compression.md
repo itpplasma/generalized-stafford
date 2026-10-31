@@ -217,3 +217,108 @@ For $k\in K_i$ and $r=\sum_\ell r_\ell c_\ell\in R$, centrality gives
 $rk=\sum_\ell(r_\ell k)c_\ell\in K_iR$, so $K_iR$ is two-sided.
 Finally $K_iR\subseteq dR+H_iadR$, proving (SC). If the target $R$
 is prime right Goldie, Section 3 gives (TA). ∎
+
+## 5. Morita invariance
+
+**Theorem.** Morita equivalent prime right Goldie rings satisfy (TA)
+simultaneously. Here Morita equivalence means equivalence of the categories
+of unital right modules. No Noetherianity, field, or dimension assumption
+is required.
+
+We first prove scalar descent to a full corner over any nonzero unital
+ring $R$. Let $e^2=e$ with $ReR=R$, and put $B=eRe$, whose identity
+is $e$. Suppose $R$ satisfies (SC). For regular $d\in B$ and nonzero
+$a\in B$, set $D=d+(1-e)$. Choose a finite expression
+$1=\sum_\ell u_\ell e v_\ell$. If $Dr=0$, multiplication by $1-e$
+on the left gives $r=er$ and then $dr=0$. Now
+
+$$
+ r=\sum_\ell(ru_\ell e)v_\ell,
+$$
+
+where $ru_\ell e\in B$ and $d(ru_\ell e)=0$. Regularity of $d$ in
+$B$ gives $r=0$. If $rD=0$, similarly $r=re$ and $rd=0$; use
+$r=\sum_\ell u_\ell(ev_\ell r)$ and $(ev_\ell r)d=0$ in $B$.
+Thus $D$ is regular in $R$ on both sides.
+
+Apply (SC) at $D,a$ to obtain $H\in R$ and a nonzero ideal
+$I\subseteq DR+HaDR$. Since $eD=De=d$ and $aD=ad$,
+
+$$
+ eIe\subseteq dB+(eHe)adB.
+$$
+
+Indeed $eDre=d(ere)$ and $eHaDre=(eHe)ad(ere)$. The ideal $eIe$
+of $B$ is nonzero: otherwise fullness would give
+$I=(ReR)I(ReR)=R(eRIR e)R=0$. Hence $B$ satisfies (SC).
+
+We next prove matrix ascent. Let $A$ be prime right Goldie with (TA),
+let $s\geq1$ be an integer, and put $R=M_s(A)$. Write $Q$ for the
+classical right quotient of $A$.
+Write $I_s$ for the identity matrix and $E_{ij}$ for the matrix units.
+The ring $R$ is prime, as follows by inserting a suitable single-entry
+matrix between two nonzero matrices. Its classical right quotient is
+$M_s(Q)$. To check this directly, common regular right denominators
+write every matrix over $Q$ as $U(dI_s)^{-1}$, with $U\in R$ and
+$d\in A$ regular. Moreover, every regular $b\in R$ is invertible in
+$M_s(Q)$. Otherwise its action on the finite-length right $Q$-module
+$Q^s$ has a nonzero kernel column. Clearing that column's right
+denominator gives a nonzero column over $A$ killed by $b$, contradicting
+regularity. Thus $R$ is a right order in the simple Artinian ring
+$M_s(Q)$, and Goldie's characterization makes it right Goldie.
+
+For a finitely generated Goldie-torsion right $R$-module $C$, put
+$N=CE_{11}$ and identify $E_{11}RE_{11}$ with $A$. Matrix units give
+the row-module identification
+
+$$
+ C\cong N^{1\times s},\qquad
+ c\longmapsto(cE_{i1})_{i=1}^s,
+ \qquad(n_i)_{i=1}^s\longmapsto\sum_i n_iE_{1i}.
+$$
+
+The action is row-by-matrix multiplication. A finite generating list
+of $C$ generates $N$ through the right $A$-module $RE_{11}$, which
+is free of rank $s$, so $N$ is finitely generated. If a row $c$ is
+killed by a regular matrix $b$, clear the entries of $b^{-1}$ on the
+right to obtain $v\in R$ and regular $d\in A$ with $bv=dI_s$.
+Then $c(dI_s)=0$, so each coordinate is killed by $d$. In particular
+$N$ is Goldie-torsion over $A$.
+
+Fix $x=(x_1,\ldots,x_s)\in C$ and a nonzero matrix $a=(a_{ij})$.
+Choose $a_{ij}\ne0$. Torsion absorption over $A$ gives $t\in N$ and
+a nonzero ideal $J\subseteq A$ such that
+$NJ\subseteq(x_j+ta_{ij})A$. Let $h$ have coordinate $i$ equal to
+$t$ and all others zero, and put $y=x+ha$. Then $y_j=x_j+ta_{ij}$.
+Right multiplication by single-entry matrices shows
+$(y_jA)^{1\times s}\subseteq yR$. Therefore
+
+$$
+ C M_s(J)\subseteq(y_jA)^{1\times s}\subseteq yR.
+$$
+
+The nonzero ordinary ideal $M_s(J)$ annihilates $C/yR$. This proves
+matrix ascent with every nonzero matrix tail, including singular ones.
+
+Every Morita partner of $A$ is isomorphic to a full corner of $M_s(A)$
+for some finite $s\geq1$. Matrix ascent, scalar corner descent, and
+Section 3 therefore transfer (TA) to a partner already assumed prime
+right Goldie. Symmetry proves the theorem.
+
+A full corner of a prime right Goldie ring is itself prime right Goldie.
+For primality, $b(eRe)c=bRc$ for $b,c\in eRe$. The Goldie assertion is
+the corner theorem of [Poole–Stewart, Theorem 2.4](https://emis.muni.cz/journals/HOA/IJMMS/Volume18_2/710610.pdf),
+DOI 10.1155/S0161171295000391. This additional ring-class fact applies
+when the partner's Goldie hypothesis is not already given.
+
+In particular, let $A$ be a right Ore domain satisfying the exact
+fixed-anchor law $1=dU+HdV$ for every $0\ne d\in A$ and suitable
+$H,U,V\in A$. A right Ore domain is prime right Goldie: its nonzero
+right ideals meet, and its right annihilators are only $0$ and $A$.
+Section 2, with $S=A\setminus\{0\}$, gives (TA) and makes every
+nonzero $d$ full; hence $A$ is simple. Simplicity passes to matrices
+and full corners, so every Morita partner $B$ is simple prime right
+Goldie and satisfies (TA). Its nonzero
+residual annihilators equal $B$, so for every finite Goldie-torsion
+$B$-module $C$, every $x\in C$, and every $0\ne a\in B$, some $h\in C$
+satisfies $C=(x+ha)B$, including when $a$ is singular.

@@ -1566,6 +1566,38 @@ nodes:
       This does not replace the singular-tail quantifier in prime (TA).
     depends_on: [gst-ideal-family-scalar-equivalence]
     source: scalar-compression.md#2-regular-tails-and-exact-compression
+  - id: gst-full-corner-scalar-descent
+    statement: >-
+      Let R be a nonzero unital ring such that for every regular d and
+      nonzero a some H makes dR+HadR contain a nonzero two-sided ideal.
+      For e^2=e and ReR=R, the full corner B=eRe satisfies the same
+      scalar condition.
+      For regular d in B, the element D=d+1-e is regular in R on both
+      sides, by a finite fullness identity. A nonzero ideal witness
+      I subset DR+HaDR gives the nonzero ideal eIe of B contained in
+      dB+(eHe)adB, with this multiplication order. No primality, Goldie,
+      Noetherianity, field or dimension assumption is needed.
+    depends_on: []
+    source: scalar-compression.md#5-morita-invariance
+  - id: gst-morita-torsion-absorption
+    statement: >-
+      Ordinary torsion absorption (TA) is invariant under Morita equivalence
+      among prime right Goldie rings. For every finitely generated
+      Goldie-torsion C, offset x and nonzero possibly singular a, some h
+      makes the ordinary annihilator of C/(x+ha)R nonzero. Matrix ascent
+      checks finite generation and torsion through matrix units and common
+      regular right denominators; a nonzero tail entry supplies a nonzero
+      matrix ideal annihilating the residual quotient. Scalar full-corner
+      descent then transfers TA through a finite matrix presentation of
+      a Morita partner. No Noetherianity, field or dimension hypothesis
+      is used. A right Ore domain with the exact fixed-anchor law is
+      simple; every Morita partner is simple prime right Goldie and has
+      exact compression C=(x+ha)R, including singular a. This transfers
+      local absorption, not free generator counts, marked widths or
+      chosen complements, and does not establish TA for arbitrary prime
+      right Goldie rings.
+    depends_on: [gst-full-corner-scalar-descent, gst-ideal-family-scalar-equivalence, gst-fixed-anchor-exact-compression]
+    source: scalar-compression.md#5-morita-invariance
   - id: gst-central-scalar-closure
     statement: >-
       For any nonzero unital R with central commutative C, suppose each pair

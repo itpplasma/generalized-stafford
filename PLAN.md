@@ -125,6 +125,24 @@ compression and the one-additional-generator bound above. No field,
 dimension or Noetherianity is needed for this equivalence or generator
 lifting. The dimensional producers retain their own hypotheses.
 
+[Morita invariance](docs/scalar-compression.md#5-morita-invariance)
+now makes ordinary torsion absorption (TA) intrinsic among prime right
+Goldie rings, with every prescribed offset and every nonzero, possibly
+singular tail.
+The scalar condition descends to full corners over arbitrary nonzero
+unital rings: for an idempotent e with e^2=e and ReR=R, a regular d in
+eRe extends to the regular d+1-e in R,
+and fullness preserves a nonzero ideal witness after sandwiching by e.
+Direct matrix ascent checks finite generation and Goldie-torsion in
+coordinates and uses a nonzero entry of the prescribed matrix tail.
+No Noetherianity, field or dimension hypothesis is required.
+In particular, a right Ore domain satisfying the exact fixed-anchor law
+is simple, and every Morita partner has exact prescribed-coset torsion
+compression, including singular tails. This transfers the local absorption
+input, without transferring free generator counts, marked widths or
+chosen complements. It does not establish (TA) in arbitrary prime right
+Goldie rings outside these Morita classes.
+
 [Finite source selection](docs/relative-full-ore-2026-10-30.md#31-finite-source-selection-over-any-central-field)
 works in finitely many ordered exact Gabriel localizations of the category
 of S-torsion modules over any unital R, with S regular, full and right Ore.
@@ -678,6 +696,9 @@ FBN torsion absorption and all rank-selection operations need no field.
 Over a simple factor, (TA) is exactly C=(x+he)A_P, the prescribed-coset
 torsion premise of [affine projective comparison](docs/affine-projective-comparison.md).
 This shared local input does not supply marked global gluing.
+By Morita invariance, a selected factor may obtain (TA) from any Morita
+equivalent prime right Goldie ring already known to satisfy it; ambient
+right Noetherianity and the remaining stratified hypotheses are retained.
 
 For N_P=M/MP, write Q_P=Q(A_P)=M_(s_P)(D_P), its Goldie quotient,
 where D_P is a division ring and s_P is a positive integer. Define
@@ -952,6 +973,10 @@ increase replaces the central-pencil selection. Singular-tail torsion
 compression supplies the exact prescribed-offset torsion generator.
 The abstract consumer needs only simple right Goldie R and that torsion
 property for every nonzero tail, with no Noetherianity or field condition.
+Morita invariance supplies this intrinsic torsion premise for every
+partner of a right Ore domain with the exact fixed-anchor law; the
+comparison theorem is then applied in that partner with its own marked
+projective data and localized lengths.
 The earlier scalar-S1 Ore-domain theorem keeps its distinct hypotheses,
 which also require neither Noetherianity nor a field.
 
@@ -1292,6 +1317,9 @@ is not a proof of unrestricted C1. The common ideal-family scalar
 equivalence, fixed-anchor exact specialization and conditional generator
 bound have an independent mathematical audit; a separate scalar audit
 also verifies the prime specialization and central-spanning closure.
+Full-corner scalar descent and Morita invariance of ordinary (TA),
+including the exact fixed-anchor domain consequence, have a separate
+independent mathematical audit.
 Human review, new Lean verification,
 semantic correspondence and originality remain open. Imported density, localization
 and Warfield--Goodearl generation retain their attribution in
