@@ -69,12 +69,12 @@ For simple Noetherian rings with zero divisors, a right ideal may have no regula
 2. Every finitely generated nonzero right ideal is at most two-generated, retaining any prescribed nonzero first generator; if R is right Noetherian, this is all right ideals.
 3. For a finitely generated right module M of Ore rank r, r <= mu_R(M) <= r+1. Moreover mu_R(M)=r iff M is free of rank r. A nonfree finite rank-r module therefore needs exactly r+1 generators.
 4. Every finitely presented rank-r M has an exact presentation R^2 -> R^(r+1) -> M ->0 (the first map need not be injective); if R is right Noetherian, all finite modules are finitely presented.
-5. Right stable-range/two-row reduction and stable K1 representability by 2-by-2 invertible matrices follow from S1 (not injectivity of a K1 presentation).
+5. Right stable-range/two-row reduction, freeness of stably free modules of rank >=2, and surjectivity GL_2(R)->K1(R) follow from right S1 (not injectivity of a K1 presentation).
 
 **Extra LEFT Ore and/or opposite-side S1, not a consequence of only the right-hand identity:**
 
 6. Under bilateral Ore, positive-rank finite modules split as R^(r-1) direct_sum N_1 with rank(N_1)=1; finite projectives have a rank-one projective-ideal remainder represented by a 2-by-2 idempotent.
-7. With opposite S1 as well, cancellation and stable K0 classification for projectives of rank >=2, and stably free modules of rank >=2 are free. Rank-one cancellation is false in general.
+7. With opposite S1 as well, cancellation and stable K0 classification for projectives of rank >=2 follow. Rank-one cancellation is false in general; stably free modules of rank >=2 are already free under the right-hand S1 hypothesis in item 5.
 
 **Simple Goldie rings with possible zero divisors, assuming the applicable all-anchor prime affine-generation producer:**
 
