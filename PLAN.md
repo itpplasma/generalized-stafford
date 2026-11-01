@@ -451,3 +451,53 @@ No new Lean build, human-review completion or priority claim is made.
 Previous checker totals and formal head `5c92c4d014bbe4148e024e345ef73b5fc60767c5`
 are dated records, not fresh verification. The universal simple-ring and
 prime-TA verdicts remain OPEN.
+
+
+## 9. Executed division-coefficient repair (1 November 2026)
+
+The concurrent results above remain at their original review scope. A separate
+[centrally finite division-coefficient theorem](docs/centrally-finite-division-mixing-2026-11-01.md)
+now proves the actual affine identity for R=D*G when D is finite-dimensional
+over K=Z(D), the induced G-action on K is faithful, and R is right Noetherian.
+The grading group is automatically amenable by the checked strong-rank theorem.
+More generally amenability alone suffices without Noetherianity. For any fixed
+separable maximal subfield L of D, H can be chosen in L; one H serves any finite
+list of inputs. L need not be G-invariant. There is no infinite-centre,
+characteristic, domainhood-of-R or quotient-dimension hypothesis in this producer.
+
+This is an executed repair of the finite-algebra / integral-descent mechanism,
+not a new name for the critical-source assumption. Split the coefficient
+algebra, select H through its distinct separable eigenline embeddings using a
+multiaffine minor, then descend a nonzero intersection with a one-dimensional
+right D-coordinate space. Faithful field extension preserves that intersection;
+division makes it the full coordinate line. The final U,V are reconstructed
+in R. No ring scalar extension R tensor_K Omega, trace of a product, or
+factorwise corner compression is assumed. The note explicitly reconstructs
+both conditions of joint exchange from this independent producer.
+
+**Counterexample filter change:** a right Noetherian crossed product with
+CENTRALLY FINITE division coefficients and faithful action on their centre is
+now a positive control. Centrally infinite coefficients, nonfaithful centre
+actions, and rings without such a grading are not covered by this argument.
+It does not assert that arbitrary simple Noetherian rings have these structures.
+C-fin, D-inf, joint S and arbitrary-prime TA remain OPEN.
+
+A written positive-characteristic calibration has centre F_4, coefficient
+central degree three, and a regular principal quotient of dimension exactly
+one. Its short certificate is verified in characteristic two; this particular
+calibration also has a field-crossed-product description and is not claimed
+as a previously uncovered ring. The general lemma does not require a Galois
+or G-invariant maximal subfield. A quaternion/two-shift example additionally
+has a verified noncentral affine source, four-term U and two-term V.
+
+Verification: `python3 research/check_division_coefficient_mixing.py` passes
+562 exact assertions, including two displayed scalar certificates, original
+D-coordinate recovery, two sets of 216 associativity controls, and negative
+controls for commuting Ha, reversing the action, corrupting U, and mistaking
+a split rank-one element for a unit. These test specified finite identities,
+not the universal theorem or infinite-ring hypotheses. The new proof has
+SELF-AUDIT only: no independent model review, human review, Lean build, or
+historical-priority claim. Primary inputs and exact remaining assumptions are
+in Sections 8-9 of the note. Integration preserves the prior PLAN byte prefix
+from `6a91f58637718fcfc8aeda943aef3f5175e20b3c`; earlier review claims do not
+transfer to this additional result.
