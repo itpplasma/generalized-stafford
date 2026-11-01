@@ -125,10 +125,13 @@ R,d,a,B with every H failing. Not every finite centre follows from F_2.
 dimension exactly omega outside finite-stage producers. ESTABLISHED (wave 1,
 reviewed): one descent step is valid at every ordinal level; one source reaches
 the limit part; dim < omega·k needs only k slots ([transfinite descent](docs/transfinite-descent-2026-11-01.md)).
-FIRST GAP: for gamma-critical R/I (gamma >= omega) and EVERY source f with
-residual e >= 0, some H_2 with dim R/(I+H_2tA_f) <= e and
-dim R/(I+fR+H_2tA_f) < e, where A_f = (I:f); equivalently the least uniform
-level is -1. Merging a fixed-I source on I+fR is refuted (DI-22). FALSIFIER: an infinite-centre
+FIRST GAP ([bilateral merge](docs/bilateral-merge-2026-11-01.md), audited):
+for gamma-critical R/I (gamma >= omega) and EVERY source f with residual
+e >= 0, some g in Rt with dim R/Q_inf(f,g) <= e and dim R/(Q_inf+fR) < e;
+sufficient: dim R/(J+gR) < e and dim R/((I:f)+(I:g)) < e jointly (colon
+transversality). Equivalent to the least uniform level being -1. Merging a
+fixed-I source on I+fR is refuted (DI-22); the one-merge residual is
+coker(1+lambda phi) (DI-26). FALSIFIER: an infinite-centre
 simple ring whose optimal residual dimensions have unattained supremum omega
 for full tails, together with failure of every source.
 

@@ -199,7 +199,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
+    outcome: "audited (S1, S2 PASS; S3-S5 repaired): DI-25, DI-26; first gap is colon transversality DI-27, lane L2c"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-Dω
     mechanism: >-
@@ -211,4 +212,21 @@ tasks:
     allowed_files: [docs/lane-L2b-*.md, research/lane_L2b_*.py]
     accept: A proof of the first gap (hence S at infinite centre, all ordinals) or an exact simple-ring obstruction.
     reject: Merging fixed-I sources on I+fR (DI-22); integer approximation of limits.
+    budget: one wave
+  - id: L2c-colon-transversality
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    mechanism: >-
+      Obtain (S1) and (S2) jointly for some second source g, via two-parameter
+      pencils, algebraic action of phi on top strata, or a prescribed-annihilator
+      offset in the fixed-I call on J; or construct the counterexample shape.
+    inputs: [bilateral-merge-2026-11-01.md, transfinite-descent-2026-11-01.md]
+    allowed_files: [docs/lane-L2c-*.md, research/lane_L2c_*.py]
+    accept: Proof of the revised first gap or an exact simple-ring obstruction.
+    reject: Merging fixed-I sources on I+fR (DI-22).
     budget: one wave
