@@ -1,17 +1,18 @@
 # Generalized Stafford: current frontier
 
-Updated: 1 November 2026. Mode of this wave: **INTEGRATE — hypothesis removal**.
-Integration baseline: `2372e1456191a431586357373349d8e8240bfeb5`.
+Updated: 1 November 2026. Mode: **INTEGRATE — reviewed research wave**.
+Integration baseline: `be5adc93f2f8b7c2509b06608d9cc2ff882840f9`.
 Private research; work on `main`.
 
-**The unrestricted target is OPEN. This rewrite proves no new theorem and
-exhibits no new counterexample. A hypothesis used by our proof is not thereby
-necessary for the theorem.** Each removal below has a positive target and an
+**The unrestricted target is OPEN. This wave adds a scoped theorem and proved
+method obstructions, not an unrestricted proof or counterexample. A hypothesis
+used by our proof is not thereby necessary for the theorem.** Each removal below has a positive target and an
 exact negative certificate. Neither unsuccessful search nor a broken method
 settles that decision.
 
-This is the sole live plan. The concurrent frontier reorganization, its two
-mechanism lanes and [twelve-node graph](docs/frontier-graph.yaml) are retained.
+This is the sole live plan. The concurrent hypothesis-removal ledger and the
+original two mechanism lanes are retained. The [active graph](docs/frontier-graph.yaml)
+now includes the new scoped theorem and method obstructions.
 Its preceding PLAN is archived [byte-for-byte](PLAN.history-through-2026-11-01-restriction-audit.md),
 Git blob `73aff0f11dc45ceb8d95ac1f34c90fe9c5befabd`. The earlier
 [result/evidence catalogue](PLAN.history-through-2026-11-01-frontier-audit.md),
@@ -70,6 +71,17 @@ finite integer. For a nonzero simple unital ring its centre is already a
 field. Characteristic zero supplies central Q; the missing centre case is
 finite centre in prime characteristic.
 
+**New supported scope.** The [fixed-I theorem](docs/fixed-ideal-finite-dimension-2026-11-01.md)
+keeps an arbitrary regular-containing right ideal I fixed through both calls.
+With infinite centre and finite integer dim(R/I), it gives I+(x+Ht)R=R for
+every x and t!=0, without bounding any principal presentation. Finite critical
+assembly then gives M=(x+ht)R for EVERY finitely generated torsion M of finite
+integer dimension. This retains the centre and actual-module dimension
+hypotheses; it is not a removal from terminal S. An infinite-centre failure
+admits a countable infinite-centre critical witness whose OWN dimension lies
+in [omega,omega_1). Infinitude is deliberately preserved before constructing
+the new witness; no preservation of the old module's dimension is assumed.
+
 | Restriction | Decision, retaining the other baseline hypotheses | Status |
 | --- | --- | --- |
 | Infinite centre | S for every finite delta, allowing every finite centre, with no substitute structure | OPEN beyond supported classes; target C-fin |
@@ -105,10 +117,23 @@ narrower finite-ring-dimension claim.
 
 ## 3. Next research wave: two distinct questions
 
-These are queued tasks, not workers running after the session. Preserve the
-concurrent plan's two complementary mechanisms. Centre and dimension cases
-in Section 4 are test settings within these lanes, not duplicate agents
-renaming the same gap. A proof may bypass both older descent obstructions.
+The joint-exchange, finite-centre repair and marked-falsifier mechanisms were
+executed, followed by independent review of the frozen candidates. The table
+records their durable outputs. The remaining experiments below are future
+restart tasks, not unattended workers continuing after this session.
+
+| Mechanism | Reviewed result |
+| --- | --- |
+| Descent on the actual quotient | [Fixed-I / finite-module theorem](docs/fixed-ideal-finite-dimension-2026-11-01.md), retaining infinite centre and finite integer module dimension |
+| Central matrix activation | [Every prescribed size bound fails on some valid auxiliary pair](docs/finite-centre-activation-obstructions-2026-11-01.md#1-every-prescribed-bound-on-central-matrix-size-can-fail); a different source still succeeds |
+| Scalar-extension descent | [A good extended source has no good coefficientwise linear projection](docs/finite-centre-activation-obstructions-2026-11-01.md#2-a-good-extended-source-with-no-good-linear-projection); separate conjugate certificates need not share a cofactor |
+| Integral additive invariants | [The principal square has the same additive torsion class as cyclic R/d^2R](docs/integral-marked-obstructions-2026-11-01.md#1-additive-torsion-invariants-cannot-obstruct-an-unmarked-square) |
+| One-sided principal normal form | [Cyclic unmarked squares, but no proved unit-first-coordinate reduction](docs/integral-marked-obstructions-2026-11-01.md#2-a-one-sided-principal-class-has-cyclic-unmarked-squares) |
+| Uniform minimum at a limit ordinal | [Actual attained source minima can have unattained supremum omega](docs/ordinal-source-minima-2026-11-01.md), retaining a faithful critical torsion module but using a nonsimple ring and nonfull tails |
+
+Centre and dimension cases in Section 4 are settings for these mechanisms,
+not duplicate restatements of the same gap. A proof may bypass both older
+descent obstructions.
 
 ### A. Primary DISCOVER: choose source and retention together
 
@@ -123,12 +148,18 @@ exchange. Obtain a genuinely weaker lemma from ring structure that constructs
 both conditions jointly. Permit changed annihilators and mixed recovery;
 separate recovery of the correction is not required.
 
-**First experiment.** Take an actual fullness equation 1=sum u_i t v_i and
-a regular element in I. Work backwards from the retention equation, rather
-than choosing an outside K and hoping it holds. Test the construction on the
-successful mixed-commutator examples AND the failed fixed-plane examples.
-Allow a different presentation/category if it preserves the original source
-constraint and provides a proved bridge back.
+**Exact outcome of the first experiment.** In M=R/I, let q=1+I, x=qHt and
+N=xR proper. Choose regular b with xb=0. Fullness gives
+1=sum_i u_i t b v_i; with y_i=q u_i t, therefore M=sum_i(y_i b)R and some
+y_i b is outside N. This is activation, without recovery. A sufficient joint
+construction is g=qKt outside N and r with gbr=g: then v=1-br gives
+(x+g)v=x and strict exchange. Equivalently bR+ann_R(g)=R.
+
+The missing implication is from the finite spanning family to ONE such
+recoverable source. Neither ACC nor a finite avoidance lemma proves it.
+Using S on tail tb to make gbR=M would invoke the target. The next experiment
+must construct source and recovery together, test the mixed-commutator
+controls, and permit a changed presentation only with a proved return to S.
 
 **Accept:** an explicit joint construction, a reusable lemma reducing a named
 first gap, or a structural counterexample to that proposed lemma.
@@ -146,9 +177,17 @@ With q=1+dR, test the equivalent [marked-square assertion](docs/principal-square
 
 Seek an invariant or exact module computation excluding every admissible
 marked column, not just one choice of basis. Ordinary noncyclicity of one
-principal square also suffices to refute S. Goldie localization makes d
-invertible and destroys this obstruction; any localized or K0 argument must
-prove its connection to the INTEGRAL marked presentation.
+principal square also suffices to refute S. The new exact sequence
+0->R/dR->R/d^2R->R/dR->0 proves that even INTEGRAL additive invariants of the
+unmarked torsion module cannot distinguish the square from a cyclic module.
+A surviving invariant must retain source/extension data or be non-additive.
+
+For simple right principal Bezout domains, Cohn's normal form makes every
+unmarked principal square cyclic. For T=[[d,Bd],[0,ad]] it gives
+1=pdu+(pB+qa)dv with a unimodular (p,q), but not p a unit. A unit p would
+produce S by conjugation, with H=p^(-1)q. A nonunit p in one output does
+not exclude every permitted reduction. This is an exact restricted
+normal-form question, not a new construction.
 
 **Candidate filter before computation.** Establish simplicity, right
 Noetherianity, regularity and the desired centre/dimension cell. Check whether
@@ -163,9 +202,17 @@ The [combined witness reduction](docs/proof-search-audit-2026-11-01.md#3-a-singl
 permits countable R and a cyclic critical monoform torsion K=R/J, zero socle,
 infinite-length head, every nonzero submodule bad and every proper quotient
 hereditarily good, with one t!=0 for which J+HtR is proper for all H. This is
-conditional on a failure, not a construction of it. For C-fin/D-inf, separately
-prove preservation of the retained centre and dimension conditions before using
-this reduction: changing rings and anchors need not preserve a chosen bound.
+conditional on a failure, not a construction of it. The new fixed-I note
+explicitly preserves an infinite centre during countable reflection, then
+proves that the critical witness has nonfinite dimension. For C-fin/D-inf,
+continue to track the required principal-quotient dimension condition:
+changing rings and anchors need not preserve a chosen finite bound.
+
+A separate [fullness-length falsifier](docs/integral-marked-obstructions-2026-11-01.md#4-a-fullness-length-falsifier-and-its-finite-matrix-limitation)
+would be a regular c requiring at least three two-sided multiples to sum
+to 1, since S gives 1=cU+HcV. None was verified. Finite division-matrix
+representations send every regular element of a simple right Goldie ring
+to a unit, so rank-deficient matrix anchors cannot supply this example.
 
 **Accept:** a full target counterexample, or an invariant proved to obstruct
 all marked generators in a precisely specified candidate.
@@ -204,10 +251,15 @@ be reopened only with these explicit prerequisites:
   certificates alone do not suffice. Trace, norm or averaging must preserve the
   single product, not merely produce a sum of products.
 
-**Discriminator:** the all-finite-field fixed-plane counterexample is a test of
-any proposed activation lemma, NOT a negative answer to C-fin. A successful
-repair must choose genuinely new source data and prove retention. If it only
-changes lambda in the same failed plane, the mechanism is already refuted.
+**New discriminator:** for every prescribed matrix-size bound, the
+[activation obstruction](docs/finite-centre-activation-obstructions-2026-11-01.md)
+provides valid auxiliary data defeating ALL central matrix pencils up to
+that bound, already at delta=0. A good finite-extension source can also have
+no good coefficientwise linear projection. Shared-cofactor weighted-trace
+descent is proved, but its simultaneous-cofactor premise fails on that same
+example. These are method refutations, not negative answers to C-fin.
+A repair must use input-dependent larger data, another source, or a genuinely
+new descent operation, with the actual containment and affine mark proved.
 
 ### B. D-inf: infinite centre with arbitrary ordinal quotient dimension
 
@@ -235,6 +287,16 @@ Likewise, the supremum of optimal residual dimensions over all tails need not
 be attained. Either prove a uniform finite-data/attainment theorem applicable
 here, or abandon that use of the old two-call induction. Do not approximate a
 limit ordinal by integers and declare termination.
+
+The new [ordinary source-minimum control](docs/ordinal-source-minima-2026-11-01.md)
+has every beta(t)=min_H dim(R/(xR+HtR)) finite or -infinity, yet
+sup_t beta(t)=omega.
+Regular annihilators of actual minimizing sources can raise beta at every
+step. Its ring is Noetherian and its torsion module faithful and omega-critical,
+but the rising tails are nonfull and the ring nonsimple. A better annihilator
+also succeeds in this example. Thus a simple-ring repair must actually use
+fullness and a suitable annihilator choice, and preserve the second call's
+epic-germ test. The example does not refute D-inf or the existence of that repair.
 
 ### C. Joint removal: neither centre nor dimension restrictions
 
@@ -279,12 +341,13 @@ available for the FULL property, not for isolated amplified certificates.
 | Attempted inference | Evidence | Reopen only with |
 | --- | --- | --- |
 | Full ordinal length gives an actual generator | [Affine ordinal-length control](docs/affine-ordinal-length-2026-10-31.md); a proper submodule can be isomorphic to its ambient module | A source-preserving argument annihilating the actual residual |
-| Finite scalar pencils always have a good direction | [All-finite-field control](docs/finite-centre-dimension-width-2026-10-31.md#3-an-actual-simple-noetherian-ring-where-every-projective-pencil-direction-fails) | Joint source/activation outside that plane, with containment proved |
+| Bounded central matrix pencils always repair a valid pair | [Every prescribed size bound can fail](docs/finite-centre-activation-obstructions-2026-11-01.md#1-every-prescribed-bound-on-central-matrix-size-can-fail) | An input-dependent larger operation or new source, with containment proved |
 | Finite avoidance solves all maximal-overideal tests | [Ideal exchange](docs/ideal-exchange-2026-10-31.md), Sections 3--5 | Original-ring compactness/attainment or strict exchange |
 | ACC makes arbitrary source changes monotone | [Incomparable Weyl ideals](docs/ideal-exchange-2026-10-31.md#5-the-exact-right-ideal-exchange-obligation) | Retention equation AND an outside correction |
 | Idealizer endomorphisms supply every source | [Critical Weyl control](docs/cyclic-critical-reduction-2026-10-31.md#7-a-critical-endomorphism-shortcut-already-fails-in-the-first-weyl-algebra) | Changed annihilators with an admissible new source |
-| Scalar extension or diagonal amplification descends | [Specialization](docs/finite-centre-specialization-2026-10-31.md) and [corner theorem](docs/corner-transfer-torsion-absorption-2026-10-31.md) | Integral marked descent or all padded/supported inputs |
-| Unmarked cyclicity, split Ext or stable freeness fixes the mark | [Principal-square controls](docs/principal-square-extension-route-2026-10-31.md#4-three-exact-controls-against-false-shortcuts) | An actual generator in the prescribed affine image |
+| A good extended source descends by trace or separately chosen conjugate cofactors | [Actual failed projections and failed common-cofactor premise](docs/finite-centre-activation-obstructions-2026-11-01.md) | Joint source/cofactor construction or another proved integral descent |
+| Diagonal amplification supplies corner descent | [Corner theorem](docs/corner-transfer-torsion-absorption-2026-10-31.md) | All padded-anchor and supported-tail inputs |
+| Unmarked cyclicity or additive torsion data resolves the mark | [Exact-sequence and normal-form controls](docs/integral-marked-obstructions-2026-11-01.md) | A source-sensitive invariant or actual prescribed generator |
 | One-sided prime/monoform contradicts simplicity | [Hereditary obstruction](docs/hereditary-monoform-obstruction-2026-10-31.md) | Exclude that precise witness or construct it |
 
 Retire only the defeated inference, not all localization, homological algebra,
@@ -325,10 +388,10 @@ of the strongest justified statement, and let a rigorous counterexample win.
 
 Follow the pinned [math-frontier skill](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md).
 One controller owns PLAN, graph and promotion; workers receive Section 1 plus
-one mechanism and return evidence in assigned files. No new agents are claimed
-as launched by this rewrite. The current first tests are joint exchange in C1
-and an independent marked-generator obstruction; D-omega remains a distinct
-setting ready for a mechanism that genuinely addresses it.
+one mechanism and return evidence in assigned files. This wave executed
+separate mechanisms and reviewed their frozen proofs; it does not imply
+workers continue after the session. Joint recovery, a marked obstruction,
+and genuinely full-tail control at D-omega remain unresolved.
 
 Each attempt must record: exact claim/cell; established inputs; first gap;
 proposed construction or invariant; falsifier; applicable primary theorem and
@@ -375,9 +438,16 @@ The principal qualitative Stafford38/Global/Symplectic identities are already
 unified at the supported scope; specialised fixed-source statements keep their
 own quantifiers. Their value does not depend on first completing S.
 
-The concurrent combined-witness argument keeps its separate scoped model-audit
-record. This rewrite adds a research decision and a restriction ledger, NOT a
-new mathematical proof, new review of all prior proofs, new test execution,
-Lean build, human-review completion or priority claim. Previous checker totals
-and formal head `5c92c4d014bbe4148e024e345ef73b5fc60767c5` are dated records,
-not fresh verification. The universal simple-ring and prime-TA verdicts remain OPEN.
+The combined-witness argument keeps its earlier scoped model-audit record.
+This wave adds complete written proofs with separate model review of the
+fixed-I induction and module/witness consequences, and the bounded-matrix /
+trace and ordinary source-minimum obstructions. The controller checked the additive exact sequence,
+the primary-author normal-form import, its integral deduction, and the
+regular-anchor representation screen. Categorical inputs retain their prior
+evidence; the entire dossier is not re-certified. Link, source and graph
+checks validate integration, not the universal mathematics.
+
+No new Lean build, human-review completion or priority claim is made.
+Previous checker totals and formal head `5c92c4d014bbe4148e024e345ef73b5fc60767c5`
+are dated records, not fresh verification. The universal simple-ring and
+prime-TA verdicts remain OPEN.

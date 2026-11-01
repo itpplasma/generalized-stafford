@@ -1062,9 +1062,12 @@ unqualified integer domain rank.
 
 **Status/assumptions:** the written direct-quotient theorem requires an
 infinite central field, a regular fixed anchor and finite *integer*
-dimension of its quotient. To deduce one-generator torsion generation
-for **all** finite torsion modules requires that the relevant principal
-quotient hypothesis hold for every regular anchor. The filtered-symbol
+dimension of its quotient. Using that anchor-based producer to deduce
+one-generator torsion generation for **all** finite torsion modules requires
+its principal-quotient hypothesis for every regular anchor. The later
+[fixed-ideal theorem](../docs/fixed-ideal-finite-dimension-2026-11-01.md)
+instead treats each actual torsion module of finite integer dimension,
+without bounding its principal presentations. The filtered-symbol
 producer supplies this for its checked class; intrinsic infinite-centre,
 field crossed-product, semilocal-head and finite-stage producers have
 their own extra conditions. A multi-source finite-dimension result
@@ -1090,3 +1093,35 @@ For a sharp nonprincipal example, see [the explicit Weyl ideal and split resolut
 
 
 **Proof-implication ledger (1 November 2026):** [one-generated torsion versus two-generated ideals](../docs/proof-ledger-generators-2026-11-01.md) contains the full implication diagram, fixed-anchor versus all-anchor assumptions, normalized Goldie-rank bounds, Ore-domain compression calculation, historical two-tail Stafford 3-to-2 distinction, and formal/novelty gates. This cross-reference adds no new theorem and leaves the unrestricted critical-source test open.
+
+## Actual-quotient and integral-obstruction wave — 1 November 2026
+
+The [fixed-I theorem](../docs/fixed-ideal-finite-dimension-2026-11-01.md)
+uses the dossier's explicitly retained finite-stratum and finite-source
+inputs. Its new algebra and module/witness consequences received separate
+model review. The [matrix/trace obstructions](../docs/finite-centre-activation-obstructions-2026-11-01.md)
+have complete algebraic proofs and a different model reviewer. Neither
+package closes unrestricted S or claims external originality.
+
+Primary sources checked for the [integral marked-square note](../docs/integral-marked-obstructions-2026-11-01.md):
+
+- P. M. Cohn, *Free Ideal Rings and Localization in General Rings* (2006),
+  Theorem 1.4.7, printed pp.80--82; one-sided extension p.106;
+  atomicity qualification in Proposition 1.4.12, p.85.
+  [Primary-author book](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/cohnfr.pdf).
+  The 1987 original is [Right Principal Bezout Domains](https://doi.org/10.1112/jlms/s2-35.2.251),
+  JLMS 35, 251--262; its full proof was not retrieved in this pass.
+- P. M. Cohn, *The Rational Hull of a Semifir*, research abstract in
+  [Oberwolfach 18/1986, printed p.4](https://oda.mfo.de/bitstream/handle/mfo/876/full-text.pdf?isAllowed=y&sequence=1).
+  [Full-paper metadata](https://doi.org/10.1112/jlms/s2-35.2.263), JLMS 35 (1987), 263--275.
+
+The additional fullness-length falsifier check examined the author preprint
+of Bovdi--Zabavsky, [Reduction of matrices over simple Ore domains](https://arxiv.org/pdf/1908.04545),
+especially Theorems 2 and 4 and Corollary 1. Conditional theorems about
+n-simple domains are not constructions of a strictly higher-fullness
+Noetherian domain. No admissible counterexample was established by this
+check. Cohn's [On n-simple rings](https://doi.org/10.1007/s00012-005-1908-2),
+Algebra Universalis 53 (2005), 301--305, was accessible only as publisher
+metadata with subscription-restricted text and no substantive abstract.
+Its mathematical content remains uninspected; no absence-of-example claim
+is inferred about that paper or the literature as a whole.

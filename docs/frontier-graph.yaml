@@ -2,7 +2,7 @@ schema_version: 1
 title: Unrestricted affine Stafford frontier
 date: '2026-11-01'
 status_authority: ../PLAN.md
-baseline: ffe7bebf5c874af606373faa14d525c747241926
+baseline: be5adc93f2f8b7c2509b06608d9cc2ff882840f9
 terminal_claim: unrestricted-S
 purpose: >-
   Small dependency slice for the user's unrestricted simple-right-Noetherian
@@ -15,9 +15,11 @@ conventions:
   regular: two-sided regular
   dimension: ordinal Gabriel--Rentschler dimension, not vector-space dimension
 review_boundary: >-
-  Selected algebraic reductions and the combined witness synthesis received
-  scoped model review. Categorical and literature inputs keep their existing
-  evidence. No new Lean verification, human review or unrestricted proof.
+  Selected reductions, the combined witness, the fixed-I theorem and the
+  bounded-matrix/trace and ordinal-minimum obstructions received scoped model review. The controller
+  checked the additive argument and the primary-author normal-form import.
+  Categorical inputs keep their prior evidence. No new Lean or human review,
+  unrestricted proof or terminal counterexample.
 component_inventories:
   - proof-graph.yaml
   - completion-proof-graph-2026-10-31.yaml
@@ -70,6 +72,16 @@ nodes:
       - finite-stratum Gabriel quotient and section theory, as cited in the source
       - escape and good nonzero central pencils
     not_a_dependency_of: unrestricted-S
+  - id: ordinary-minimum-nonattainment
+    kind: proved-method-obstruction
+    statement: A faithful omega-critical torsion quotient over a Noetherian Weyl coefficient domain has attained source minima, each finite or minus infinity, with unattained supremum omega and a rising sequence under regular annihilators.
+    source: ordinal-source-minima-2026-11-01.md
+    location: Sections 4--6
+    depends_on: []
+    additional_inputs:
+      - The Nagata coefficient domain proved in controlled-lifting-frontier.md Section 5.1.
+    excluded_hypotheses: The ring is nonsimple and the rising tails are not full; a better annihilator avoids the rise in this example.
+    not_a_counterexample_to: unrestricted-S
   - id: ideal-exchange-equivalence
     kind: written-equivalence
     statement: S is equivalent to the all-right-ideal source test; by ACC it is also equivalent to strict source exchange at every proper J_H=I+HtR.
@@ -110,3 +122,57 @@ nodes:
     conditional_on: Failure of unrestricted-S.
     counterexample_transfer: Any regular d in J yields a scalar failure at a=t and B=0.
     review: Separate model audit plus controller check of ordered transfer; no existence or nonexistence claim.
+  - id: supported-fixed-ideal
+    kind: supported-scope
+    statement: With infinite centre and finite integer dim(R/I), a regular-containing right ideal I admits I+(x+Ht)R=R for every x and t!=0; finite-dimensional finite torsion modules have prescribed affine generators.
+    source: fixed-ideal-finite-dimension-2026-11-01.md
+    location: Theorems 1 and 2
+    depends_on: [goldie-ore, finite-critical-filtration, affine-extension-recovery]
+    additional_inputs:
+      - finite-stratum Gabriel quotient and section facts
+      - finite-test source selection and infinite-central-field ordinary pencils
+    mechanism: Keep I fixed in both calls; fb in I and lambda gb=(f+lambda g)b-fb force I+gbR inside the new source ideal.
+    not_a_dependency_of: unrestricted-S
+    review: Complete frozen argument separately model-reviewed at the stated retained-input scope.
+  - id: nonfinite-critical-witness
+    kind: reviewed-conditional-corollary
+    statement: An infinite-centre scalar failure admits a countable infinite-centre ring and critical witness K of countable nonfinite ordinal dimension.
+    source: fixed-ideal-finite-dimension-2026-11-01.md
+    location: Section 3
+    depends_on: [countable-reflection, combined-counterexample, supported-fixed-ideal]
+    conditional_on: Failure over a ring with infinite centre.
+    mechanism: Seed countable reflection with infinitely many central elements, then construct the critical witness inside the reflected ring.
+    does_not_assert: Preservation of dimension or criticality on restriction of the original module.
+  - id: bounded-central-matrix-obstruction
+    kind: proved-method-obstruction
+    statement: For every finite field and prescribed bound b, valid finite-length auxiliary data defeat every central matrix pencil of every size at most b, although another source solves the scalar input.
+    source: finite-centre-activation-obstructions-2026-11-01.md
+    location: Section 1
+    depends_on: []
+    not_a_counterexample_to: unrestricted-S
+  - id: linear-scalar-descent-obstruction
+    kind: proved-method-obstruction
+    statement: The same family has an actually good finite-extension source with no good coefficientwise linear projection; separate conjugate certificates need not have a common cofactor.
+    source: finite-centre-activation-obstructions-2026-11-01.md
+    location: Sections 2 and 3
+    depends_on: [bounded-central-matrix-obstruction]
+    positive_conditional_lemma: A simultaneous cofactor permits weighted-trace descent with the full affine marks.
+    not_a_counterexample_to: unrestricted-S
+  - id: additive-torsion-blindness
+    kind: proved-method-obstruction
+    statement: The exact sequence 0 -> R/dR -> R/d^2R -> R/dR -> 0 makes the unmarked principal square have the same additive invariant as cyclic R/d^2R in the actual torsion category.
+    source: integral-marked-obstructions-2026-11-01.md
+    location: Section 1
+    depends_on: [goldie-ore]
+    scope: Invariants additive on short exact sequences and forgetting source data.
+    not_a_counterexample_to: unrestricted-S
+  - id: one-sided-principal-unmarked
+    kind: imported-theorem-deduction
+    statement: Simple right principal Bezout domains have cyclic unmarked principal squares, by Cohn's one-sided normal form and simplicity.
+    source: integral-marked-obstructions-2026-11-01.md
+    location: Sections 2 and 3
+    depends_on: []
+    additional_inputs:
+      - Cohn 2006 Theorem 1.4.7 and its one-sided extension on printed page 106, attributed to Cohn 1987.
+    open_construction: For T=[[d,Bd],[0,ad]], normal form does not give a unit first coefficient in the first left row.
+    not_a_dependency_of: unrestricted-S
