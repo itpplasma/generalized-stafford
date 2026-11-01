@@ -387,3 +387,16 @@ tasks:
     allowed_files: [docs/lane-W6-H-*.md]
     accept: Proof or exact obstruction.
     budget: one wave
+  - id: W6-P-polygon
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited: CF-37 reduction to (Fin), CF-38 C1-side obstruction; follow-ups W7-P1 (Fin), W7-P2 (C2 finite length)"
+    packet: docs/lane-W5-A-window-theorem.md
+    mechanism: 2-dimensional Newton polygons.
+    inputs: [lane-W5-A-window-theorem.md]
+    allowed_files: [docs/lane-W6-P-*.md]
+    accept: Proof or exact obstruction.
+    budget: one wave

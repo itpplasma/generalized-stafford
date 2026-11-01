@@ -110,6 +110,8 @@ Hypothesis entry points of the core (PLAN Section 2): **E1** infinite centre,
 | CF-34 | Finitely many maximal submodules meeting the marked coset imply S (Neumann coset-cover lemma plus escape) | PROVED-POSITIVE | Any centre; overlaps, not subsumed by, PR-9; a counterexample needs infinitely many such directions; MR | [W4-B](lane-W4-B-galois-descent.md) |
 | CF-35 | R ⊗_k L Morita equivalent to the centralizer C_R(L) of a degree-n subfield L; K[t^±;Frob] ⊗ F_{q^n} ≅ M_n(K[t^{±n};Frob^n]) | PROVED-POSITIVE | Tool; R_P has no internal F_{p^n}, so scalar extension creates no rank room there; MR | [W4-B](lane-W4-B-galois-descent.md) |
 | CF-36 | Property (B') as a necessary condition for S | PROVED-OBSTRUCTION | (B') fails at A/(z-c0)A for c0 in F_p^x although S holds (W3 Cor. 5); false for general c0 (Prop. E scope repair); MR | [horizontal anchors](lane-W6-H-horizontal-anchors.md) |
+| CF-37 | Rank rigidity for 2-dimensional Newton polygons in R_P: a submodule of A/dA of intermediate rank forces NP(d) = P1 + P2 (lattice Minkowski sum); for indecomposable polygons every nonzero submodule is cofinite (M simple or 1-critical) and (Fin) => (B') => S | CONDITIONAL | On (Fin): finitely many submodules of each bounded codimension; Dieudonné determinant over a skew Euclidean ring; MR | [polygon anchors](lane-W6-P-polygon-anchors.md) |
+| CF-38 | Finite-length transfer through chart C1 for d = 1+w+z | PROVED-OBSTRUCTION | A/dA has infinite length (strictly decreasing chain from a closed point of the curve d = 0); only the C2 side remains for the transfer; MR | [polygon anchors](lane-W6-P-polygon-anchors.md) |
 
 ### B3. Removing E2 (transfinite delta, D-inf; first test delta=omega)
 
