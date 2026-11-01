@@ -24,7 +24,8 @@ tasks:
     rung: G0
     mode: INTEGRATE
     role: controller
-    status: ready
+    status: done
+    outcome: local sources only (Stafford originals absent, arXiv blocked); T2 is an open conjecture (Caro-Levcovitz 2010); best general bound n+1 for Kdim n; nothing matching Theorem A found; follow-ups recorded in literature/SOURCES.md
     packet: PLAN.md#1-goal-ladder
     mechanism: >-
       Primary-source audit of whether Theorem A or its module corollaries
@@ -42,8 +43,7 @@ tasks:
     rung: G0
     mode: INTEGRATE
     role: controller
-    status: blocked
-    blocked_by: [L0-prior-art]
+    status: ready
     packet: PLAN.md#2-the-core-proof-and-where-each-hypothesis-enters
     mechanism: >-
       Minimize dependencies of Theorem A into one statement and one proof:
@@ -144,7 +144,8 @@ tasks:
     rung: G3
     mode: REVIEW
     role: reviewer
-    status: ready
+    status: done
+    outcome: proof-audit PASS, no first bad bridge; Kropholler-Lorensen input not re-read (proxy); Section 6 example claims not reviewed
     packet: docs/centrally-finite-division-mixing-2026-11-01.md
     mechanism: Independent proof-audit of the frozen centrally finite division crossed-product note.
     inputs: [centrally-finite-division-mixing-2026-11-01.md, ../research/check_division_coefficient_mixing.py]

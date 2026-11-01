@@ -1125,3 +1125,31 @@ Algebra Universalis 53 (2005), 301--305, was accessible only as publisher
 metadata with subscription-restricted text and no substantive abstract.
 Its mathematical content remains uninspected; no absence-of-example claim
 is inferred about that paper or the literature as a whole.
+
+## Prior-art pass for Theorem A (1 November 2026, wave 1, task L0-prior-art)
+
+Scope: local copies only (Bellamy arXiv extraction, Caro--Levcovitz arXiv
+PDF, Quadrat--Robertz INRIA report, the Global Stafford provenance audit).
+Stafford's 1976--1985 papers were not available in the container and arXiv
+was blocked by the network policy, so this is not a completed audit.
+
+- Caro--Levcovitz, arXiv:1005.4427v1, abstract: two-generation of one-sided
+  ideals in every noncommutative Noetherian simple ring is stated as a
+  conjecture, without attribution; their Theorem 5.2 proves it for
+  differential operators over formal and convergent Laurent-series fields.
+- Bellamy (arXiv 2510.19344, Cor. 2.5, citing Stafford 1976 Cor. 1.5): a
+  simple right Noetherian ring of Krull dimension n has n+1-generated right
+  ideals. Conjecture 3.4 (torsion cyclicity) is recorded as open for A_n.
+- Quadrat--Robertz (Def. 3, Lemma 4, Theorem 3, from Coutinho--Holland or
+  Stafford as cited there): very simple domains have two-generated finitely
+  generated left ideals; simple Noetherian rings of Krull dimension 1 are very
+  simple. This is a calibration case of Theorem A at Kdim R = 1.
+- Search summary only, not read: Bell, PAMS 137 (2009), arXiv:0712.3794,
+  recalls two-generation for simple Noetherian algebras of Krull dimension 1.
+
+Classification: no read source states Theorem A (infinite centre and
+Kdim R <= omega giving cyclic torsion modules and two-generated right ideals),
+and the general two-generator statement appears only as a conjecture. This
+absence is not an originality claim. Open follow-ups: read Stafford 1976 and
+1977 directly (left/right dimension hypotheses), locate the first statement of
+the general two-generator conjecture, verify Bell 2009.
