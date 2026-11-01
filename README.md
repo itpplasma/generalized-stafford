@@ -2,6 +2,12 @@
 
 Private research dossier on scalar compression, module generation, splitting and cancellation. [PLAN.md](PLAN.md) is the sole live status authority. The [completion audit](docs/completion-audit-2026-10-31.md) distinguishes new written deductions, exact finite certificates, inherited hypotheses and genuinely unresolved targets.
 
+## Generator counts and 1 November 2026 status
+
+The object matters: Stafford (1978) proved **at most two generators for Weyl right ideals** and **at most two for finitely generated torsion modules**. In the supported all-anchor same-divisor classes, finitely generated Goldie-torsion modules are instead **cyclic (one generator)**; right ideals remain **at most two-generated**, and explicit nonprincipal ideals show this is sharp. The original 1978 Theorem 3.1 is itself a more precise three-to-two reduction with two prescribed right tails, not the later same-divisor conjecture. See [the exact historical statement, assumption matrix and corollaries](docs/generator-boundary-status-2026-11-01.md) and [the primary-source ledger](literature/SOURCES.md).
+
+**Verification and scope:** the unrestricted affine identity for every simple right Noetherian ring is neither proved nor disproved in this dossier. The short abstract written proof requires an infinite central field and finite integer dimension of the chosen regular-anchor quotient; other positive classes have their own hypotheses. Core filtered endpoints have Lean counterparts, but all broader written claims and human review remain separately scoped in [PLAN.md](PLAN.md).
+
 ## Main theorem packages
 
 **A shorter abstract theorem.** [The complete direct-quotient proof](docs/direct-quotient-descent-2026-10-31.md) gives the same-divisor identity for simple right Noetherian rings over an infinite central field, with regular anchor, any nonzero affine tail, and finite integer dimension of the anchor quotient. Its descent needs only ordinary pencils and the auxiliary quotient; no colon comparison is required. No filtration is needed in this abstract statement. [Centrally finite actual symbols of finite dimension](docs/core-audit-2026-10-31.md) verify the hypotheses even with nilpotents or zero divisors, covering simple quotients of enveloping algebras of finite-dimensional Lie algebras over an infinite field. If R/dR has finite integer dimension for EVERY regular nonunit d, the sharp generation consumer gives `ceil(rho(M)) <= mu(M) <= floor(rho(M))+1` for finitely generated M, in normalized Goldie rank. Anchor regularity remains necessary.
