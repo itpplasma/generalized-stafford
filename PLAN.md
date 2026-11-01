@@ -187,7 +187,9 @@ class-N ring R_P (centre F_p, Kdim <= 4, no faithful presentation) is the
 designated testbed for P-C1 and for falsification. Wave 3 ([two charts](docs/lane-W3-A-two-charts.md),
 audited) proves S in R_P for all a, B at every chart-filtered anchor, including
 d = u+1 where R/dR has infinite head; what remains in R_P is G on doubly
-torsion-free residues, model case d = w-1.
+torsion-free residues. Wave 4 ([w-anchors](docs/lane-W4-A-w-anchors.md),
+audited) proves S at d = w-kappa for all a, B, including that model case; the
+remaining step is Lemma Z for a general doubly torsion-free module (Z-gen).
 
 ## 6. Gates
 

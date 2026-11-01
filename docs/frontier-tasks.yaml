@@ -335,3 +335,16 @@ tasks:
     allowed_files: [docs/lane-W4-B-*.md]
     accept: Proof or exact obstruction.
     budget: one wave
+  - id: W4-A-doubly-torsion-free
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS (S5 repair applied): PR-27 S at w-anchors of R_P; next W5-A (Z-gen)"
+    packet: docs/lane-W3-A-two-charts.md
+    mechanism: Doubly torsion-free residue, model d = w-1.
+    inputs: [lane-W3-A-two-charts.md]
+    allowed_files: [docs/lane-W4-A-*.md]
+    accept: Proof or exact obstruction.
+    budget: one wave
