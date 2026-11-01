@@ -348,3 +348,16 @@ tasks:
     allowed_files: [docs/lane-W4-A-*.md]
     accept: Proof or exact obstruction.
     budget: one wave
+  - id: W5-A-Zgen
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS with repairs: PR-28 window theorem, PR-29 finiteness tool; open (H), (P) in lanes W6-H, W6-P"
+    packet: docs/lane-W4-A-w-anchors.md
+    mechanism: Lemma Z for general doubly torsion-free modules.
+    inputs: [lane-W4-A-w-anchors.md]
+    allowed_files: [docs/lane-W5-A-*.md]
+    accept: Proof or exact obstruction.
+    budget: one wave

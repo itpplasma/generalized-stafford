@@ -189,7 +189,10 @@ audited) proves S in R_P for all a, B at every chart-filtered anchor, including
 d = u+1 where R/dR has infinite head; what remains in R_P is G on doubly
 torsion-free residues. Wave 4 ([w-anchors](docs/lane-W4-A-w-anchors.md),
 audited) proves S at d = w-kappa for all a, B, including that model case; the
-remaining step is Lemma Z for a general doubly torsion-free module (Z-gen).
+remaining step was Lemma Z in general; the audited [window theorem](docs/lane-W5-A-window-theorem.md)
+proves S at every anchor supported on a non-horizontal line and whenever the chart
+module is simple. Open in R_P: horizontal supports (H) and 2-dimensional Newton
+polygons (P), lanes W6-H and W6-P.
 
 ## 6. Gates
 
