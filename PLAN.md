@@ -592,3 +592,36 @@ Bass/Serre, and the constructive Stafford literature. Classical corollaries
 are not independent discoveries. No publication or public release is
 authorized by this status update.
 
+
+
+## 7. Generator-count comparison and evidence boundary (1 November 2026)
+
+The consolidated explanation and exact assumption matrix is
+[Generator bounds, hypotheses, and Stafford priority](docs/generator-boundary-status-2026-11-01.md).
+The [source ledger](literature/SOURCES.md) records the corresponding
+Stafford 1978 / Bellamy 2026 / general-simple-Noetherian comparison, and
+[the completion audit](docs/completion-audit-2026-10-31.md) has a dated
+status addendum. This is a documentation-only clarification, not a new
+producer, resolution or proof promotion.
+
+**Keep the objects distinct.** Stafford 1978 proved at most two
+generators for right ideals and finitely generated torsion modules over
+Weyl algebras. Stafford's Conjecture 3.8 is the stronger same-divisor
+identity. In our supported all-anchor classes, *nonzero finitely
+generated Goldie-torsion right modules are cyclic (one generator)*,
+whereas right ideals are *at most two-generated*, not generally principal.
+Rank-r right Ore-domain modules obey r <= mu(M) <= r+1; the simple Goldie
+non-domain statement instead uses normalized Goldie rank. Splitting,
+cancellation, K0 and K1 corollaries require their separately stated
+bilateral/left/opposite hypotheses.
+
+**Do not remove extra assumptions implicitly.** The short abstract
+fixed-anchor proof needs a simple right Noetherian ring over an infinite
+central field and a regular d with finite integer dimension of R/dR.
+The broader filtered, intrinsic, crossed-product, semilocal-head and
+finite-stage producers have their own hypotheses and evidence. The
+filtered domain-symbol core and certain finite-deviation endpoints have
+formal counterparts, not all written variants. Unrestricted U1/C1, the
+critical-source test and unrestricted torsion cyclicity remain unresolved.
+The literature comparison does not treat the historical Weyl
+two-generator corollaries as new discoveries.

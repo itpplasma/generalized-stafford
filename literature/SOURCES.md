@@ -1035,3 +1035,45 @@ The countable-reflection note is a direct witness-closure construction in
 the style of elementary-substructure arguments. Its precise simple and TA
 applications are proved there; no originality of the general closure
 method is claimed.
+
+
+## Stafford generator counts and present proof scope — checked 1 November 2026
+
+**Primary historical comparison (specific claims and sources, not a
+claim of exhaustive priority search):**
+
+| Source | Exact result relevant here | Implication / limit |
+| --- | --- | --- |
+| J. T. Stafford, *Module Structure of Weyl Algebras*, JLMS 18 (1978), Theorems 3.1, 3.7, 3.9, Conjecture 3.8; https://doi.org/10.1112/jlms/s2-18.3.429 | Two generators for Weyl one-sided ideals, two for finitely generated torsion modules; conjectural same-divisor source A_n=dA_n+FdA_n. | The 1978 theorems do **not** claim arbitrary torsion cyclicity; 3.8 is stronger than that cyclicity statement. |
+| G. Bellamy, *Module structure of Weyl algebras*, JLMS 113 (2026), Section 3; https://doi.org/10.1112/jlms.70373 | Explicitly distinguishes 1978 Theorem 3.7 two-generator torsion bound, the cyclicity conjecture, and slightly stronger original 3.8. | Its historical open status predates the project's later formal release; cite it for comparison, not as an audit of that later proof. |
+| N. Caro and D. Levcovitz, *On a theorem of Stafford* (2010); https://arxiv.org/abs/1005.4427 | Records the two-generator ideal conjecture for noncommutative simple Noetherian rings. | The unrestricted project target (prescribed torsion compression) would be stronger; it is not settled by the recorded partial producers. |
+| itpplasma/stafford38-formal, README and verification records; https://github.com/itpplasma/stafford38-formal | Reports Lean proof of the ordered same-divisor statement for Weyl A_n(k) in characteristic 0; fixed-source variant separately scoped. | Human paper-to-Lean comparison remains an independent gate. Do not cite Stafford 1978 as proving 3.8. |
+| itpplasma/generalized-stafford-formal, README / PLAN; https://github.com/itpplasma/generalized-stafford-formal | Formal endpoints for simple filtered algebras over infinite central fields with commutative Noetherian domain symbols of finite Krull dimension, plus scoped finite-deviation anchored results. | The broader central-finite, intrinsic, matrix residue, crossed product and unrestricted claims are **not** thereby formalized. |
+
+**Current mathematical consumer, distinguished from the producer:** the
+written compact-corollaries proof shows S1 for a right Ore domain implies
+cyclicity of every finite torsion module (mu=1); every finite right ideal
+has at most two generators, and a general rank-r finite module has
+r <= mu <= r+1, with two-relation presentations under finite
+presentation. Splitting, K0 cancellation and other outputs have distinct
+left Ore / opposite S1 hypotheses. In non-domain simple right Goldie
+rings, the written rank bound uses normalized Goldie rank, not an
+unqualified integer domain rank.
+
+**Status/assumptions:** the written direct-quotient theorem requires an
+infinite central field, a regular fixed anchor and finite *integer*
+dimension of its quotient. To deduce one-generator torsion generation
+for **all** finite torsion modules requires that the relevant principal
+quotient hypothesis hold for every regular anchor. The filtered-symbol
+producer supplies this for its checked class; intrinsic infinite-centre,
+field crossed-product, semilocal-head and finite-stage producers have
+their own extra conditions. A multi-source finite-dimension result
+without a central-field assumption is NOT a one-source theorem.
+
+**Still missing:** the universal cyclic-critical source test and
+unrestricted exact affine compression in arbitrary simple right
+Noetherian rings. Neither proof nor target counterexample has been
+committed. See [generator boundary status](../docs/generator-boundary-status-2026-11-01.md),
+[completion audit](../docs/completion-audit-2026-10-31.md) and the live
+[PLAN](../PLAN.md). These notes add no new historical priority,
+human review, Lean build or theorem.

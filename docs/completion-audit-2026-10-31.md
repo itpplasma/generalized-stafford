@@ -256,3 +256,32 @@ noncentral marked comparison remain open. Unconditional gluing at locally
 minimal marked width is false. No new Lean build, human-review completion,
 historical-priority claim or public release follows from this pass.
 
+
+
+## 9. Generator-count and provenance clarification (1 November 2026)
+
+This documentation-only addendum checks historical statements against
+Stafford (1978) and Bellamy (2026), and cross-checks the current
+README/PLAN scope of stafford38-formal and generalized-stafford-formal.
+Detailed source and hypothesis matrices appear in
+[generator boundary status](generator-boundary-status-2026-11-01.md)
+and [the ledger](../literature/SOURCES.md).
+
+- Historical Weyl theorems: at most two generators for one-sided ideals
+  and for finite torsion modules. Stafford 3.8 itself was the *stronger
+  conjecture*, not a theorem in 1978.
+- Current supported all-anchor S1 classes: **one** generator for nonzero
+  finite Goldie-torsion modules, **at most two** for right ideals. This
+  is not a claim that every right ideal is principal. Other rank and
+  K-theory consequences have additional explicit one-/two-sided Ore,
+  opposite S1, projectivity and finite-presentation assumptions.
+- Written abstract fixed-anchor theorem: infinite central field plus
+  finite integer quotient dimension and regular d; full generation
+  bounds need the all-regular-anchor condition. Formal filtered core
+  and selected finite-deviation endpoints do not certify every
+  written extension.
+- Unrestricted arbitrary simple right Noetherian torsion cyclicity,
+  affine same-divisor identity and prime TA remain **open within
+  this programme**. Latest literature and monoform attempts are
+  conditional/negative-control results, not a resolution. No new
+  verification, priority or expert-review gate is promoted.
