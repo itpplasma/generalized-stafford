@@ -199,7 +199,9 @@ module is simple. Open in R_P: horizontal supports (H) and 2-dimensional Newton
 polygons (P). The audited [horizontal-anchor note](docs/lane-W6-H-horizontal-anchors.md)
 and the [periodic-constancy theorem](docs/lane-W7-H-periodic-constant.md) settle
 ALL horizontal anchors. The only open anchors of R_P are those with 2-dimensional
-Newton polygons, e.g. 1+w+z, reduced to (Fin) or C2-side finite length (W7-P1, W7-P2).
+Newton polygons; the audited [chart-C2 note](docs/lane-W7-P2-chart-C2-simple.md) settles
+class 𝒮 including 1+w+z. Open in R_P: anchors with a non-unit w-end or w-length >= 2
+in chart C2 (W8-P).
 
 ## 6. Gates
 

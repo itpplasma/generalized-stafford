@@ -426,3 +426,16 @@ tasks:
     allowed_files: [docs/lane-W6-T-*.md]
     accept: Proof or obstruction.
     budget: one wave
+  - id: W7-P2-C2-finite-length
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS (R1-R3): PR-34, PR-35; S at 1+w+z; next W8-P"
+    packet: docs/lane-W6-P-polygon-anchors.md
+    mechanism: C2-side finite length.
+    inputs: [lane-W6-P-polygon-anchors.md]
+    allowed_files: [docs/lane-W7-P2-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
