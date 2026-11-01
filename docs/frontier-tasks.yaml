@@ -218,7 +218,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: "audited: DI-28 stratified reduction, DI-29/DI-30 obstructions, DI-31 conditional class; DI-27 open with corrected quantifier"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-Dω
     mechanism: >-

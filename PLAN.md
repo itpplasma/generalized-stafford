@@ -131,7 +131,9 @@ FIRST GAP ([bilateral merge](docs/bilateral-merge-2026-11-01.md), audited):
 for gamma-critical R/I (gamma >= omega) and EVERY source f with residual
 e >= 0, some g in Rt with dim R/Q_inf(f,g) <= e and dim R/(Q_inf+fR) < e;
 sufficient: dim R/(J+gR) < e and dim R/((I:f)+(I:g)) < e jointly (colon
-transversality). Equivalent to the least uniform level being -1. Merging a
+transversality). Sharpened ([colon transversality](docs/colon-transversality-2026-11-01.md),
+audited): only the top stratum X^{>e} matters, and an ALGEBRAIC induced
+endomorphism suffices; a counterexample needs it transcendental for every good g. Equivalent to the least uniform level being -1. Merging a
 fixed-I source on I+fR is refuted (DI-22); the one-merge residual is
 coker(1+lambda phi) (DI-26). FALSIFIER: an infinite-centre
 simple ring whose optimal residual dimensions have unattained supremum omega
