@@ -8,3 +8,9 @@ __pycache__/
 /literature/pdfs/
 /literature/text/
 /literature/local-manifest.json
+/docs/manuscript/*.pdf
+/docs/manuscript/*.aux
+/docs/manuscript/*.log
+/docs/manuscript/*.bbl
+/docs/manuscript/*.blg
+/docs/manuscript/*.out
