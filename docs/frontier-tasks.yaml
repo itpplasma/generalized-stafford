@@ -245,3 +245,63 @@ tasks:
     allowed_files: [docs/lane-L1b-*.md]
     accept: Proof of FS or exact obstruction.
     budget: one wave
+  - id: W3-A-classN-proof
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: docs/lane-L4-rp-candidate.md
+    mechanism: "Prove S in the class-N ring R_P (and class N) using T-centrality of K, the w-1 anchor reduction (CF-28) and Lemma C."
+    inputs: [lane-L4-rp-candidate.md, core-theorem.md, finite-centre-interface-2026-11-01.md]
+    allowed_files: [docs/lane-W3-A-classN-proof-*.md, research/lane_W3_A_classN_proof_*]
+    accept: Complete proof at stated scope, exact obstruction, or (for P) a compiled draft; independent review before promotion.
+    budget: one wave
+  - id: W3-B-RP-solver
+    lane: L4
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: running
+    packet: docs/lane-L4-rp-candidate.md
+    mechanism: "Exact sparse solver deciding the 22 open R_P grid inputs with independently checked certificates; search H-dependent module families for an all-H obstruction."
+    inputs: [lane-L4-rp-candidate.md]
+    allowed_files: [docs/lane-W3-B-RP-solver-*.md, research/lane_W3_B_RP_solver_*]
+    accept: Complete proof at stated scope, exact obstruction, or (for P) a compiled draft; independent review before promotion.
+    budget: one wave
+  - id: W3-C-Dinf-uncountable
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#4-frozen-frontier-packets
+    mechanism: "Countable-dimensional algebras over uncountable central fields: all but countably many lambda satisfy the top-stratum cokernel condition; then remove hypotheses by countable reflection, base change to k(S) and specialization."
+    inputs: [colon-transversality-2026-11-01.md, bilateral-merge-2026-11-01.md, countable-counterexample-reflection-2026-10-31.md]
+    allowed_files: [docs/lane-W3-C-Dinf-uncountable-*.md, research/lane_W3_C_Dinf_uncountable_*]
+    accept: Complete proof at stated scope, exact obstruction, or (for P) a compiled draft; independent review before promotion.
+    budget: one wave
+  - id: W3-D-G2-universal
+    lane: L3
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#4-frozen-frontier-packets
+    mechanism: "Universal cyclicity or dimension-free two-generation of torsion modules (any centre, any ordinal), via dimension-drop with absorption, fullness/rank counting, or system U."
+    inputs: [unmarked-cyclicity-2026-11-01.md, source-retaining-compression-2026-11-01.md]
+    allowed_files: [docs/lane-W3-D-G2-universal-*.md, research/lane_W3_D_G2_universal_*]
+    accept: Complete proof at stated scope, exact obstruction, or (for P) a compiled draft; independent review before promotion.
+    budget: one wave
+  - id: W3-P-paper-draft
+    lane: L0
+    rung: G0
+    mode: INTEGRATE
+    role: controller
+    status: running
+    packet: docs/core-theorem.md
+    mechanism: "LaTeX manuscript draft of Theorem A, corollaries, the k-slot bound, applications, sharpness and attribution."
+    inputs: [core-theorem.md, transfinite-descent-2026-11-01.md]
+    allowed_files: [docs/lane-W3-P-paper-draft-*.md, research/lane_W3_P_paper_draft_*]
+    accept: Complete proof at stated scope, exact obstruction, or (for P) a compiled draft; independent review before promotion.
+    budget: one wave
