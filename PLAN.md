@@ -1,6 +1,6 @@
 # Generalized Stafford: live research state
 
-Updated: 31 October 2026. Private research; work on `main`.
+Updated: 1 November 2026 (generator-count audit). Private research; work on `main`.
 
 This is the sole live status authority. The preceding full plan is preserved byte-for-byte in [the 31 October archive](PLAN.history-through-2026-10-31-corollary-planning.md), original blob `44d9024b17dc649cf71636553f1a0d3e8bbe2566`. The earlier [21 October archive](PLAN.history-through-2026-10-21.md) is also retained. Archives and dated execution reports are evidence, not alternative live frontiers. No proof source, original Stafford repository, formal repository, or publication artifact was replaced by this consolidation.
 
@@ -624,4 +624,11 @@ filtered domain-symbol core and certain finite-deviation endpoints have
 formal counterparts, not all written variants. Unrestricted U1/C1, the
 critical-source test and unrestricted torsion cyclicity remain unresolved.
 The literature comparison does not treat the historical Weyl
-two-generator corollaries as new discoveries.
+two-generator corollaries as new discoveries. Specifically, Stafford 1978
+Theorem 3.1 already gives a prescribed-two-tail three-to-two right-ideal
+reduction, not just the numerical bound mu(I)<=2. This is distinct from
+Stafford Conjecture 3.8's later one-source same-divisor property; the
+one-generator improvement concerns finite torsion modules, not every ideal.
+The exact statement, hypotheses and priority notes are cross-checked in
+[the generator comparison](docs/generator-boundary-status-2026-11-01.md)
+and [the literature ledger](literature/SOURCES.md).
