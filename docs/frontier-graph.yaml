@@ -1,12 +1,15 @@
 schema_version: 1
-title: Unrestricted affine Stafford frontier
+title: Generalized Stafford ladder and unrestricted frontier
 date: '2026-11-01'
 status_authority: ../PLAN.md
-baseline: be5adc93f2f8b7c2509b06608d9cc2ff882840f9
+baseline: 1efa52c9d203c264c26ddc98e205030a5ac638e9
+previous_baseline: be5adc93f2f8b7c2509b06608d9cc2ff882840f9
+task_record: frontier-tasks.yaml
+idea_ledger: idea-ledger.md
 terminal_claim: unrestricted-S
 purpose: >-
-  Small dependency slice for the user's unrestricted simple-right-Noetherian
-  target. An OPEN equivalent formulation is not an established premise.
+  Small dependency slice for the goal ladder G0 (Theorem A) < G1 (two
+  generators) < G2 (universal torsion cyclicity) < G3 (unrestricted S). An OPEN equivalent formulation is not an established premise.
   Alternative equivalences and conditional counterexample reductions are
   distinguished from the forward proof dependencies below.
 conventions:
@@ -53,14 +56,14 @@ nodes:
     kind: open
     statement: For proper right I containing a regular element, with R/I nonzero critical, every t!=0 admits H with I+HtR=R.
     source: ../PLAN.md
-    location: Section 1, FIRST GAP C
+    location: Section 4, packet P-S, FIRST GAP C
     equivalent_to: unrestricted-S
     depends_on: []
   - id: unrestricted-S
     kind: open
     statement: For every simple right Noetherian R, regular d, nonzero a and arbitrary B, there are H,U,V with 1=dU+(B+Ha)dV.
     source: ../PLAN.md
-    location: Section 1, TERMINAL CLAIM S
+    location: Section 1 rung G3 and Section 4 packet P-S
     depends_on: [critical-equivalence, critical-source]
   - id: supported-direct-quotient
     kind: supported-scope
@@ -176,3 +179,70 @@ nodes:
       - Cohn 2006 Theorem 1.4.7 and its one-sided extension on printed page 106, attributed to Cohn 1987.
     open_construction: For T=[[d,Bd],[0,ad]], normal form does not give a unit first coefficient in the first left row.
     not_a_dependency_of: unrestricted-S
+  - id: theorem-A
+    kind: supported-scope
+    rung: G0
+    statement: Infinite centre and Kdim R <= omega give the affine identity at every regular d, cyclic finite Goldie-torsion modules with prescribed affine source, and at most two-generated right ideals.
+    source: core-audit-2026-10-31.md
+    location: Kdim R <= omega corollary; module consequences in generator-boundary-status-2026-11-01.md Section 3 and prime-affine-generation.md
+    depends_on: [supported-direct-quotient, supported-fixed-ideal]
+    hypothesis_entry_points:
+      E1: infinite centre, used for a nonzero central good pencil parameter in the descent inclusion
+      E2: finite delta, used to terminate the two-call count
+    review: Written; scoped model reviews of components; Lean for domains with finite deviation only.
+  - id: two-generator-G1
+    kind: open
+    rung: G1
+    statement: Every right ideal of every simple right Noetherian ring is two-generated.
+    source: ../PLAN.md
+    location: Section 1
+    depends_on: [torsion-cyclicity-G2]
+    dependency_scope: G2 implies G1 for domains; the non-domain implication is task T-G2-G1.
+  - id: torsion-cyclicity-G2
+    kind: open
+    rung: G2
+    statement: Every finite Goldie-torsion module over every simple right Noetherian ring is cyclic.
+    source: ../PLAN.md
+    location: Section 1 and packet P-G2
+    depends_on: [unrestricted-S]
+    dependency_scope: S implies G2 (sufficient, not necessary); a direct unmarked route is lane L3.
+  - id: asymptotic-rank
+    kind: supported-scope
+    statement: For every simple right Noetherian R and finite M, lim mu(M^n)/n equals normalized Goldie rank; prescribed affine sources have zero asymptotic width.
+    source: source-retaining-compression-2026-11-01.md
+    location: Sections 3--4
+    depends_on: [goldie-ore]
+    additional_inputs:
+      - Stafford cyclic dimension-drop lemma, ordinal form, Jaikin-Zapirain--Lopez-Alvarez arXiv:2012.15844 Lemma 4.1
+    not_a_dependency_of: unrestricted-S
+    review: Independent model audit; no Lean or human review.
+  - id: tensor-source-recovery
+    kind: supported-scope
+    statement: For R=A tensor_k B with B simple non-Artinian and M=U tensor S, U I(t)=U iff every affine set c+Mt contains an actual cyclic generator; no centre or dimension bound.
+    source: source-retaining-compression-2026-11-01.md
+    location: Section 1, Theorem T
+    depends_on: []
+    open_construction: An actual tensor decomposition of an arbitrary critical torsion module is not supplied.
+    not_a_dependency_of: unrestricted-S
+  - id: centrally-finite-division-crossed-products
+    kind: supported-scope
+    statement: The affine identity holds for D*G with D finite over Z(D), faithful G-action on Z(D), R right Noetherian (or G amenable); any centre.
+    source: centrally-finite-division-mixing-2026-11-01.md
+    location: main theorem and Sections 8--9
+    depends_on: []
+    review: SELF-AUDIT only; independent review is task L5-division-review.
+    not_a_dependency_of: unrestricted-S
+  - id: numerical-state-obstruction
+    kind: proved-method-obstruction
+    statement: Every normalized additive monotone real state on W(R) equals Goldie rank, so no such state detects the marked obstruction; the integral order still does.
+    source: source-retaining-compression-2026-11-01.md
+    location: Sections 3.3--5
+    depends_on: [asymptotic-rank]
+    not_a_counterexample_to: unrestricted-S
+  - id: norm-fold-obstruction
+    kind: proved-method-obstruction
+    statement: In an explicit simple Noetherian ring with centre F_2, a good source can have a bad conjugate-product norm.
+    source: source-retaining-compression-2026-11-01.md
+    location: Section 6.2
+    depends_on: []
+    not_a_counterexample_to: unrestricted-S

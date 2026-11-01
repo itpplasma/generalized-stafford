@@ -1,0 +1,171 @@
+schema_version: 1
+title: Generalized Stafford machine task record
+status_authority: ../PLAN.md
+idea_ledger: idea-ledger.md
+claim_graph: frontier-graph.yaml
+workflow:
+  skill: https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md
+  review_skill: https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md
+  pinned_revision: b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b
+# Vocabulary (checked by research/check_frontier_state.py):
+#   mode:   DISCOVER | FALSIFY | REPAIR | REVIEW | INTEGRATE
+#   status: ready | running | blocked | done | retired
+#   role:   creative | falsifier | reviewer | implementer | controller
+# Paths: `packet` is repo-relative (optionally with #anchor) unless it names a
+# docs/ note; `inputs` are relative to docs/ (or URLs); `allowed_files` are
+# repo-relative globs.
+# A lane is one mechanism. A worker receives only `packet` (a PLAN.md section
+# anchor) plus `mechanism`, `inputs` and `accept`; it returns a cycle record
+# (AGENTS.md) and edits only `allowed_files`. The controller alone edits
+# PLAN.md, this file, the idea ledger and the frontier graph.
+tasks:
+  - id: L0-prior-art
+    lane: L0
+    rung: G0
+    mode: INTEGRATE
+    role: controller
+    status: ready
+    packet: PLAN.md#1-goal-ladder
+    mechanism: >-
+      Primary-source audit of whether Theorem A or its module corollaries
+      (dimension-free cyclic torsion, two-generated right ideals for simple
+      right Noetherian rings with infinite centre and Kdim R <= omega) appear
+      in Stafford 1976-1985, Coutinho-Holland 1988, Caro-Levcovitz 2010,
+      Caro-Tuesta-Levcovitz 2020, Jaikin-Zapirain-Lopez-Alvarez 2020, or later.
+    inputs: [../literature/SOURCES.md, generator-boundary-status-2026-11-01.md]
+    allowed_files: [../literature/SOURCES.md]
+    accept: Exact theorem statements with page references, classified as same / weaker / stronger / unrelated.
+    reject: Absence of hits presented as originality.
+    budget: one wave
+  - id: L0-core-consolidation
+    lane: L0
+    rung: G0
+    mode: INTEGRATE
+    role: controller
+    status: blocked
+    blocked_by: [L0-prior-art]
+    packet: PLAN.md#2-the-core-proof-and-where-each-hypothesis-enters
+    mechanism: >-
+      Minimize dependencies of Theorem A into one statement and one proof:
+      direct quotient descent, the Kdim R <= omega corollary, the module
+      consequences and one hypothesis-check table for applications.
+    inputs: [direct-quotient-descent-2026-10-31.md, core-audit-2026-10-31.md, fixed-ideal-finite-dimension-2026-11-01.md, prime-affine-generation.md]
+    allowed_files: []
+    accept: A single reviewed proof packet with E1 and E2 marked; no new mathematical claim.
+    reject: A new note that restates existing results without removing dependencies.
+    budget: one wave
+  - id: L0-formal-extension
+    lane: L0
+    rung: G0
+    mode: INTEGRATE
+    role: implementer
+    status: blocked
+    blocked_by: [L0-core-consolidation]
+    packet: PLAN.md#3-established-scope
+    mechanism: >-
+      In itpplasma/generalized-stafford-formal: extend the intrinsic fixed-anchor
+      package from domains to regular anchors in simple right Noetherian rings,
+      and add the Kdim R <= omega corollary and the module consequences.
+    inputs: [https://github.com/itpplasma/generalized-stafford-formal/blob/main/PLAN.md]
+    allowed_files: [formal repository only]
+    accept: Clean build, axiom audit (propext, Classical.choice, Quot.sound), statement-faithfulness review.
+    reject: The equivalent desired condition used as a hypothesis.
+    budget: formal repository gates
+  - id: L1-central-substitute
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: >-
+      Replace the central scalar lambda in the descent inclusion by an element
+      that is central on the finite-length top section (normalizing, or from
+      the centroid of F_e(R/Q)), or replace the pencil by additive-rank
+      selection, proving the kernel of R/I_c -> R/(Q+I_c) is annihilated.
+    inputs: [direct-quotient-descent-2026-10-31.md, finite-centre-dimension-width-2026-10-31.md, additive-rank-source-selection-2026-10-31.md, finite-centre-activation-obstructions-2026-11-01.md]
+    allowed_files: [docs/lane-L1-*.md]
+    accept: An actual one-correction identity at delta = 1 over F_2, or a reusable lemma replacing E1, or an exact obstruction to this replacement.
+    reject: Bounded central matrix pencils, trace or norm descent without a common cofactor, two slots factored into one (idea ledger Part B).
+    budget: one wave
+  - id: L2-uniform-attainment
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    mechanism: >-
+      Use fullness of the tail and a chosen regular annihilator to force the
+      second call's residual dimension to be attained at omega; then a
+      transfinite version of the two-call induction.
+    inputs: [ordinal-source-minima-2026-11-01.md, fixed-ideal-finite-dimension-2026-11-01.md, affine-ordinal-length-2026-10-31.md]
+    allowed_files: [docs/lane-L2-*.md]
+    accept: A proved attainment lemma for full tails at omega in simple rings, or a simple infinite-centre counterexample to it.
+    reject: Approximating a limit ordinal by integers; inductive calls on zR of the same critical dimension.
+    budget: one wave
+  - id: L3-unmarked-descent
+    lane: L3
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-G2
+    mechanism: >-
+      Identify the smallest equivalent unmarked object for G2 and run the core
+      descent (strata, source selection, two calls) without a prescribed
+      affine mark; record exactly where E1 and E2 still enter.
+    inputs: [cyclic-critical-reduction-2026-10-31.md, source-retaining-compression-2026-11-01.md, integral-marked-obstructions-2026-11-01.md]
+    allowed_files: [docs/lane-L3-*.md]
+    accept: G2 in a cell where G3 is open, or a proof that unmarked descent meets the same E1/E2 obstruction.
+    reject: Unmarked cyclicity presented as resolving the mark; additive invariants.
+    budget: one wave
+  - id: L4-integral-falsifier
+    lane: L4
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: ready
+    packet: PLAN.md#5-active-lanes-next-wave
+    mechanism: >-
+      Seek a source-sensitive or non-additive invariant excluding every marked
+      generator on a candidate passing the PLAN candidate filter (centrally
+      infinite division coefficients, nonfaithful centre actions, non-domain orders).
+    inputs: [integral-marked-obstructions-2026-11-01.md, principal-square-extension-route-2026-10-31.md, proof-search-audit-2026-11-01.md]
+    allowed_files: [docs/lane-L4-*.md, research/lane_L4_*.py]
+    accept: A full counterexample with every hypothesis proved, or an invariant proved to obstruct all marked generators on a specified candidate.
+    reject: Bounded searches, failed families of H, singular anchors, nonsimple rings.
+    budget: one wave
+  - id: L5-division-review
+    lane: L5
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: ready
+    packet: docs/centrally-finite-division-mixing-2026-11-01.md
+    mechanism: Independent proof-audit of the frozen centrally finite division crossed-product note.
+    inputs: [centrally-finite-division-mixing-2026-11-01.md, ../research/check_division_coefficient_mixing.py]
+    allowed_files: [docs/reviews-L5-*.md]
+    accept: proof-audit verdict PASS, REPAIR, FAIL WITH SCOPE or INVALID with first bad bridge.
+    reject: Votes; reviews that edit the candidate.
+    budget: one audit
+  - id: T-G2-G1
+    lane: L5
+    rung: G1
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: PLAN.md#1-goal-ladder
+    mechanism: >-
+      Decide whether universal torsion cyclicity implies two-generation of every
+      right ideal in a non-domain simple right Noetherian ring (right ideals
+      need not contain regular elements), e.g. via normalized Goldie rank as in
+      prime-affine-generation.md.
+    inputs: [prime-affine-generation.md, generator-boundary-status-2026-11-01.md]
+    allowed_files: [docs/lane-T-G2-G1-*.md]
+    accept: A proof of G2 => G1, or an exact statement of the extra input needed.
+    reject: Applying the domain I/aR argument to a nonregular a.
+    budget: one wave

@@ -2,26 +2,17 @@
 
 Private research dossier on scalar compression, module generation, splitting and cancellation. [PLAN.md](PLAN.md) is the sole live status authority.
 
-**Current search: unrestricted affine Stafford remains open.** Start with the
-[compact frontier packet](PLAN.md#1-frozen-frontier-packet), the
-[active frontier graph](docs/frontier-graph.yaml), and the
-[proof-search audit and historical strategy](docs/proof-search-audit-2026-11-01.md).
-The exact remaining question is prescribed-source generation on one cyclic
-critical torsion quotient. Finite-centre activation and transfinite descent
-are obstacles of particular routes, not extra assumptions on the target.
-The [previous full catalogue](PLAN.history-through-2026-11-01-frontier-audit.md)
-is preserved verbatim; all proof sources remain in place. The older core and
-completion graphs are component inventories, not the active unrestricted map.
-
-The [completion audit](docs/completion-audit-2026-10-31.md) distinguishes new
-written deductions, exact finite certificates, inherited hypotheses and
-genuinely unresolved targets. The theorem packages below are a results index. The next research wave added
-[bounded-matrix and trace obstructions](docs/finite-centre-activation-obstructions-2026-11-01.md)
-and [integral marked-generator constraints](docs/integral-marked-obstructions-2026-11-01.md),
-alongside the fixed-ideal theorem and an
-[actual source-minimum nonattainment example](docs/ordinal-source-minima-2026-11-01.md).
-These are scoped mathematical results;
-the unrestricted target is unchanged.
+**Goal ladder (see [PLAN.md](PLAN.md#1-goal-ladder)).** G0, Theorem A, is
+written: the affine identity, cyclic torsion modules and two-generated right
+ideals for simple right Noetherian rings with infinite centre and
+`Kdim R <= omega`. Open: G1, two-generation of right ideals in every simple
+right Noetherian ring; G2, universal cyclicity of torsion modules; G3, the
+unrestricted affine identity S. The [core proof](PLAN.md#2-the-core-proof-and-where-each-hypothesis-enters)
+uses infinite centre and finite dimension at exactly one point each; every
+mechanism tried against them is in the [idea ledger](docs/idea-ledger.md), and
+the next lanes are in the [task record](docs/frontier-tasks.yaml). The research
+workflow is math-frontier, wired in [AGENTS.md](AGENTS.md). The previous plans
+and dated audits are preserved verbatim as evidence.
 
 ## Generator counts and 1 November 2026 status
 
