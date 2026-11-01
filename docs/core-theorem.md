@@ -7,7 +7,7 @@ dependency list (Section 10) maps every numbered item to its source. It is a
 written proof with scoped model reviews of its sources. It is not human-reviewed,
 not formally verified in this form, and makes no novelty or priority claim.
 
-Independent proof-audits at acf37eea: Sections 0-5 PASS, Sections 6-8 PASS (Sections 9-10 are scope and dependency lists, not audited); presentation fixes from both audits applied, no statement changed. Citation numbers marked "to be verified" are unchecked.
+Independent proof-audits at acf37eea: Sections 0-5 PASS, Sections 6-8 PASS (Sections 9-10 are scope and dependency lists, not audited); presentation fixes from both audits applied, no statement changed. Section 7 Nagata row corrected and split on 1 November 2026 after the audited W4-C result (applications table only; no theorem statement changed). Citation numbers marked "to be verified" are unchecked.
 
 ---
 
@@ -410,7 +410,9 @@ Each entry is a hypothesis check of (S),(N),(Z) and (H_omega) or (H_all); no new
 | Simple algebras over an infinite field `k` with exhaustive, unital, multiplicative, nonnegative filtration and commutative Noetherian `gr` of finite Krull dimension | Filtered comparison gives (N) on both sides and `Kdim R <= Kdim gr`; `k` central; simplicity must be checked separately | `docs/core-audit-2026-10-31.md` §2 Lemma; `docs/intrinsic-finite-krull.md` §5; Ardakov thesis Thm 2.2.8(i); [MR] 1.6.9, 6.5.6, 6.4.8 (numbering to be verified) |
 | Simple quotients `U(g)/J`, `g` finite-dimensional, `k` infinite | PBW: `gr = Sym(g)/gr J` commutative Noetherian, finite dimension (zero divisors in `gr` allowed); previous row | core-audit §4; idea ledger PR-15 |
 | Simple filtered quantizations `U` with `gr U ~= C[X]`, `X` irreducible affine | Filtered row (row 3) with `k = C`, using a nonnegative exhaustive filtration; simplicity of `U` is a hypothesis | `docs/bellamy-consequences.md` |
-| Nagata-type and `A_infinity(k)` examples | Not globally Noetherian / anchors of dimension `omega`; covered only by finite-stage transfer (PR-6), **outside the scope of Theorem A** | `docs/finite-data-compression-2026-10-31.md` |
+| Nagata-type simple ring `S_lambda = C[theta;delta]` | Simple Noetherian, infinite central field, `Kdim S_lambda = omega` (W4-C, T2), so Corollary B applies: **inside Theorem A** | `docs/lane-W4-C-transfinite-testbed.md`; `docs/finite-data-compression-2026-10-31.md` |
+| `A_1(S_lambda)` | Simple Noetherian, infinite central field, `Kdim >= omega+1`; Theorem A covers every anchor with finite `delta`; anchors with `delta = omega` such as `x` are covered only by finite-stage transfer (PR-6) | `docs/lane-W4-C-transfinite-testbed.md` |
+| `A_infinity(k)` | Not Noetherian; covered only by finite-stage transfer (PR-6), outside Theorem A | `docs/finite-data-compression-2026-10-31.md` |
 
 Division rings and simple Artinian rings with infinite centre are trivial cases
 (every regular element is a unit).

@@ -309,3 +309,16 @@ tasks:
     allowed_files: [docs/lane-W3-P-paper-draft-*.md, research/lane_W3_P_paper_draft_*]
     accept: Complete proof at stated scope, exact obstruction, or (for P) a compiled draft; independent review before promotion.
     budget: one wave
+  - id: W4-C-transfinite-testbed
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited: DI-35..DI-37; testbed A_1(S_lambda) exists but is covered by PR-6 (sketch); next: non-locally-finite delta-simple derivation on the Nagata domain"
+    packet: PLAN.md#4-frozen-frontier-packets
+    mechanism: Existence of simple rings with Kdim >= omega+1 outside producers.
+    inputs: [finite-data-compression-2026-10-31.md]
+    allowed_files: [docs/lane-W4-C-*.md]
+    accept: Testbed outside producers or proof none exists.
+    budget: one wave
