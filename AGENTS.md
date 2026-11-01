@@ -55,6 +55,14 @@ note; a later change to the note reopens the gate for the affected lemmas.
 Exploratory Lean probes stay local and uncommitted. Building and verifying the
 EXISTING formal head is always allowed.
 
+Necessity is a second, independent condition. Formalize a lemma only if it lies
+on the dependency path of the final theorem the paper will state, as recorded in
+`docs/frontier-graph.yaml` (node field `formalize: required`), and only after the
+controller records that the route is stable: no ready or running lane is expected
+to replace that lemma (for example, a removal of E1 or E2 rewrites the descent).
+Side results, alternative producers, obstructions, controls and corollaries that
+no final theorem consumes are not formalized. When unsure, wait.
+
 ### Cycle record
 
 Every worker returns, and every integration commit body contains:

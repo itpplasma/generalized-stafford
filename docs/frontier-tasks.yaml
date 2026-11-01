@@ -75,7 +75,11 @@ tasks:
     role: implementer
     status: blocked
     blocked_by: [L0-core-review]
-    gate: AGENTS.md formalization gate; formalize only the frozen reviewed note
+    gate: >-
+      AGENTS.md formalization gate. Both conditions: (1) frozen reviewed note;
+      (2) necessity: only graph nodes marked formalize: required, after the
+      controller records route stability (wave-1 lanes L1/L2/L3 resolved, since
+      removing E1 or E2 would replace the descent lemmas).
     packet: PLAN.md#3-established-scope
     mechanism: >-
       In itpplasma/generalized-stafford-formal: extend the intrinsic fixed-anchor

@@ -12,6 +12,12 @@ purpose: >-
   generators) < G2 (universal torsion cyclicity) < G3 (unrestricted S). An OPEN equivalent formulation is not an established premise.
   Alternative equivalences and conditional counterexample reductions are
   distinguished from the forward proof dependencies below.
+formalization_policy: >-
+  A node is formalized only when marked formalize: required, which the
+  controller sets after the node's written proof passed independent audit at a
+  frozen commit AND the node lies on the dependency path of the final stated
+  theorem with no active lane expected to replace it (AGENTS.md formalization
+  gate). No node is currently marked required.
 conventions:
   rings: nonzero associative unital
   modules: unital right modules; finite means finitely generated
