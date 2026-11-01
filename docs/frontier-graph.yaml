@@ -17,7 +17,11 @@ formalization_policy: >-
   controller sets after the node's written proof passed independent audit at a
   frozen commit AND the node lies on the dependency path of the final stated
   theorem with no active lane expected to replace it (AGENTS.md formalization
-  gate). No node is currently marked required.
+  gate). Route-stability decision (1 November 2026, approved by Chris): the
+  Theorem A core is stable, since every wave-1 extension added lemmas on top of
+  the unchanged descent; nodes theorem-A, supported-direct-quotient and
+  supported-fixed-ideal are marked formalize: required, with the canonical
+  frozen note docs/core-theorem.md (audited at acf37eea, fixes at 522b965).
 conventions:
   rings: nonzero associative unital
   modules: unital right modules; finite means finitely generated
@@ -72,6 +76,7 @@ nodes:
     location: Section 1 rung G3 and Section 4 packet P-S
     depends_on: [critical-equivalence, critical-source]
   - id: supported-direct-quotient
+    formalize: required
     kind: supported-scope
     statement: The scalar identity holds with infinite centre and finite integer Kdim(R/dR).
     source: direct-quotient-descent-2026-10-31.md
@@ -132,6 +137,7 @@ nodes:
     counterexample_transfer: Any regular d in J yields a scalar failure at a=t and B=0.
     review: Separate model audit plus controller check of ordered transfer; no existence or nonexistence claim.
   - id: supported-fixed-ideal
+    formalize: required
     kind: supported-scope
     statement: With infinite centre and finite integer dim(R/I), a regular-containing right ideal I admits I+(x+Ht)R=R for every x and t!=0; finite-dimensional finite torsion modules have prescribed affine generators.
     source: fixed-ideal-finite-dimension-2026-11-01.md
@@ -186,6 +192,7 @@ nodes:
     open_construction: For T=[[d,Bd],[0,ad]], normal form does not give a unit first coefficient in the first left row.
     not_a_dependency_of: unrestricted-S
   - id: theorem-A
+    formalize: required
     kind: supported-scope
     rung: G0
     statement: Infinite centre and Kdim R <= omega give the affine identity at every regular d, cyclic finite Goldie-torsion modules with prescribed affine source, and at most two-generated right ideals.

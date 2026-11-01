@@ -99,6 +99,12 @@ checks that delta is finite, collected in one table, never new proofs.
 
 No human review, novelty or priority is claimed for any layer.
 
+**Formalization decision (approved by Chris, 1 November 2026).** Both gate
+conditions hold for the Theorem A core: the canonical note passed independent
+audit, and the route is stable (wave-1 extensions add lemmas without replacing
+the descent). Graph nodes theorem-A, supported-direct-quotient and
+supported-fixed-ideal are `formalize: required`; task L0-formal-extension is running.
+
 ## 4. Frozen frontier packets
 
 **P-S (terminal).**

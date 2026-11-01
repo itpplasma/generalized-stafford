@@ -74,8 +74,7 @@ tasks:
     rung: G0
     mode: INTEGRATE
     role: implementer
-    status: blocked
-    blocked_by: [L0-core-review]
+    status: running
     gate: >-
       AGENTS.md formalization gate. Both conditions: (1) frozen reviewed note;
       (2) necessity: only graph nodes marked formalize: required, after the
