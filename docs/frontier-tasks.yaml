@@ -274,7 +274,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: "audited route obstruction: DI-32..DI-34; transport lemma for certificates"
     packet: PLAN.md#4-frozen-frontier-packets
     mechanism: "Countable-dimensional algebras over uncountable central fields: all but countably many lambda satisfy the top-stratum cokernel condition; then remove hypotheses by countable reflection, base change to k(S) and specialization."
     inputs: [colon-transversality-2026-11-01.md, bilateral-merge-2026-11-01.md, countable-counterexample-reflection-2026-10-31.md]
@@ -286,7 +287,8 @@ tasks:
     rung: G2
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: "audited: UM-8..UM-10 positive, UM-11 conditional, UM-12 method obstruction (O1)/(O2)"
     packet: PLAN.md#4-frozen-frontier-packets
     mechanism: "Universal cyclicity or dimension-free two-generation of torsion modules (any centre, any ordinal), via dimension-drop with absorption, fullness/rank counting, or system U."
     inputs: [unmarked-cyclicity-2026-11-01.md, source-retaining-compression-2026-11-01.md]
@@ -298,7 +300,8 @@ tasks:
     rung: G0
     mode: INTEGRATE
     role: controller
-    status: running
+    status: done
+    outcome: "draft committed in docs/manuscript (unreviewed)"
     packet: docs/core-theorem.md
     mechanism: "LaTeX manuscript draft of Theorem A, corollaries, the k-slot bound, applications, sharpness and attribution."
     inputs: [core-theorem.md, transfinite-descent-2026-11-01.md]

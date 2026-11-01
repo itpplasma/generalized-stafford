@@ -94,6 +94,7 @@ checks that delta is finite, collected in one table, never new proofs.
 | Written, model-reviewed | Theorem A including zero divisors; Kdim R <= omega corollary ([core audit](docs/core-audit-2026-10-31.md)); fixed-I theorem and finite-dimensional module theorem ([note](docs/fixed-ideal-finite-dimension-2026-11-01.md)); intrinsic infinite-centre version; finite-stage, ultraproduct, geometric-family, Artinian-cancellation and marked-width packages listed in the [README](README.md) | Notes and checkers cited there |
 | Written, model-reviewed (1 Nov) | Tensor source reconstruction over any centre; asymptotic generator rank = normalized Goldie rank for EVERY simple right Noetherian ring; zero asymptotic affine width; one-factor descent; norm-fold obstruction ([note](docs/source-retaining-compression-2026-11-01.md)) | `research/check_source_retaining_compression.py` |
 | Written, independent audit PASS (wave 1) | Centrally finite division crossed products D*G, any centre, faithful action on Z(D) ([note](docs/centrally-finite-division-mixing-2026-11-01.md)) | `research/check_division_coefficient_mixing.py` (562 assertions) |
+| Written, independent audit PASS (wave 3) | Generator bounds below omega·k with infinite centre: k-generated torsion modules, (k+1)-generated right ideals; G2' and 3-generated ideals at Kdim R <= omega·2; improved rank room ([W3-D](docs/lane-W3-D-two-slot-absorption.md)) | written proofs |
 | Written, independent audit PASS (wave 1) | Transfinite descent: single steps at every ordinal, descent to the limit part, k slots below omega·k, exact merge obstruction in A_2(Q) ([note](docs/transfinite-descent-2026-11-01.md)) | `research/check_transfinite_merge_obstruction.py` (461 assertions) |
 | Proved method obstructions | Bounded central matrix pencils, linear and norm descent, additive torsion invariants, numerical states on W(R), limit-ordinal attainment without fullness | [idea ledger](docs/idea-ledger.md), Part B |
 | Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md), [rank one](docs/sharp-rank-one-boundary-2026-10-31.md) |
@@ -149,7 +150,9 @@ for full tails, together with failure of every source.
 **P-G2 (unmarked).** CLAIM: G2. ESTABLISHED (wave 1, audited): G2 iff
 `R/dR ⊕ R/J` is cyclic for regular d and critical R/J, with Kdim R/J >= 1
 (>= omega under infinite centre); unmarked descent relocates E1 rather than
-removing it. FIRST GAP: system U at a critical R/J outside rank room. ESTABLISHED: Stafford's cyclic
+removing it. FIRST GAP: system U at a critical R/J outside rank room.
+For dimension-free two-generation (G2') the exact gaps are (O1) finite centre,
+2-critical K, and (O2) infinite centre, dim K >= omega·2 (UM-12): the same E1/E2 crux. ESTABLISHED: Stafford's cyclic
 dimension-drop lemma in ordinal form (Jaikin-Zapirain--López-Álvarez, Lemma 4.1),
 asymptotic rank, zero asymptotic width. FALSIFIER: a finite torsion module that
 is not cyclic; this refutes G2 and G3.
