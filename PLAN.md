@@ -169,6 +169,12 @@ infinite division coefficients, nonfaithful centre actions, genuine non-domain
 orders without such gradings. A finite simple ring has only unit regular
 anchors. Finite division-matrix representations cannot supply rank-deficient
 anchors.
+Wave 1 narrowed this ([lane L4](docs/lane-L4-rp-candidate.md), audited): quantum
+tori and twisted group algebras over finite fields are never simple, skew
+polynomial rings over division rings are covered, and the field-crossed-product
+remainder is 'class N' (infinite action image with nontrivial kernel). The audited
+class-N ring R_P (centre F_p, Kdim <= 4, no faithful presentation) is the
+designated testbed for P-C1 and for falsification.
 
 ## 6. Gates
 
