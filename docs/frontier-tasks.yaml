@@ -374,3 +374,16 @@ tasks:
     allowed_files: [docs/lane-W5-T-*.md]
     accept: Testbed with proofs.
     budget: one wave
+  - id: W6-H-horizontal
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited: PR-30, PR-31, CF-36 (Prop. E scope-repaired); open periodic rank >= 2 factors (W7-H)"
+    packet: docs/lane-W5-A-window-theorem.md
+    mechanism: Horizontal anchors of R_P.
+    inputs: [lane-W5-A-window-theorem.md]
+    allowed_files: [docs/lane-W6-H-*.md]
+    accept: Proof or exact obstruction.
+    budget: one wave

@@ -194,7 +194,9 @@ audited) proves S at d = w-kappa for all a, B, including that model case; the
 remaining step was Lemma Z in general; the audited [window theorem](docs/lane-W5-A-window-theorem.md)
 proves S at every anchor supported on a non-horizontal line and whenever the chart
 module is simple. Open in R_P: horizontal supports (H) and 2-dimensional Newton
-polygons (P), lanes W6-H and W6-P.
+polygons (P). The audited [horizontal-anchor note](docs/lane-W6-H-horizontal-anchors.md)
+settles horizontal anchors except periodic simple factors of rank >= 2 (W7-H);
+(P) is lane W6-P.
 
 ## 6. Gates
 
