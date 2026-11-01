@@ -145,7 +145,9 @@ endomorphism suffices; a counterexample needs it transcendental for every good g
 fixed-I source on I+fR is refuted (DI-22); the one-merge residual is
 coker(1+lambda phi) (DI-26). First testbed outside finite-stage transfer
 ([W5-T](docs/lane-W5-T-transfinite-testbed.md), audited): T = C[theta;delta][x;delta'],
-centre Q, delta(x) = omega; (Alg) fails there; S at (T,x) open beyond tail theta (W6-T). FALSIFIER: an infinite-centre
+centre Q, delta(x) = omega; (Alg) fails there. S at (T,x) is now PROVED for all tails
+([localization transfer](docs/lane-W6-T-localization-transfer.md), audited): T is a two-sided
+localization of A_1(S_1). A testbed escaping this transfer is lane W8-T. FALSIFIER: an infinite-centre
 simple ring whose optimal residual dimensions have unattained supremum omega
 for full tails, together with failure of every source.
 

@@ -413,3 +413,16 @@ tasks:
     allowed_files: [docs/lane-W7-H-*.md]
     accept: Proof or exact obstruction.
     budget: one wave
+  - id: W6-T-testbed-S
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS: PR-33 one-anchor transfer, S at (T,x) for all tails; DI-40; next W8-T"
+    packet: docs/lane-W5-T-transfinite-testbed.md
+    mechanism: Decide S at the transfinite testbed.
+    inputs: [lane-W5-T-transfinite-testbed.md]
+    allowed_files: [docs/lane-W6-T-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
