@@ -250,7 +250,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: "audited PASS: PR-26 two comaximal charts, EQ-11 residue equivalence; follow-up W4-A on d = w-1"
     packet: docs/lane-L4-rp-candidate.md
     mechanism: "Prove S in the class-N ring R_P (and class N) using T-centrality of K, the w-1 anchor reduction (CF-28) and Lemma C."
     inputs: [lane-L4-rp-candidate.md, core-theorem.md, finite-centre-interface-2026-11-01.md]

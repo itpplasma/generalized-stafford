@@ -184,7 +184,10 @@ tori and twisted group algebras over finite fields are never simple, skew
 polynomial rings over division rings are covered, and the field-crossed-product
 remainder is 'class N' (infinite action image with nontrivial kernel). The audited
 class-N ring R_P (centre F_p, Kdim <= 4, no faithful presentation) is the
-designated testbed for P-C1 and for falsification.
+designated testbed for P-C1 and for falsification. Wave 3 ([two charts](docs/lane-W3-A-two-charts.md),
+audited) proves S in R_P for all a, B at every chart-filtered anchor, including
+d = u+1 where R/dR has infinite head; what remains in R_P is G on doubly
+torsion-free residues, model case d = w-1.
 
 ## 6. Gates
 
