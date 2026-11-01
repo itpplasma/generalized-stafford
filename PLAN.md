@@ -113,10 +113,12 @@ FORBIDDEN INFERENCES: [idea ledger, Part D](docs/idea-ledger.md#part-d-forbidden
 CHECK: actual H,U,V in R or a structural all-H nonmembership proof.
 
 **P-C1 (E1 replacement).** Same claim at delta = 1, finite centre, beginning
-with F_2, no crossed-product presentation assumed. ESTABLISHED: field-free
-width gives two slots at delta = 1; source selection is field-free. FIRST GAP:
-a noncentral or input-dependent replacement for lambda in the inclusion of
-Section 2(3), with the kernel provably annihilated or absent. FALSIFIER: such
+with F_2, no crossed-product presentation assumed. ESTABLISHED (wave 1,
+audited, [interface note](docs/finite-centre-interface-2026-11-01.md)): with
+field-free source selection, S at delta = 1 is equivalent to the single step FS:
+given f with R/(dR+fdR) of finite length, find f' = f+Ya with dR+f'dR = R. FS
+holds when R/dR is semisimple (annihilator shift). Section-central substitutes
+for lambda are refuted (Theorem O1). FIRST GAP: FS when R/dR has dimension one. FALSIFIER: such
 R,d,a,B with every H failing. Not every finite centre follows from F_2.
 
 **P-Dω (E2 replacement).** Infinite centre, an actual principal quotient of

@@ -1153,3 +1153,45 @@ and the general two-generator statement appears only as a conjecture. This
 absence is not an originality claim. Open follow-ups: read Stafford 1976 and
 1977 directly (left/right dimension hypotheses), locate the first statement of
 the general two-generator conjecture, verify Bell 2009.
+
+### Primary-source reading of the local Stafford corpus (1 November 2026, wave 2)
+
+Read from the local PDFs in `itpplasma/stafford` (`literature/pdfs/nextcloud/`):
+Stafford 1978 (J. LMS), 1981 (J. Algebra 69) with the 1983 corrigendum (J. Algebra
+82), Bull. LMS 1981 stable range, the 1982 Springer LNM chapter, 1985 (Invent.),
+and Coutinho 1991 (basic elements). The 1981 text layer is garbled OCR; key
+statements were checked against page images. Stafford 1976 (Bull. LMS 8) and
+1977 (J. Algebra 47) are not in the corpus and are cited only through Bellamy.
+
+- **Base case already known (no centre hypothesis).** 1982 chapter, Prop. 1.3,
+  p. 74 (quoted): for R simple Noetherian non-Artinian, M = sum a_iR finitely
+  generated Artinian and f != 0, M = (a_1 + sum_{i>=2} a_i lambda_i f)R; the Remark
+  on p. 75 gives R = fR + lambda fR when Kdim R = 1 and f is regular. Stafford calls
+  it a special case of Stable structure II (J. Algebra 52, 1978), Thm 5.1 (not
+  local; to be checked). Hence Theorem A at delta = 0 and its fixed-ideal form for
+  Artinian R/I are classical and must be attributed.
+- **Weaker general bounds.** 1981 Thm 3.1 (p. 320), Cor 3.7 (p. 327), Cor 4.6
+  (p. 332): for simple rings, torsion M has s(M) <= Kdim M + 1 and related rank
+  bounds; no field or centre hypothesis; stated for two-sided Noetherian rings
+  (p. 316). The 1983 corrigendum re-proves Prop 4.2 for infinite Kdim by transfinite
+  induction (its Prop A lowers dimension one element at a time) but gives no
+  omega*k-type bound.
+- **Weyl algebras.** 1978 Thm 3.1, Cor 3.2, Thm 3.7 (torsion modules stably
+  2-generated), Conjecture 3.8 with its stated equivalence to stable cyclicity of
+  torsion modules, Thm 3.9, and Section 5 Questions 2--4 (Q3 asserts without proof
+  two-generation for Shamsuddin's infinite-Kdim simple ring; Q4 doubts
+  two-generation for arbitrary simple rings).
+- **Mechanism.** No paper in the corpus uses an avoid-finitely-many-bad-scalars
+  argument for generation; the proofs use critical submodules, prime annihilators,
+  RfcR = R and Noetherian induction.
+- **Coutinho 1991** Thms 7.1, 8.1: basic elements of the shape x + zt (same affine
+  shape, unrelated content for torsion modules over simple rings); Cor 8.5 gives
+  Kdim R + 1 generators for torsion modules.
+
+Bounded verdict (these papers only, not a priority claim): Theorem A at
+delta >= 1, the module corollaries at Kdim >= 2 under infinite centre and
+Kdim R <= omega, the k-slot transfinite bound, and the generic central scalar
+mechanism do not appear in this corpus. Still unsearched before any novelty
+statement: Stafford 1976, 1977, 1978 (Stable structure II), Coutinho Trans. AMS 323
+(1991), McConnell--Robson Ch. 11, and post-1991 work on generator counts over
+simple rings with infinite centre.

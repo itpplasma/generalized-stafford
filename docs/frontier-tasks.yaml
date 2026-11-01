@@ -96,7 +96,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
+    outcome: "wave 1 audited: CF-21..CF-25, CF-10 obstruction; first gap FS at delta = 1, non-semisimple R/dR (running as L1b)"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: >-
