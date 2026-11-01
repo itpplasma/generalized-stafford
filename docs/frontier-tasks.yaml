@@ -54,13 +54,28 @@ tasks:
     accept: A single reviewed proof packet with E1 and E2 marked; no new mathematical claim.
     reject: A new note that restates existing results without removing dependencies.
     budget: one wave
+  - id: L0-core-review
+    lane: L0
+    rung: G0
+    mode: REVIEW
+    role: reviewer
+    status: blocked
+    blocked_by: [L0-core-consolidation]
+    packet: PLAN.md#2-the-core-proof-and-where-each-hypothesis-enters
+    mechanism: Independent proof-audit of the frozen canonical core note (Theorem A, A', Corollaries B and C).
+    inputs: [direct-quotient-descent-2026-10-31.md, fixed-ideal-finite-dimension-2026-11-01.md]
+    allowed_files: [docs/reviews-L0-*.md]
+    accept: proof-audit verdict PASS or REPAIR applied and re-audited, at a frozen commit.
+    reject: Votes; review of an unfrozen draft.
+    budget: one audit per load-bearing scope plus one integration audit
   - id: L0-formal-extension
     lane: L0
     rung: G0
     mode: INTEGRATE
     role: implementer
     status: blocked
-    blocked_by: [L0-core-consolidation]
+    blocked_by: [L0-core-review]
+    gate: AGENTS.md formalization gate; formalize only the frozen reviewed note
     packet: PLAN.md#3-established-scope
     mechanism: >-
       In itpplasma/generalized-stafford-formal: extend the intrinsic fixed-anchor

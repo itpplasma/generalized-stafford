@@ -46,6 +46,15 @@ lanes must be different mechanisms; idle capacity beats correlated duplication.
 - **implementer:** an already reviewed statement, allowed files and a
   behavioral oracle. Implementation and Lean never substitute for review.
 
+### Formalization gate
+
+No Lean is written for a result until its written proof is finished AND has
+passed an independent proof-audit (PASS or applied REPAIR) at a frozen commit
+of the canonical note. The formal repository maps declarations to that frozen
+note; a later change to the note reopens the gate for the affected lemmas.
+Exploratory Lean probes stay local and uncommitted. Building and verifying the
+EXISTING formal head is always allowed.
+
 ### Cycle record
 
 Every worker returns, and every integration commit body contains:
