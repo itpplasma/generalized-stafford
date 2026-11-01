@@ -598,6 +598,12 @@ authorized by this status update.
 
 The consolidated explanation and exact assumption matrix is
 [Generator bounds, hypotheses, and Stafford priority](docs/generator-boundary-status-2026-11-01.md).
+The independently navigable [generator proof ledger](docs/proof-ledger-generators-2026-11-01.md)
+traces the all-anchor S1 implication to cyclic Goldie-torsion modules (one generator),
+ideals (at most two, genuinely sharp), rank-r generation/presentations, and the
+extra bilateral and opposite-side hypotheses for projective/K-theory results.
+It also retains Stafford 1978's **stronger relative three-to-two, two-prescribed-tail theorem**;
+our bare two-generator conclusion must not be conflated with that full historical statement.
 The [source ledger](literature/SOURCES.md) records the corresponding
 Stafford 1978 / Bellamy 2026 / general-simple-Noetherian comparison, and
 [the completion audit](docs/completion-audit-2026-10-31.md) has a dated
