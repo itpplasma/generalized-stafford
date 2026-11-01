@@ -1077,3 +1077,13 @@ committed. See [generator boundary status](../docs/generator-boundary-status-202
 [completion audit](../docs/completion-audit-2026-10-31.md) and the live
 [PLAN](../PLAN.md). These notes add no new historical priority,
 human review, Lean build or theorem.
+
+### Exact historical three-to-two statement — verified 1 November 2026
+
+Bellamy's open-access 2026 JLMS survey, Section 3, restates **Stafford (1978), Theorem 3.1** in its full relative form: for any right ideal (I=aA_n+bA_n+cA_n) and any nonzero (d_1,d_2\in A_n), there exist (f,g\in A_n) with
+
+    I=(a+c f d_1)A_n+(b+c g d_2)A_n.
+
+Primary URLs: [Bellamy, Section 3](https://doi.org/10.1112/jlms.70373) (first published 7 January 2026); [Stafford 1978](https://doi.org/10.1112/jlms/s2-18.3.429). This is more informative than merely saying `mu(I)<=2`: it retains specified right tails for TWO corrections. It is **not** the later Conjecture 3.8 one-source same-divisor property `A_n=dA_n+FdA_n`, nor does it imply `mu(T)=1` for all torsion modules. The 1978 Theorem 3.7 gives `mu(T)<=2`; the new one-generator deduction uses the proposed/verified S38 theorem in the supported classes, not historical Theorem 3.7. Bellamy's historical “open” assessment was published before the project's 2026 formal proof work; it is not a contemporary verification of that work.
+
+For a sharp nonprincipal example, see [the explicit Weyl ideal and split resolution](../docs/sharp-rank-one-boundary-2026-10-31.md): `I=x^2R+(xp-1)R` is not principal, even though `I+R ≅ R²`. This rules out advertising all ideals as 1-generated. The full statement/hypothesis matrix is [here](../docs/generator-boundary-status-2026-11-01.md). No new originality claim or general proof is made by this ledger correction.
