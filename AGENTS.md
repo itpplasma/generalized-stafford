@@ -1,9 +1,23 @@
 # Agent guidance
 
 - Work on `main`, as requested by Chris. Use English and preserve unrelated work.
-- `PLAN.md` is the sole live status and frontier authority. The written proof
-  dossier is `docs/proof.md`; its dependency tree is `docs/proof-graph.yaml`.
+- `PLAN.md` is the sole live status and frontier authority. Start with its
+  compact terminal-claim/first-gap packet, not the historical catalogue.
+  `docs/frontier-graph.yaml` is the small dependency slice for unrestricted S.
+  The written filtered proof remains `docs/proof.md`; `docs/proof-graph.yaml`
+  and the dated completion graph retain their existing component scopes.
   Historical notes supply evidence, not competing live plans.
+- Follow `krystophny/prompts`' math-frontier workflow. Select DISCOVER, FALSIFY,
+  REPAIR, REVIEW or INTEGRATE and name the exact mathematical question.
+  One controller owns PLAN, the active graph and promotion. Parallel workers
+  return evidence and edit only explicitly assigned proof files; they do not
+  independently rewrite current-status files. Parallelize different mechanisms.
+- Keep the full terminal quantifiers. An equivalent critical-source/exchange
+  condition is an open goal, not an extra premise that proves the goal.
+  A special class is useful to this search only when it tests a named mechanism.
+- Integrate one reviewed research wave in one commit after inspecting the latest
+  remote head and reconciling concurrent work. Use an expected-head check and a
+  non-forced update. Preserve all prior sources and research history.
 - Complete and audit the written argument before promoting the generalized
   theorem or its applications. An outline, predecessor Lean replay, or model
   review does not close a written-proof or human-review gate.

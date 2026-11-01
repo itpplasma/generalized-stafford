@@ -1,6 +1,21 @@
 # Generalized Stafford
 
-Private research dossier on scalar compression, module generation, splitting and cancellation. [PLAN.md](PLAN.md) is the sole live status authority. The [completion audit](docs/completion-audit-2026-10-31.md) distinguishes new written deductions, exact finite certificates, inherited hypotheses and genuinely unresolved targets.
+Private research dossier on scalar compression, module generation, splitting and cancellation. [PLAN.md](PLAN.md) is the sole live status authority.
+
+**Current search: unrestricted affine Stafford remains open.** Start with the
+[compact frontier packet](PLAN.md#1-frozen-frontier-packet), the
+[12-node active graph](docs/frontier-graph.yaml), and the
+[proof-search audit and historical strategy](docs/proof-search-audit-2026-11-01.md).
+The exact remaining question is prescribed-source generation on one cyclic
+critical torsion quotient. Finite-centre activation and transfinite descent
+are obstacles of particular routes, not extra assumptions on the target.
+The [previous full catalogue](PLAN.history-through-2026-11-01-frontier-audit.md)
+is preserved verbatim; all proof sources remain in place. The older core and
+completion graphs are component inventories, not the active unrestricted map.
+
+The [completion audit](docs/completion-audit-2026-10-31.md) distinguishes new
+written deductions, exact finite certificates, inherited hypotheses and
+genuinely unresolved targets. The theorem packages below are a results index.
 
 ## Generator counts and 1 November 2026 status
 

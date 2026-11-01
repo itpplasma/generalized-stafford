@@ -1,0 +1,112 @@
+schema_version: 1
+title: Unrestricted affine Stafford frontier
+date: '2026-11-01'
+status_authority: ../PLAN.md
+baseline: ffe7bebf5c874af606373faa14d525c747241926
+terminal_claim: unrestricted-S
+purpose: >-
+  Small dependency slice for the user's unrestricted simple-right-Noetherian
+  target. An OPEN equivalent formulation is not an established premise.
+  Alternative equivalences and conditional counterexample reductions are
+  distinguished from the forward proof dependencies below.
+conventions:
+  rings: nonzero associative unital
+  modules: unital right modules; finite means finitely generated
+  regular: two-sided regular
+  dimension: ordinal Gabriel--Rentschler dimension, not vector-space dimension
+review_boundary: >-
+  Selected algebraic reductions and the combined witness synthesis received
+  scoped model review. Categorical and literature inputs keep their existing
+  evidence. No new Lean verification, human review or unrestricted proof.
+component_inventories:
+  - proof-graph.yaml
+  - completion-proof-graph-2026-10-31.yaml
+nodes:
+  - id: goldie-ore
+    kind: imported
+    statement: Regular elements of a simple right Noetherian ring form a right Ore set.
+    source: ideal-exchange-2026-10-31.md
+    location: Section 1
+    depends_on: []
+  - id: finite-critical-filtration
+    kind: written-reduction
+    statement: Every finite Goldie-torsion module has a finite filtration with cyclic critical factors, without a finite integer dimension bound.
+    source: cyclic-critical-reduction-2026-10-31.md
+    location: Section 2
+    depends_on: []
+  - id: affine-extension-recovery
+    kind: written-conditional-lemma
+    statement: Prescribed affine generation of the two end modules of a torsion extension implies prescribed affine generation of the middle module.
+    mechanism: If C=cR+K, cb=0 and K=(kab)R, then z=c+ka has zb=kab and C=zR.
+    source: cyclic-critical-reduction-2026-10-31.md
+    location: Section 3
+    depends_on: [goldie-ore]
+  - id: critical-equivalence
+    kind: written-equivalence
+    statement: S is equivalent to prescribed zero-offset generation on every cyclic critical Goldie-torsion quotient.
+    source: cyclic-critical-reduction-2026-10-31.md
+    location: Theorem S and Sections 4--5
+    depends_on: [goldie-ore, finite-critical-filtration, affine-extension-recovery]
+  - id: critical-source
+    kind: open
+    statement: For proper right I containing a regular element, with R/I nonzero critical, every t!=0 admits H with I+HtR=R.
+    source: ../PLAN.md
+    location: Section 1, FIRST GAP C
+    equivalent_to: unrestricted-S
+    depends_on: []
+  - id: unrestricted-S
+    kind: open
+    statement: For every simple right Noetherian R, regular d, nonzero a and arbitrary B, there are H,U,V with 1=dU+(B+Ha)dV.
+    source: ../PLAN.md
+    location: Section 1, TERMINAL CLAIM S
+    depends_on: [critical-equivalence, critical-source]
+  - id: supported-direct-quotient
+    kind: supported-scope
+    statement: The scalar identity holds with infinite centre and finite integer Kdim(R/dR).
+    source: direct-quotient-descent-2026-10-31.md
+    location: Sections 1--2
+    depends_on: [goldie-ore]
+    additional_inputs:
+      - finite-stratum Gabriel quotient and section theory, as cited in the source
+      - escape and good nonzero central pencils
+    not_a_dependency_of: unrestricted-S
+  - id: ideal-exchange-equivalence
+    kind: written-equivalence
+    statement: S is equivalent to the all-right-ideal source test; by ACC it is also equivalent to strict source exchange at every proper J_H=I+HtR.
+    mechanism: Choose K,v jointly with (H+K)tv-Ht in I and Kt notin J_H.
+    source: ideal-exchange-2026-10-31.md
+    location: Sections 1 and 5
+    depends_on: [goldie-ore]
+    alternative_to: critical-equivalence
+    open_construction: The required exchange data are not supplied by this equivalence.
+  - id: marked-square-equivalence
+    kind: written-equivalence
+    statement: The fixed scalar identity is equivalent to (R/dR)^2=(q,q(B+Ha))R, or I_2=(dI_2)W+c r with c=(1,B+Ha)^T.
+    source: principal-square-extension-route-2026-10-31.md
+    location: Sections 1--2
+    depends_on: []
+    alternative_to: critical-equivalence
+    open_construction: The integral marked column is not supplied by ordinary cyclicity or localization.
+  - id: countable-reflection
+    kind: written-conditional-reduction
+    statement: A scalar counterexample reflects to a countable simple right Noetherian ring.
+    source: countable-counterexample-reflection-2026-10-31.md
+    location: Theorem 1 and Corollary 2
+    depends_on: []
+    conditional_on: Failure of unrestricted-S, not the existence of an exhibited counterexample.
+  - id: hereditary-obstruction
+    kind: written-conditional-reduction
+    statement: A scalar failure yields a cyclic torsion D whose every nonzero submodule fails G and every proper quotient belongs to the hereditary closure of G.
+    source: hereditary-monoform-obstruction-2026-10-31.md
+    location: Sections 1--5
+    depends_on: [goldie-ore, affine-extension-recovery]
+    conditional_on: Failure of unrestricted-S.
+  - id: combined-counterexample
+    kind: reviewed-synthesis
+    statement: A failure admits countable R and a cyclic critical, hence monoform, hereditary-minimal torsion witness K=R/J with one t!=0 and J+HtR proper for every H.
+    source: proof-search-audit-2026-11-01.md
+    location: Section 3
+    depends_on: [countable-reflection, hereditary-obstruction, finite-critical-filtration]
+    conditional_on: Failure of unrestricted-S.
+    counterexample_transfer: Any regular d in J yields a scalar failure at a=t and B=0.
+    review: Separate model audit plus controller check of ordered transfer; no existence or nonexistence claim.
