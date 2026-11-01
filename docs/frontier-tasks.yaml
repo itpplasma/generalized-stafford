@@ -230,3 +230,17 @@ tasks:
     accept: Proof of the revised first gap or an exact simple-ring obstruction.
     reject: Merging fixed-I sources on I+fR (DI-22).
     budget: one wave
+  - id: L1b-FS-delta1
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited: CF-26 reduction, CF-27 non-reductions, EQ-10 reformulation; no proof or counterexample"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: FS at delta = 1 for non-semisimple R/dR.
+    inputs: [finite-centre-interface-2026-11-01.md, hereditary-monoform-obstruction-2026-10-31.md]
+    allowed_files: [docs/lane-L1b-*.md]
+    accept: Proof of FS or exact obstruction.
+    budget: one wave

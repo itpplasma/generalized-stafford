@@ -118,7 +118,9 @@ audited, [interface note](docs/finite-centre-interface-2026-11-01.md)): with
 field-free source selection, S at delta = 1 is equivalent to the single step FS:
 given f with R/(dR+fdR) of finite length, find f' = f+Ya with dR+f'dR = R. FS
 holds when R/dR is semisimple (annihilator shift). Section-central substitutes
-for lambda are refuted (Theorem O1). FIRST GAP: FS when R/dR has dimension one. FALSIFIER: such
+for lambda are refuted (Theorem O1). FIRST GAP: G on 1-critical cyclic subquotients D of R/dR all of whose nonzero
+submodules fail G (zero socle, infinite heads), i.e. FS reduced by field-free
+extension closure (CF-26); the comaximal-pair form (Q*) is a reformulation (EQ-10). FALSIFIER: such
 R,d,a,B with every H failing. Not every finite centre follows from F_2.
 
 **P-Dω (E2 replacement).** Infinite centre, an actual principal quotient of

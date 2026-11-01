@@ -29,6 +29,7 @@ Hypothesis entry points of the core (PLAN Section 2): **E1** infinite centre,
 | EQ-7 | Evaluation form: ev_{x+yHt} = ev_x + T_t T_H ev_y is injective for every simple S | EQUIVALENT | Evaluation-injectivity reformulation (intrinsic finite-top section 6) | [intrinsic finite top](intrinsic-finite-top.md) |
 | EQ-8 | Source width one: mu_{x,t}(N) = 1 for the source module | EQUIVALENT | Width-one reformulation; zero asymptotic width is proved (SJ-5), width one is not | [source retaining compression](source-retaining-compression-2026-11-01.md) |
 | EQ-9 | Galois pair (C, Σ = {Ht+I}): ΣR = C; does Σ contain a generator? | EQUIVALENT | Galois-pair reformulation of the open gap; the methodological frame (C18) is not a row | [proof search audit](proof-search-audit-2026-11-01.md) |
+| EQ-10 | Comaximal pair (Q*): u_1, u_2 in Ds with u_1R+u_2R = D and ann u_1 + ann u_2 = R give the generator u_1+u_2 | EQUIVALENT | With u_2 = 0 allowed it restates G on D; a nonzero pair is a possibly stronger sufficient condition; Theorem B and Proposition C, MR | [lane L1b §5](lane-L1b-fs-delta1.md#5-the-localisation-of-the-gap-on-1-critical-modules) |
 
 ## Part B. Mechanisms by target
 
@@ -91,6 +92,8 @@ Hypothesis entry points of the core (PLAN Section 2): **E1** infinite centre,
 | CF-23 | Lemma C: noncentral c with Q ⊆ dR + c gdL R and an epic germ drops the dimension | PROVED-POSITIVE | Exact noncentral replacement for the lambda step; its hypothesis is not supplied in general; MR | [finite-centre interface §3](finite-centre-interface-2026-11-01.md#3-the-correct-noncentral-substitute-and-why-section-centrality-fails) |
 | CF-24 | Lemma G (stratified CRT step): F_e(M/(mR+yR)) = 0 and dim R/(ann m + ann y) < e give a drop | CONDITIONAL | On a coprime source; e = 0 case is EQ-5; MR | [finite-centre interface §5](finite-centre-interface-2026-11-01.md#5-a-stratified-crt-descent-step-field-free-conditional) |
 | CF-25 | Transcendental central extension R(s): solve there, specialize s to F_q | PROVED-OBSTRUCTION | Specialization at a rational point is equivalent to S at that point (6a); delta rises only if some factor has an endomorphism transcendental over the centre (6b, conditional); CF-7's hypothesis is equivalent to S downstairs (6c); MR | [finite-centre interface §6](finite-centre-interface-2026-11-01.md#6-the-scalar-extension-route) |
+| CF-26 | Reduction of FS at delta = 1 to 1-critical cyclic subquotients D of R/dR (zero socle, every nonzero submodule with infinite head) via field-free extension closure | PROVED-POSITIVE | Proposition A; necessity direction global only; essentially the converse of the hereditary theorem, not new; MR | [lane L1b §2](lane-L1b-fs-delta1.md#2-proposition-a-where-the-gap-really-is-field-free-any-centre) |
+| CF-27 | Second-call freedom (any L in the colon set, tails adw, Lemma S, exact cancellation) and the fixed-ideal two-slot merge as routes to FS | PROVED-OBSTRUCTION | Scoped non-reductions: every certificate lies in y𝔄 (by definition), and the two-slot merge is extension closure, no weaker than the target; MR | [lane L1b §§3--4](lane-L1b-fs-delta1.md#3-mechanism-1-every-annihilator-certificate-is-dominated-by-y𝔄) |
 
 ### B3. Removing E2 (transfinite delta, D-inf; first test delta=omega)
 
