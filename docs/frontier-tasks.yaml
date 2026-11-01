@@ -361,3 +361,16 @@ tasks:
     allowed_files: [docs/lane-W5-A-*.md]
     accept: Proof or exact obstruction.
     budget: one wave
+  - id: W5-T-uncovered-testbed
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS with repairs: FA-15 testbed T, DI-38, DI-39; follow-up W6-T"
+    packet: docs/lane-W4-C-transfinite-testbed.md
+    mechanism: Uncovered transfinite testbed.
+    inputs: [lane-W4-C-transfinite-testbed.md]
+    allowed_files: [docs/lane-W5-T-*.md]
+    accept: Testbed with proofs.
+    budget: one wave

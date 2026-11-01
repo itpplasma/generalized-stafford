@@ -143,7 +143,9 @@ transversality). Sharpened ([colon transversality](docs/colon-transversality-202
 audited): only the top stratum X^{>e} matters, and an ALGEBRAIC induced
 endomorphism suffices; a counterexample needs it transcendental for every good g. Equivalent to the least uniform level being -1. Merging a
 fixed-I source on I+fR is refuted (DI-22); the one-merge residual is
-coker(1+lambda phi) (DI-26). FALSIFIER: an infinite-centre
+coker(1+lambda phi) (DI-26). First testbed outside finite-stage transfer
+([W5-T](docs/lane-W5-T-transfinite-testbed.md), audited): T = C[theta;delta][x;delta'],
+centre Q, delta(x) = omega; (Alg) fails there; S at (T,x) open beyond tail theta (W6-T). FALSIFIER: an infinite-centre
 simple ring whose optimal residual dimensions have unattained supremum omega
 for full tails, together with failure of every source.
 
