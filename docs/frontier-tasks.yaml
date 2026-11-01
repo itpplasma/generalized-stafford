@@ -322,3 +322,16 @@ tasks:
     allowed_files: [docs/lane-W4-C-*.md]
     accept: Testbed outside producers or proof none exists.
     budget: one wave
+  - id: W4-B-galois-descent
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited (one false End claim corrected): CF-29..CF-35; descent from extensions is S restated"
+    packet: PLAN.md#4-frozen-frontier-packets
+    mechanism: Galois descent from R ⊗ F_{q^n}.
+    inputs: [finite-centre-interface-2026-11-01.md]
+    allowed_files: [docs/lane-W4-B-*.md]
+    accept: Proof or exact obstruction.
+    budget: one wave
