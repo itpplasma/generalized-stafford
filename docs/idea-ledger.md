@@ -132,8 +132,13 @@ Hypothesis entry points of the core (PLAN Section 2): **E1** infinite centre,
 | SJ-10 | Genericity of H: take a generic H | PROVED-OBSTRUCTION | The good-H set is constructible but not open, and joint gluing needs non-generic selection; no reopen stated | [PLAN history 2026-10-21](../PLAN.history-through-2026-10-21.md) |
 | SJ-11 | Descend a faithfully detected obstruction (Serre-positivity analogy): specialization or localization plus exact lifting of an obstruction | OPEN-UNTESTED | Idea only, not developed | [frontier candidates](frontier-candidates-2026-10-21.md) |
 | SJ-12 | Twisted and intrinsic summits (L1q, L1n, L2): cocycle-twisted symbols, nonreduced symbols, no filtration | OPEN-UNTESTED | Never tested. L1n without domainhood is false (M_3(k)); L0/L2 filtration removal was superseded by the direct-quotient theorem (PR-1) | [frontier candidates](frontier-candidates-2026-10-21.md) |
-| UM-1 | Unmarked descent for G2 without a prescribed mark | OPEN-ACTIVE | Lane L3 | [PLAN P-G2](../PLAN.md#4-frozen-frontier-packets) |
-| UM-2 | G2 implies G1 in non-domain rings | OPEN-ACTIVE | Task T-G2-G1; domain argument needs a regular element in I | [generator status §1](generator-boundary-status-2026-11-01.md#1-the-two-distinct-generator-questions) |
+| UM-1 | Unmarked descent for G2 without a prescribed mark | OPEN-ACTIVE | Wave 1: relocates E1 (UM-5); first gap: system U at critical R/J outside rank room | [PLAN P-G2](../PLAN.md#4-frozen-frontier-packets) |
+| UM-2 | G2 implies G1 in every prime (hence simple) right Noetherian ring: complement K, regular c in the essential I+K, project cR+wR onto I | PROVED-POSITIVE | MR; likely folklore (Stafford--Robson device); G2 already forces a prime ring to be simple | [generator status §1](generator-boundary-status-2026-11-01.md#1-the-two-distinct-generator-questions) |
+| UM-3 | Mixed critical square: G2 iff R/dR + R/J is cyclic for regular d and critical R/J (system U: xR+dR=R, xe in dR, 1-ye in J); may assume Kdim R/J >= 1, and >= omega with infinite centre | EQUIVALENT | Differs from EQ-1 only by a free choice of generator of R/dR; MR | [unmarked cyclicity, Part B](unmarked-cyclicity-2026-11-01.md#part-b-the-smallest-unmarked-object-for-g2) |
+| UM-4 | Rank room: idempotent e with beta_i alpha_j = delta_ij e and n-generated torsion eRe-modules give G2 and G1; G2(M_n(S)) iff torsion S-modules are n-generated | PROVED-POSITIVE | (a) any centre, n >= Kdim S finite; (b) infinite centre, Kdim S <= omega+m, n >= m+1; G3 there is as open as for S; MR; (a) likely classical | [unmarked cyclicity, Part C](unmarked-cyclicity-2026-11-01.md#part-c-a-positive-g2-cell-where-g3-is-open-rank-room) |
+| UM-5 | Unmarked descent with right/left compatible parameters (lambda-free inclusion) | CONDITIONAL | Relocates E1 to a compatible-parameter selection; E2 persists (method level only); MR | [unmarked cyclicity, Part D](unmarked-cyclicity-2026-11-01.md#part-d-can-the-core-descent-run-unmarked-and-avoid-e1-or-e2) |
+| UM-6 | Regular-tail chain: C_reg iff S_reg iff universal Conjecture 3.8, which implies G2; in domains G3 iff universal 3.8 | PROVED-POSITIVE | MR | [unmarked cyclicity, Part B](unmarked-cyclicity-2026-11-01.md#part-b-the-smallest-unmarked-object-for-g2) |
+| UM-7 | Under G2, mu(M) <= ceil(rho(M))+1 for every finite module | CONDITIONAL | On G2; MR | [unmarked cyclicity, Part A](unmarked-cyclicity-2026-11-01.md#part-a-t-g2-g1-g2-implies-g1-for-every-simple-right-noetherian-ring) |
 
 ### B5. Falsifier routes
 
@@ -205,4 +210,4 @@ Each line names the exact invalid step, its ledger row and what reopens it.
 - A limit ordinal is reached by integer approximation (DI-3).
 - A completely prime right ideal is two-sided; a primitive factor is simple.
 - A counterexample to G3 refutes G1 or G2; a method failure is a counterexample.
-- The domain argument I/aR applies to nonregular a (UM-2).
+- The domain argument I/aR applies to nonregular a (use the complement device of UM-2).

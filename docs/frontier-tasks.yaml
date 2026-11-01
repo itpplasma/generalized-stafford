@@ -132,7 +132,8 @@ tasks:
     rung: G2
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
+    outcome: "wave 1 audited (UM-3..UM-7); E1 relocated, not removed; first gap is system U outside rank room"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-G2
     mechanism: >-
@@ -179,7 +180,8 @@ tasks:
     rung: G1
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
+    outcome: "proved (UM-2), G2 implies G1 in every prime right Noetherian ring; audited"
     packet: PLAN.md#1-goal-ladder
     mechanism: >-
       Decide whether universal torsion cyclicity implies two-generation of every

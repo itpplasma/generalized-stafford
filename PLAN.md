@@ -36,8 +36,10 @@ delta = Kdim(R/dR). Every product keeps its displayed order.
 | **G3. Terminal claim S** | G0's identity with no centre or dimension hypothesis | OPEN |
 
 G3 implies G2 (finite-generator merge, [proof ledger](docs/proof-ledger-generators-2026-11-01.md)).
-G2 implies G1 for domains via `I/aR` cyclic; the non-domain implication is task
-`T-G2-G1` and must not be assumed. **A counterexample to G3 does not refute G1
+G2 implies G1 in every simple right Noetherian ring (complement device,
+[unmarked cyclicity](docs/unmarked-cyclicity-2026-11-01.md), audited, likely folklore).
+G2 already holds in 'rank room' cells such as M_n(S) with n >= Kdim S, any
+centre, where G3 is as open as for S. **A counterexample to G3 does not refute G1
 or G2.** A counterexample to G2 refutes G3. Rungs G1--G3 are each groundbreaking
 at universal scope; G0 is the publishable theorem now in hand.
 
@@ -128,9 +130,10 @@ level is -1. Merging a fixed-I source on I+fR is refuted (DI-22). FALSIFIER: an 
 simple ring whose optimal residual dimensions have unattained supremum omega
 for full tails, together with failure of every source.
 
-**P-G2 (unmarked).** CLAIM: G2. FIRST GAP: the smallest equivalent unmarked
-object (candidate: cyclicity of `R/I ⊕ R/J` with R/I critical) and whether the
-core descent runs without fixing the mark. ESTABLISHED: Stafford's cyclic
+**P-G2 (unmarked).** CLAIM: G2. ESTABLISHED (wave 1, audited): G2 iff
+`R/dR ⊕ R/J` is cyclic for regular d and critical R/J, with Kdim R/J >= 1
+(>= omega under infinite centre); unmarked descent relocates E1 rather than
+removing it. FIRST GAP: system U at a critical R/J outside rank room. ESTABLISHED: Stafford's cyclic
 dimension-drop lemma in ordinal form (Jaikin-Zapirain--López-Álvarez, Lemma 4.1),
 asymptotic rank, zero asymptotic width. FALSIFIER: a finite torsion module that
 is not cyclic; this refutes G2 and G3.

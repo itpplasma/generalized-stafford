@@ -203,7 +203,7 @@ nodes:
     source: ../PLAN.md
     location: Section 1
     depends_on: [torsion-cyclicity-G2]
-    dependency_scope: G2 implies G1 for domains; the non-domain implication is task T-G2-G1.
+    dependency_scope: G2 implies G1 in every prime right Noetherian ring (complement device, unmarked-cyclicity-2026-11-01.md Part A, audited).
   - id: torsion-cyclicity-G2
     kind: open
     rung: G2
@@ -267,3 +267,12 @@ nodes:
     location: Section 5, Theorem 5.2
     depends_on: []
     not_a_counterexample_to: unrestricted-S
+  - id: rank-room
+    kind: supported-scope
+    rung: G2
+    statement: G2 and G1 hold for rings with rank room, e.g. M_n(S) with n >= Kdim S finite (any centre) or with Z(S) infinite, Kdim S <= omega+m and n >= m+1; G3 there is as open as for S.
+    source: unmarked-cyclicity-2026-11-01.md
+    location: Part C
+    depends_on: [supported-fixed-ideal]
+    review: Independent proof-audit PASS; part (a) likely classical.
+    not_a_dependency_of: unrestricted-S
