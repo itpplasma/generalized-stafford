@@ -51,8 +51,8 @@ Bellamy Q7.1, 7.2, 7.4, 7.6 and Conjecture 7.5 are outside this programme.
 
 ## 2. The core proof and where each hypothesis enters
 
-The canonical write-up is [core theorem](docs/core-theorem.md) (frozen candidate,
-independent audit pending, task L0-core-review). Theorem A is the special case
+The canonical write-up is [core theorem](docs/core-theorem.md): independent
+proof-audits PASS for Sections 0-5 and 6-8 (wave 1), presentation fixes applied. Theorem A is the special case
 I = dR, x = Bd, t = ad of the fixed-ideal Theorem A', so there is ONE induction.
 It consolidates [direct quotient descent](docs/direct-quotient-descent-2026-10-31.md)
 and the fixed-ideal note, with three ingredients:
@@ -87,6 +87,7 @@ checks that delta is finite, collected in one table, never new proofs.
 | Layer | Scope | Evidence |
 | --- | --- | --- |
 | Lean | Simple filtered algebras over infinite central fields with commutative Noetherian domain gr of finite Krull dimension; intrinsic fixed-anchor package for simple right Noetherian domains with finite-deviation R/dR; module consequences | [generalized-stafford-formal](https://github.com/itpplasma/generalized-stafford-formal), 87 axiom audits (dated record) |
+| Written, independent audit PASS (wave 1) | Canonical [core theorem](docs/core-theorem.md): Theorem A', Theorem A, Corollaries B and C (all regular anchors when Kdim R <= omega; two-generated right ideals without domain hypothesis) |
 | Written, model-reviewed | Theorem A including zero divisors; Kdim R <= omega corollary ([core audit](docs/core-audit-2026-10-31.md)); fixed-I theorem and finite-dimensional module theorem ([note](docs/fixed-ideal-finite-dimension-2026-11-01.md)); intrinsic infinite-centre version; finite-stage, ultraproduct, geometric-family, Artinian-cancellation and marked-width packages listed in the [README](README.md) | Notes and checkers cited there |
 | Written, model-reviewed (1 Nov) | Tensor source reconstruction over any centre; asymptotic generator rank = normalized Goldie rank for EVERY simple right Noetherian ring; zero asymptotic affine width; one-factor descent; norm-fold obstruction ([note](docs/source-retaining-compression-2026-11-01.md)) | `research/check_source_retaining_compression.py` |
 | Written, independent audit PASS (wave 1) | Centrally finite division crossed products D*G, any centre, faithful action on Z(D) ([note](docs/centrally-finite-division-mixing-2026-11-01.md)) | `research/check_division_coefficient_mixing.py` (562 assertions) |
