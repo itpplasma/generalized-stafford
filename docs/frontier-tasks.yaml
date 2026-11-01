@@ -400,3 +400,16 @@ tasks:
     allowed_files: [docs/lane-W6-P-*.md]
     accept: Proof or exact obstruction.
     budget: one wave
+  - id: W7-H-periodic-rank2
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS: PR-32; all horizontal anchors of R_P settled"
+    packet: docs/lane-W6-H-horizontal-anchors.md
+    mechanism: Periodic rank >= 2 factors.
+    inputs: [lane-W6-H-horizontal-anchors.md]
+    allowed_files: [docs/lane-W7-H-*.md]
+    accept: Proof or exact obstruction.
+    budget: one wave

@@ -195,8 +195,9 @@ remaining step was Lemma Z in general; the audited [window theorem](docs/lane-W5
 proves S at every anchor supported on a non-horizontal line and whenever the chart
 module is simple. Open in R_P: horizontal supports (H) and 2-dimensional Newton
 polygons (P). The audited [horizontal-anchor note](docs/lane-W6-H-horizontal-anchors.md)
-settles horizontal anchors except periodic simple factors of rank >= 2 (W7-H);
-(P) is lane W6-P.
+and the [periodic-constancy theorem](docs/lane-W7-H-periodic-constant.md) settle
+ALL horizontal anchors. The only open anchors of R_P are those with 2-dimensional
+Newton polygons, e.g. 1+w+z, reduced to (Fin) or C2-side finite length (W7-P1, W7-P2).
 
 ## 6. Gates
 
