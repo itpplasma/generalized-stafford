@@ -89,7 +89,8 @@ checks that delta is finite, collected in one table, never new proofs.
 | Lean | Simple filtered algebras over infinite central fields with commutative Noetherian domain gr of finite Krull dimension; intrinsic fixed-anchor package for simple right Noetherian domains with finite-deviation R/dR; module consequences | [generalized-stafford-formal](https://github.com/itpplasma/generalized-stafford-formal), 87 axiom audits (dated record) |
 | Written, model-reviewed | Theorem A including zero divisors; Kdim R <= omega corollary ([core audit](docs/core-audit-2026-10-31.md)); fixed-I theorem and finite-dimensional module theorem ([note](docs/fixed-ideal-finite-dimension-2026-11-01.md)); intrinsic infinite-centre version; finite-stage, ultraproduct, geometric-family, Artinian-cancellation and marked-width packages listed in the [README](README.md) | Notes and checkers cited there |
 | Written, model-reviewed (1 Nov) | Tensor source reconstruction over any centre; asymptotic generator rank = normalized Goldie rank for EVERY simple right Noetherian ring; zero asymptotic affine width; one-factor descent; norm-fold obstruction ([note](docs/source-retaining-compression-2026-11-01.md)) | `research/check_source_retaining_compression.py` |
-| Written, SELF-AUDIT only | Centrally finite division crossed products D*G, any centre, faithful action on Z(D) ([note](docs/centrally-finite-division-mixing-2026-11-01.md)) | `research/check_division_coefficient_mixing.py` (562 assertions) |
+| Written, independent audit PASS (wave 1) | Centrally finite division crossed products D*G, any centre, faithful action on Z(D) ([note](docs/centrally-finite-division-mixing-2026-11-01.md)) | `research/check_division_coefficient_mixing.py` (562 assertions) |
+| Written, independent audit PASS (wave 1) | Transfinite descent: single steps at every ordinal, descent to the limit part, k slots below omega·k, exact merge obstruction in A_2(Q) ([note](docs/transfinite-descent-2026-11-01.md)) | `research/check_transfinite_merge_obstruction.py` (461 assertions) |
 | Proved method obstructions | Bounded central matrix pencils, linear and norm descent, additive torsion invariants, numerical states on W(R), limit-ordinal attainment without fullness | [idea ledger](docs/idea-ledger.md), Part B |
 | Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md), [rank one](docs/sharp-rank-one-boundary-2026-10-31.md) |
 
@@ -116,9 +117,13 @@ Section 2(3), with the kernel provably annihilated or absent. FALSIFIER: such
 R,d,a,B with every H failing. Not every finite centre follows from F_2.
 
 **P-Dω (E2 replacement).** Infinite centre, an actual principal quotient of
-dimension exactly omega outside finite-stage producers. FIRST GAP: a uniform
-bound or attainment for the second call that USES fullness of tails; the
-nonsimple control shows it fails without fullness. FALSIFIER: an infinite-centre
+dimension exactly omega outside finite-stage producers. ESTABLISHED (wave 1,
+reviewed): one descent step is valid at every ordinal level; one source reaches
+the limit part; dim < omega·k needs only k slots ([transfinite descent](docs/transfinite-descent-2026-11-01.md)).
+FIRST GAP: for gamma-critical R/I (gamma >= omega) and EVERY source f with
+residual e >= 0, some H_2 with dim R/(I+H_2tA_f) <= e and
+dim R/(I+fR+H_2tA_f) < e, where A_f = (I:f); equivalently the least uniform
+level is -1. Merging a fixed-I source on I+fR is refuted (DI-22). FALSIFIER: an infinite-centre
 simple ring whose optimal residual dimensions have unattained supremum omega
 for full tails, together with failure of every source.
 

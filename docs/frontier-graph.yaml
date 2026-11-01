@@ -252,3 +252,18 @@ nodes:
     location: Section 6.2
     depends_on: []
     not_a_counterexample_to: unrestricted-S
+  - id: transfinite-descent
+    kind: supported-scope
+    statement: With infinite centre, one two-call step is valid at every ordinal level; one prescribed source reaches residual dimension below the limit part of dim R/I; dim R/I < omega*k gives k prescribed affine sources generating modulo I.
+    source: transfinite-descent-2026-11-01.md
+    location: Sections 2--3
+    depends_on: [supported-fixed-ideal]
+    review: Independent proof-audit PASS (wave 1); novelty unchecked against Stafford 1981.
+    not_a_dependency_of: unrestricted-S
+  - id: finite-tail-merge-obstruction
+    kind: proved-method-obstruction
+    statement: In A_2(Q), a fixed-I second source on I+fR with I+fR+gbR = R need not merge; I+(f+lambda g)R is proper for every lambda.
+    source: transfinite-descent-2026-11-01.md
+    location: Section 5, Theorem 5.2
+    depends_on: []
+    not_a_counterexample_to: unrestricted-S

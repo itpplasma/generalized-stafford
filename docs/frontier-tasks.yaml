@@ -113,7 +113,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
+    outcome: wave 1 reviewed; DI-20..DI-23 positive/obstruction rows, DI-24 open; first gap restated in P-Dω; follow-up task L2b
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-Dω
     mechanism: >-
@@ -188,4 +189,22 @@ tasks:
     allowed_files: [docs/lane-T-G2-G1-*.md]
     accept: A proof of G2 => G1, or an exact statement of the extra input needed.
     reject: Applying the domain I/aR argument to a nonregular a.
+    budget: one wave
+  - id: L2b-colon-second-call
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    mechanism: >-
+      For gamma-critical R/I (gamma >= omega, infinite centre), construct for every
+      source f with residual e >= 0 a colon second call H_2 t A_f with the two
+      dimension bounds of the P-Dω first gap, or exhibit a simple ring where it fails;
+      compute Hom(zR,M)(z) ∩ Mt in explicit omega-critical examples.
+    inputs: [transfinite-descent-2026-11-01.md, ordinal-source-minima-2026-11-01.md, finite-data-compression-2026-10-31.md]
+    allowed_files: [docs/lane-L2b-*.md, research/lane_L2b_*.py]
+    accept: A proof of the first gap (hence S at infinite centre, all ordinals) or an exact simple-ring obstruction.
+    reject: Merging fixed-I sources on I+fR (DI-22); integer approximation of limits.
     budget: one wave
