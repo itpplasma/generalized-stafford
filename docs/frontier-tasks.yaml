@@ -43,7 +43,8 @@ tasks:
     rung: G0
     mode: INTEGRATE
     role: controller
-    status: ready
+    status: done
+    outcome: docs/core-theorem.md frozen candidate; Theorem A = Theorem A' at I=dR, x=Bd, t=ad (one induction); no first gap reported
     packet: PLAN.md#2-the-core-proof-and-where-each-hypothesis-enters
     mechanism: >-
       Minimize dependencies of Theorem A into one statement and one proof:
@@ -59,8 +60,7 @@ tasks:
     rung: G0
     mode: REVIEW
     role: reviewer
-    status: blocked
-    blocked_by: [L0-core-consolidation]
+    status: running
     packet: PLAN.md#2-the-core-proof-and-where-each-hypothesis-enters
     mechanism: Independent proof-audit of the frozen canonical core note (Theorem A, A', Corollaries B and C).
     inputs: [direct-quotient-descent-2026-10-31.md, fixed-ideal-finite-dimension-2026-11-01.md]

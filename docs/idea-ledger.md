@@ -36,7 +36,7 @@ Hypothesis entry points of the core (PLAN Section 2): **E1** infinite centre,
 
 | Id | Mechanism | Status | Scope / remaining hypotheses | Source |
 | --- | --- | --- | --- | --- |
-| PR-1 | Direct quotient descent: strata, escape plus pencils, two calls with inclusion lambda gdL=(f+lambda g)dL-fdL | PROVED-POSITIVE | Infinite centre (E1), finite delta (E2); zero divisors allowed; MR | [direct quotient](direct-quotient-descent-2026-10-31.md) |
+| PR-1 | Direct quotient descent: strata, escape plus pencils, two calls with inclusion lambda gdL=(f+lambda g)dL-fdL | PROVED-POSITIVE | Infinite centre (E1), finite delta (E2); zero divisors allowed; MR. Canonical proof shared with PR-3 in the core note (audit pending) | [direct quotient](direct-quotient-descent-2026-10-31.md), [core theorem](core-theorem.md) |
 | PR-2 | Kdim R <= omega forces finite delta for every regular d | PROVED-POSITIVE | Gives G0 for all anchors; MR | [core audit](core-audit-2026-10-31.md) |
 | PR-3 | Fixed-I descent: keep I fixed through both calls; module theorem by critical assembly | PROVED-POSITIVE | Infinite centre, finite integer dim(R/I); MR | [fixed ideal](fixed-ideal-finite-dimension-2026-11-01.md) |
 | PR-4 | Intrinsic quotient by modules with nonzero annihilators; central lambda in an infinite centre with lambda Q inside I_lambda | PROVED-POSITIVE | Prime, infinite centre, finite intrinsic dimension; gives TA-type absorption | [direct quotient §3](direct-quotient-descent-2026-10-31.md#3-the-infinite-centre-intrinsic-version), [universal audit](universal-frontier-audit-2026-10-31.md) |

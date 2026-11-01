@@ -51,8 +51,11 @@ Bellamy Q7.1, 7.2, 7.4, 7.6 and Conjecture 7.5 are outside this programme.
 
 ## 2. The core proof and where each hypothesis enters
 
-The core is [direct quotient descent](docs/direct-quotient-descent-2026-10-31.md),
-about two pages, with three ingredients:
+The canonical write-up is [core theorem](docs/core-theorem.md) (frozen candidate,
+independent audit pending, task L0-core-review). Theorem A is the special case
+I = dR, x = Bd, t = ad of the fixed-ideal Theorem A', so there is ONE induction.
+It consolidates [direct quotient descent](docs/direct-quotient-descent-2026-10-31.md)
+and the fixed-ideal note, with three ingredients:
 
 1. **Strata.** Goldie torsion category T and its Gabriel quotients F_e by
    dimension < e; for dim X <= e, F_e X has finite length and vanishes iff dim X < e.
