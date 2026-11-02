@@ -283,13 +283,13 @@ on generator bounds over simple rings systematically, and we make no claim
 of priority.
 
 \begin{remark}[Formalization]
-A Lean~4 formalization of Theorem~A for simple right Noetherian
-\emph{domains} with $\delta(d)$ finite, together with its module
-consequences in the domain case, has been carried out in a companion
-repository (\texttt{generalized-stafford-formal}). The formalization of the
-general statement proved here, without the domain hypothesis, is in
-progress. The correspondence between the formal statements and the text
-has not yet been independently reviewed.
+A Lean~4 formalization of Theorems~A$'$ and~A and of Corollaries~B and C.1--C.3, for simple right
+Noetherian rings with zero divisors allowed, is in the companion repository
+(\texttt{generalized-stafford-formal}); its Mathlib-only statements passed an
+independent statement-faithfulness audit and a local replay of the Palomar comparison.
+The Lean proof of the C.3 upper bound follows a Morita-free induction instead of
+the matrix-ring argument of Section~\ref{sec:modules}. Human review of the formal
+statements remains open.
 \end{remark}
 
 % ==================================================================

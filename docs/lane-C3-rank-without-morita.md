@@ -9,7 +9,7 @@ written source for the Lean formalization of C.3 (frontier-graph node theorem-A-
 
 # Lane C3: the upper bound of Lemma 6.4 without matrix rings or Morita
 
-Lane note (REPAIR of a proof route; not integrated, not audited). Base text:
+Lane note (REPAIR of a proof route; audited PASS 2 November 2026, see header). Base text:
 `docs/core-theorem.md`, Lemma 6.4 (C.3), audited at `acf37eea`. It replaces only
 the paragraph *General case* (transfer to `E = M_q(R)`). The lower bound and the
 case `l < s` are kept word for word. No statement of the core note changes.
@@ -122,7 +122,7 @@ EVIDENCE: written proof above; each step cites I1, I5, Lemma 6.4 (`l < s`) or a
 listed classical fact. No machine check.
 FIRST GAP: none found. [MR] item numbers are unverified (marked).
 SURVIVING CONDITIONAL SUFFIX: whole Proposition, conditional on F1--F5.
-NON-CLAIMS: not audited; not formalized; no change to core-theorem.md
+NON-CLAIMS: (at writing) not audited, not formalized -- both since done, see header; no change to core-theorem.md
 statements; the case `l < s` is not re-proved here; no novelty claim (splitting
 off free summands by rank counting is standard).
 LEDGER: none (controller to decide whether a row records "Morita transfer retired from the C.3 route").
