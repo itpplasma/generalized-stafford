@@ -48,12 +48,8 @@
 \title[Stafford's identity over simple rings with infinite centre]
 {Stafford's identity over simple Noetherian rings\\ with infinite centre}
 
-% ------------------------------------------------------------------
-% AUTHOR LIST TO BE CONFIRMED.
-% Project owner / contact placeholder: Christopher Albert (albert@tugraz.at).
-% No author is to be added without explicit confirmation.
-% ------------------------------------------------------------------
-\author{Author list to be confirmed}
+\author{Christopher Albert, Johanna Moser, and Maximilian Philipp}
+\address{Graz University of Technology}
 
 \date{Draft, 2 November 2026}
 
@@ -922,7 +918,30 @@ proof of the upper bound in (C.3) follows the induction given there. The
 applications of Section~\ref{sec:apps} are not formalized.
 
 % Acknowledgements: to be written by the authors.
-% AI-use disclosure: to be decided by the authors.
+
+\section*{AI-assisted research and formalization}
+
+AI agents assisted with proof discovery, counterexample searches,
+review, formalization and writing. The first author steered the work
+with brief, high-level instructions. One agent kept the
+authoritative state of the proof, parallel agents worked on distinct
+approaches, and independent reviewer agents checked each result before
+acceptance. The decisive step was to keep the anchor $d$ fixed, so that
+the Krull dimension of $R/dR$ alone controls the induction and no
+filtrations or commutative symbols are needed. The descent then became a
+direct argument on an auxiliary quotient, with the right ideal kept fixed
+through both recursive calls (Theorem~A$'$).
+
+The written proof was finished and audited before any Lean was written,
+and the Lean statements were independently checked for faithfulness to
+the text. The formal proof uses Lean~4, Mathlib and
+AlgebraicAnalysis~\cite{Lean4,Mathlib2020}. Comparator checked the proved
+theorems against separate Mathlib-only challenge statements, and the Lean
+kernel and NanoDa accepted the proofs in a local
+replay~\cite{Comparator,NanoDa}. We used mainly OpenAI GPT Sol~6.1 and
+Anthropic Claude Opus~5.5; GPT and Claude models helped draft and revise
+the manuscript, and the authors are responsible for the final text.
+
 
 \bibliographystyle{amsplain}
 \bibliography{refs}
