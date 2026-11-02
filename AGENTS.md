@@ -6,10 +6,10 @@ requested by Chris. Use English and preserve unrelated work.
 ## Research workflow: math-frontier, pinned
 
 This repository runs the `math-frontier`, `proof-audit` and `math-paper` skills
-of `krystophny/prompts` at revision `153e484a93b51691e4c5d89ae331083f39ada74e`
-([math-frontier](https://github.com/krystophny/prompts/blob/153e484a93b51691e4c5d89ae331083f39ada74e/skills/math-frontier/SKILL.md),
-[proof-audit](https://github.com/krystophny/prompts/blob/153e484a93b51691e4c5d89ae331083f39ada74e/skills/proof-audit/SKILL.md),
-[math-paper](https://github.com/krystophny/prompts/blob/153e484a93b51691e4c5d89ae331083f39ada74e/skills/math-paper/SKILL.md)).
+of `krystophny/prompts` at revision `14d1e9bca6ceff1ee7c763a6e5c8ac98be5d4192`
+([math-frontier](https://github.com/krystophny/prompts/blob/14d1e9bca6ceff1ee7c763a6e5c8ac98be5d4192/skills/math-frontier/SKILL.md),
+[proof-audit](https://github.com/krystophny/prompts/blob/14d1e9bca6ceff1ee7c763a6e5c8ac98be5d4192/skills/proof-audit/SKILL.md),
+[math-paper](https://github.com/krystophny/prompts/blob/14d1e9bca6ceff1ee7c763a6e5c8ac98be5d4192/skills/math-paper/SKILL.md)).
 The skills define the three phases (research, formalization, paper) and their
 gates; the sections below map them onto this project.
 Use the installed skills when available; this section maps them onto local files.
@@ -213,6 +213,12 @@ repository `generalized-stafford-paper` stays an empty journal template.
    enforces this.
 
 ## Repository boundaries
+
+- Exactly one manuscript exists, in `generalized-stafford-paper`. The earlier
+  draft in `docs/manuscript/` is exposition input for the writer only; it is
+  deleted once the paper repository's version is reviewed, and the citation
+  ledger and rewrite inputs move there. This repository keeps notes and
+  proofs, never a manuscript.
 
 - Lean belongs in `itpplasma/generalized-stafford-formal`, never here. That
   repository owns executable verification status; `PLAN.md` owns research status.
