@@ -6,10 +6,10 @@ requested by Chris. Use English and preserve unrelated work.
 ## Research workflow: math-frontier, pinned
 
 This repository runs the `math-frontier`, `proof-audit` and `math-paper` skills
-of `krystophny/prompts` at revision `fcd170ecf63bef20a824adc6dac4fc383fbbbd46`
-([math-frontier](https://github.com/krystophny/prompts/blob/fcd170ecf63bef20a824adc6dac4fc383fbbbd46/skills/math-frontier/SKILL.md),
-[proof-audit](https://github.com/krystophny/prompts/blob/fcd170ecf63bef20a824adc6dac4fc383fbbbd46/skills/proof-audit/SKILL.md),
-[math-paper](https://github.com/krystophny/prompts/blob/fcd170ecf63bef20a824adc6dac4fc383fbbbd46/skills/math-paper/SKILL.md)).
+of `krystophny/prompts` at revision `549bac11e85b62910d7f8d11a9ba5d380958f273`
+([math-frontier](https://github.com/krystophny/prompts/blob/549bac11e85b62910d7f8d11a9ba5d380958f273/skills/math-frontier/SKILL.md),
+[proof-audit](https://github.com/krystophny/prompts/blob/549bac11e85b62910d7f8d11a9ba5d380958f273/skills/proof-audit/SKILL.md),
+[math-paper](https://github.com/krystophny/prompts/blob/549bac11e85b62910d7f8d11a9ba5d380958f273/skills/math-paper/SKILL.md)).
 The skills define the three phases (research, formalization, paper) and their
 gates; the sections below map them onto this project.
 Use the installed skills when available; this section maps them onto local files.
