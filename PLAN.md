@@ -127,8 +127,9 @@ orbit ideals PR-45, w-length-one partners excluded for (R2a), CF-41).
 corrected quantifier (DI-27): for gamma-critical R/I and every source with residual
 e >= 0, a good second source whose induced top-stratum endomorphism has small
 cokernel for infinitely many lambda. Testbed status: S proved at (T, x) and at the
-Euler anchors x + beta/(z_1 - gamma); open named anchor d_2 = x + z_2/(z_1-1) +
-z_3/(z_1-2) (two Euler charts, W9-T running).
+Euler anchors x + beta/(z_1 - gamma) and at every rational Fuchsian anchor including
+d_2 ([regular window](docs/lane-W9-T-regular-window.md), audited, PR-48). Next open anchors
+of T: non-locally-nilpotent residues, e.g. x + theta'/(z_1-1).
 
 **P-G2 (unmarked).** G2 iff R/dR ⊕ R/J cyclic for regular d, critical R/J; exact
 gaps (O1) finite centre with 2-critical K and (O2) infinite centre with
@@ -138,7 +139,6 @@ dim K >= omega·2, the same crux as P-C1 and P-Dω.
 
 | Lane | Mode | Target |
 | --- | --- | --- |
-| W9-T | DISCOVER | Two-chart gluing of fixed-I at d_2 in T |
 | Consolidation | INTEGRATE | Add a finite-centre testbed section and a transfinite section to the manuscript; reconcile README |
 | Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |
 

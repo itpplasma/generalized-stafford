@@ -530,3 +530,16 @@ tasks:
     allowed_files: [docs/lane-W10-R1-*.md]
     accept: Proof or obstruction.
     budget: one wave
+  - id: W9-T-two-chart-gluing
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS: PR-48; d_2 settled via regular-point window (gluing superseded)"
+    packet: docs/lane-W8-T-euler-window.md
+    mechanism: Fixed-I at d_2.
+    inputs: [lane-W8-T-euler-window.md]
+    allowed_files: [docs/lane-W9-T-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
