@@ -6,10 +6,10 @@ requested by Chris. Use English and preserve unrelated work.
 ## Research workflow: math-frontier, pinned
 
 This repository runs the `math-frontier`, `proof-audit` and `math-paper` skills
-of `krystophny/prompts` at revision `549bac11e85b62910d7f8d11a9ba5d380958f273`
-([math-frontier](https://github.com/krystophny/prompts/blob/549bac11e85b62910d7f8d11a9ba5d380958f273/skills/math-frontier/SKILL.md),
-[proof-audit](https://github.com/krystophny/prompts/blob/549bac11e85b62910d7f8d11a9ba5d380958f273/skills/proof-audit/SKILL.md),
-[math-paper](https://github.com/krystophny/prompts/blob/549bac11e85b62910d7f8d11a9ba5d380958f273/skills/math-paper/SKILL.md)).
+of `krystophny/prompts` at revision `918c3f5285c0d39bbb444c5b3f58413705551594`
+([math-frontier](https://github.com/krystophny/prompts/blob/918c3f5285c0d39bbb444c5b3f58413705551594/skills/math-frontier/SKILL.md),
+[proof-audit](https://github.com/krystophny/prompts/blob/918c3f5285c0d39bbb444c5b3f58413705551594/skills/proof-audit/SKILL.md),
+[math-paper](https://github.com/krystophny/prompts/blob/918c3f5285c0d39bbb444c5b3f58413705551594/skills/math-paper/SKILL.md)).
 The skills define the three phases (research, formalization, paper) and their
 gates; the sections below map them onto this project.
 Use the installed skills when available; this section maps them onto local files.
@@ -186,7 +186,8 @@ repository `generalized-stafford-paper` stays an empty journal template.
    `\formalref`. Every statement the paper states or uses is formalized, cited
    classical results included; there is no `\noformal`. Results from the
    literature are cited in the paper as they stand, without restating their
-   proofs; the map lists each such citation (key and item) with the Lean
+   proofs; definitions and notation the reader needs are stated in the paper
+   with their source; the map lists each such citation (key and item) with the Lean
    declaration that formalizes it, and the supplementary shows them as a
    separate, visible tier.
 5. **Proof-step mapping.** Main lemmas and descent steps map to Lean lemmas by
