@@ -152,7 +152,7 @@ tasks:
     role: falsifier
     status: done
     outcome: "audited: no counterexample; FA-12 R_P testbed, FA-13 catalogue, FA-14 point-module obstruction (scoped), CF-28 reduction"
-    packet: PLAN.md#5-active-lanes-next-wave
+    packet: PLAN.md#5-next-work
     mechanism: >-
       Seek a source-sensitive or non-additive invariant excluding every marked
       generator on a candidate passing the PLAN candidate filter (centrally
@@ -400,13 +400,156 @@ tasks:
     allowed_files: [docs/lane-W6-P-*.md]
     accept: Proof or exact obstruction.
     budget: one wave
+  - id: W7-H-periodic-rank2
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS: PR-32; all horizontal anchors of R_P settled"
+    packet: docs/lane-W6-H-horizontal-anchors.md
+    mechanism: Periodic rank >= 2 factors.
+    inputs: [lane-W6-H-horizontal-anchors.md]
+    allowed_files: [docs/lane-W7-H-*.md]
+    accept: Proof or exact obstruction.
+    budget: one wave
+  - id: W6-T-testbed-S
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS: PR-33 one-anchor transfer, S at (T,x) for all tails; DI-40; next W8-T"
+    packet: docs/lane-W5-T-transfinite-testbed.md
+    mechanism: Decide S at the transfinite testbed.
+    inputs: [lane-W5-T-transfinite-testbed.md]
+    allowed_files: [docs/lane-W6-T-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
+  - id: W7-P2-C2-finite-length
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS (R1-R3): PR-34, PR-35; S at 1+w+z; next W8-P"
+    packet: docs/lane-W6-P-polygon-anchors.md
+    mechanism: C2-side finite length.
+    inputs: [lane-W6-P-polygon-anchors.md]
+    allowed_files: [docs/lane-W7-P2-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
+  - id: W8-P-finish-RP
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS with repairs: PR-36, PR-37, CF-39; residues R1, R2 (W9-R1, W9-R2)"
+    packet: docs/lane-W7-P2-chart-C2-simple.md
+    mechanism: Remaining polygon anchors of R_P.
+    inputs: [lane-W7-P2-chart-C2-simple.md]
+    allowed_files: [docs/lane-W8-P-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
+  - id: W8-T-harder-testbed
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS with repairs: PR-38, DI-41, DI-42; open anchor d_2 (W9-T)"
+    packet: docs/lane-W6-T-localization-transfer.md
+    mechanism: Testbed escaping the localization transfer.
+    inputs: [lane-W6-T-localization-transfer.md]
+    allowed_files: [docs/lane-W8-T-*.md]
+    accept: Testbed or obstruction.
+    budget: one wave
+  - id: W9-R2-nonunit-ends
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS: PR-39, PR-40, CF-40; residues R2a, R2b"
+    packet: docs/lane-W8-P-end-dominance.md
+    mechanism: Non-unit w-ends.
+    inputs: [lane-W8-P-end-dominance.md]
+    allowed_files: [docs/lane-W9-R2-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
+  - id: W7-P1-Fin
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS: PR-41 (Fin) for linear anchors"
+    packet: docs/lane-W6-P-polygon-anchors.md
+    mechanism: (Fin) via expanding valuation.
+    inputs: [lane-W6-P-polygon-anchors.md]
+    allowed_files: [docs/lane-W7-P1-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
+  - id: W9-R1-no-dominance
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS: PR-42, PR-43; w-length >= 2 residue to W10-R1"
+    packet: docs/lane-W8-P-end-dominance.md
+    mechanism: Unit ends without dominance.
+    inputs: [lane-W8-P-end-dominance.md]
+    allowed_files: [docs/lane-W9-R1-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
+  - id: W10-R2-residues
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS (text repairs): PR-44, PR-45, CF-41; R2a/R2b remain open at stated gaps"
+    packet: docs/lane-W9-R2-nonunit-ends.md
+    mechanism: Non-unit-end residues.
+    inputs: [lane-W9-R2-nonunit-ends.md]
+    allowed_files: [docs/lane-W10-R2-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
+  - id: W10-R1-rank-s
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited (two repairs): PR-46, PR-47, CF-42"
+    packet: docs/lane-W9-R1-unit-end-r1.md
+    mechanism: Rank-s gauge for unit-end anchors.
+    inputs: [lane-W9-R1-unit-end-r1.md]
+    allowed_files: [docs/lane-W10-R1-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
+  - id: W9-T-two-chart-gluing
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS: PR-48; d_2 settled via regular-point window (gluing superseded)"
+    packet: docs/lane-W8-T-euler-window.md
+    mechanism: Fixed-I at d_2.
+    inputs: [lane-W8-T-euler-window.md]
+    allowed_files: [docs/lane-W9-T-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
   - id: L2d-dynamic-merge
     lane: L2
     rung: G3
     mode: DISCOVER
     role: creative
     status: done
-    outcome: "DI-40 audited PASS: cancellation rotates incomparable closures in a 2-critical module; terminal correction in same fibre; no universal refutation"
+    outcome: "DI-43 audited PASS: cancellation rotates incomparable closures in a 2-critical module; terminal correction in same fibre; no universal refutation"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-Dω
     mechanism: Change the good second source by fRt to cancel its induced endomorphism, and test actual retention of the bilateral closure.
@@ -434,7 +577,7 @@ tasks:
     mode: REPAIR
     role: creative
     status: done
-    outcome: "PR-32/CF-28: prescribed affine cyclicity for every R_P-module finite over T; integral S at w-1 and all finite-T anchors, arbitrary nonzero tail and offset; independent component audits PASS"
+    outcome: "PR-49/CF-28: prescribed affine cyclicity for every R_P-module finite over T; integral S at w-1 and all finite-T anchors, arbitrary nonzero tail and offset; independent component audits PASS"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: Finite-T Noetherianity forces submodules over free difference parameters to descend to the original field; coefficient extraction proves generic generation and actual orbit separation specializes integral recovery coefficients.
