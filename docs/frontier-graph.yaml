@@ -203,6 +203,15 @@ nodes:
       E1: infinite centre, used for a nonzero central good pencil parameter in the descent inclusion
       E2: finite delta, used to terminate the two-call count
     review: Written; scoped model reviews of components; Lean for domains with finite deviation only.
+  - id: theorem-A-corollaries
+    formalize: required
+    kind: supported-scope
+    rung: G0
+    statement: Corollaries B, C.1, C.2 (every right ideal two-generated under H_all, prescribed form with aQ = IQ) and C.3 (ceil(rho M) <= mu(M) <= floor(rho M) + 1) of Theorem A, with Goldie's theorem for simple right Noetherian rings as an imported classical input.
+    source: core-theorem.md
+    location: Sections 1 and 6 (Lemmas 6.1-6.4; audited PASS at acf37eea, fixes at 522b965)
+    depends_on: [theorem-A]
+    decision: 2 November 2026, user request - the paper states Theorem A with all corollaries, so C.2 (non-domain form) and C.3 lie on the final theorem's path and are formalized for the Palomar-ready formal repository; Remark 6.5 (opposite side) is not claimed and not formalized.
   - id: two-generator-G1
     kind: open
     rung: G1
