@@ -45,6 +45,6 @@ examples) is in `extensions.tex`, a stand-alone draft with the same preamble
 whose `M-` references resolve against `main.aux` (build `main.tex` first).
 
 Hidden Lean links: `lean-links.tex` defines `\formalref` and `\leandecl`
-(pinned to generalized-stafford-formal commit 2feca23). Default build hides
+(pinned to generalized-stafford-formal commit 76d53dc). Default build hides
 them; to print them:
 `pdflatex "\def\ShowLeanDetails{}\input{main}"` (plus bibtex and two reruns).
