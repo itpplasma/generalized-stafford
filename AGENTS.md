@@ -178,11 +178,13 @@ repository `generalized-stafford-paper` stays an empty journal template.
    sha256 of the declaration's printed type at that commit.
 4. **Map check (CI, failing).** A script builds the formal repository at the
    pin, prints the mapped types, and fails on any hash mismatch or missing
-   declaration. It generates `lean-links.tex` (file and line resolved by
+   declaration. Mapped declarations may live in the formal repository or in
+   AlgebraicAnalysis at the pin recorded in the formal repository's manifest.
+   It generates `lean-links.tex` (file and line resolved by
    declaration name), so links are never edited by hand. It fails if any
-   theorem, proposition, lemma or corollary environment lacks either a
-   `\formalref` or an explicit `\noformal{reason}` (classical citation,
-   application not formalized, remark).
+   theorem, proposition, lemma or corollary environment lacks a `\formalref`.
+   Every statement of our own is formalized; `\noformal{reason}` is reserved
+   for classical results cited from the literature.
 5. **Proof-step mapping.** Main lemmas and descent steps map to Lean lemmas by
    neutral labels (for example Step 1-8, Lemma select); a reorganized proof on
    either side shows up as a broken mapping, not as silent drift.
@@ -193,14 +195,14 @@ repository `generalized-stafford-paper` stays an empty journal template.
    Lean and the statement map (authoritative); the audited note (exposition
    only); the manuscript rules and the human-revision provenance (style); the
    citation ledger (literature). Content of the note that is not in the Lean is
-   cut, or marked `\noformal{...}` as a citation, remark or unformalized
-   application. The writer is not blind to the note: a text reconstructed from
+   cut or formalized first; only cited classical results carry
+   `\noformal{...}`. The writer is not blind to the note: a text reconstructed from
    the Lean alone inherits formalization artifacts and loses motivation.
 8. **Blind statement audit.** A separate auditor sees only the Lean (challenge,
    library, map) and the paper, never the note, and checks that each statement
    is exactly the Lean statement, each proof step corresponds to a mapped Lean
-   lemma, and nothing is claimed beyond the Lean or an explicit
-   `\noformal{...}`. A second reviewer performs the reader pass; then the human
+   lemma, and nothing is claimed beyond the Lean except cited classical
+   results marked `\noformal{...}`. A second reviewer performs the reader pass; then the human
    authors review with review boxes.
 9. **Re-freeze.** Any later Lean change that alters a mapped type moves the
    pin only together with a re-audit of the affected paragraphs; the map check
