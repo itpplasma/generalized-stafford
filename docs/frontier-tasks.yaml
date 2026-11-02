@@ -530,6 +530,62 @@ tasks:
     allowed_files: [docs/lane-W10-R1-*.md]
     accept: Proof or obstruction.
     budget: one wave
+  - id: W12-A-weyl-presentation
+    lane: W12
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS (2 repairs): DI-44, DI-45, DI-46 open; FA-15 updated (End_T(T/dT) = Q[theta'], one-way reduction)"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    mechanism: Window (Weyl/Fuchs/Euler) presentations of the anchor ring as a universal producer.
+    inputs: [lane-W6-T-localization-transfer.md, lane-W8-T-euler-window.md, lane-W9-T-regular-window.md]
+    allowed_files: [docs/lane-W12-A-weyl-presentation.md, research/lane_W12_A_*.py]
+    accept: Proof or obstruction.
+    budget: one wave
+  - id: W12-B-generic-Mt
+    lane: W12
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS (1 repair): SJ-13..SJ-16, CF-43"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Zariski genericity and subspace avoidance for generators inside Mt.
+    inputs: [core-theorem.md, lane-W4-B-galois-descent.md, lane-W5-A-window-theorem.md]
+    allowed_files: [docs/lane-W12-B-generic-Mt.md, research/lane_W12_B_*.py]
+    accept: Proof or obstruction.
+    budget: one wave
+  - id: W12-C-designed-counterexample
+    lane: W12
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    outcome: "audited PASS (editorial): CF-42 instance unconditional, CF-44; S at d undecided"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Designed counterexample at the CF-42 instance: irreducibility and self-extension of the natural quotient."
+    inputs: [lane-W10-R1-rank-s.md, lane-W8-P-end-dominance.md]
+    allowed_files: [docs/lane-W12-C-designed-counterexample.md, research/lane_W12_C_*.py]
+    accept: Proof or obstruction.
+    budget: one wave
+  - id: W13-C-quotient-classification
+    lane: W13
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: ready
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Classify finite-dimensional simple S != N0 with Hom(K_0, S) != 0 at the CF-42 instance via the v_0-reduction to the z-free module and the slope-0 part at v_inf.
+    inputs: [lane-W12-C-designed-counterexample.md, lane-W10-R1-rank-s.md]
+    allowed_files: [docs/lane-W13-C-*.md, research/lane_W13_C_*.py]
+    accept: A complete list of such S (then a finite-length test of S at d) or a proof that none exists (K_0 simple).
+    reject: Bounded searches presented as classification.
+    budget: one distinct mechanism
   - id: W9-T-two-chart-gluing
     lane: L2
     rung: G3

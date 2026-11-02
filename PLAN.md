@@ -104,6 +104,7 @@ novelty or priority is claimed.
 | Finite centre: testbed R_P | Class-N ring, centre F_p, Kdim <= 4, outside Theorem A and the field/division crossed-product producers, and outside the semilocal producer at the anchors checked (w+1; u+1 for p = 2) (FA-12). S proved at: chart-filtered anchors (PR-26), w-anchors (PR-27), non-horizontal segments (PR-28), all horizontal anchors (PR-30..32), class 𝒮 incl. 1+w+z (PR-34, PR-41), end-dominant unit-end anchors of any w-length (PR-36), unit-square anchors via isogeny (PR-37), one-unit-end dominance (PR-39, PR-40), every unit-end anchor of w-length one (PR-42) | lane notes `docs/lane-W3-A-*` .. `docs/lane-W9-R1-*` |
 | Finite centre: independent finite-T producer | Every R_P-module finitely generated over T has prescribed affine cyclicity; integral S at every regular anchor with finite-T quotient, all nonzero a and all B. Includes w-1 and unit extreme coefficients in T, e.g. w^2+(u1+u2+z)w+1 (PR-49). Exact delta(w-1)=1 is separate structural evidence (FA-16) | [difference source](docs/lane-L4c-difference-generic-source.md), [critical anchor](docs/lane-L4b-rp-critical-anchor.md); independent component and integration audits PASS |
 | Crossed products | Centrally finite division crossed products D*G, any centre | [division mixing](docs/centrally-finite-division-mixing-2026-11-01.md) |
+| Wave 12 (new paradigms) | Window presentations need 1 in [R,R], so trace rings admit none (DI-44, DI-45); End_T(T/dT) = Q[theta'] at x + theta'/(z_1-1) with a one-way reduction to one Euler/Fuchs anchor (FA-15); genericity/closedness of generators in Mt fails (SJ-13, SJ-14, SJ-16); W-local Neumann criterion, sharp over F_q (SJ-15, CF-43); CF-42 instance unconditional, Hom(K_0, N0) = 0 (CF-44). No new S cell, no counterexample | [W12-A](docs/lane-W12-A-weyl-presentation.md), [W12-B](docs/lane-W12-B-generic-Mt.md), [W12-C](docs/lane-W12-C-designed-counterexample.md) |
 | Method obstructions | Bounded central pencils, linear/norm/Galois descent, additive invariants, numerical states, (Alg), uncountable counting, base change, merges, finite-length routes in R_P | [idea ledger](docs/idea-ledger.md), Part B |
 | Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md) |
 | Manuscript | Writer draft (22 pp): Theorem A, corollaries, beyond-omega section, finite-centre testbed section, open problems (unreviewed) | [docs/manuscript](docs/manuscript/README.md) |
@@ -140,7 +141,8 @@ retain the old bilateral closure, even in a 2-critical module (DI-43,
 exists in the same fibre. Testbed status: S proved at (T, x) and at the
 Euler anchors x + beta/(z_1 - gamma) and at every rational Fuchsian anchor including
 d_2 ([regular window](docs/lane-W9-T-regular-window.md), audited, PR-48). Next open anchors
-of T: non-locally-nilpotent residues, e.g. x + theta'/(z_1-1).
+of T: non-locally-nilpotent residues, e.g. x + theta'/(z_1-1) (End_T(T/dT) = Q[theta'];
+sufficient reduction to one Euler/Fuchs anchor, [W12-A](docs/lane-W12-A-weyl-presentation.md)).
 
 **P-G2 (unmarked).** G2 iff R/dR ⊕ R/J cyclic for regular d, critical R/J; exact
 gaps (O1) finite centre with 2-critical K and (O2) infinite centre with
@@ -152,6 +154,8 @@ are covered independently by PR-49, without resolving universal G2.
 | Lane | Mode | Target |
 | --- | --- | --- |
 | Consolidation | INTEGRATE | Add a finite-centre testbed section and a transfinite section to the manuscript; reconcile README |
+| W13-C (highest information) | FALSIFY | At d = w^2 + w(u1-3-z) + 1 + z: classify finite-dimensional simple S != N0 with Hom(K_0, S) != 0 (CF-44); none gives K_0 simple, i.e. a finite-length test of S at d |
+| W13-A | DISCOVER | Frame (F) at the Euler anchor e + 1 + theta' (sufficient for x + theta'/(z_1-1), FA-15); or a trace ring with Kdim >= omega+1 (DI-46) |
 | Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |
 
 Candidate filter for falsification: prove simplicity, right Noetherianity,
