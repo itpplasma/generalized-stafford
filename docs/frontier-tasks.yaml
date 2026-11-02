@@ -452,3 +452,16 @@ tasks:
     allowed_files: [docs/lane-W8-P-*.md]
     accept: Proof or obstruction.
     budget: one wave
+  - id: W8-T-harder-testbed
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS with repairs: PR-38, DI-41, DI-42; open anchor d_2 (W9-T)"
+    packet: docs/lane-W6-T-localization-transfer.md
+    mechanism: Testbed escaping the localization transfer.
+    inputs: [lane-W6-T-localization-transfer.md]
+    allowed_files: [docs/lane-W8-T-*.md]
+    accept: Testbed or obstruction.
+    budget: one wave

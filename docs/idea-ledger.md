@@ -75,6 +75,7 @@ Hypothesis entry points of the core (PLAN Section 2): **E1** infinite centre,
 | PR-35 | Rank-one and lattice lemmas for R_C2-modules: 1-dim modules have deg = ord_0 = 0 (L2); finite-dim modules have regular O_inf/O_0 lattices (L3) | PROVED-POSITIVE | Reusable tools; MR | [chart C2 simple](lane-W7-P2-chart-C2-simple.md) |
 | PR-36 | End dominance in R_P: unit w-ends in chart C2 plus a strictly dominant end for v_inf or v_0 give length(M_2) <= r with no finite-dimensional subquotient, hence S (any w-length; contains class 𝒮; e.g. z^2+w+w^2, 1+w+z w^2); M1: f.g. torsion Phi-modules over B are finite-dimensional | PROVED-POSITIVE | At PR-7 level via the transfer; MR | [end dominance](lane-W8-P-end-dominance.md) |
 | PR-37 | C2-isogeny transfer (Lemma I): G(D') and a C2-surjective R-map D' -> D/tau2(D) give G(D); applied to d_lambda = sigma^-1(g)+sigma(g)w via an explicit r and Theorem W | PROVED-POSITIVE | MR | [end dominance](lane-W8-P-end-dominance.md) |
+| PR-38 | Noncentral Euler window: in A_1(S')[w^{-1}] with e = w∂ and ad_beta locally nilpotent on S', fixed-I holds at (e+beta); gives S and fixed-I at the omega-anchors x + beta/(z_1-gamma) of the testbed T | PROVED-POSITIVE | Graded submodules via Hermite projectors plus Lagrange extraction; MR | [Euler window](lane-W8-T-euler-window.md) |
 
 ### B2. Removing E1 (finite centre, C-fin; first test delta=1 over F_2)
 
@@ -164,6 +165,8 @@ Hypothesis entry points of the core (PLAN Section 2): **E1** infinite centre,
 | DI-38 | (Alg) as a route to E2 in T | PROVED-OBSTRUCTION | S/n_mS has an injective endomorphism transcendental over Z(R) = Q, so colon-transversality Thm 2.4 cannot reach T; refutes (Alg) only as a global hypothesis; MR | [W5-T](lane-W5-T-transfinite-testbed.md) |
 | DI-39 | Coefficient-lattice anchors (Lemma 5.2: restricted A_1(S')-coordinate modules) as transfinite testbeds | PROVED-POSITIVE | S holds there with no dimension or centre hypothesis (e.g. x^2 - y_1 in A_1(S)); hence uninformative for E2; MR | [W5-T](lane-W5-T-transfinite-testbed.md) |
 | DI-40 | Harder testbed by making delta(z_i) non-units (W5-T worker's suggestion) | PROVED-OBSTRUCTION | For any delta on the Nagata ring commuting with d/dz_1 with C delta-simple, the slice criterion (PR-33) still applies; other changes (epsilon, C, slice) not covered; MR | [localization transfer](lane-W6-T-localization-transfer.md) |
+| DI-41 | Testbeds via non-unit vector fields g·d/dz_1 | PROVED-OBSTRUCTION | Derivation extension forces delta(g) = 0; Darboux ideal forces non-simplicity; reopen with a unit-ideal vector field lacking a slice in every sandwich subring, or a non-differential construction; MR | [Euler window](lane-W8-T-euler-window.md) |
+| DI-42 | 'Uncovered' testbeds relative to the localization transfer | EQUIVALENT | In a right Ore domain the transfer hypothesis always holds for subrings containing a right ideal; coverage is only meaningful relative to a declared producer list; open named anchor d_2 = x + z_2/(z_1-1) + z_3/(z_1-2) (two Euler charts, lane W9-T); MR | [Euler window](lane-W8-T-euler-window.md) |
 
 ### B4. Joint cell, exchange and unmarked routes (G3, G2)
 
