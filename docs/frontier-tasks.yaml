@@ -152,7 +152,7 @@ tasks:
     role: falsifier
     status: done
     outcome: "audited: no counterexample; FA-12 R_P testbed, FA-13 catalogue, FA-14 point-module obstruction (scoped), CF-28 reduction"
-    packet: PLAN.md#5-active-lanes-next-wave
+    packet: PLAN.md#5-next-work
     mechanism: >-
       Seek a source-sensitive or non-additive invariant excluding every marked
       generator on a candidate passing the PLAN candidate filter (centrally

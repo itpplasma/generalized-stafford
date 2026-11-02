@@ -1,7 +1,7 @@
 # Generalized Stafford: live plan
 
-Updated: 1 November 2026. Mode: **INTEGRATE** (plan rewrite; no new mathematics).
-Baseline: `1efa52c9d203c264c26ddc98e205030a5ac638e9`. Private research; work on `main`.
+Updated: 2 November 2026. Mode: **INTEGRATE** (consolidated snapshot after waves 1-10).
+Baseline: `fc7ef9e`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
 wired as described in [AGENTS.md](AGENTS.md).
@@ -16,9 +16,9 @@ This file is the only live status and frontier authority. Its state files are:
 | [docs/frontier-graph.yaml](docs/frontier-graph.yaml) | Small load-bearing claim graph for the ladder |
 | `research/check_frontier_state.py` | Integration check of these four files (links, ids, status vocabulary) |
 
-The previous plan is archived byte-for-byte as
-[PLAN.history-through-2026-11-01-ladder-rewrite.md](PLAN.history-through-2026-11-01-ladder-rewrite.md)
-(blob `050b320ccb627fe75f97cd09ea78b27297d4dc64`). Older archives and dated
+The wave-by-wave plan is archived byte-for-byte as
+[PLAN.history-through-2026-11-02-wave-appendices.md](PLAN.history-through-2026-11-02-wave-appendices.md);
+the ladder rewrite as [PLAN.history-through-2026-11-01-ladder-rewrite.md](PLAN.history-through-2026-11-01-ladder-rewrite.md). Older archives and dated
 audits are evidence, not alternative plans. Nothing here changes a truth value.
 
 ## 1. Goal ladder
@@ -86,126 +86,65 @@ checks that delta is finite, collected in one table, never new proofs.
 
 ## 3. Established scope
 
-| Layer | Scope | Evidence |
+All rows below are written proofs with independent model proof-audits (PASS or
+applied REPAIR) unless marked; ledger ids in parentheses; no human review,
+novelty or priority is claimed.
+
+| Area | Result | Evidence |
 | --- | --- | --- |
-| Lean (1 Nov, formal `1eeadbe`) | Canonical core for DOMAINS: Theorem A' (fixed ideal), Theorem A as its specialization, Corollary B (Kdim R <= omega), C.1 (prescribed affine cyclicity) and C.2 (two-generated right ideals), colon-free descent; verify.sh PASS, 113 axiom reports. Non-domain case (Goldie) in progress | [FixedIdeal.lean](https://github.com/itpplasma/generalized-stafford-formal/blob/main/GeneralizedStafford/FixedAnchor/FixedIdeal.lean) |
-| Lean | Simple filtered algebras over infinite central fields with commutative Noetherian domain gr of finite Krull dimension; intrinsic fixed-anchor package for simple right Noetherian domains with finite-deviation R/dR; module consequences | [generalized-stafford-formal](https://github.com/itpplasma/generalized-stafford-formal), 87 axiom audits (dated record) |
-| Written, independent audit PASS (wave 1) | Canonical [core theorem](docs/core-theorem.md): Theorem A', Theorem A, Corollaries B and C (all regular anchors when Kdim R <= omega; two-generated right ideals without domain hypothesis) |
-| Written, model-reviewed | Theorem A including zero divisors; Kdim R <= omega corollary ([core audit](docs/core-audit-2026-10-31.md)); fixed-I theorem and finite-dimensional module theorem ([note](docs/fixed-ideal-finite-dimension-2026-11-01.md)); intrinsic infinite-centre version; finite-stage, ultraproduct, geometric-family, Artinian-cancellation and marked-width packages listed in the [README](README.md) | Notes and checkers cited there |
-| Written, model-reviewed (1 Nov) | Tensor source reconstruction over any centre; asymptotic generator rank = normalized Goldie rank for EVERY simple right Noetherian ring; zero asymptotic affine width; one-factor descent; norm-fold obstruction ([note](docs/source-retaining-compression-2026-11-01.md)) | `research/check_source_retaining_compression.py` |
-| Written, independent audit PASS (wave 1) | Centrally finite division crossed products D*G, any centre, faithful action on Z(D) ([note](docs/centrally-finite-division-mixing-2026-11-01.md)) | `research/check_division_coefficient_mixing.py` (562 assertions) |
-| Written, independent audit PASS (wave 3) | Generator bounds below omega·k with infinite centre: k-generated torsion modules, (k+1)-generated right ideals; G2' and 3-generated ideals at Kdim R <= omega·2; improved rank room ([W3-D](docs/lane-W3-D-two-slot-absorption.md)) | written proofs |
-| Written, independent audit PASS (wave 1) | Transfinite descent: single steps at every ordinal, descent to the limit part, k slots below omega·k, exact merge obstruction in A_2(Q) ([note](docs/transfinite-descent-2026-11-01.md)) | `research/check_transfinite_merge_obstruction.py` (461 assertions) |
-| Proved method obstructions | Bounded central matrix pencils, linear and norm descent, additive torsion invariants, numerical states on W(R), limit-ordinal attainment without fullness | [idea ledger](docs/idea-ledger.md), Part B |
-| Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md), [rank one](docs/sharp-rank-one-boundary-2026-10-31.md) |
+| **G0 core (Lean)** | Theorem A', Theorem A, Corollary B (Kdim R <= omega), C.1, C.2 for simple right Noetherian rings with regular anchors, zero divisors allowed, plus Goldie's theorem; formal `7697e11`, verify.sh PASS (170 axiom reports) | [core theorem](docs/core-theorem.md); formal repo |
+| G0 written | Canonical core note (all scopes PASS); two-generated right ideals without domain hypothesis; applications table (Weyl, D(X), quantizations, U(g) quotients, S_lambda) | [core theorem](docs/core-theorem.md) |
+| Generator bounds | Infinite centre: torsion modules of dim < omega·k are k-generated; Kdim R <= omega·k gives (k+1)-generated right ideals (UM-9); G2 => G1 in prime rings (UM-2); rank room (UM-4, UM-10) | [W3-D](docs/lane-W3-D-two-slot-absorption.md), [unmarked](docs/unmarked-cyclicity-2026-11-01.md) |
+| Transfinite (infinite centre) | One descent step at every ordinal; k slots below omega·k; bilateral merge, colon transversality, stratified reduction (DI-20..31); Kdim R = sup_c(Kdim R/cR + 1) (DI-35); testbed T outside finite-stage transfer (FA-15) with S at its omega-anchor via one-anchor localization transfer (PR-33) and noncentral Euler windows (PR-38) | [transfinite descent](docs/transfinite-descent-2026-11-01.md), [bilateral merge](docs/bilateral-merge-2026-11-01.md), [colon transversality](docs/colon-transversality-2026-11-01.md), [W4-C](docs/lane-W4-C-transfinite-testbed.md), [W5-T](docs/lane-W5-T-transfinite-testbed.md), [W6-T](docs/lane-W6-T-localization-transfer.md), [W8-T](docs/lane-W8-T-euler-window.md) |
+| Finite centre: interface | S at delta = 1 equals one step FS; reduction to 1-critical subquotients; base change and Galois descent equal S (CF-21..35) | [interface](docs/finite-centre-interface-2026-11-01.md), [L1b](docs/lane-L1b-fs-delta1.md), [W4-B](docs/lane-W4-B-galois-descent.md) |
+| Finite centre: testbed R_P | Class-N ring, centre F_p, Kdim <= 4, outside Theorem A and the field/division crossed-product and semilocal producers (FA-12). S proved at: chart-filtered anchors (PR-26), w-anchors (PR-27), non-horizontal segments (PR-28), all horizontal anchors (PR-30..32), class 𝒮 incl. 1+w+z (PR-34, PR-41), end-dominant unit-end anchors of any w-length (PR-36), unit-square anchors via isogeny (PR-37), one-unit-end dominance (PR-39, PR-40), every unit-end anchor of w-length one (PR-42) | lane notes `docs/lane-W3-A-*` .. `docs/lane-W9-R1-*` |
+| Crossed products | Centrally finite division crossed products D*G, any centre | [division mixing](docs/centrally-finite-division-mixing-2026-11-01.md) |
+| Method obstructions | Bounded central pencils, linear/norm/Galois descent, additive invariants, numerical states, (Alg), uncountable counting, base change, merges, finite-length routes in R_P | [idea ledger](docs/idea-ledger.md), Part B |
+| Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md) |
+| Manuscript | Writer draft of Theorem A, corollaries, k-slot bound, applications, attribution (unreviewed) | [docs/manuscript](docs/manuscript/README.md) |
 
-No human review, novelty or priority is claimed for any layer.
-
-**Formalization decision (approved by Chris, 1 November 2026).** Both gate
-conditions hold for the Theorem A core: the canonical note passed independent
-audit, and the route is stable (wave-1 extensions add lemmas without replacing
-the descent). Graph nodes theorem-A, supported-direct-quotient and
-supported-fixed-ideal are `formalize: required`; task L0-formal-extension is running.
+**Formalization decision (approved by Chris, 1 November 2026).** The Theorem A
+core is `formalize: required` (route stable); its Lean port, including Goldie's
+theorem and zero divisors, is merged in the formal repository.
 
 ## 4. Frozen frontier packets
 
-**P-S (terminal).**
-TERMINAL CLAIM: G3 as in Section 1.
-ESTABLISHED: Goldie right Ore; offset removal; finite cyclic-critical
-filtrations; ordered extension recovery ([reduction](docs/cyclic-critical-reduction-2026-10-31.md)).
-FIRST GAP C: for proper right I containing a regular element with R/I critical,
-and every t != 0, some H has `I + HtR = R`. Equivalent to G3, not a premise.
-FALSIFIER: R, I, t with all hypotheses proved and I+HtR proper for EVERY H;
-any regular d in I then fails at a = t, B = 0.
-FORBIDDEN INFERENCES: [idea ledger, Part D](docs/idea-ledger.md#part-d-forbidden-inferences).
-CHECK: actual H,U,V in R or a structural all-H nonmembership proof.
+**P-S (terminal).** TERMINAL CLAIM: G3. FIRST GAP C: for proper right I containing
+a regular element with R/I critical and every t != 0, some H has I + HtR = R
+(equivalent to G3, not a premise). FALSIFIER: R, I, t with I + HtR proper for
+every H. FORBIDDEN INFERENCES: [ledger Part D](docs/idea-ledger.md#part-d-forbidden-inferences).
 
-**P-C1 (E1 replacement).** Same claim at delta = 1, finite centre, beginning
-with F_2, no crossed-product presentation assumed. ESTABLISHED (wave 1,
-audited, [interface note](docs/finite-centre-interface-2026-11-01.md)): with
-field-free source selection, S at delta = 1 is equivalent to the single step FS:
-given f with R/(dR+fdR) of finite length, find f' = f+Ya with dR+f'dR = R. FS
-holds when R/dR is semisimple (annihilator shift). Section-central substitutes
-for lambda are refuted (Theorem O1). FIRST GAP: G on 1-critical cyclic subquotients D of R/dR all of whose nonzero
-submodules fail G (zero socle, infinite heads), i.e. FS reduced by field-free
-extension closure (CF-26); the comaximal-pair form (Q*) is a reformulation (EQ-10). FALSIFIER: such
-R,d,a,B with every H failing. Not every finite centre follows from F_2.
+**P-C1 (finite centre).** General first gap: G on 1-critical cyclic subquotients of
+R/dR with zero socle and infinite heads (CF-26). In the testbed R_P the open anchors
+are only: unit ends of w-length >= 2 whose generic fibre is irreducible with infinite
+length and no seeds (W10-R1, under review), (R2a) one unit end without dominance or
+with non-monomial initial form, and (R2b) both w-ends non-units outside the
+orbit-ideal class (W10-R2, under review).
 
-**P-Dω (E2 replacement).** Infinite centre, an actual principal quotient of
-dimension exactly omega outside finite-stage producers. ESTABLISHED (wave 1,
-reviewed): one descent step is valid at every ordinal level; one source reaches
-the limit part; dim < omega·k needs only k slots ([transfinite descent](docs/transfinite-descent-2026-11-01.md)).
-FIRST GAP ([bilateral merge](docs/bilateral-merge-2026-11-01.md), audited):
-for gamma-critical R/I (gamma >= omega) and EVERY source f with residual
-e >= 0, some g in Rt with dim R/Q_inf(f,g) <= e and dim R/(Q_inf+fR) < e;
-sufficient: dim R/(J+gR) < e and dim R/((I:f)+(I:g)) < e jointly (colon
-transversality). Sharpened ([colon transversality](docs/colon-transversality-2026-11-01.md),
-audited): only the top stratum X^{>e} matters, and an ALGEBRAIC induced
-endomorphism suffices; a counterexample needs it transcendental for every good g. Equivalent to the least uniform level being -1. Merging a
-fixed-I source on I+fR is refuted (DI-22); the one-merge residual is
-coker(1+lambda phi) (DI-26). First testbed outside finite-stage transfer
-([W5-T](docs/lane-W5-T-transfinite-testbed.md), audited): T = C[theta;delta][x;delta'],
-centre Q, delta(x) = omega; (Alg) fails there. S at (T,x) is now PROVED for all tails
-([localization transfer](docs/lane-W6-T-localization-transfer.md), audited): T is a two-sided
-localization of A_1(S_1). A testbed escaping this transfer is lane W8-T. FALSIFIER: an infinite-centre
-simple ring whose optimal residual dimensions have unattained supremum omega
-for full tails, together with failure of every source.
+**P-Dω (transfinite, infinite centre).** First gap: colon transversality with the
+corrected quantifier (DI-27): for gamma-critical R/I and every source with residual
+e >= 0, a good second source whose induced top-stratum endomorphism has small
+cokernel for infinitely many lambda. Testbed status: S proved at (T, x) and at the
+Euler anchors x + beta/(z_1 - gamma); open named anchor d_2 = x + z_2/(z_1-1) +
+z_3/(z_1-2) (two Euler charts, W9-T running).
 
-**P-G2 (unmarked).** CLAIM: G2. ESTABLISHED (wave 1, audited): G2 iff
-`R/dR ⊕ R/J` is cyclic for regular d and critical R/J, with Kdim R/J >= 1
-(>= omega under infinite centre); unmarked descent relocates E1 rather than
-removing it. FIRST GAP: system U at a critical R/J outside rank room.
-For dimension-free two-generation (G2') the exact gaps are (O1) finite centre,
-2-critical K, and (O2) infinite centre, dim K >= omega·2 (UM-12): the same E1/E2 crux. ESTABLISHED: Stafford's cyclic
-dimension-drop lemma in ordinal form (Jaikin-Zapirain--López-Álvarez, Lemma 4.1),
-asymptotic rank, zero asymptotic width. FALSIFIER: a finite torsion module that
-is not cyclic; this refutes G2 and G3.
+**P-G2 (unmarked).** G2 iff R/dR ⊕ R/J cyclic for regular d, critical R/J; exact
+gaps (O1) finite centre with 2-critical K and (O2) infinite centre with
+dim K >= omega·2, the same crux as P-C1 and P-Dω.
 
-## 5. Active lanes (next wave)
+## 5. Next work
 
-Lanes are distinct mechanisms, never paraphrases of one question. Their machine
-records, budgets and acceptance tests are in [frontier-tasks.yaml](docs/frontier-tasks.yaml).
+| Lane | Mode | Target |
+| --- | --- | --- |
+| Reviews W10-R1, W10-R2 | REVIEW | Integrate the rank-s and non-unit-end results for R_P |
+| W9-T | DISCOVER | Two-chart gluing of fixed-I at d_2 in T |
+| Consolidation | INTEGRATE | Add a finite-centre testbed section and a transfinite section to the manuscript; reconcile README |
+| Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |
 
-| Lane | Mode | Packet | Mechanism | Value |
-| --- | --- | --- | --- | --- |
-| L0 Theorem A | INTEGRATE | G0 | Prior-art audit (Stafford 1976--85, Coutinho--Holland, Caro--Levcovitz, JZ--LA); one consolidated core statement; formal extension from domains to regular anchors in prime rings and Kdim R <= omega | Highest; low risk |
-| L1 Central substitute | DISCOVER | P-C1 | Replace lambda by a normalizing or section-central element, or by additive-rank selection, with a proved integral inclusion | Removes E1 |
-| L2 Uniform attainment | DISCOVER | P-Dω | Fullness plus annihilator choice forcing attainment at omega, then a transfinite induction | Removes E2 |
-| L3 Unmarked descent | DISCOVER | P-G2 | Run the core descent for cyclicity without a prescribed mark; test against the marked obstructions | May give G2 without G3 |
-| L4 Integral falsifier | FALSIFY | P-S, P-G2 | Source-sensitive or non-additive invariants on candidates passing the filter below | Decides direction |
-| L5 Review | REVIEW | frozen notes | Independent proof-audit of the division crossed-product note; `T-G2-G1` non-domain implication | Unblocks promotion |
-
-**Candidate filter for L4.** Prove simplicity, right Noetherianity, regularity
-and the target cell first. Rings covered by the filtered, finite-stage,
-semilocal-head, field or centrally finite division crossed-product, corner or
-tensor producers are controls, not candidates. Remaining territory: centrally
-infinite division coefficients, nonfaithful centre actions, genuine non-domain
-orders without such gradings. A finite simple ring has only unit regular
-anchors. Finite division-matrix representations cannot supply rank-deficient
-anchors.
-Wave 1 narrowed this ([lane L4](docs/lane-L4-rp-candidate.md), audited): quantum
-tori and twisted group algebras over finite fields are never simple, skew
-polynomial rings over division rings are covered, and the field-crossed-product
-remainder is 'class N' (infinite action image with nontrivial kernel). The audited
-class-N ring R_P (centre F_p, Kdim <= 4, no faithful presentation) is the
-designated testbed for P-C1 and for falsification. Wave 3 ([two charts](docs/lane-W3-A-two-charts.md),
-audited) proves S in R_P for all a, B at every chart-filtered anchor, including
-d = u+1 where R/dR has infinite head; what remains in R_P is G on doubly
-torsion-free residues. Wave 4 ([w-anchors](docs/lane-W4-A-w-anchors.md),
-audited) proves S at d = w-kappa for all a, B, including that model case; the
-remaining step was Lemma Z in general; the audited [window theorem](docs/lane-W5-A-window-theorem.md)
-proves S at every anchor supported on a non-horizontal line and whenever the chart
-module is simple. Open in R_P: horizontal supports (H) and 2-dimensional Newton
-polygons (P). The audited [horizontal-anchor note](docs/lane-W6-H-horizontal-anchors.md)
-and the [periodic-constancy theorem](docs/lane-W7-H-periodic-constant.md) settle
-ALL horizontal anchors. The only open anchors of R_P are those with 2-dimensional
-Newton polygons; the audited [chart-C2 note](docs/lane-W7-P2-chart-C2-simple.md) settles
-class 𝒮 including 1+w+z. The audited [end-dominance note](docs/lane-W8-P-end-dominance.md) adds all
-end-dominant unit-end anchors (any w-length) and, via a C2-isogeny lemma, the unit-square
-anchors d_lambda. The audited [non-unit-end note](docs/lane-W9-R2-nonunit-ends.md) adds one-unit-end
-dominance. The audited [unit-end note](docs/lane-W9-R1-unit-end-r1.md) settles every unit-end
-anchor of w-length one. Open in R_P: unit ends of w-length >= 2 with uncovered critical
-factors (W10-R1), (R2a) and (R2b) (W10-R2).
+Candidate filter for falsification: prove simplicity, right Noetherianity,
+regularity and the target cell first; rings covered by any audited producer are
+controls. Quantum tori and twisted group algebras over finite fields are never
+simple; skew polynomial rings over division rings are covered (FA-13).
 
 ## 6. Gates
 
