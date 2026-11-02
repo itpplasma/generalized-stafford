@@ -124,6 +124,34 @@ the missing external input.
   verification, semantic correspondence and human review.
 - Literature absence is not proof of originality. Attribute imported arguments.
 
+## Manuscript and formal-text rules
+
+Learned from the human revision of the Stafford 3.8 manuscript
+([provenance](docs/provenance-stafford38-human-edits.md)); apply them before a
+text goes to human co-authors.
+
+1. **Reader pass, separate from correctness.** After a proof is written, a
+   reviewer checks that every non-standard term is defined (a short notation
+   block), every proof longer than a few lines opens with one strategy
+   sentence, and no process words, agent narrative or Lean details appear in
+   the mathematical text. Short means no detours and no hedging, never missing
+   definitions or missing strategy.
+2. **Sidedness and conventions are named audit scopes.** Every proof-audit
+   checks left versus right modules and ideals for each imported theorem, sign
+   conventions and index ranges; identities with signs or indices get an exact
+   computer-algebra spot check.
+3. **Cut detours before freezing.** Remove every lemma, reduction or
+   generalization the final argument does not use before a proof is frozen for
+   audit.
+4. **Literature claims need a primary source with a location.** "X proved Y"
+   requires a cited item number checked against the source; otherwise write
+   what the source states ("X remarked that ...") or omit it.
+5. **Review interface for human authors.** Propose changes to a human author's
+   text only as identified review boxes; never rewrite it silently. The author
+   resolves each box by accepting or deleting it.
+6. **Lean stays out of proofs.** The paper links to Lean only through hidden
+   `\formalref` macros; the formal repository does not refer to the paper.
+
 ## Repository boundaries
 
 - Lean belongs in `itpplasma/generalized-stafford-formal`, never here. That
