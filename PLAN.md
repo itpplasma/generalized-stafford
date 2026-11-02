@@ -115,7 +115,7 @@ novelty or priority is claimed.
 | Positive-degree residues in T | Every d=x+beta, beta in C[theta';eta] of positive theta'-degree with arbitrary coefficient variables, has finite integer quotient dimension and satisfies S for every nonzero tail and offset. Degree >=2 uses one fixed coefficient localization (PR-53); degree one uses a uniform bound on the exceptional coefficient blocks (PR-54). For beta with coefficients rational in z_1 and regular at zero, the full submodule lattice is Q[theta']'s ideal lattice and the dimension is exactly one, in every positive degree (PR-52) | [fixed localization](docs/lane-W17-T-fixed-localization.md), [linear coefficients](docs/lane-W17-T-linear-coefficients.md), [polynomial classification](docs/lane-W17-T-polynomial-residues.md); component proof-audits PASS |
 | Method obstructions | Bounded central pencils, linear/norm/Galois descent, additive invariants, numerical states, (Alg), uncountable counting, base change, merges, finite-length routes in R_P | [idea ledger](docs/idea-ledger.md), Part B |
 | Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md) |
-| Manuscript | Writer draft (22 pp): Theorem A, corollaries, beyond-omega section, finite-centre testbed section, open problems (unreviewed) | [docs/manuscript](docs/manuscript/README.md) |
+| Manuscript | The paper lives in `generalized-stafford-paper` (formal freeze e633219; reviewed draft); the earlier writer draft is deleted, see git history at 540bc57 | [paper repository](https://github.com/itpplasma/generalized-stafford-paper) |
 
 **Formalization decision (approved by Chris, 1 November 2026).** The Theorem A
 core is `formalize: required` (route stable); its Lean port, including Goldie's
@@ -199,7 +199,7 @@ scoped to the formalized results (core, Corollaries B and C, applications)
 plus a short open-problems section on G1--G3, E1 and E2; the
 extensions draft (beyond omega, the finite-centre testbed R_P) stays out. Steps:
 formal freeze, prior-art and citation audit, statement map, writing, blind
-audits, human review ([rewrite inputs](docs/manuscript/rewrite-inputs.md)).
+audits, human review (rewrite inputs now in the paper repository, `docs/rewrite-inputs.md`).
 
 ## 7. Navigation
 

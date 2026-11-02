@@ -214,11 +214,10 @@ repository `generalized-stafford-paper` stays an empty journal template.
 
 ## Repository boundaries
 
-- Exactly one manuscript exists, in `generalized-stafford-paper`. The earlier
-  draft in `docs/manuscript/` is exposition input for the writer only; it is
-  deleted once the paper repository's version is reviewed, and the citation
-  ledger and rewrite inputs move there. This repository keeps notes and
-  proofs, never a manuscript.
+- Exactly one manuscript exists, in `generalized-stafford-paper`, together
+  with its citation ledger and rewrite inputs. The earlier draft was deleted
+  (git history keeps it at 540bc57). This repository keeps notes and proofs,
+  never a manuscript.
 
 - Lean belongs in `itpplasma/generalized-stafford-formal`, never here. That
   repository owns executable verification status; `PLAN.md` owns research status.

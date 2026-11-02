@@ -15,7 +15,7 @@ lists the classical sources and the modules that use them.
 - `docs/lane-C3-rank-without-morita.md` of the same repository, cited as
   "lane-C3". It replaces the matrix-ring transfer in the upper bound of C.3 and
   is the frozen written source for the Lean proof of that bound.
-- Manuscript `docs/manuscript/main.tex`, cited by `\label`. It proves
+- Manuscript `docs/manuscript/main.tex` (deleted; git history at 540bc57; the paper is now in `generalized-stafford-paper`), cited by `\label`. It proves
   Theorem A' by the two-call descent and Theorem A from A', and gives the
   corollary proofs in its Section 6, where the upper bound of C.3 uses a
   Morita (matrix-ring) transfer. The Lean proof of that bound follows the
