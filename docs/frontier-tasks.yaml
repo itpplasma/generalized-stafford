@@ -634,7 +634,8 @@ tasks:
     rung: G3
     mode: FALSIFY
     role: falsifier
-    status: ready
+    status: done
+    outcome: "audited PASS with two statement repairs: one-dimensional quotients of K_0 excluded (CF-44 refined), CF-47; S at d undecided; first gap simple f.d. S of dim >= 2"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: Classify finite-dimensional simple S != N0 with Hom(K_0, S) != 0 at the CF-42 instance via the v_0-reduction to the z-free module and the slope-0 part at v_inf.
