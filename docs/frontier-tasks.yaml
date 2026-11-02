@@ -400,3 +400,73 @@ tasks:
     allowed_files: [docs/lane-W6-P-*.md]
     accept: Proof or exact obstruction.
     budget: one wave
+  - id: L2d-dynamic-merge
+    lane: L2
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "DI-40 audited PASS: cancellation rotates incomparable closures in a 2-critical module; terminal correction in same fibre; no universal refutation"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    mechanism: Change the good second source by fRt to cancel its induced endomorphism, and test actual retention of the bilateral closure.
+    inputs: [bilateral-merge-2026-11-01.md, colon-transversality-2026-11-01.md]
+    allowed_files: [docs/lane-L2d-*.md, research/lane_L2d_*.py]
+    accept: A source-preserving retention proof or an exact critical-module counterexample to the update inference.
+    budget: one wave
+  - id: L4b-RP-critical-anchor
+    lane: L4
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    outcome: "FA-16 audited PASS: delta(w-1)=1, localized alpha-stable ideals have F_p[z] generators, finite T-length residuals; finite-residual repair supplied independently by L4c"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Classify alpha-stable right ideals after coefficient localization, retain the C-torsion kernel, and determine the actual dimension of the designated anchor.
+    inputs: [lane-L4-rp-candidate.md]
+    allowed_files: [docs/lane-L4b-*.md]
+    accept: Exact critical dimension and a reusable ideal classification, or a verified all-source obstruction.
+    budget: one wave
+  - id: L4c-difference-source
+    lane: L4
+    rung: G3
+    mode: REPAIR
+    role: creative
+    status: done
+    outcome: "PR-32/CF-28: prescribed affine cyclicity for every R_P-module finite over T; integral S at w-1 and all finite-T anchors, arbitrary nonzero tail and offset; independent component audits PASS"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Finite-T Noetherianity forces submodules over free difference parameters to descend to the original field; coefficient extraction proves generic generation and actual orbit separation specializes integral recovery coefficients.
+    inputs: [lane-L4-rp-candidate.md, lane-L4c-difference-generic-source.md]
+    allowed_files: [docs/lane-L4c-*.md, research/lane_L4c_*.py]
+    accept: An actual integral source producer at w-1 with every nonzero a and every B, without a faithful action for the full grading group.
+    reject: Generic success or localization without a valid integral specialization and recovery.
+    budget: one wave
+  - id: L5-difference-source-review
+    lane: L5
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "Descent/source scope PASS and specialization/application scope PASS at SHA256 497f4c780a862bd2ceccfd9c21e84851f5ec3c074dd95112b571f31c43f8dbbd; structural short replacement PASS at 0bc3b672...fbfb32; dynamic obstruction PASS at 4eb1e3f1...ce6041"
+    packet: docs/lane-L4c-difference-generic-source.md
+    mechanism: Independent proof-audits of finite-field-of-definition descent, source extraction, orbit separation, integral specialization, and faithful composition at their stated scopes.
+    inputs: [lane-L4c-difference-generic-source.md, lane-L4b-rp-critical-anchor.md, lane-L2d-dynamic-merge.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or applied exact repairs, followed by one integration audit.
+    budget: one audit per distinct load-bearing scope
+  - id: L4d-nonfinite-T
+    lane: L4
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Replace finite-T parameter descent for a quotient with unbounded coefficient-module support; keep both a finite field of definition and actual recovery, or prove a structural obstruction to that replacement.
+    inputs: [lane-L4c-difference-generic-source.md, lane-L4-rp-candidate.md, lane-W5-A-window-theorem.md, lane-W6-H-horizontal-anchors.md]
+    allowed_files: [docs/lane-L4d-*.md, research/lane_L4d_*.py]
+    accept: A new integral producer for non-finite-T anchors beyond the existing chart, window and horizontal producers, or a verified obstruction to the proposed replacement.
+    reject: Assuming every R_P/dR_P is finite over T; clearing the source denominator; assuming generic unit membership from one successful point.
+    budget: one distinct mechanism

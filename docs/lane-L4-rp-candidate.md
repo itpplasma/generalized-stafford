@@ -1,7 +1,10 @@
 # Lane L4: finite-centre candidate catalogue and the class-N ring R_P
 
 Wave-1 lane evidence (task L4-integral-falsifier), 1 November 2026. Mode FALSIFY.
-No counterexample to S or G2 was found. Independent proof-audit (candidate sha256
+No counterexample to S or G2 was found. Subsequent audited work proves S at
+`w-1` and every other finite-T anchor, with arbitrary nonzero tail and
+offset: see [the difference-source producer](lane-L4c-difference-generic-source.md).
+The catalogue and bounded controls below retain their original scopes. Independent proof-audit (candidate sha256
 d6e51d82...dbe) verdicts and repairs, which take precedence over the worker text below:
 
 - **Catalogue (Section 1): PASS.** Skew polynomial / Laurent rings over division

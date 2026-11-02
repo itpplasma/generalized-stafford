@@ -283,3 +283,45 @@ nodes:
     depends_on: [supported-fixed-ideal]
     review: Independent proof-audit PASS; part (a) likely classical.
     not_a_dependency_of: unrestricted-S
+
+  - id: difference-parameter-descent
+    kind: written-lemma
+    statement: For finite-T modules, every submodule after the free difference-parameter extension descends by finite generation, shifted disjoint fields of definition and RREF.
+    source: lane-L4c-difference-generic-source.md
+    location: Sections 2--3
+    depends_on: []
+    additional_inputs: [Noetherianity of the stated scalar extension T_L]
+    review: Independent component proof-audit PASS.
+    not_a_dependency_of: unrestricted-S
+  - id: RP-full-orbit-separation
+    kind: written-lemma
+    statement: Hyperbolic sigma on F_p(mu1,mu2) separates all finite orbit polynomials in every characteristic, using distinct prime binomials and Vandermonde evaluation.
+    source: lane-L4c-difference-generic-source.md
+    location: Lemma 6.1
+    depends_on: []
+    review: Independent component proof-audit PASS.
+  - id: finite-T-affine-cyclicity
+    kind: supported-scope
+    statement: Every R_P-module finite over T has prescribed affine cyclicity for every offset and nonzero tail; regular anchors with finite-T quotient satisfy the integral affine identity, including w-1.
+    source: lane-L4c-difference-generic-source.md
+    location: Theorem 1 and Corollary 7.1
+    depends_on: [difference-parameter-descent, RP-full-orbit-separation]
+    additional_inputs: [Audited simplicity of R_P, explicit Noetherianity of T_L, finite fullness and right-denominator reconstruction]
+    review: Separate independent audits PASS for descent/source and specialization/application; no Lean or human verification.
+    not_a_dependency_of: unrestricted-S
+  - id: RP-critical-anchor
+    kind: supported-scope
+    statement: R_P/(w-1)R_P is exactly 1-critical; every nonzero alpha-stable right ideal J of T has T/J of finite T-length, with localized generator in F_p[z].
+    source: lane-L4b-rp-critical-anchor.md
+    location: Theorem 1 and Sections 4--7
+    depends_on: []
+    review: Separate coefficient/module audits and the shorter fixed-field/PID replacement audit PASS.
+    not_a_dependency_of: finite-T-affine-cyclicity
+  - id: dynamic-retention-obstruction
+    kind: proved-method-obstruction
+    statement: Good second-source corrections can cancel the old induced endomorphism while rotating incomparable bilateral closures in a 2-critical module; retention after a cancelled update is equivalent to terminality for that update.
+    source: lane-L2d-dynamic-merge.md
+    location: Sections 2--6
+    depends_on: []
+    review: Independent proof-audit PASS; same fibre has an explicit terminal third correction.
+    not_a_counterexample_to: unrestricted-S

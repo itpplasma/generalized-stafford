@@ -1,7 +1,7 @@
 # Generalized Stafford: live plan
 
-Updated: 1 November 2026. Mode: **INTEGRATE** (plan rewrite; no new mathematics).
-Baseline: `1efa52c9d203c264c26ddc98e205030a5ac638e9`. Private research; work on `main`.
+Updated: 1 November 2026. Mode: **INTEGRATE** (independent difference-source wave).
+Baseline: `24ebf5240cb06cb1285aa599f0f9e9890492536d`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
 wired as described in [AGENTS.md](AGENTS.md).
@@ -17,9 +17,10 @@ This file is the only live status and frontier authority. Its state files are:
 | `research/check_frontier_state.py` | Integration check of these four files (links, ids, status vocabulary) |
 
 The previous plan is archived byte-for-byte as
-[PLAN.history-through-2026-11-01-ladder-rewrite.md](PLAN.history-through-2026-11-01-ladder-rewrite.md)
-(blob `050b320ccb627fe75f97cd09ea78b27297d4dc64`). Older archives and dated
-audits are evidence, not alternative plans. Nothing here changes a truth value.
+[PLAN.history-through-2026-11-01-difference-source.md](PLAN.history-through-2026-11-01-difference-source.md)
+(blob `4103ab110ff026f52fbda0db6c3f75ceca613dbc`). Older archives and dated
+audits are evidence, not alternative plans. The independent difference-source wave adds a finite-T producer while preserving
+the concurrently integrated waves and universal OPEN verdicts.
 
 ## 1. Goal ladder
 
@@ -96,6 +97,7 @@ checks that delta is finite, collected in one table, never new proofs.
 | Written, independent audit PASS (wave 1) | Centrally finite division crossed products D*G, any centre, faithful action on Z(D) ([note](docs/centrally-finite-division-mixing-2026-11-01.md)) | `research/check_division_coefficient_mixing.py` (562 assertions) |
 | Written, independent audit PASS (wave 3) | Generator bounds below omega·k with infinite centre: k-generated torsion modules, (k+1)-generated right ideals; G2' and 3-generated ideals at Kdim R <= omega·2; improved rank room ([W3-D](docs/lane-W3-D-two-slot-absorption.md)) | written proofs |
 | Written, independent audit PASS (wave 1) | Transfinite descent: single steps at every ordinal, descent to the limit part, k slots below omega·k, exact merge obstruction in A_2(Q) ([note](docs/transfinite-descent-2026-11-01.md)) | `research/check_transfinite_merge_obstruction.py` (461 assertions) |
+| Written, independent component and integration audits PASS (difference-source wave) | [Generic difference-source theorem](docs/lane-L4c-difference-generic-source.md): every R_P-module finite over T has prescribed affine cyclicity; integral S at every regular d with finite-T quotient, all nonzero a and all B. Includes w-1 (also proved by W4-A) and unit-extreme-coefficient anchors with 2-dimensional support. Separate [structural theorem](docs/lane-L4b-rp-critical-anchor.md): exact delta(w-1)=1 | `research/lane_L4c_difference_source.py` (149 bounded checks); quantified statements proved in writing |
 | Proved method obstructions | Bounded central matrix pencils, linear and norm descent, additive torsion invariants, numerical states on W(R), limit-ordinal attainment without fullness | [idea ledger](docs/idea-ledger.md), Part B |
 | Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md), [rank one](docs/sharp-rank-one-boundary-2026-10-31.md) |
 
@@ -126,7 +128,9 @@ audited, [interface note](docs/finite-centre-interface-2026-11-01.md)): with
 field-free source selection, S at delta = 1 is equivalent to the single step FS:
 given f with R/(dR+fdR) of finite length, find f' = f+Ya with dR+f'dR = R. FS
 holds when R/dR is semisimple (annihilator shift). Section-central substitutes
-for lambda are refuted (Theorem O1). FIRST GAP: G on 1-critical cyclic subquotients D of R/dR all of whose nonzero
+for lambda are refuted (Theorem O1). The designated R_P anchor w-1 is exactly
+1-critical (FA-16) and satisfies S by both W4-A and the independent finite-T
+producer PR-32; arbitrary rings at delta=1 remain open. FIRST GAP: G on 1-critical cyclic subquotients D of R/dR all of whose nonzero
 submodules fail G (zero socle, infinite heads), i.e. FS reduced by field-free
 extension closure (CF-26); the comaximal-pair form (Q*) is a reformulation (EQ-10). FALSIFIER: such
 R,d,a,B with every H failing. Not every finite centre follows from F_2.
@@ -141,7 +145,9 @@ e >= 0, some g in Rt with dim R/Q_inf(f,g) <= e and dim R/(Q_inf+fR) < e;
 sufficient: dim R/(J+gR) < e and dim R/((I:f)+(I:g)) < e jointly (colon
 transversality). Sharpened ([colon transversality](docs/colon-transversality-2026-11-01.md),
 audited): only the top stratum X^{>e} matters, and an ALGEBRAIC induced
-endomorphism suffices; a counterexample needs it transcendental for every good g. Equivalent to the least uniform level being -1. Merging a
+endomorphism suffices; a counterexample needs it transcendental for every good g. Equivalent to the least uniform level being -1. Dynamic cancellation can rotate incomparable bilateral closures in a
+2-critical module ([two-cycle](docs/lane-L2d-dynamic-merge.md), DI-40), although
+a third correction in the same fibre succeeds. Merging a
 fixed-I source on I+fR is refuted (DI-22); the one-merge residual is
 coker(1+lambda phi) (DI-26). First testbed outside finite-stage transfer
 ([W5-T](docs/lane-W5-T-transfinite-testbed.md), audited): T = C[theta;delta][x;delta'],
@@ -156,7 +162,8 @@ removing it. FIRST GAP: system U at a critical R/J outside rank room.
 For dimension-free two-generation (G2') the exact gaps are (O1) finite centre,
 2-critical K, and (O2) infinite centre, dim K >= omega·2 (UM-12): the same E1/E2 crux. ESTABLISHED: Stafford's cyclic
 dimension-drop lemma in ordinal form (Jaikin-Zapirain--López-Álvarez, Lemma 4.1),
-asymptotic rank, zero asymptotic width. FALSIFIER: a finite torsion module that
+asymptotic rank, zero asymptotic width, and prescribed cyclicity for every
+R_P-module finite over T (PR-32). FALSIFIER: a finite torsion module that
 is not cyclic; this refutes G2 and G3.
 
 ## 5. Active lanes (next wave)
@@ -196,7 +203,11 @@ proves S at every anchor supported on a non-horizontal line and whenever the cha
 module is simple. Open in R_P: horizontal supports (H) and 2-dimensional Newton
 polygons (P). The audited [horizontal-anchor note](docs/lane-W6-H-horizontal-anchors.md)
 settles horizontal anchors except periodic simple factors of rank >= 2 (W7-H);
-(P) is lane W6-P.
+(P) is lane W6-P. Independently, the generic difference-source theorem proves
+S at every finite-T anchor, including d = w^2+(u1+u2+z)w+1 with
+2-dimensional support. Remaining H/P candidates must also be outside this
+finite-T scope. L4d records the distinct missing field-of-definition input
+for extending that producer; no general finite-T reduction is asserted.
 
 ## 6. Gates
 
