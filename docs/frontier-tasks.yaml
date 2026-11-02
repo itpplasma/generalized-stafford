@@ -439,3 +439,16 @@ tasks:
     allowed_files: [docs/lane-W7-P2-*.md]
     accept: Proof or obstruction.
     budget: one wave
+  - id: W8-P-finish-RP
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS with repairs: PR-36, PR-37, CF-39; residues R1, R2 (W9-R1, W9-R2)"
+    packet: docs/lane-W7-P2-chart-C2-simple.md
+    mechanism: Remaining polygon anchors of R_P.
+    inputs: [lane-W7-P2-chart-C2-simple.md]
+    allowed_files: [docs/lane-W8-P-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
