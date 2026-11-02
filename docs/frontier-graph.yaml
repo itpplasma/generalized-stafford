@@ -349,6 +349,32 @@ nodes:
     source: lane-W15-T-invariant-ideals.md
     location: Proposition 5 and Lemma 6
     depends_on: [supported-fixed-ideal]
-    conditional_on: Monic-element existence for all nonzero invariant right ideals; open at beta=theta'^2.
+    conditional_on: Monic-element existence for all nonzero invariant right ideals; produced for every positive-degree beta in Q[b] by PR-52.
     additional_inputs: [C is delta-simple, finite C-modules with connections have stable Fitting ideals]
-    review: Independent proof-audit PASS for the implication and the quadratic monic-linear control, not its open hypothesis.
+    review: Independent proof-audit PASS for the implication and quadratic monic-linear control; its hypothesis is now supplied separately by PR-52.
+  - id: T-polynomial-invariant-ideals
+    kind: supported-scope
+    statement: For beta in Q[z_1]_(z_1)[b] of positive degree, the invariant right ideals at x+beta are exactly pA, with monic p in Q[b]; the quotient is 1-critical and the affine identity holds for every nonzero tail and offset.
+    source: lane-W17-T-polynomial-residues.md
+    location: Lemma 1, Proposition 2, Theorem 3, Corollary 4
+    depends_on: [T-linear-invariant-ideals, supported-fixed-ideal]
+    review: Independent generic-symbol and integral/application audits PASS; no formalization or human verification.
+    not_a_dependency_of: unrestricted-S
+  - id: T-fixed-localization
+    kind: supported-scope
+    statement: For arbitrary beta=sum a_i b^i in C[b;eta] of degree m>=2, c=z_1 a_m gives Kdim(T/(x+beta)T)<=Kdim(C/cC)+4 and the affine identity for every nonzero tail and offset.
+    source: lane-W17-T-fixed-localization.md
+    location: Theorem and Lemmas 1--4
+    depends_on: [supported-fixed-ideal]
+    additional_inputs: [Eta-simplicity of C after inverting z_1, uniform dimensions of coefficient-torsion modules, positive ranks of finite connection modules]
+    review: Independent proof-audit PASS; the fixed denominator depends only on the anchor.
+    not_a_dependency_of: unrestricted-S
+  - id: T-linear-coefficient-blocks
+    kind: supported-scope
+    statement: For every nonzero r in C and s in C, the quotient at x+r b+s has finite integer dimension, uniformly controlled by the finite block set where r vanishes; the affine identity holds for every nonzero tail and offset.
+    source: lane-W17-T-linear-coefficients.md
+    location: Theorem and Lemmas 1--2
+    depends_on: [T-fixed-localization, supported-fixed-ideal]
+    additional_inputs: [Block maximal ideals and finite character of C, finite-support coefficient avoidance]
+    review: Independent proof-audit PASS; exact dimension and global invariant-ideal classification are not asserted.
+    not_a_dependency_of: unrestricted-S

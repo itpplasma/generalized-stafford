@@ -1,5 +1,13 @@
 # Quadratic residues in the transfinite testbed T (lane W15)
 
+**Current scope:** [W17](lane-W17-T-polynomial-residues.md) replaces the
+quadratic recursion by one proof for all positive polynomial degrees.
+The [fixed-localization](lane-W17-T-fixed-localization.md) and
+[linear-coefficient](lane-W17-T-linear-coefficients.md) arguments also
+allow arbitrary coefficient variables, with finite dimension rather
+than this exact lattice conclusion. The open-cubic descriptions below
+record the earlier frontier.
+
 Lane W15-T-polynomial-monic, 2 November 2026. Independent proof-audit (note sha256
 d1fea822...e5c9, checker 113e1480...ffe): Lemmas 1-3, Proposition 4, Theorem 5 and Corollary 6
 PASS. REPAIRS (binding): Lemma 3 reads "r·eta(Lambda) ⊆ Lambda"; in Corollary 6 replace the

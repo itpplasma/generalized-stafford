@@ -40,12 +40,16 @@ for all nonzero d,a and arbitrary B. The actual symbol algebra is a commutative 
 
 **Finite-centre difference modules.** The independently audited [difference-source theorem](docs/lane-L4c-difference-generic-source.md) proves prescribed affine cyclicity for every module over the class-N ring R_P that is finite over its quantum-torus coefficient ring T. It gives integral `1=dU+(B+Ha)dV` for every regular anchor with finite-T quotient, including `d=w-1` (also settled independently by W4-A) and unit-extreme-coefficient anchors with 2-dimensional support, with every nonzero tail a and every offset B. The [structural note](docs/lane-L4b-rp-critical-anchor.md) proves that this anchor has quotient dimension exactly one. Arbitrary anchors and the universal goals remain open.
 
-**Noncentral linear anchors.** In the Nagata differential test ring T, the
-[invariant-ideal classification](docs/lane-W15-T-invariant-ideals.md) proves
-that every quotient at `d=x+r(z_1)theta'+s(z_1)`, with r nonzero and both
-rational functions regular at zero, is 1-critical. The affine identity holds
-at these anchors for all nonzero tails and all offsets. The proof has an independent
-model audit; higher-degree residues and the universal theorem remain open.
+**Positive-degree residues.** In the Nagata differential test ring T, every
+anchor `d=x+beta`, with beta a polynomial of positive theta'-degree and
+arbitrary coefficients in the Nagata ring C, has finite integer quotient
+dimension. The affine identity holds for every nonzero tail and every
+offset, by the [fixed-localization](docs/lane-W17-T-fixed-localization.md)
+and [linear-coefficient](docs/lane-W17-T-linear-coefficients.md) arguments.
+For coefficients rational in z_1 and regular at zero, the
+[complete submodule classification](docs/lane-W17-T-polynomial-residues.md)
+gives dimension exactly one. These proofs have independent model audits;
+arbitrary anchors and the universal theorem remain open.
 
 **Infinite-centre intrinsic compression.** [The intrinsic extension](docs/universal-frontier-audit-2026-10-31.md) removes the embedded-field hypothesis: an infinite centre and finite intrinsic anchor dimension suffice, even when ordinary dimensions are infinite. Central localization preserves the entire intrinsic quotient category.
 

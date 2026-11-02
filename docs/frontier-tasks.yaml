@@ -747,7 +747,7 @@ tasks:
     mode: DISCOVER
     role: creative
     status: done
-    outcome: "audited PASS (citation repair): PR-51; DI-51 holds at beta = theta'^2; cubic and higher residues open"
+    outcome: "audited PASS (citation repair): PR-51; quadratic scope retained; W17 now proves every positive polynomial degree and arbitrary coefficient variables (PR-52/53/54)"
     packet: docs/lane-W15-T-invariant-ideals.md#5-the-next-bridge-monic-elements-for-higher-degree-residues
     packet_id: P-Dω
     mechanism: For beta=theta'^2, find a monic element in every nonzero D_beta-stable right ideal of C[theta';eta], or construct a nonzero invariant ideal without one.
@@ -755,4 +755,60 @@ tasks:
     allowed_files: [docs/lane-W15-Q-*.md, research/lane_W15_Q_*.py]
     accept: A proof for arbitrary invariant ideals, or an exact counterexample to monic existence; bounded-degree checks are controls only.
     reject: Inferring arbitrary-ideal monic existence from the classification of monic linear ideals; applying a degree-preserving lemma to a degree-raising derivation.
+    budget: one distinct mechanism
+  - id: W17-T-polynomial-residues
+    lane: W17-T
+    rung: G3
+    mode: DISCOVER
+    role: controller
+    status: done
+    outcome: "PR-52, DI-51: all positive polynomial degrees with rational z_1 coefficients; independent generic-symbol and integral-classification audits PASS"
+    packet: docs/lane-W15-Q-quadratic-residue.md
+    packet_id: P-Dω
+    mechanism: Replace the quadratic coefficient recursion by one highest-variable symbol identity and coprimality in a commuting auxiliary variable.
+    inputs: [lane-W15-Q-quadratic-residue.md, lane-W15-T-invariant-ideals.md]
+    allowed_files: [docs/lane-W17-T-polynomial-residues.md, research/lane_W17_polynomial_symbol_check.py]
+    accept: A universal polynomial-degree argument and an integral generator classification with every multiplication order retained.
+    budget: one distinct mechanism
+  - id: W17-T-fixed-localization
+    lane: W17-T
+    rung: G3
+    mode: DISCOVER
+    role: controller
+    status: done
+    outcome: "PR-53: arbitrary coefficients for residues of b-degree >=2; one fixed coefficient localization gives a finite integral quotient-dimension bound; independent audit PASS"
+    packet: docs/lane-W17-T-fixed-localization.md
+    packet_id: P-Dω
+    mechanism: Make the union of leading-coefficient ideals eta-stable after one anchor-dependent localization, then transfer the bound using uniform coefficient-torsion dimensions.
+    inputs: [lane-W15-Q-quadratic-residue.md, lane-W4-C-transfinite-testbed.md]
+    allowed_files: [docs/lane-W17-T-fixed-localization.md]
+    accept: A localization independent of the later ideal or source, and a uniform finite bound before localization.
+    budget: one distinct mechanism
+  - id: W17-T-linear-coefficients
+    lane: W17-T
+    rung: G3
+    mode: DISCOVER
+    role: controller
+    status: done
+    outcome: "PR-54: arbitrary nonzero linear coefficient r in C; exceptional blocks give uniform finite quotient dimension; independent audit PASS"
+    packet: docs/lane-W17-T-linear-coefficients.md
+    packet_id: P-Dω
+    mechanism: Bound the vanishing support of every v-stable coefficient ideal by the finite exceptional block set of r, then choose a denominator with a uniform dimension bound.
+    inputs: [lane-W17-T-fixed-localization.md, lane-W5-T-transfinite-testbed.md]
+    allowed_files: [docs/lane-W17-T-linear-coefficients.md]
+    accept: Uniformity in the fixed anchor despite denominators depending on the invariant ideal; all nonzero tails and all offsets.
+    budget: one distinct mechanism
+  - id: W18-T-higher-x
+    lane: W18-T
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    mechanism: Check x^2+theta' against existing producers, then analyze its rank-two companion action over C[theta';eta], preserving the affine source and distinguishing the two coefficient derivations.
+    inputs: [lane-W17-T-fixed-localization.md, lane-W17-T-linear-coefficients.md, lane-W12-A-weyl-presentation.md]
+    allowed_files: [docs/lane-W18-T-*.md, research/lane_W18_T_*.py]
+    accept: A new producer or a route-changing obstruction at a verified uncovered anchor.
+    reject: Swapping x and theta' without checking the coefficient derivations; bounded source searches as a universal conclusion.
     budget: one distinct mechanism

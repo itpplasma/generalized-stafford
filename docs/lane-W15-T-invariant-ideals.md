@@ -12,7 +12,8 @@ conjecture.
 2 November 2026. Task W15-T-invariant-ideals, mode DISCOVER.
 Independent proof-audit PASS for Lemmas 1--2, Theorem 3, Corollary 4,
 the sufficient criterion in Proposition 5, and Lemma 6. Proposition 5's
-monic-element hypothesis remains open for quadratic residues.
+monic-element hypothesis is now proved for every positive-degree polynomial
+residue in Q[b] by [W17](lane-W17-T-polynomial-residues.md).
 No formalization or novelty claim.
 
 ## 1. Coefficient ring and conventions
@@ -225,18 +226,17 @@ Descending removes every tail variable. Then u is in Q(z_1), eta(u)=0,
 and the equation gives epsilon(u)=0, so u is in Q. Conversely constants
 clearly give stable ideals. QED.
 
-The unproved bridge is the monic-element criterion at beta=b^2, for
-arbitrary invariant right ideals, including those with no degree-one
-element. Lemma 6 checks the first possible monic factors; it neither proves
-that criterion nor establishes affine cyclicity at d_{b^2}.
+The monic-element criterion for every positive-degree beta in Q[b] is now
+proved in [W17](lane-W17-T-polynomial-residues.md). Lemma 6 itself checks
+only the first possible monic factors; it does not prove that criterion.
 
 ```text
 TASK / MODE / RESULT: W15-T-invariant-ideals / DISCOVER / audited classification
 CLAIM AND SCOPE: all submodules at d=x+r(z_1)theta'+s(z_1); Kdim(T/dT)=1
 EVIDENCE: Lemmas 1--2, Theorem 3; monic criterion and quadratic rank-one control
-FIRST GAP: none for the linear family; quadratic monic-element hypothesis is open
+FIRST GAP: none for the linear family; polynomial hypothesis supplied by W17
 SURVIVING CONDITIONAL SUFFIX: the fixed-ideal theorem supplies all source witnesses
 NON-CLAIMS: no all-anchor or universal theorem; no formalization or priority claim
 LEDGER: PR-50, DI-51; corrected FA-15 and FA-17
-NEXT DISTINCT ACTION: produce a monic element in every nonzero D_{b^2}-stable ideal
+NEXT DISTINCT ACTION: W17 supplies the polynomial extension
 ```
