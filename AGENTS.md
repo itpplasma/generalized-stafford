@@ -5,10 +5,13 @@ requested by Chris. Use English and preserve unrelated work.
 
 ## Research workflow: math-frontier, pinned
 
-This repository runs the `math-frontier` and `proof-audit` skills of
-`krystophny/prompts` at revision `b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b`
-([math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md),
-[proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md)).
+This repository runs the `math-frontier`, `proof-audit` and `math-paper` skills
+of `krystophny/prompts` at revision `91b5cdb9e68e1c34631d1d7071bb67ce9e651c13`
+([math-frontier](https://github.com/krystophny/prompts/blob/91b5cdb9e68e1c34631d1d7071bb67ce9e651c13/skills/math-frontier/SKILL.md),
+[proof-audit](https://github.com/krystophny/prompts/blob/91b5cdb9e68e1c34631d1d7071bb67ce9e651c13/skills/proof-audit/SKILL.md),
+[math-paper](https://github.com/krystophny/prompts/blob/91b5cdb9e68e1c34631d1d7071bb67ce9e651c13/skills/math-paper/SKILL.md)).
+The skills define the three phases (research, formalization, paper) and their
+gates; the sections below map them onto this project.
 Use the installed skills when available; this section maps them onto local files.
 Local definitions, conventions and verifiers stay authoritative.
 
@@ -158,16 +161,17 @@ The written paper and the Lean formalization drifted apart repeatedly: repairs
 landed on one side only, links used line numbers, the two sides followed
 different routes (C.3 via Morita versus induction), and agreement was checked
 by one-off reports instead of a failing gate. These rules apply from the
-creation of the paper repository `generalized-stafford-paper` onward.
+formal freeze onward (the `math-paper` entry gate); until then the paper
+repository `generalized-stafford-paper` stays an empty journal template.
 
 1. **Authority.** Once the formal repository is frozen at a commit, the Lean is
    authoritative for every statement, hypothesis and proof step of the paper.
    The audited written note is a source of exposition only (motivation,
    intuition, order), never of mathematical content absent from the Lean.
 2. **Change order.** A mathematical change (statement, hypothesis, proof route,
-   new or removed lemma) is made in the Lean first, verified and re-audited,
-   and only then in the paper. Paper-only edits are allowed for exposition,
-   citations and typography.
+   new or removed lemma) re-enters research for the affected lemmas: the
+   written note is revised and re-audited, then the Lean, then the paper.
+   Paper-only edits are allowed for exposition, citations and typography.
 3. **Statement map.** The paper repository keeps `statement-map.yaml` with one
    entry per mathematical environment: paper label; fully qualified Lean
    declaration (challenge statement and library theorem); pinned formal commit;
