@@ -615,6 +615,20 @@ tasks:
     allowed_files: [docs/lane-W14-*.md, research/lane_W14_*.py]
     accept: Infinitely many λ with dim >= 1 (counting route dead at T) or a verification of (GN_0) on D_(x,t).
     budget: one distinct mechanism
+  - id: W16-RP-w-plus-t
+    lane: W16
+    rung: G3
+    mode: REPAIR
+    role: creative
+    status: done
+    outcome: "audited PASS with scope repairs: CF-46; Lemma 1 all characteristics; class 𝒰 isolated; no new S anchor"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Lemma-1 reduction for d = w + t and coverage analysis of w-length-one anchors.
+    inputs: [lane-W3-B-RP-solver-certificates.md, lane-W10-R2-residues.md]
+    allowed_files: [docs/lane-W16-*.md, research/lane_W16_*.py]
+    accept: Proof or precise obstruction.
+    budget: one wave
   - id: W13-C-quotient-classification
     lane: W13
     rung: G3

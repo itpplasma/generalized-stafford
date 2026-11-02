@@ -57,7 +57,7 @@ against the manifest hashes.
 
 ## Search lemmas (self-audit only; not used for validity)
 
-- Lemma 1 (d = w + t, t in T, char 2): r ≡ w^{-L} Phi_L(r) mod dR with
+- Lemma 1 (d = w + t, t in T, char 2; the all-p version is Q_{k-1} = -Q_k·alpha^k(t), coefficients w-left, audited in [W16](lane-W16-RP-w-plus-t.md)): r ≡ w^{-L} Phi_L(r) mod dR with
   Phi_L(r) = sum_{k<=L} Q_k r'_{-k}, Q_L = 1, Q_{k-1} = Q_k·alpha^k(t); reduces S at d to a
   K-linear problem in T for V only.
 - Lemma 2 (d = 1+u+v): membership in dR as the vanishing of (1+U)^B c_{n,l}(U, 1+U).
