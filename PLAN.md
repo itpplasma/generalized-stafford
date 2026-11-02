@@ -202,7 +202,9 @@ ALL horizontal anchors. The only open anchors of R_P are those with 2-dimensiona
 Newton polygons; the audited [chart-C2 note](docs/lane-W7-P2-chart-C2-simple.md) settles
 class 𝒮 including 1+w+z. The audited [end-dominance note](docs/lane-W8-P-end-dominance.md) adds all
 end-dominant unit-end anchors (any w-length) and, via a C2-isogeny lemma, the unit-square
-anchors d_lambda. Open in R_P: unit ends without dominance (R1) and non-unit w-ends (R2).
+anchors d_lambda. The audited [non-unit-end note](docs/lane-W9-R2-nonunit-ends.md) adds one-unit-end
+dominance. Open in R_P: unit ends without dominance (R1), one unit end without dominance
+or with non-monomial initial form (R2a), and both ends non-units (R2b).
 
 ## 6. Gates
 
