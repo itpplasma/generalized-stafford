@@ -152,6 +152,56 @@ text goes to human co-authors.
 6. **Lean stays out of proofs.** The paper links to Lean only through hidden
    `\formalref` macros; the formal repository does not refer to the paper.
 
+## Paper-Lean synchronization (preventing drift)
+
+The written paper and the Lean formalization drifted apart repeatedly: repairs
+landed on one side only, links used line numbers, the two sides followed
+different routes (C.3 via Morita versus induction), and agreement was checked
+by one-off reports instead of a failing gate. These rules apply from the
+creation of the paper repository `generalized-stafford-paper` onward.
+
+1. **Authority.** Once the formal repository is frozen at a commit, the Lean is
+   authoritative for every statement, hypothesis and proof step of the paper.
+   The audited written note is a source of exposition only (motivation,
+   intuition, order), never of mathematical content absent from the Lean.
+2. **Change order.** A mathematical change (statement, hypothesis, proof route,
+   new or removed lemma) is made in the Lean first, verified and re-audited,
+   and only then in the paper. Paper-only edits are allowed for exposition,
+   citations and typography.
+3. **Statement map.** The paper repository keeps `statement-map.yaml` with one
+   entry per mathematical environment: paper label; fully qualified Lean
+   declaration (challenge statement and library theorem); pinned formal commit;
+   sha256 of the declaration's printed type at that commit.
+4. **Map check (CI, failing).** A script builds the formal repository at the
+   pin, prints the mapped types, and fails on any hash mismatch or missing
+   declaration. It generates `lean-links.tex` (file and line resolved by
+   declaration name), so links are never edited by hand. It fails if any
+   theorem, proposition, lemma or corollary environment lacks either a
+   `\formalref` or an explicit `\noformal{reason}` (classical citation,
+   application not formalized, remark).
+5. **Proof-step mapping.** Main lemmas and descent steps map to Lean lemmas by
+   neutral labels (for example Step 1-8, Lemma select); a reorganized proof on
+   either side shows up as a broken mapping, not as silent drift.
+6. **Citation ledger.** Every cited claim maps to a source location (item
+   number, page, short quote) checked against the PDF; no citation without an
+   anchor.
+7. **Writer inputs.** The writer of the reader version receives: the frozen
+   Lean and the statement map (authoritative); the audited note (exposition
+   only); the manuscript rules and the human-revision provenance (style); the
+   citation ledger (literature). Content of the note that is not in the Lean is
+   cut, or marked `\noformal{...}` as a citation, remark or unformalized
+   application. The writer is not blind to the note: a text reconstructed from
+   the Lean alone inherits formalization artifacts and loses motivation.
+8. **Blind statement audit.** A separate auditor sees only the Lean (challenge,
+   library, map) and the paper, never the note, and checks that each statement
+   is exactly the Lean statement, each proof step corresponds to a mapped Lean
+   lemma, and nothing is claimed beyond the Lean or an explicit
+   `\noformal{...}`. A second reviewer performs the reader pass; then the human
+   authors review with review boxes.
+9. **Re-freeze.** Any later Lean change that alters a mapped type moves the
+   pin only together with a re-audit of the affected paragraphs; the map check
+   enforces this.
+
 ## Repository boundaries
 
 - Lean belongs in `itpplasma/generalized-stafford-formal`, never here. That
