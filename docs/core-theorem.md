@@ -9,6 +9,13 @@ not formally verified in this form, and makes no novelty or priority claim.
 
 Independent proof-audits at acf37eea: Sections 0-5 PASS, Sections 6-8 PASS (Sections 9-10 are scope and dependency lists, not audited); presentation fixes from both audits applied, no statement changed. Section 7 Nagata row corrected and split on 1 November 2026 after the audited W4-C result (applications table only; no theorem statement changed). Citation numbers marked "to be verified" are unchecked.
 
+Paper scope (2 November 2026): the paper in `generalized-stafford-paper` states
+Theorem A', Theorem A, Corollary B (its conclusion for every regular `d`),
+C.1, C.2 and the applications. The dimension part of Corollary B
+(`delta(d)` finite under (H_omega)) appears there as the known result
+McConnell-Robson 6.3.9, and (C.3) is outside the paper's scope; both remain
+proved here.
+
 ---
 
 ## 0. Conventions
