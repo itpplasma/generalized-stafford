@@ -1,0 +1,3 @@
+certs/d=1pupv_a=wp1_B=0.json                                 d=1+u+v a=w+1 B=0 H=mu1+z^2 |U|=604052 |V|=195876 |s|=1306 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=1pupv_a=wp1_B=u.json                                 d=1+u+v a=w+1 B=u H=mu1+z^2 |U|=747010 |V|=195876 |s|=1306 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+PASS 2 / 2

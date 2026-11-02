@@ -263,7 +263,8 @@ tasks:
     rung: G3
     mode: FALSIFY
     role: falsifier
-    status: running
+    status: done
+    outcome: "exact certificates for all 22 open L4 inputs (p = 2), independent checker PASS; no counterexample"
     packet: docs/lane-L4-rp-candidate.md
     mechanism: "Exact sparse solver deciding the 22 open R_P grid inputs with independently checked certificates; search H-dependent module families for an all-H obstruction."
     inputs: [lane-L4-rp-candidate.md]

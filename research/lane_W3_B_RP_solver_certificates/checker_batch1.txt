@@ -1,0 +1,18 @@
+certs/d=1pzpw_a=wp1_B=0.json                                 d=1+z+w a=w+1 B=0 H=mu1 |U|=24 |V|=16 |s|=12 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=up1_a=wp1_B=0.json                                   d=u+1 a=w+1 B=0 H=mu1*z+z^2 |U|=358 |V|=104 |s|=16 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=up1_a=wp1_B=u.json                                   d=u+1 a=w+1 B=u H=mu1*z+z^2 |U|=434 |V|=112 |s|=16 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=wp1_a=wp1_B=u.json                                   d=w+1 a=w+1 B=u H=mu1+z |U|=1310 |V|=314 |s|=36 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=mu1pupzw_a=up1_B=0.json                              d=mu1+u+z*w a=u+1 B=0 H=mu1 |U|=2900 |V|=1846 |s|=106 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=1pupw_a=wp1_B=0.json                                 d=1+u+w a=w+1 B=0 H=mu1 |U|=7460 |V|=4554 |s|=204 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=mu1pupzw_a=up1_B=u.json                              d=mu1+u+z*w a=u+1 B=u H=mu1 |U|=11492 |V|=6868 |s|=378 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=1pupw_a=wp1_B=u.json                                 d=1+u+w a=w+1 B=u H=mu1 |U|=42914 |V|=20676 |s|=698 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=wp1_a=up1_B=0.json                                   d=w+1 a=u+1 B=0 H=mu1+z |U|=54766 |V|=23322 |s|=398 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=wp1_a=up1_B=u.json                                   d=w+1 a=u+1 B=u H=mu1+z |U|=88698 |V|=37910 |s|=594 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=1pzpw_a=up1_B=0.json                                 d=1+z+w a=u+1 B=0 H=mu1 |U|=606418 |V|=403320 |s|=3542 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=mu1pupzw_a=wp1_B=0.json                              d=mu1+u+z*w a=w+1 B=0 H=mu1 |U|=807052 |V|=479922 |s|=4278 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=1pzpw_a=up1_B=u.json                                 d=1+z+w a=u+1 B=u H=mu1 |U|=1202422 |V|=793776 |s|=6972 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=up1zp1pw_a=up1_B=0.json                              d=(u+1)*(z+1)+w a=u+1 B=0 H=mu1 |U|=1985448 |V|=1351982 |s|=8018 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=up1zp1pw_a=up1_B=u.json                              d=(u+1)*(z+1)+w a=u+1 B=u H=mu1 |U|=3295150 |V|=2231508 |s|=12854 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=1pzpw_a=wp1_B=u.json                                 d=1+z+w a=w+1 B=u H=mu1+u |U|=4153460 |V|=2146526 |s|=14416 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+certs/d=mu1pupzw_a=wp1_B=u.json                              d=mu1+u+z*w a=w+1 B=u H=mu1 |U|=6918468 |V|=3362984 |s|=21010 lhs==s:True s in F2[Lambda]:True nonzero:True => PASS
+PASS 17 / 17
