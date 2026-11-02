@@ -6,10 +6,10 @@ requested by Chris. Use English and preserve unrelated work.
 ## Research workflow: math-frontier, pinned
 
 This repository runs the `math-frontier`, `proof-audit` and `math-paper` skills
-of `krystophny/prompts` at revision `4f9eb84a52ab9baae2350c8747d58db053f41700`
-([math-frontier](https://github.com/krystophny/prompts/blob/4f9eb84a52ab9baae2350c8747d58db053f41700/skills/math-frontier/SKILL.md),
-[proof-audit](https://github.com/krystophny/prompts/blob/4f9eb84a52ab9baae2350c8747d58db053f41700/skills/proof-audit/SKILL.md),
-[math-paper](https://github.com/krystophny/prompts/blob/4f9eb84a52ab9baae2350c8747d58db053f41700/skills/math-paper/SKILL.md)).
+of `krystophny/prompts` at revision `fcd170ecf63bef20a824adc6dac4fc383fbbbd46`
+([math-frontier](https://github.com/krystophny/prompts/blob/fcd170ecf63bef20a824adc6dac4fc383fbbbd46/skills/math-frontier/SKILL.md),
+[proof-audit](https://github.com/krystophny/prompts/blob/fcd170ecf63bef20a824adc6dac4fc383fbbbd46/skills/proof-audit/SKILL.md),
+[math-paper](https://github.com/krystophny/prompts/blob/fcd170ecf63bef20a824adc6dac4fc383fbbbd46/skills/math-paper/SKILL.md)).
 The skills define the three phases (research, formalization, paper) and their
 gates; the sections below map them onto this project.
 Use the installed skills when available; this section maps them onto local files.
@@ -182,9 +182,9 @@ repository `generalized-stafford-paper` stays an empty journal template.
    AlgebraicAnalysis at the pin recorded in the formal repository's manifest.
    It generates `lean-links.tex` (file and line resolved by
    declaration name), so links are never edited by hand. It fails if any
-   theorem, proposition, lemma or corollary environment lacks a `\formalref`.
-   Every statement of our own is formalized; `\noformal{reason}` is reserved
-   for classical results cited from the literature.
+   theorem, proposition, lemma, corollary or example environment lacks a
+   `\formalref`. Every statement the paper states or uses is formalized, cited
+   classical results included; there is no `\noformal`.
 5. **Proof-step mapping.** Main lemmas and descent steps map to Lean lemmas by
    neutral labels (for example Step 1-8, Lemma select); a reorganized proof on
    either side shows up as a broken mapping, not as silent drift.
@@ -195,14 +195,12 @@ repository `generalized-stafford-paper` stays an empty journal template.
    Lean and the statement map (authoritative); the audited note (exposition
    only); the manuscript rules and the human-revision provenance (style); the
    citation ledger (literature). Content of the note that is not in the Lean is
-   cut or formalized first; only cited classical results carry
-   `\noformal{...}`. The writer is not blind to the note: a text reconstructed from
+   cut or formalized first. The writer is not blind to the note: a text reconstructed from
    the Lean alone inherits formalization artifacts and loses motivation.
 8. **Blind statement audit.** A separate auditor sees only the Lean (challenge,
    library, map) and the paper, never the note, and checks that each statement
    is exactly the Lean statement, each proof step corresponds to a mapped Lean
-   lemma, and nothing is claimed beyond the Lean except cited classical
-   results marked `\noformal{...}`. A second reviewer performs the reader pass; then the human
+   lemma, and nothing is claimed beyond the Lean. A second reviewer performs the reader pass; then the human
    authors review with review boxes.
 9. **Re-freeze.** Any later Lean change that alters a mapped type moves the
    pin only together with a re-audit of the affected paragraphs; the map check

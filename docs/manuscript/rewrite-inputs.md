@@ -8,7 +8,7 @@ below is a pending correction or addition that the rewrite must apply.
 ## 1. Structure and content
 
 - **Scope (Chris, 2 November 2026):** only the formalized content of
-  `main.tex` (Theorem A', A, Corollaries B and C, applications, sharpness),
+  `main.tex` (Theorem A', A, Corollaries B and C, applications),
   plus a half-page open-problems section stating G1--G3 and where E1 (infinite
   centre) and E2 (finite delta) enter. `extensions.tex` (beyond omega, the
   finite-centre testbed, the matrix-ring proof of C.3) is not part of this
@@ -60,9 +60,12 @@ below is a pending correction or addition that the rewrite must apply.
 - **Pencil lemma:** the Lean proves that only finitely many central lambda are
   bad (`centralPencil_injective_finite` and its reversed form in
   AlgebraicAnalysis); the draft's bounds dim X and dim X + 1 are dropped.
-- **Sharpness:** Proposition `prop:simple` and the examples of the sharpness
-  section are being formalized; the example of a non-principal ideal
-  x^2R + (xp-1)R is Stafford's (cited, Stafford 1985, Thm. 1.2).
+- **No sharpness section (Chris, 2 November 2026):** the paper states the
+  theorem and its applications only. Proposition `prop:simple` and the
+  examples (regularity of d, a = 0, finite generation, A_infinity, the
+  non-principal ideal x^2R + (xp-1)R) are cut; the paper is not lengthened by
+  boundary results. Every statement that remains is formalized, cited
+  classical results included.
 
 ## 2. Reader pass
 

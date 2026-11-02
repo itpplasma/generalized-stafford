@@ -179,8 +179,8 @@ cell; claim no larger boundary than proved.
 **Promotion and release:** human review and prior-art audit precede any claim of
 novelty or any public release; neither is authorized. **Manuscript authorized
 (Chris, 2 November 2026):** the paper for Theorem A in `generalized-stafford-paper`,
-scoped to the formalized results (core, Corollaries B and C, applications,
-sharpness) plus a short open-problems section on G1--G3, E1 and E2; the
+scoped to the formalized results (core, Corollaries B and C, applications)
+plus a short open-problems section on G1--G3, E1 and E2; the
 extensions draft (beyond omega, the finite-centre testbed R_P) stays out. Steps:
 formal freeze, prior-art and citation audit, statement map, writing, blind
 audits, human review ([rewrite inputs](docs/manuscript/rewrite-inputs.md)).
