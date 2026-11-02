@@ -1,5 +1,10 @@
 # Window presentations of the anchor ring: two obstructions and a one-way reduction of the open anchor of T
 
+**Updated frontier:** [W15-T](lane-W15-T-invariant-ideals.md) classifies all
+submodules at x+theta'/(z_1-1), proves that its quotient is 1-critical, and
+settles fixed-I there. The open-anchor descriptions below record the earlier
+frontier; the endomorphism calculation and the one-way transfer remain valid.
+
 Wave-12 lane evidence (task W12-A-weyl-presentation), 2 November 2026. Independent proof-audit
 (note sha256 b0b45d79...a727e): Thm 1.1 (simplicity collapse), Lemma 1.2, Thm 2.1 and Cor 2.2
 (commutator/trace obstruction: a window forces 1 in [R,R]), Props 2.3(a)-(c) trace statements,

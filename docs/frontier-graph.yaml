@@ -334,3 +334,21 @@ nodes:
     depends_on: []
     review: Independent proof-audit PASS; same fibre has an explicit terminal third correction.
     not_a_counterexample_to: unrestricted-S
+  - id: T-linear-invariant-ideals
+    kind: supported-scope
+    statement: For d=x+r(z_1)theta'+s(z_1) in T, with r nonzero and r,s rational regular at zero, T/dT has the ideal lattice of Q[theta'], is 1-critical, and has prescribed affine cyclicity for every offset and nonzero tail.
+    source: lane-W15-T-invariant-ideals.md
+    location: Lemmas 1--2, Theorem 3, Corollary 4
+    depends_on: [supported-fixed-ideal]
+    additional_inputs: [Established simplicity and Noetherianity of T, finite-support differential simplicity, monic right division]
+    review: Independent complete proof-audits PASS; no Lean or human verification.
+    not_a_dependency_of: unrestricted-S
+  - id: T-polynomial-monic-criterion
+    kind: written-conditional-lemma
+    statement: If every nonzero D_beta-stable right ideal contains a monic element, the quotient at x+beta(theta')/(z_1-1) is 1-critical and the full affine identity holds at that anchor.
+    source: lane-W15-T-invariant-ideals.md
+    location: Proposition 5 and Lemma 6
+    depends_on: [supported-fixed-ideal]
+    conditional_on: Monic-element existence for all nonzero invariant right ideals; open at beta=theta'^2.
+    additional_inputs: [C is delta-simple, finite C-modules with connections have stable Fitting ideals]
+    review: Independent proof-audit PASS for the implication and the quadratic monic-linear control, not its open hypothesis.

@@ -207,10 +207,14 @@ lemma of [W4C] Thm 2 Step 5 makes its Fitting ideals δ-stable. C is δ-simple (
 Fitting ideal is 0 or C, and the subquotient is projective of constant rank (>= 1 if nonzero). Ranks
 add, so chains have length <= m. Finally, 1+λc for deg c >= 1 has degree >= 1 with nonzero cokernel. QED.
 
-Reading. M = T/dT is omega-critical. Its whole endomorphism ring consists of injective, transcendental
-maps whose cokernels coker(1+λc) all have finite length. So (GN_{-1}) fails at the class t = 1
+Reading, corrected by [W15-T, Theorem 3](lane-W15-T-invariant-ideals.md).
+M = T/dT is 1-critical. Its nonzero endomorphisms are injective, and its
+nonconstant endomorphisms are transcendental with coker(1+λc) of finite length.
+The former omega-critical description was incorrect; it was not used in Prop 5.1.
+So (GN_{-1}) fails at the class t = 1
 (Prop 4.3, f_0 = 1): level -1 counting (SJ-15) is dead at this anchor. (GN_0) is NOT refuted by these
-pencils, and remains a live sufficient condition at T. Also c = x gives nothing:
+pencils; fixed-I at this anchor now follows from its dimension-one classification,
+without deciding (GN_0). Also c = x gives nothing:
 dT + (1+λx)T = dT + (w-λθ')T, and (w-λθ')d ≡ -1 mod dT since [d,w] = 1. So that pencil has zero cokernel.
 
 ## 6. Cycle record

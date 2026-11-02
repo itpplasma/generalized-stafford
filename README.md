@@ -40,6 +40,13 @@ for all nonzero d,a and arbitrary B. The actual symbol algebra is a commutative 
 
 **Finite-centre difference modules.** The independently audited [difference-source theorem](docs/lane-L4c-difference-generic-source.md) proves prescribed affine cyclicity for every module over the class-N ring R_P that is finite over its quantum-torus coefficient ring T. It gives integral `1=dU+(B+Ha)dV` for every regular anchor with finite-T quotient, including `d=w-1` (also settled independently by W4-A) and unit-extreme-coefficient anchors with 2-dimensional support, with every nonzero tail a and every offset B. The [structural note](docs/lane-L4b-rp-critical-anchor.md) proves that this anchor has quotient dimension exactly one. Arbitrary anchors and the universal goals remain open.
 
+**Noncentral linear anchors.** In the Nagata differential test ring T, the
+[invariant-ideal classification](docs/lane-W15-T-invariant-ideals.md) proves
+that every quotient at `d=x+r(z_1)theta'+s(z_1)`, with r nonzero and both
+rational functions regular at zero, is 1-critical. The affine identity holds
+at these anchors for all nonzero tails and all offsets. The proof has an independent
+model audit; higher-degree residues and the universal theorem remain open.
+
 **Infinite-centre intrinsic compression.** [The intrinsic extension](docs/universal-frontier-audit-2026-10-31.md) removes the embedded-field hypothesis: an infinite centre and finite intrinsic anchor dimension suffice, even when ordinary dimensions are infinite. Central localization preserves the entire intrinsic quotient category.
 
 **Beyond global dimension bounds.** [Finite-data compression](docs/finite-data-compression-2026-10-31.md) passes the scalar identity through eligible simple stages, further Ore-domain localizations, and ultraproducts. It proves ALL anchors in the existing simple Noetherian Nagata differential example, whose coordinate anchor has intrinsic dimension at least omega. It also covers arbitrary-index Weyl algebras and unbounded-dimension Weyl ultraproducts; no global Noetherianity is assumed for these applications.

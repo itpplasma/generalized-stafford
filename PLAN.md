@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 2 November 2026. Mode: **INTEGRATE** (Git synchronization; reviewed scopes retained).
+Updated: 2 November 2026. Mode: **DISCOVER** (W15-T: invariant ideals and higher-degree residues).
 Baseline: `6c63522b9903e5d331a71fbd12d053915d2fd1f7`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
@@ -24,6 +24,9 @@ is also archived byte-for-byte as
 [PLAN.history-through-2026-11-02-git-sync.md](PLAN.history-through-2026-11-02-git-sync.md)
 (blob `c77a72f90bd82b962f392d4b7e03e5473c1e4392`). This synchronization retains concurrent results and
 the independent finite-T producer from `79c2340`; universal G1--G3 remain open.
+
+The plan before the invariant-ideal integration is preserved verbatim in
+[PLAN.history-through-2026-11-02-invariant-ideals.md](PLAN.history-through-2026-11-02-invariant-ideals.md).
 
 ## 1. Goal ladder
 
@@ -106,6 +109,7 @@ novelty or priority is claimed.
 | Crossed products | Centrally finite division crossed products D*G, any centre | [division mixing](docs/centrally-finite-division-mixing-2026-11-01.md) |
 | Wave 12 (new paradigms) | Window presentations need 1 in [R,R], so trace rings admit none (DI-44, DI-45); End_T(T/dT) = Q[theta'] at x + theta'/(z_1-1) with a one-way reduction to one Euler/Fuchs anchor (FA-15); genericity/closedness of generators in Mt fails (SJ-13, SJ-14, SJ-16); W-local Neumann criterion, sharp over F_q (SJ-15, CF-43); CF-42 instance unconditional, Hom(K_0, N0) = 0 (CF-44). No new S cell, no counterexample | [W12-A](docs/lane-W12-A-weyl-presentation.md), [W12-B](docs/lane-W12-B-generic-Mt.md), [W12-C](docs/lane-W12-C-designed-counterexample.md) |
 | Wave 13 (finite centre and limit levels) | Natural pencil: infinite centre replaceable by infinite category-centre Schur characters (CF-45, conditional; collapses to F_p at R_P w-1); limit levels: avoidance form (DI-47), finite tests cannot force the bound (DI-48), graded counting criterion sharp at the top level (DI-49), tail-local least level (DI-50), endomorphism pencils at the T anchor (FA-17). E1, E2 not removed; no counterexample | [W13-E1](docs/lane-W13-E1-natural-pencil.md), [W13-E2](docs/lane-W13-E2-limit-compactness.md) |
+| Invariant ideals in T | For d=x+r(z_1)theta'+s(z_1), r nonzero and r,s rational regular at zero, the entire submodule lattice of T/dT is Q[theta']'s ideal lattice; the quotient is 1-critical and S holds at every such anchor (PR-50). This corrects the former omega-critical reading at x+theta'/(z_1-1). A monic-element criterion suffices for polynomial residues, but is unproved at theta'^2 (DI-51) | [W15-T](docs/lane-W15-T-invariant-ideals.md), independent proof-audit PASS |
 | Method obstructions | Bounded central pencils, linear/norm/Galois descent, additive invariants, numerical states, (Alg), uncountable counting, base change, merges, finite-length routes in R_P | [idea ledger](docs/idea-ledger.md), Part B |
 | Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md) |
 | Manuscript | Writer draft (22 pp): Theorem A, corollaries, beyond-omega section, finite-centre testbed section, open problems (unreviewed) | [docs/manuscript](docs/manuscript/README.md) |
@@ -141,9 +145,14 @@ retain the old bilateral closure, even in a 2-critical module (DI-43,
 [exact cycle](docs/lane-L2d-dynamic-merge.md)); a successful third correction
 exists in the same fibre. Testbed status: S proved at (T, x) and at the
 Euler anchors x + beta/(z_1 - gamma) and at every rational Fuchsian anchor including
-d_2 ([regular window](docs/lane-W9-T-regular-window.md), audited, PR-48). Next open anchors
-of T: non-locally-nilpotent residues, e.g. x + theta'/(z_1-1) (End_T(T/dT) = Q[theta'];
-sufficient reduction to one Euler/Fuchs anchor, [W12-A](docs/lane-W12-A-weyl-presentation.md)).
+d_2 ([regular window](docs/lane-W9-T-regular-window.md), audited, PR-48).
+The noncentral linear family x+r(z_1)theta'+s(z_1), for nonzero r and r,s
+rational regular at zero, is now covered by PR-50: its quotient has dimension
+one, including x+theta'/(z_1-1). Next named anchor:
+x+theta'^2/(z_1-1). DI-51 gives a sufficient route to dimension one: find a
+monic element in every nonzero invariant right ideal; only the monic
+degree-one factors have been classified. Neither E2 nor the universal
+colon-transversality gap has been removed.
 
 **P-G2 (unmarked).** G2 iff R/dR ⊕ R/J cyclic for regular d, critical R/J; exact
 gaps (O1) finite centre with 2-critical K and (O2) infinite centre with
@@ -156,7 +165,8 @@ are covered independently by PR-49, without resolving universal G2.
 | --- | --- | --- |
 | Paper | INTEGRATE | Formal freeze; prior-art and citation audit; then the paper per §6 (extensions stay out) |
 | W13-C (highest information) | FALSIFY | At d = w^2 + w(u1-3-z) + 1 + z: classify finite-dimensional simple S != N0 with Hom(K_0, S) != 0 (CF-44); none gives K_0 simple, i.e. a finite-length test of S at d |
-| W13-A | DISCOVER | Frame (F) at the Euler anchor e + 1 + theta' (sufficient for x + theta'/(z_1-1), FA-15); or a trace ring with Kdim >= omega+1 (DI-46) |
+| W15-T-polynomial-monic | DISCOVER | At x+theta'^2/(z_1-1), prove every nonzero invariant right ideal contains a monic element (DI-51); this would give dimension one and affine cyclicity for every nonzero tail. The former linear-residue target is settled (PR-50) |
+| Trace construction | DISCOVER | A simple Noetherian trace ring with Kdim >= omega+1 (DI-46), tested against all existing producers |
 | Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |
 
 Candidate filter for falsification: prove simplicity, right Noetherianity,

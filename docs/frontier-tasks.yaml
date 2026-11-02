@@ -606,7 +606,8 @@ tasks:
     rung: G3
     mode: FALSIFY
     role: falsifier
-    status: ready
+    status: retired
+    outcome: "Superseded by PR-50: the quotient at x+theta'/(z_1-1) is 1-critical and fixed-I holds; no verdict on (GN_0) is needed."
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-Dω
     mechanism: Test (GN_0) at the T open anchor x + θ'/(z_1-1) with pencils c in C (y_1, z_2) and c = θ'z_2.
@@ -710,4 +711,32 @@ tasks:
     allowed_files: [docs/lane-L4d-*.md, research/lane_L4d_*.py]
     accept: A new integral producer for non-finite-T anchors beyond the existing chart, window and horizontal producers, or a verified obstruction to the proposed replacement.
     reject: Assuming every R_P/dR_P is finite over T; clearing the source denominator; assuming generic unit membership from one successful point.
+    budget: one distinct mechanism
+  - id: W15-T-invariant-ideals
+    lane: W15-T
+    rung: G3
+    mode: DISCOVER
+    role: controller
+    status: done
+    outcome: "Independent proof-audit PASS: PR-50, DI-51; corrected FA-15/FA-17. Rational linear-residue quotients are 1-critical. Quadratic monic existence remains open."
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    mechanism: Classify invariant right ideals through differential simplicity of the coefficient ring and a monic least-degree element; compute actual quotient dimension before ordinal descent.
+    inputs: [lane-W12-A-weyl-presentation.md, lane-W13-E2-limit-compactness.md, lane-W5-T-transfinite-testbed.md, lane-W6-T-localization-transfer.md]
+    allowed_files: [docs/lane-W15-T-*.md]
+    accept: Integral classification of every submodule and exact consequence for every nonzero tail, with independent audit.
+    budget: one distinct mechanism
+  - id: W15-T-polynomial-monic
+    lane: W15-T
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: docs/lane-W15-T-invariant-ideals.md#5-the-next-bridge-monic-elements-for-higher-degree-residues
+    packet_id: P-Dω
+    mechanism: For beta=theta'^2, find a monic element in every nonzero D_beta-stable right ideal of C[theta';eta], or construct a nonzero invariant ideal without one.
+    inputs: [lane-W15-T-invariant-ideals.md, lane-W4-C-transfinite-testbed.md]
+    allowed_files: [docs/lane-W15-Q-*.md, research/lane_W15_Q_*.py]
+    accept: A proof for arbitrary invariant ideals, or an exact counterexample to monic existence; bounded-degree checks are controls only.
+    reject: Inferring arbitrary-ideal monic existence from the classification of monic linear ideals; applying a degree-preserving lemma to a degree-raising derivation.
     budget: one distinct mechanism
