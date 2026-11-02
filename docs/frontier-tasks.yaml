@@ -491,3 +491,16 @@ tasks:
     allowed_files: [docs/lane-W7-P1-*.md]
     accept: Proof or obstruction.
     budget: one wave
+  - id: W9-R1-no-dominance
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS: PR-42, PR-43; w-length >= 2 residue to W10-R1"
+    packet: docs/lane-W8-P-end-dominance.md
+    mechanism: Unit ends without dominance.
+    inputs: [lane-W8-P-end-dominance.md]
+    allowed_files: [docs/lane-W9-R1-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
