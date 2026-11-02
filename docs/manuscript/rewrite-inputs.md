@@ -50,6 +50,20 @@ below is a pending correction or addition that the rewrite must apply.
   synchronization rule 2). The rewrite starts at the formal freeze, the
   `math-paper` entry gate, in the paper repository `generalized-stafford-paper`.
 
+## 1a. Follow the Lean route (statement map, 2 November 2026)
+
+- **Strata:** the Lean proof uses germs and critical filtrations, not the
+  Gabriel quotient functor F_e. The paper states and uses the strata facts in
+  that form, mapped to the declarations the formal proof actually uses; the
+  Gabriel-quotient formulation is dropped or kept only as an explanatory remark
+  without claims.
+- **Pencil lemma:** the Lean proves that only finitely many central lambda are
+  bad (`centralPencil_injective_finite` and its reversed form in
+  AlgebraicAnalysis); the draft's bounds dim X and dim X + 1 are dropped.
+- **Sharpness:** Proposition `prop:simple` and the examples of the sharpness
+  section are being formalized; the example of a non-principal ideal
+  x^2R + (xp-1)R is Stafford's (cited, Stafford 1985, Thm. 1.2).
+
 ## 2. Reader pass
 
 - Notation block with one-line definitions: Goldie-torsion module, critical
