@@ -184,7 +184,11 @@ repository `generalized-stafford-paper` stays an empty journal template.
    declaration name), so links are never edited by hand. It fails if any
    theorem, proposition, lemma, corollary or example environment lacks a
    `\formalref`. Every statement the paper states or uses is formalized, cited
-   classical results included; there is no `\noformal`.
+   classical results included; there is no `\noformal`. Results from the
+   literature are cited in the paper as they stand, without restating their
+   proofs; the map lists each such citation (key and item) with the Lean
+   declaration that formalizes it, and the supplementary shows them as a
+   separate, visible tier.
 5. **Proof-step mapping.** Main lemmas and descent steps map to Lean lemmas by
    neutral labels (for example Step 1-8, Lemma select); a reorganized proof on
    either side shows up as a broken mapping, not as silent drift.
