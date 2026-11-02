@@ -380,7 +380,7 @@ and the nonzero, possibly singular tail `e_{l+1}` gives `h` with
 `M/L = (p r_{l+1} + h e_{l+1} + L)R`. For `y = p + h f_{l+1}`:
 `y r_i = p r_i` (`i <= l`) and `y r_{l+1} = p r_{l+1} + h e_{l+1}`, so `L` is in
 `yR` and `yR` maps onto `M/L`: `M = yR`. (The case `l = 0` is Lemma 6.2.)
-*General case.* Let `q = floor(rho(M)) + 1` and `E = M_q(R)`. `E` satisfies
+*General case (alternative, audited 2 November 2026, used by the Lean formalization).* Induction on `q`: when `l >= s`, an element `p` with `pR ~= R_R` and `l(M/pR) = l - s` exists; see [lane-C3-rank-without-morita.md](lane-C3-rank-without-morita.md). The original matrix-ring argument follows. *General case.* Let `q = floor(rho(M)) + 1` and `E = M_q(R)`. `E` satisfies
 (S), (N), (Z) (`Z(E) = k I_q`) and (H_all): a regular `A` in `E` is invertible in
 `M_q(Q)` (proof: if `AX = 0` with `X` in `M_q(Q)`, write `X = B(cI_q)^{-1}` with `B` in `E` and `c` in `S`; then `AB = 0`, so `B = 0` and `X = 0`; thus left multiplication by `A` is injective on the finite-length right `M_q(Q)`-module `M_q(Q)`, hence bijective, so `A` has a right inverse in `M_q(Q)` and is a unit; every element of `M_q(Q)` has the form `B(cI_q)^{-1}`, so `M_q(Q)` is the classical right quotient ring of `E`), so `R^q/AR^q` (columns) is finite Goldie-torsion over `R`, of finite
 dimension, and `E/AE` corresponds to it under Morita (I5). The row module `N = M^q`
