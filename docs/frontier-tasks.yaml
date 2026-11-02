@@ -517,3 +517,16 @@ tasks:
     allowed_files: [docs/lane-W10-R2-*.md]
     accept: Proof or obstruction.
     budget: one wave
+  - id: W10-R1-rank-s
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited (two repairs): PR-46, PR-47, CF-42"
+    packet: docs/lane-W9-R1-unit-end-r1.md
+    mechanism: Rank-s gauge for unit-end anchors.
+    inputs: [lane-W9-R1-unit-end-r1.md]
+    allowed_files: [docs/lane-W10-R1-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
