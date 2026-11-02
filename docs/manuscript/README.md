@@ -30,3 +30,21 @@ simplicity of C[theta;delta] is added as a hypothesis in Prop. 7.8; several work
 bodies are superseded by their audit headers (the manuscript follows the headers);
 new bibliography entries (Lenagan 1983, Goodearl--Warfield 1982, Swan 1978, Nagata
 1962) are unverified.
+
+## Update 2 November 2026 (short paper, v3)
+
+`main.tex` is now the short paper (10 pages including references): introduction,
+preliminaries, germs and source selection, the two-call descent, where the
+hypotheses enter, Corollary B and C.1--C.2 with proofs, C.3 with a sketch of the
+Morita-free induction (proof cited to the Lean development), applications,
+sharpness and a formalization note. Everything removed from the v2 draft
+(beyond-omega descent, Theorem D and k-generator bounds, transfinite testbeds,
+the finite-centre testbed R_P, open problems, supplementary-note appendix,
+the matrix-ring proof of C.3, the unmarked/rank-room remarks and further
+examples) is in `extensions.tex`, a stand-alone draft with the same preamble
+whose `M-` references resolve against `main.aux` (build `main.tex` first).
+
+Hidden Lean links: `lean-links.tex` defines `\formalref` and `\leandecl`
+(pinned to generalized-stafford-formal commit 2feca23). Default build hides
+them; to print them:
+`pdflatex "\def\ShowLeanDetails{}\input{main}"` (plus bibtex and two reruns).

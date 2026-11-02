@@ -1,0 +1,30 @@
+% Lean cross-references (hidden by default).
+% Each formalized result of main.tex is followed by \formalref{...}; every
+% \leandecl names one declaration by file, line and fully qualified name at
+% the pinned revision \leanrepo of itpplasma/generalized-stafford-formal.
+% Library declarations live in GeneralizedStafford/*.lean; the Mathlib-only
+% statements compared on Palomar live in GeneralizedStaffordChallenge.lean
+% (byte-identical to Challenge.lean). A change of the pin requires checking
+% every file, line and name below against the new revision.
+%
+% Toggle: \showleandetailsfalse (default) prints nothing, except an optional
+% visible qualification passed as \formalref[...]{...}. Build with
+%   pdflatex "\def\ShowLeanDetails{}\input{main}"
+% (or set \showleandetailstrue below) to print the declarations.
+\providecommand{\leanrepo}{https://github.com/itpplasma/generalized-stafford-formal/blob/2feca230956005cffb79f577f1c882dabce4b044}
+% \leandecl{file}{line}{Fully.Qualified.Name}: declaration at the pinned revision.
+\newcommand{\leandecl}[3]{\href{\leanrepo/#1\#L#2}{\nolinkurl{#3}}}
+\newif\ifshowleandetails
+\ifdefined\ShowLeanDetails\showleandetailstrue\else\showleandetailsfalse\fi
+% \formalref[relation to the printed statement]{declarations}
+\newcommand{\formalref}[2][]{%
+  \ifshowleandetails
+    \par\smallskip\noindent
+    {\small\textsf{Lean}\if\relax\detokenize{#1}\relax\else\ (#1)\fi: #2}%
+    \par\smallskip
+  \else
+    \if\relax\detokenize{#1}\relax\else
+      \par\smallskip\noindent{\small\textsf{Formal comparison:} #1}%
+      \par\smallskip
+    \fi
+  \fi}
