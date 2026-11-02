@@ -20,7 +20,11 @@ below is a pending correction or addition that the rewrite must apply.
   - (c) `D(X)`, `X` smooth affine, char 0: Björk Problem 2.10 (two-generation of
     right and left ideals), torsion cyclicity on both sides, and the identity
     `1 = dU + (B+Ha)dV` with the Global Stafford special case
-    `1 = dR + FdS`; Lean pending (stages D2 localized, D3 general smooth);
+    `1 = dR + FdS`; Lean `diffOp*` (6 statements; definitions verbatim from the
+    registered Global Stafford challenge). The paper example must add: "Since
+    gr D(X) is a domain, so is D(X); nonzero elements are regular and torsion is
+    Goldie-torsion", state Theorem A and `R = dR + HdR` for nonzero d explicitly,
+    and say "finitely generated torsion module" (D(X) audit, 2 November 2026);
   - (d) simple quotients `U(g)/J`, `g` finite-dimensional over an infinite
     field: Theorem A, B, C on both sides with `Kdim <= dim g`; Lean `enveloping*`
     (7 statements);
