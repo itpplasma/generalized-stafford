@@ -7,6 +7,17 @@ below is a pending correction or addition that the rewrite must apply.
 
 ## 1. Structure and content
 
+- **Scope (Chris, 2 November 2026):** only the formalized content of
+  `main.tex` (Theorem A', A, Corollaries B and C, applications, sharpness),
+  plus a half-page open-problems section stating G1--G3 and where E1 (infinite
+  centre) and E2 (finite delta) enter. `extensions.tex` (beyond omega, the
+  finite-centre testbed, the matrix-ring proof of C.3) is not part of this
+  paper; its citations (Stafford 1977, 1978b, Goodearl-Warfield 1982, Lenagan
+  1983, Nagata, Swan 1978) drop out.
+- **Related work** cites Forster 1964, Swan 1967, Eisenbud-Evans 1973,
+  Warfield 1979 and 1980, Stafford, Coutinho, Caro-Tuesta-Levcovitz 2020 and
+  Bellamy 2026; Bavula is cited in its journal version (Algebr. Represent.
+  Theory 13, 2010).
 - **Applications as one theorem with parts**, each part mapped in
   `statement-map.yaml` to its Lean declarations
   (generalized-stafford-formal `main`):

@@ -154,7 +154,7 @@ are covered independently by PR-49, without resolving universal G2.
 
 | Lane | Mode | Target |
 | --- | --- | --- |
-| Consolidation | INTEGRATE | Add a finite-centre testbed section and a transfinite section to the manuscript; reconcile README |
+| Paper | INTEGRATE | Formal freeze; prior-art and citation audit; then the paper per §6 (extensions stay out) |
 | W13-C (highest information) | FALSIFY | At d = w^2 + w(u1-3-z) + 1 + z: classify finite-dimensional simple S != N0 with Hom(K_0, S) != 0 (CF-44); none gives K_0 simple, i.e. a finite-length test of S at d |
 | W13-A | DISCOVER | Frame (F) at the Euler anchor e + 1 + theta' (sufficient for x + theta'/(z_1-1), FA-15); or a trace ring with Kdim >= omega+1 (DI-46) |
 | Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |
@@ -177,7 +177,13 @@ all-H (or all-generator) obstruction, independent verification. Record the exact
 cell; claim no larger boundary than proved.
 
 **Promotion and release:** human review and prior-art audit precede any claim of
-novelty, any manuscript, or any public release. None is authorized here.
+novelty or any public release; neither is authorized. **Manuscript authorized
+(Chris, 2 November 2026):** the paper for Theorem A in `generalized-stafford-paper`,
+scoped to the formalized results (core, Corollaries B and C, applications,
+sharpness) plus a short open-problems section on G1--G3, E1 and E2; the
+extensions draft (beyond omega, the finite-centre testbed R_P) stays out. Steps:
+formal freeze, prior-art and citation audit, statement map, writing, blind
+audits, human review ([rewrite inputs](docs/manuscript/rewrite-inputs.md)).
 
 ## 7. Navigation
 
