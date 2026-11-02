@@ -478,3 +478,16 @@ tasks:
     allowed_files: [docs/lane-W9-R2-*.md]
     accept: Proof or obstruction.
     budget: one wave
+  - id: W7-P1-Fin
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS: PR-41 (Fin) for linear anchors"
+    packet: docs/lane-W6-P-polygon-anchors.md
+    mechanism: (Fin) via expanding valuation.
+    inputs: [lane-W6-P-polygon-anchors.md]
+    allowed_files: [docs/lane-W7-P1-*.md]
+    accept: Proof or obstruction.
+    budget: one wave
