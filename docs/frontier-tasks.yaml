@@ -731,7 +731,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
+    outcome: "audited PASS (citation repair): PR-51; DI-51 holds at beta = theta'^2; cubic and higher residues open"
     packet: docs/lane-W15-T-invariant-ideals.md#5-the-next-bridge-monic-elements-for-higher-degree-residues
     packet_id: P-Dω
     mechanism: For beta=theta'^2, find a monic element in every nonzero D_beta-stable right ideal of C[theta';eta], or construct a nonzero invariant ideal without one.
