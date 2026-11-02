@@ -119,7 +119,8 @@ R/dR with zero socle and infinite heads (CF-26). In the testbed R_P the open anc
 are only: unit ends of w-length >= 2 whose generic fibre is irreducible with infinite
 length and no seeds (W10-R1, under review), (R2a) one unit end without dominance or
 with non-monomial initial form, and (R2b) both w-ends non-units outside the
-orbit-ideal class (W10-R2, under review).
+orbit-ideal class ([W10-R2](docs/lane-W10-R2-residues.md), audited: goodness reduction PR-44,
+orbit ideals PR-45, w-length-one partners excluded for (R2a), CF-41).
 
 **P-Dω (transfinite, infinite centre).** First gap: colon transversality with the
 corrected quantifier (DI-27): for gamma-critical R/I and every source with residual
@@ -136,7 +137,7 @@ dim K >= omega·2, the same crux as P-C1 and P-Dω.
 
 | Lane | Mode | Target |
 | --- | --- | --- |
-| Reviews W10-R1, W10-R2 | REVIEW | Integrate the rank-s and non-unit-end results for R_P |
+| Review W10-R1 | REVIEW | Integrate the rank-s results for R_P |
 | W9-T | DISCOVER | Two-chart gluing of fixed-I at d_2 in T |
 | Consolidation | INTEGRATE | Add a finite-centre testbed section and a transfinite section to the manuscript; reconcile README |
 | Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |

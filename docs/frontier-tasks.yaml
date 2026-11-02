@@ -504,3 +504,16 @@ tasks:
     allowed_files: [docs/lane-W9-R1-*.md]
     accept: Proof or obstruction.
     budget: one wave
+  - id: W10-R2-residues
+    lane: L1
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited PASS (text repairs): PR-44, PR-45, CF-41; R2a/R2b remain open at stated gaps"
+    packet: docs/lane-W9-R2-nonunit-ends.md
+    mechanism: Non-unit-end residues.
+    inputs: [lane-W9-R2-nonunit-ends.md]
+    allowed_files: [docs/lane-W10-R2-*.md]
+    accept: Proof or obstruction.
+    budget: one wave

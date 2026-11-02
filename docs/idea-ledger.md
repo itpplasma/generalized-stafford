@@ -81,6 +81,8 @@ Hypothesis entry points of the core (PLAN Section 2): **E1** infinite centre,
 | PR-41 | (Fin) for linear anchors w^{±1} + c(z), c in F_p[z^±]: cofinite submodules of A/dA are classified by monic g° in F_p[z] (expanding-valuation slopes, residues, rigidity), hence (B') and S | PROVED-POSITIVE | Independent second proof at 1+w+z; tr P >= 3; at PR-7 level; MR | [(Fin) linear anchors](lane-W7-P1-fin-linear.md) |
 | PR-42 | Unit-end anchors of w-length one in R_P: S at every u^a p0(z) + u^b p1(z) w up to units (no degree condition), via a gauge dichotomy (finite-dim quotients force a w-anchor gauge) and C2-isogeny; also 1+z+zw+w^2 for every p | PROVED-POSITIVE | Contains class 𝒮 and d_lambda; equivariant local lattices (Lemma LL); at PR-7 level; MR | [unit-end r = 1](lane-W9-R1-unit-end-r1.md) |
 | PR-43 | Goodness calculus for R_C2-modules: G for every lattice is closed under extensions, holds for finite length and for R_C2/(w+b) with b a unit; unit-end anchors of any w-length whose M_2 is filtered by such factors satisfy S | PROVED-POSITIVE | Open factor types for w-length >= 2: Frac(B)-irreducible rank >= 2 with a finite-dim quotient, and non-free rank one (lane W10-R1); MR | [unit-end r = 1](lane-W9-R1-unit-end-r1.md) |
+| PR-44 | Goodness reduction: every f.g. B-torsion R_C2-module is good; S at any anchor d follows from goodness of N_d = M_2/tau_B(M_2) (Theorem GT) | PROVED-POSITIVE | Removes all B-torsion and horizontal pieces of (R2b); MR | [R2 residues](lane-W10-R2-residues.md) |
+| PR-45 | Orbit-ideal gauge class: for d = b_0 + w b_1 with b_0 b_1^{-1} = delta^{-1} eps alpha^{-1}(delta), eps a unit, delta = beta gamma^{-1} with monomial-initial beta, S holds; explicit both-ends-non-unit anchor d̂ of infinite length | PROVED-POSITIVE | Lemma J: sum_k Psi^k(beta)B = B; MR | [R2 residues](lane-W10-R2-residues.md) |
 
 ### B2. Removing E1 (finite centre, C-fin; first test delta=1 over F_2)
 
@@ -126,6 +128,7 @@ Hypothesis entry points of the core (PLAN Section 2): **E1** infinite centre,
 | CF-38 | Finite-length transfer through chart C1 for d = 1+w+z | PROVED-OBSTRUCTION | A/dA has infinite length (strictly decreasing chain from a closed point of the curve d = 0); only the C2 side remains for the transfer; MR | [polygon anchors](lane-W6-P-polygon-anchors.md) |
 | CF-39 | Finite length of (R/dR)_C2 for all unit-end polygon anchors | PROVED-OBSTRUCTION | d_lambda (unit square, r = 1) has infinitely many non-isomorphic 1-dim quotients; S still holds there by PR-37; MR | [end dominance](lane-W8-P-end-dominance.md) |
 | CF-40 | Uniform finite length of M_2 for one-unit-end anchors with v(b) = 0 at both valuations | PROVED-OBSTRUCTION | w + c has infinitely many non-isomorphic 1-dim quotients (any nonzero c in C1); S still holds by the window theorem; MR | [non-unit ends](lane-W9-R2-nonunit-ends.md) |
+| CF-41 | Isogeny partners of w-length one or unit gauges for (R2a) | PROVED-OBSTRUCTION | Generic-fibre invariants v_inf, v_0 and Newton orbit sums do not match; segment partners need v_inf + v_0 = 0; reopen with partners of w-length >= 2 or a good class with these signatures; MR | [R2 residues](lane-W10-R2-residues.md) |
 
 ### B3. Removing E2 (transfinite delta, D-inf; first test delta=omega)
 
