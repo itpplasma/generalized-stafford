@@ -16,3 +16,17 @@ Known source issues raised by the writer (to resolve before review):
   Noetherian rings; attributions are exact only in that setting.
 - Coutinho 1991 Cor. 8.5 gives Kdim R + 1, not Kdim M + 1.
 - The Morita step G3(M_n(S)) iff G3(S) (corner transfer) was omitted pending audit.
+
+## Update 2 November 2026 (draft v2, 22 pages)
+
+Added Section 7.2-7.3 (generator bounds beyond omega; transfinite testbeds and the
+one-anchor transfer) and Section 10 (finite-centre testbed R_P), and updated the open
+problems, from audited lane notes only (Appendix A maps labels to docs notes).
+Consistency items recorded by the writer, to resolve before review: the manuscript
+uses |tr P| > 2 for 'hyperbolic' while notes vary (no root-of-unity eigenvalue;
+SL_2 with tr >= 3; a single P); corner transfer (PR-10) for the domain R_P is listed
+as not excluded although it may be vacuous; semilocal exclusion is per anchor; the
+simplicity of C[theta;delta] is added as a hypothesis in Prop. 7.8; several worker
+bodies are superseded by their audit headers (the manuscript follows the headers);
+new bibliography entries (Lenagan 1983, Goodearl--Warfield 1982, Swan 1978, Nagata
+1962) are unverified.
