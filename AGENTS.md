@@ -6,10 +6,10 @@ requested by Chris. Use English and preserve unrelated work.
 ## Research workflow: math-frontier, pinned
 
 This repository runs the `math-frontier`, `proof-audit` and `math-paper` skills
-of `krystophny/prompts` at revision `918c3f5285c0d39bbb444c5b3f58413705551594`
-([math-frontier](https://github.com/krystophny/prompts/blob/918c3f5285c0d39bbb444c5b3f58413705551594/skills/math-frontier/SKILL.md),
-[proof-audit](https://github.com/krystophny/prompts/blob/918c3f5285c0d39bbb444c5b3f58413705551594/skills/proof-audit/SKILL.md),
-[math-paper](https://github.com/krystophny/prompts/blob/918c3f5285c0d39bbb444c5b3f58413705551594/skills/math-paper/SKILL.md)).
+of `krystophny/prompts` at revision `15cbe735a18b9bdd3ebf1a4800bbf8010b343514`
+([math-frontier](https://github.com/krystophny/prompts/blob/15cbe735a18b9bdd3ebf1a4800bbf8010b343514/skills/math-frontier/SKILL.md),
+[proof-audit](https://github.com/krystophny/prompts/blob/15cbe735a18b9bdd3ebf1a4800bbf8010b343514/skills/proof-audit/SKILL.md),
+[math-paper](https://github.com/krystophny/prompts/blob/15cbe735a18b9bdd3ebf1a4800bbf8010b343514/skills/math-paper/SKILL.md)).
 The skills define the three phases (research, formalization, paper) and their
 gates; the sections below map them onto this project.
 Use the installed skills when available; this section maps them onto local files.
@@ -185,9 +185,9 @@ repository `generalized-stafford-paper` stays an empty journal template.
    theorem, proposition, lemma, corollary or example environment lacks a
    `\formalref`. Every statement the paper states or uses is formalized, cited
    classical results included; there is no `\noformal`. Results from the
-   literature are cited in the paper as they stand, without restating their
-   proofs; definitions and notation the reader needs are stated in the paper
-   with their source; the map lists each such citation (key and item) with the Lean
+   literature that the argument uses are stated in full in the paper as
+   numbered environments with the reference in the header and the proof
+   replaced by the reference; definitions are stated with their source; the map lists each such citation (key and item) with the Lean
    declaration that formalizes it, and the supplementary shows them as a
    separate, visible tier.
 5. **Proof-step mapping.** Main lemmas and descent steps map to Lean lemmas by

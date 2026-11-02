@@ -67,6 +67,17 @@ below is a pending correction or addition that the rewrite must apply.
   boundary results. Every statement that remains is formalized, cited
   classical results included.
 
+## 1b. Known results stated in full (Chris, 2 November 2026)
+
+Every known result the argument uses (Goldie's theorem and its consequences,
+the Krull-dimension facts, McConnell-Robson 6.3.9 for Kdim R <= omega,
+Gabriel's quotient functors if still used, Stafford 1978b Thm 5.1, the
+filtered-ring and D(X) facts of the applications) is stated as a numbered
+environment with the reference in its header and the proof replaced by the
+reference, and mapped to its Lean declaration. Definitions are stated with
+their source. The 540bc57 cleanup removed some of these statements; the
+writer restores them in this form.
+
 ## 2. Reader pass
 
 - Notation block with one-line definitions: Goldie-torsion module, critical
