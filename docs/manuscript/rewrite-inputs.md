@@ -30,8 +30,10 @@ below is a pending correction or addition that the rewrite must apply.
   (Palomar PALOMAR-2026-09-09-000001) and (b) to the registered Stafford 3.8
   entry (PALOMAR-2026-09-05-000007): same statements, different proofs.
 - The enveloping example states `Kdim <= dim g` on both sides (matches the Lean).
-- Any statement or route change goes Lean-first (AGENTS.md rule 2 of the
-  synchronization section).
+- Any statement or route change re-enters research first: the written note is
+  revised and re-audited, then the Lean, then the paper (AGENTS.md,
+  synchronization rule 2). The rewrite starts at the formal freeze, the
+  `math-paper` entry gate, in the paper repository `generalized-stafford-paper`.
 
 ## 2. Reader pass
 
