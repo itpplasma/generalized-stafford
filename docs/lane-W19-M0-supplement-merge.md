@@ -14,6 +14,12 @@ nonzero succeeds. The reason is slot absorption on the supplement `Q/I`
 open gap reduces to critical `R/I` (ledger EQ-1), this mechanism does not
 reach the open cases.
 
+The merge lemma with a noncentral `c` is not new as a statement: it is
+Proposition 1(ii) of the [finite-centre interface](finite-centre-interface-2026-11-01.md#1-the-exact-interface-of-e1)
+(ledger CF-23), and at `delta = 1` it is the step FS there, which is
+equivalent to S itself (CF-21). This note only tests which multipliers
+satisfy it.
+
 ## Notation
 
 Right modules, products in displayed order. For a right ideal `I` write
