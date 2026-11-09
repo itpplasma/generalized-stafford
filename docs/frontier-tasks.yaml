@@ -812,3 +812,31 @@ tasks:
     accept: A new producer or a route-changing obstruction at a verified uncovered anchor.
     reject: Swapping x and theta' without checking the coefficient derivations; bounded source searches as a universal conclusion.
     budget: one distinct mechanism
+  - id: W19-M0
+    lane: W19-M
+    rung: G3
+    mode: FALSIFY
+    role: controller
+    status: done
+    outcome: "CF-48: multipliers c in Q = I+gbR reduce the merge to property C on Q/I, a descent only for non-critical R/I; succeeds at the A_2(Q) example of DI-29"
+    packet: docs/lane-W19-M0-supplement-merge.md
+    packet_id: P-Dω
+    mechanism: Replace the central scalar of the core merge by a left multiplier c from the second-source ideal and test it where every scalar fails.
+    inputs: [core-theorem.md, colon-transversality-2026-11-01.md]
+    allowed_files: [docs/lane-W19-M0-supplement-merge.md, research/lane_W19_M0_check.sing]
+    accept: An exact check at the scalar-failure example and the first gap of the general mechanism.
+    budget: one distinct mechanism
+  - id: W19-M
+    lane: W19-M
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: A noncentral merge lemma f' = f + cg replacing the central scalar at E1 and E2, stated so that it uses fb in I, goodness of g and the vanishing joint top, worked first on one critical near-example where central scalars fail, preferably with finite centre.
+    inputs: [core-theorem.md, finite-centre-interface-2026-11-01.md, colon-transversality-2026-11-01.md, lane-W19-M0-supplement-merge.md]
+    allowed_files: [docs/lane-W19-M-noncentral-merge.md, research/lane_W19_M_*]
+    accept: A non-circular merge statement with proof, or the first invalid implication with an exact counterexample.
+    reject: Statements that reduce to S at the same dimension; multipliers in Q = I+gbR on critical R/I (CF-48); mechanisms valid only over an infinite centre.
+    budget: one distinct mechanism
