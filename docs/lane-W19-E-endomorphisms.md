@@ -4,7 +4,8 @@ Task W19-E, mode DISCOVER, 10 November 2026, packet P-C1. Independent
 proof-audit (task W19-E-R, at commit a1c08ad) of Sections 1-3 with the checker:
 REPAIR, one false supporting sentence in Lemma 1.1 (`R/dR` is not free over
 `T`, because `1+z` is not a unit), replaced below by the auditor's argument;
-all other steps PASS. Remark 3 was added after that audit. Checker:
+all other steps PASS. Remark 3 and the repaired Lemma 1.1 passed a scoped
+re-audit at commit ebc1ae7 (wording repairs applied). Checker:
 `python3 -I research/lane_W19_E_check.py` (17 exact checks, PASS).
 
 **Question.** Theorem E of [W19-M](lane-W19-M-noncentral-merge.md) proves
@@ -26,9 +27,12 @@ rings at the named open instance of the testbed `R_P` (ledger CF-42).
    so `G(N)` already follows from (A2) of W19-M.
 
 3. *Remark 3.* Every subquotient `N_1/N_2` of `R/dR` with `N_2 != 0` already
-   satisfies `G` by an audited finite-length transfer, without Theorem E.
+   satisfies `G` by the finite-length transfer of W6-H (audited at PR-7 review
+   level), without Theorem E.
 
-So the endomorphism pencil is closed at this instance. Nothing is claimed about
+So at `d`, Theorem E, directly or through W19-M Corollary 2.1, gives no input
+beyond (A2) for finite-head modules: the endomorphism pencil adds nothing at
+this instance. Nothing is claimed about
 the affine identity at `d`.
 
 ## 0. Notation and inputs
@@ -74,7 +78,8 @@ Inputs, each used as stated in the audited
 division by the `w`-monic `d` gives `R_+ = dR_+ ⊕ (T + wT)`, so `R_+/dR_+` is
 free over `T` on `e, ew`, and right multiplication by `w` is injective on it
 (its matrix `[[0,-(1+z)],[1,-(u_1-3-z)]]` has nonzero determinant `1+z`).
-Since `w` is normal, `R/dR = (R_+/dR_+)[w^{-1}]`, and `m w^{-n} t = 0` with
+Since `w` is normal, `R/dR = (R_+/dR_+)[w^{-1}]`, so `R_+/dR_+` embeds in
+`R/dR`, and `m w^{-n} t = 0` with
 `t != 0` gives `m alpha^{-n}(t) = 0`, so `m = 0`. Hence `N` is
 `T`-torsion-free. Then `N ⊗ R_D` embeds in `E_d`, and an endomorphism that vanishes after
 localization has image in the torsion of `N`, which is zero. The image of `N`
@@ -193,15 +198,18 @@ every nonzero submodule of `R_{C2}/dR_{C2}` in the notation of W12-C.
 argument applies to `R_{C2}/dR_{C2}`, which is free over `B` because `1+z` is a
 unit there. `[]`
 
-**Remark 3 (the T-torsion subquotients are already good).** Let `N_2 ⊊ N_1` be
-submodules of `R/dR` with `N_2 != 0`. Then `G(N_1/N_2)` holds. Indeed,
-`(N_2)_{C2}` is a nonzero `R_{C2}`-submodule of `M_2 = R_{C2}/dR_{C2}`, so it
-has finite `L_2`-codimension (W12-C, Theorem 1 with W10-R1 M1). Hence
-`(N_1/N_2)_{C2}` is finite-dimensional over `L_2`, so it has finite length, and
+**Remark 3 (the subquotients with nonzero bottom are already good).** Let
+`N_2 ⊊ N_1` be submodules of `R/dR` with `N_2 != 0`. Then `G(N_1/N_2)` holds.
+This is the argument of [W10-R1](lane-W10-R1-rank-s.md), Proposition RR (1).
+`N_2` is `T`-torsion-free (Lemma 1.1), so `(N_2)_{C2}` is a nonzero
+`R_{C2}`-submodule of `M_2 = R_{C2}/dR_{C2}`. By W12-C, Theorem 1, it spans
+`E_d`, so `M_2/(N_2)_{C2}` is `B`-torsion, finitely generated over `B` and has
+bijective `w`; by [W8-P](lane-W8-P-end-dominance.md), Theorem M1, it is
+finite-dimensional over `L_2`. Hence `(N_1/N_2)_{C2}` has finite length, and
 `G(N_1/N_2)` follows from [W6-H](lane-W6-H-horizontal-anchors.md), Theorem A,
-C2 version. With Corollary 2, at this instance Theorem E is not needed on any
-subquotient with `N_2 != 0` and gives nothing beyond finite head on those with
-`N_2 = 0`. So the endomorphism pencil is closed at `d`.
+C2 version (audited at PR-7 review level). With Corollary 2: at `d`, Theorem E,
+directly or through W19-M Corollary 2.1, gives no input beyond (A2) for
+finite-head modules.
 
 ## 4. Scope and limits
 
@@ -243,10 +251,12 @@ TASK / MODE / RESULT: W19-E / DISCOVER / route-changing obstruction for the
 CLAIM AND SCOPE: R_P, P = [[2,1],[1,1]], every p, d = w^2 + w(u1-3-z) + 1 + z:
   End(E_d) = F_p; End_R(N) = F_p for every nonzero submodule N of R/dR (and of
   R_{C2}/dR_{C2}); Theorem E applies to such N only with finite head.
-  Remark 3: every subquotient N1/N2 with N2 != 0 satisfies G already.
+  Remark 3: every subquotient N1/N2 with N2 != 0 satisfies G already (W10-R1
+  Prop. RR, W8-P M1, W6-H Theorem A at PR-7 review level).
 EVIDENCE: written proofs Sections 1-3, independent audit REPAIR (Lemma 1.1
   torsion-freeness argument replaced); inputs W12-C Theorem 1, Steps 1-5, (F1);
-  W6-H Theorem A (C2 version); research/lane_W19_E_check.py, 17 exact checks.
+  W6-H Theorem A (C2 version); scoped re-audit of Lemma 1.1 and Remark 3;
+  research/lane_W19_E_check.py, 17 exact checks.
 FIRST GAP: none for this mechanism at d; the open question at d remains G on
   the submodules of R/dR (W10-R1 residue (ii), W12-C/W13-C).
 SURVIVING CONDITIONAL SUFFIX: Theorem E (CF-49) at any anchor whose 1-critical
@@ -258,8 +268,8 @@ NEXT DISTINCT ACTION: none on this route at d; CF-49 needs an anchor whose
   1-critical subquotients carry a transcendental endomorphism.
 ```
 
-## 7. Proposed ledger row (text only)
+## 7. Ledger row (integrated as CF-51)
 
 | Id | Mechanism | Status | Obstruction or open point; reopen condition | Source |
 | --- | --- | --- | --- | --- |
-| CF-51 (proposed) | Endomorphism pencil (CF-49) on the subquotients of R/dR at the CF-42 instance | PROVED-OBSTRUCTION | End(E_d) = F_p for every p (v_0 leading forms; mu-Hahn expansion reduces shifts k != 0 to an isomorphism V -> E_0^u, which a support parallelogram excludes); hence End_R(N) = F_p for every nonzero submodule N of R/dR, no wide quotients, Theorem E only at finite head; subquotients N1/N2 with N2 != 0 are good by W6-H Theorem A (C2 version); the route is closed at d; no reopen at d | W19-E |
+| CF-51 | Endomorphism pencil (CF-49) on the subquotients of R/dR at the CF-42 instance | PROVED-OBSTRUCTION | End(E_d) = F_p for every p (v_0 leading forms; mu-Hahn expansion reduces shifts k != 0 to an isomorphism V -> E_0^u, which a support parallelogram excludes); hence End_R(N) = F_p for every nonzero submodule N of R/dR, no wide quotients, Theorem E only at finite head; subquotients N1/N2 with N2 != 0 are good (W10-R1 Prop. RR with W8-P M1 and W6-H Theorem A, C2 version, the latter at PR-7 review level); at d Theorem E gives nothing beyond (A2) for finite-head modules; no reopen at d; audited (W19-E-R: REPAIR applied; scoped re-audit of Lemma 1.1 and Remark 3) | W19-E |
