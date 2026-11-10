@@ -115,6 +115,7 @@ novelty or priority is claimed.
 | Positive-degree residues in T | Every d=x+beta, beta in C[theta';eta] of positive theta'-degree with arbitrary coefficient variables, has finite integer quotient dimension and satisfies S for every nonzero tail and offset. Degree >=2 uses one fixed coefficient localization (PR-53); degree one uses a uniform bound on the exceptional coefficient blocks (PR-54). For beta with coefficients rational in z_1 and regular at zero, the full submodule lattice is Q[theta']'s ideal lattice and the dimension is exactly one, in every positive degree (PR-52) | [fixed localization](docs/lane-W17-T-fixed-localization.md), [linear coefficients](docs/lane-W17-T-linear-coefficients.md), [polynomial classification](docs/lane-W17-T-polynomial-residues.md); component proof-audits PASS |
 | Theta'-monic anchors in T | Every T0-module finitely generated over C0[x;epsilon] (C0 = Q[z_1]_(z_1) C'', C'' the tail Nagata ring) is torsion-free over the eta-simple ring C'' and has Kdim <= 1; so every d monic in theta' with such coefficients, in every x-degree, has Kdim(T/dT) <= 1 and satisfies S; Kdim(T/(x^2+theta')T) = 1 (PR-55) | [b-monic anchors](docs/lane-W18-T-b-monic.md); proof-audit REPAIR applied |
 | Theta'-free anchors in T | For d in C[x;epsilon] of positive x-degree with unit leading coefficient, Kdim(T/dT) >= omega: epsilon-stable coefficient ideals embed in the submodule lattice (FA-18). Every x+gamma is outside Theorem A | [theta'-free anchors](docs/lane-W18-T2-b-free.md); proof-audit REPAIR (wording) applied |
+| Shifted x in T | S and fixed-I at x+gamma for every gamma in C_b[z_1] (e.g. every gamma in Q[z_1,z_2,...]), at Kdim >= omega, via an automorphism of A_1(S_1) and the W6-T transfer (PR-56) | [shifted x](docs/lane-W18-T3-shifted-x.md); proof-audit REPAIR (one sentence) applied |
 | Method obstructions | Bounded central pencils, linear/norm/Galois descent, additive invariants, numerical states, (Alg), uncountable counting, base change, merges, finite-length routes in R_P | [idea ledger](docs/idea-ledger.md), Part B |
 | Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md) |
 | Manuscript | The paper lives in `generalized-stafford-paper` (formal freeze e633219; reviewed draft); the earlier writer draft is deleted, see git history at 540bc57 | [paper repository](https://github.com/itpplasma/generalized-stafford-paper) |
@@ -160,9 +161,12 @@ beta in C[theta';eta] of positive degree, including arbitrary coefficient
 variables. PR-55 proves Kdim <= 1 for every anchor monic in theta' with
 coefficients in C0[x;epsilon], including x^2+theta'. Conversely every
 theta'-free anchor with unit leading x-coefficient, including every x+gamma,
-has Kdim >= omega (FA-18), so Theorem A cannot reach it. The remaining
-testbed targets are x+gamma outside the existing windows, by localization
-transfer, and mixed anchors in x and theta' without either normal form. Neither E2 nor
+has Kdim >= omega (FA-18), so Theorem A cannot reach it. Nevertheless S
+holds at every x+gamma with gamma in C_b[z_1] (PR-56): an automorphism of
+the hidden Weyl subring A_1(S_1) moves x to x+gamma, and the W6-T transfer
+applies. The remaining testbed targets are x+gamma with z_1-denominators
+outside the windows, and mixed anchors in x and theta' without either
+normal form. Neither E2 nor
 the universal colon-transversality gap has been removed.
 
 **P-G2 (unmarked).** G2 iff R/dR ⊕ R/J cyclic for regular d, critical R/J; exact
@@ -176,7 +180,7 @@ are covered independently by PR-49, without resolving universal G2.
 | --- | --- | --- |
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
 | Finite-centre quotient classification | FALSIFY | At the CF-42 instance, one-dimensional simple quotients of K_0 are excluded (W13-C); classify simple finite-dimensional S of dimension >=2 with Hom(K_0,S) !=0, or prove none exist |
-| W18-T next | DISCOVER | x+gamma with gamma in the tail ring, outside the Euler/Fuchsian windows, by one-anchor localization transfer (PR-33 route); these have Kdim >= omega (FA-18), so finite dimension is excluded |
+| W18-T next | DISCOVER | x+gamma with z_1-denominators outside the Euler/Fuchsian windows (the PR-56 automorphism needs a z_1-antiderivative inside C); mixed anchors in x and theta' without either normal form |
 | W19-M noncentral merge | DISCOVER | Endomorphism pencil (CF-49, audited): Theorem E gives G for 1-critical modules with wide-or-scalar simple quotients, any centre, and needs endomorphisms transcendental over the prime field. At the CF-42 instance End_R = F_p on every nonzero submodule of R/dR and the other subquotients are already good, so it adds nothing there (CF-51). Next: W20-G, anchors d in F_p[z^±,w^±], where R/dR = O (x) C and Lambda = F_p[z^±,w^±]/(d) acts by transcendental endomorphisms; first w^2+zw+1+z (not end-dominant, no one-dimensional quotient for odd p); generalize the w-1 proof (L4b Theorem 1, W19-M Prop. 3.2) from the line to the curve |
 | Trace construction | DISCOVER | A simple Noetherian trace ring with Kdim >= omega+1 (DI-46), tested against all existing producers |
 | Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |

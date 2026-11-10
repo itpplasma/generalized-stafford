@@ -9,8 +9,10 @@ omega ([theta'-free anchors](lane-W18-T2-b-free.md), FA-18), so Theorem A does
 not reach them; the proof transports the known result at x by an automorphism
 of the hidden Weyl subring.
 
-10 November 2026. Task W18-T3-shifted-x, mode DISCOVER. Self-checked;
-independent proof-audit pending. No formalization or novelty claim.
+10 November 2026. Task W18-T3-shifted-x, mode DISCOVER. Independent
+proof-audit (task W18-T3-R, at commit 2883a3f): mathematics PASS in every
+scope, including an independent check of the automorphism in the Ore normal
+form of T; one priority sentence in Section 4 replaced. No formalization or novelty claim.
 
 ## 1. Notation and inputs
 
@@ -88,9 +90,11 @@ domain. QED.
    cover some of those, and the rest stay open.
 2. The same automorphism transports any anchor at which (W) holds in R_0;
    only the anchor x is used here.
-3. Together with FA-18 this gives the affine identity at anchors of
-   quotient dimension at least omega in a whole family, the first such
-   family in T beyond single windows. E2 is not removed: the method is a
+3. Together with FA-18 this gives the affine identity at every anchor
+   x + gamma, gamma in C_b[z_1], all of quotient dimension at least omega.
+   This complements the audited families x + beta/(z_1 - gamma) of W8-T and
+   x + sum_i beta_i/(z_1 - p_i) of W9-T, which are proved by coefficient
+   windows rather than by a symmetry. E2 is not removed: the method is a
    symmetry of one testbed, not a descent step.
 
 Oracle: [research/lane_W18_T3_check.py](../research/lane_W18_T3_check.py)
@@ -98,7 +102,7 @@ checks the five relations of Lemma 1 and the inverse on test functions for
 two choices of gamma, with a negative control (h = 0).
 
 ```text
-TASK / MODE / RESULT: W18-T3-shifted-x / DISCOVER / theorem, self-checked
+TASK / MODE / RESULT: W18-T3-shifted-x / DISCOVER / theorem, audited (REPAIR applied)
 CLAIM AND SCOPE: gamma in C_b[z_1]: fixed-ideal theorem and S at x + gamma in T
 EVIDENCE: automorphism x -> x + gamma, theta' -> theta' + h of A_1(S_1);
   W6-T Lemma 3.1 and Theorem 4.1; lane_W18_T3_check.py PASS
@@ -106,6 +110,6 @@ FIRST GAP: none within the stated scope
 SURVIVING CONDITIONAL SUFFIX: none; W6-T inputs are audited
 NON-CLAIMS: no statement for gamma with z_1-denominators outside the windows;
   E2 not removed; no universal theorem
-LEDGER: proposed PR-56
-NEXT DISTINCT ACTION: independent proof-audit
+LEDGER: PR-56
+NEXT DISTINCT ACTION: x + gamma with z_1-denominators outside the windows
 ```

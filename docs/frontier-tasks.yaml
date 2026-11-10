@@ -913,3 +913,18 @@ tasks:
     accept: A proof that the quotient dimension is finite or at least omega, with an independent audit.
     reject: Bounded searches as a dimension statement.
     budget: one distinct mechanism
+  - id: W18-T3-shifted-x
+    lane: W18-T
+    rung: G3
+    mode: DISCOVER
+    role: controller
+    status: done
+    outcome: "PR-56: S and the fixed-ideal theorem at x+gamma for every gamma in C_b[z_1], via an automorphism of A_1(S_1) and the W6-T transfer; independent audit REPAIR (one sentence) applied"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: "P-D\u03C9"
+    mechanism: Transport the fixed-ideal theorem at x along an automorphism of the hidden Weyl subring A_1(S_1) that sends x to x + gamma.
+    inputs: [lane-W6-T-localization-transfer.md, lane-W18-T2-b-free.md]
+    allowed_files: [docs/lane-W18-T3-*.md, research/lane_W18_T3_*]
+    accept: S at a family of anchors of dimension at least omega with an independent audit.
+    reject: Treating the operator model as a proof of multiplicativity.
+    budget: one distinct mechanism
