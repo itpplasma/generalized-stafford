@@ -172,7 +172,7 @@ are covered independently by PR-49, without resolving universal G2.
 | Paper | INTEGRATE | Formal freeze; prior-art and citation audit; then the paper per §6 (extensions stay out) |
 | Finite-centre quotient classification | FALSIFY | At the CF-42 instance, one-dimensional simple quotients of K_0 are excluded (W13-C); classify simple finite-dimensional S of dimension >=2 with Hom(K_0,S) !=0, or prove none exist |
 | W18-T-higher-x | DISCOVER | Check d=x^2+theta' against existing producers, then analyze its rank-two companion action over C[theta';eta]. The positive-degree residue class x+beta is settled (PR-52/53/54); swapping the two operator variables needs its own hypotheses |
-| W19-M noncentral merge | DISCOVER | Replace the central scalar of the merge step by a left multiplier c, which would remove E1 and E2 at their common point; multipliers from Q = I+gbR are retired on critical R/I (CF-48), so work one critical near-example with finite centre |
+| W19-M noncentral merge | DISCOVER | Endomorphism pencil (CF-49, audited): Theorem E gives G for 1-critical modules with wide-or-scalar simple quotients, any centre; it needs endomorphisms transcendental over the prime field. At the CF-42 instance the T-torsion-free subquotients have End = F_p (W19-E, under audit); next: T-torsion subquotients there, or an open anchor with a transcendental endomorphism |
 | Trace construction | DISCOVER | A simple Noetherian trace ring with Kdim >= omega+1 (DI-46), tested against all existing producers |
 | Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |
 

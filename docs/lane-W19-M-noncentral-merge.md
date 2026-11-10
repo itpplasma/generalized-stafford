@@ -1,8 +1,10 @@
 # W19-M: endomorphism pencils, a noncentral merge at a critical module over a finite centre
 
 Task W19-M, mode DISCOVER, 9 November 2026, packet P-C1 (entry point E1 of the
-[core theorem](core-theorem.md)). Self-audited (SA) with one context-free reader
-pass; no independent proof-audit. Checkers:
+[core theorem](core-theorem.md)). Independent proof-audit (task W19-M-R, at
+commit 173a323) of Sections 1, 2 and 3.1-3.6 with both checkers: REPAIR,
+wording only, no invalid implication; the two repairs are applied in Remark 1.3
+and Theorem 3.3. Sections 4 and 5 are self-audited only. Checkers:
 `python3 -I research/lane_W19_M_check.py` (369 exact checks, PASS) and
 `Singular -q research/lane_W19_M_cross.sing` (PASS). Conventions are those of
 the core theorem, Section 0: `R` is nonzero, simple and right Noetherian with
@@ -137,8 +139,9 @@ many scalars. A noncentral endomorphism may send `h` to an independent
 functional, and it is not required to preserve any submodule.
 
 **Remark 1.3 (one step at a general level).** The same argument gives one
-descent step at every level `e`, in the notation of the core theorem,
-Sections 3 and 4. Let `fb` be in `I` and `Q = I + gbR` with `Kdim R/Q <= e`.
+descent step at every level `e >= 0`, in the notation of the core theorem,
+Sections 3 and 4, under its hypotheses (S), (N) and (Reg_I) on `I`, which make
+`R/Q` Goldie-torsion and `F_e(R/Q)` of finite length. Let `fb` be in `I` and `Q = I + gbR` with `Kdim R/Q <= e`.
 Let `Lambda ⊆ Id(I)` be an additive subgroup such that, for every simple object
 `Q_1` and every nonzero `h : F_e(R/Q) -> Q_1`, the span of
 `{G_e(h)(q_Q(cf)) : c in Lambda}` over `End(Q_1)` is infinite-dimensional. Then
@@ -318,7 +321,10 @@ Theorem E with `Lambda = F_p[z^{±1}]`. Hence the affine identity holds at
 
 *Proof.* `M` is 1-critical and Goldie-torsion (F1), `Lambda ⊆ End_R(M)` (F4),
 and by Proposition 3.2 every simple quotient is wide or scalar; each maximal
-ideal `pi Lambda` carries one scalar class and `p^{deg pi} >= 2`. `[]`
+ideal `pi Lambda` carries one scalar class and `p^{deg pi} >= 2`. For the
+affine identity at `d = w-1`, let `a != 0` and `B` be given and apply `G(M)`
+with `x = Bd + dR` and `s = ad`, which is nonzero because `d` is regular: some
+`H` gives `M = ((B+Ha)d + dR)R`, so `1` lies in `dR + (B+Ha)dR`. `[]`
 
 The conclusion is known: PR-49 and PR-27 prove it by a generic-point descent and
 by a chart argument. The proof here is different: it is the core descent with
@@ -574,7 +580,7 @@ NEXT DISTINCT ACTION: decide whether an R_P anchor of w-length >= 2 in the
   there.
 ```
 
-## 8. Proposed ledger rows (text only)
+## 8. Ledger rows (integrated after audit as CF-49 and CF-50; notes appended to CF-22, CF-45, CF-48)
 
 | Id | Mechanism | Status | Obstruction or open point; reopen condition | Source |
 | --- | --- | --- | --- | --- |
