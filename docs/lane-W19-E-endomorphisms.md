@@ -1,7 +1,10 @@
 # W19-E: endomorphisms of R/dR at the CF-42 instance
 
-Task W19-E, mode DISCOVER, 10 November 2026, packet P-C1. Self-audited (SA);
-no independent proof-audit yet. Checker:
+Task W19-E, mode DISCOVER, 10 November 2026, packet P-C1. Independent
+proof-audit (task W19-E-R, at commit a1c08ad) of Sections 1-3 with the checker:
+REPAIR, one false supporting sentence in Lemma 1.1 (`R/dR` is not free over
+`T`, because `1+z` is not a unit), replaced below by the auditor's argument;
+all other steps PASS. Remark 3 was added after that audit. Checker:
 `python3 -I research/lane_W19_E_check.py` (17 exact checks, PASS).
 
 **Question.** Theorem E of [W19-M](lane-W19-M-noncentral-merge.md) proves
@@ -22,9 +25,11 @@ rings at the named open instance of the testbed `R_P` (ledger CF-42).
    quotients, each with a one-dimensional `Hom`. Such an `N` has finite head,
    so `G(N)` already follows from (A2) of W19-M.
 
-So the endomorphism pencil adds nothing on the `T`-torsion-free subquotients at
-this instance. The `T`-torsion subquotients `N_1/N_2` with `N_2 != 0` are not
-treated, and nothing is claimed about the affine identity at `d`.
+3. *Remark 3.* Every subquotient `N_1/N_2` of `R/dR` with `N_2 != 0` already
+   satisfies `G` by an audited finite-length transfer, without Theorem E.
+
+So the endomorphism pencil is closed at this instance. Nothing is claimed about
+the affine identity at `d`.
 
 ## 0. Notation and inputs
 
@@ -51,11 +56,13 @@ Inputs, each used as stated in the audited
   `alpha`-invariant, and its graded ring is `L_1[z^{±1};theta]`.
 * (I3) Steps 2-5: `c A(c) - c g + 1 = 0` has no solution `c` in `L_1`. A
   `w`-stable line `(e c + ew) L_1` of `E_0` would give such a `c`, and
-  `e L_1` is not stable. So `E_0` is irreducible, and so are `E_0^u` and every
-  `E_{0,k}`, which is the twist of `E_0` by the automorphism `theta^k`, which
-  commutes with `A`.
-* (I4) (F1) of Theorem 2: a Laurent polynomial in `u` with `A(D) = eps u^x D`
-  is a monomial.
+  `e L_1` is not stable. So `E_0` is irreducible, and so is every `E_{0,k}`,
+  which is the twist of `E_0` by the automorphism `theta^k`, which commutes
+  with `A`.
+* (I4) The parenthetical in the proof of (F1) of Theorem 2, stated there for
+  the `mu`-variables and valid verbatim for `u` because `P` has no eigenvalue
+  that is a root of unity: a Laurent polynomial `D` with `A(D) = eps u^x D` is
+  a monomial.
 
 ## 1. From submodules to the generic fibre
 
@@ -63,8 +70,13 @@ Inputs, each used as stated in the audited
 `N ⊗ R_D` gives an injective ring map `End_R(N) -> End(E_d)`.
 
 *Proof.* `T \ 0` is an `alpha`-stable Ore set, so `R_D` is a localization of
-`R`. The module `R/dR` is free over `T` on `e, ew`, so `N` is `T`-torsion-free.
-Then `N ⊗ R_D` embeds in `E_d`, and an endomorphism that vanishes after
+`R`. `R/dR` is `T`-torsion-free. Indeed, with `R_+ = T[w;alpha]`, right
+division by the `w`-monic `d` gives `R_+ = dR_+ ⊕ (T + wT)`, so `R_+/dR_+` is
+free over `T` on `e, ew`, and right multiplication by `w` is injective on it
+(its matrix `[[0,-(1+z)],[1,-(u_1-3-z)]]` has nonzero determinant `1+z`).
+Since `w` is normal, `R/dR = (R_+/dR_+)[w^{-1}]`, and `m w^{-n} t = 0` with
+`t != 0` gives `m alpha^{-n}(t) = 0`, so `m = 0`. Hence `N` is
+`T`-torsion-free. Then `N ⊗ R_D` embeds in `E_d`, and an endomorphism that vanishes after
 localization has image in the torsion of `N`, which is zero. The image of `N`
 is a nonzero `w`-stable `Frac(T)`-subspace of `E_d`, so it has dimension 1 or
 2, and by (I1) it is `E_d`. `[]`
@@ -178,14 +190,23 @@ fewer than `p` isomorphism classes, so `N` has finite head. The same holds for
 every nonzero submodule of `R_{C2}/dR_{C2}` in the notation of W12-C.
 
 *Proof.* Lemma 1.1 and Theorem 1. For the last sentence, the same localization
-argument applies to the `T`-torsion-free module `R_{C2}/dR_{C2}`. `[]`
+argument applies to `R_{C2}/dR_{C2}`, which is free over `B` because `1+z` is a
+unit there. `[]`
+
+**Remark 3 (the T-torsion subquotients are already good).** Let `N_2 ⊊ N_1` be
+submodules of `R/dR` with `N_2 != 0`. Then `G(N_1/N_2)` holds. Indeed,
+`(N_2)_{C2}` is a nonzero `R_{C2}`-submodule of `M_2 = R_{C2}/dR_{C2}`, so it
+has finite `L_2`-codimension (W12-C, Theorem 1 with W10-R1 M1). Hence
+`(N_1/N_2)_{C2}` is finite-dimensional over `L_2`, so it has finite length, and
+`G(N_1/N_2)` follows from [W6-H](lane-W6-H-horizontal-anchors.md), Theorem A,
+C2 version. With Corollary 2, at this instance Theorem E is not needed on any
+subquotient with `N_2 != 0` and gives nothing beyond finite head on those with
+`N_2 = 0`. So the endomorphism pencil is closed at `d`.
 
 ## 4. Scope and limits
 
-* The `T`-torsion subquotients `N_1/N_2`, `N_2 != 0`, of `R/dR` are not
-  treated. They include every proper quotient of a submodule. Whether one of
-  them is 1-critical with infinite head is open, and their endomorphism rings
-  are not computed here.
+* The subquotients `N_1/N_2` with `N_2 != 0` are good by Remark 3; their
+  endomorphism rings are not computed and are not needed.
 * The argument uses the instance at three places: `v_0`-initial forms
   `1` and `u_1 - 3` with `mu`-free coefficients, the support parallelograms of
   `P = [[2,1],[1,1]]`, and the irreducibility (I1), (I3). It does not transfer
@@ -222,21 +243,23 @@ TASK / MODE / RESULT: W19-E / DISCOVER / route-changing obstruction for the
 CLAIM AND SCOPE: R_P, P = [[2,1],[1,1]], every p, d = w^2 + w(u1-3-z) + 1 + z:
   End(E_d) = F_p; End_R(N) = F_p for every nonzero submodule N of R/dR (and of
   R_{C2}/dR_{C2}); Theorem E applies to such N only with finite head.
-EVIDENCE: written proofs Sections 1-3 (SA); inputs W12-C Theorem 1, Steps 1-5,
-  (F1); research/lane_W19_E_check.py, 17 exact checks, PASS.
-FIRST GAP: T-torsion subquotients N1/N2 (N2 != 0) of R/dR: existence of a
-  1-critical one with infinite head, and its endomorphism ring.
+  Remark 3: every subquotient N1/N2 with N2 != 0 satisfies G already.
+EVIDENCE: written proofs Sections 1-3, independent audit REPAIR (Lemma 1.1
+  torsion-freeness argument replaced); inputs W12-C Theorem 1, Steps 1-5, (F1);
+  W6-H Theorem A (C2 version); research/lane_W19_E_check.py, 17 exact checks.
+FIRST GAP: none for this mechanism at d; the open question at d remains G on
+  the submodules of R/dR (W10-R1 residue (ii), W12-C/W13-C).
 SURVIVING CONDITIONAL SUFFIX: Theorem E (CF-49) at any anchor whose 1-critical
   subquotients carry an endomorphism transcendental over F_p.
-NON-CLAIMS: nothing on G(R/dR) or S at d; no other anchor; T-torsion
-  subquotients not treated; the probe is not proof.
+NON-CLAIMS: nothing on G(R/dR) or S at d; no other anchor; the probe is not
+  proof.
 LEDGER: proposed CF-51 below.
-NEXT DISTINCT ACTION: independent audit of Lemmas 2.2-2.4; then decide whether
-  T-torsion subquotients of R/dR can be 1-critical with infinite head.
+NEXT DISTINCT ACTION: none on this route at d; CF-49 needs an anchor whose
+  1-critical subquotients carry a transcendental endomorphism.
 ```
 
 ## 7. Proposed ledger row (text only)
 
 | Id | Mechanism | Status | Obstruction or open point; reopen condition | Source |
 | --- | --- | --- | --- | --- |
-| CF-51 (proposed) | Endomorphism pencil (CF-49) on the T-torsion-free subquotients of R/dR at the CF-42 instance | PROVED-OBSTRUCTION | End(E_d) = F_p for every p (v_0 leading forms; mu-Hahn expansion reduces shifts k != 0 to an isomorphism V -> E_0^u, which a support parallelogram excludes); hence End_R(N) = F_p for every nonzero submodule N of R/dR, no wide quotients, Theorem E only at finite head; reopen with a T-torsion 1-critical subquotient with infinite head and transcendental endomorphisms; SA | W19-E |
+| CF-51 (proposed) | Endomorphism pencil (CF-49) on the subquotients of R/dR at the CF-42 instance | PROVED-OBSTRUCTION | End(E_d) = F_p for every p (v_0 leading forms; mu-Hahn expansion reduces shifts k != 0 to an isomorphism V -> E_0^u, which a support parallelogram excludes); hence End_R(N) = F_p for every nonzero submodule N of R/dR, no wide quotients, Theorem E only at finite head; subquotients N1/N2 with N2 != 0 are good by W6-H Theorem A (C2 version); the route is closed at d; no reopen at d | W19-E |
