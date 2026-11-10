@@ -859,7 +859,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: controller
-    status: running
+    status: done
+    outcome: "SA, independent audit pending (W19-E-R): End(E_d) = F_p for every p; End_R(N) = F_p for every nonzero submodule N of R/dR, so Theorem E adds nothing on T-torsion-free subquotients; T-torsion subquotients open; proposed CF-51"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: Compute End_R of a 1-critical subquotient of R/dR at the CF-42 instance d = w^2 + w(u1-3-z) + 1 + z; an endomorphism transcendental over F_p gives a wide/scalar test for Theorem E of W19-M, finite endomorphism rings close that route there.
@@ -868,3 +869,15 @@ tasks:
     accept: The endomorphism ring of a named 1-critical subquotient with proof, or its transcendence degree over F_p with proof, and the resulting wide/scalar verdict.
     reject: Bounded searches presented as a computation of End_R.
     budget: one distinct mechanism
+  - id: W19-E-R
+    lane: W19-M
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: running
+    packet: docs/lane-W19-E-endomorphisms.md
+    mechanism: Independent proof-audit of Lemmas 1.1, 2.1-2.4, Theorem 1 and Corollary 2, with the checker, at the commit that records W19-E.
+    inputs: [lane-W19-E-endomorphisms.md, lane-W12-C-designed-counterexample.md, lane-W19-M-noncentral-merge.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then CF-51 enters the ledger.
+    budget: one audit per load-bearing scope
