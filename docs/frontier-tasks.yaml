@@ -889,7 +889,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
+    outcome: "PR-57, CF-52: descent at every irreducible group-algebra anchor of positive w-length; R/dR 1-critical; S by Theorem E and by the window theorem; named anchor (1+z)(w^2+1)+w; w^2+zw+1+z already PR-42; audits W20-G-RA PASS, W20-G-RB wording REPAIR applied"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: "Group-algebra anchors in R_P. R_P = C * Z^2 with Z^2 = <z, w>, so for d in F_p[z^±, w^±] the module R/dR is O (x)_{F_p} C with O = F_p[z^±, w^±]/(d), and left multiplication gives Lambda = O inside End_R(R/dR), transcendental over F_p. (1) Decide whether such anchors of w-length >= 2 with non-monomial ends, first w^2 + z w + 1 + z for odd p, lie outside the audited producers: W8-P names it as not end-dominant; check rank reduction (E_d reducible?), seeds (W10-R1 Theorem T), PR-49 and the one-dimensional-quotient classification (no S_{C,kappa} quotient for odd p). (2) If open, generalize L4b Theorem 1 ((B.1), (B.2)) and W19-M Proposition 3.2 from O = F_p[z^±] (the anchor w-1) to O: 1-criticality, simple quotients either C-torsion (Lambda-wide by infinite theta-orbits) or fibres M/mM (Lambda-scalar, one class per maximal ideal), then Theorem E (CF-49) gives S."
@@ -928,3 +929,16 @@ tasks:
     accept: S at a family of anchors of dimension at least omega with an independent audit.
     reject: Treating the operator model as a proof of multiplicativity.
     budget: one distinct mechanism
+  - id: W20-G-R
+    lane: W20-G
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "RA (Sections 0-5, Section 8 control): PASS, editorial notes; RB (Sections 6-8, cycle record): mathematics PASS, REPAIR for wording, a missing PR-9/16/25 row and the conditional suffix; all applied"
+    packet: docs/lane-W20-G-group-algebra-anchors.md
+    mechanism: Two independent proof-audits at commit 5f8fc84, split between the descent (Sections 0-5) and the integral module with the producer check (Sections 6-7).
+    inputs: [lane-W20-G-group-algebra-anchors.md, lane-L4b-rp-critical-anchor.md, lane-W19-M-noncentral-merge.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then PR-57 and CF-52 enter the ledger.
+    budget: one audit per load-bearing scope

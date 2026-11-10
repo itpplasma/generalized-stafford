@@ -1,7 +1,10 @@
 # W20-G: group-algebra anchors in R_P, descent from the line to a curve
 
-Task W20-G, mode DISCOVER, 10 November 2026, packet P-C1. Worker note; no
-independent review. Checker: `python3 -I research/lane_W20_G_check.py`
+Task W20-G, mode DISCOVER, 10 November 2026, packet P-C1. Two independent
+proof-audits at commit 5f8fc84: Sections 0-5 and the Section 8 control
+(W20-G-RA) PASS, editorial notes applied; Sections 6-8 and the cycle record
+(W20-G-RB) PASS for the mathematics, REPAIR for wording, a missing producer
+row and the conditional suffix, applied. Checker: `python3 -I research/lane_W20_G_check.py`
 (conventions, identities and bounded illustrations only). Right modules, right
 ideals, products in the displayed order.
 
@@ -21,12 +24,14 @@ that is not associated to an element of `F_p[z^{±1}]`, and `O = Lambda0/(d)`.
    identity without Theorem E: the new input is the descent, and the
    endomorphism pencil is one of two consumers.
 4. *Producer check* (Section 7). `w^2 + zw + 1 + z` is already covered
-   (W9-R1 Proposition E, ledger PR-42). The named new anchor is
-   `d_N = (1+z)(w^2+1) + w`, every `p`: not finite over `T`, not end-dominant,
+   (W9-R1 Proposition E, ledger PR-42). The named anchor is
+   `d_N = (1+z)(w^2+1) + w`, every `p`, at which no audited producer has a
+   verified hypothesis (PR-30 and PR-43 remain open because the length of
+   `M_2` is undecided; PR-37 needs a partner module, none is known): not finite over `T`, not end-dominant,
    irreducible generic fibre, no seeds, and the determinant test that settles
    `w^2 + zw + 1 + z` on the other chart is silent.
-5. *Limit* (Section 8). For `d = z - 1` the descent fails. The hypothesis on `d`
-   is used exactly where this example breaks.
+5. *Limit* (Section 8). For `d = z - 1` the descent fails. Corollary 4.2 uses
+   (H) to exclude this example.
 
 ## 0. Notation and inputs
 
@@ -125,7 +130,9 @@ for some `j != 0`, then `pi` is a unit.
 bounded polytope `N - N` is `A^j`-stable and its vertices are periodic points of
 `A^j`. These are zero, so `N` is a point and `pi` is a unit. (b) Write `f` in
 lowest terms in the factorial ring `k_0[t^{±1}]`; numerator and denominator are
-semi-invariant up to units, hence monomials by (a). So `f = c' t^m`,
+semi-invariant up to units; `tau^j` permutes the irreducible factors of
+numerator and denominator up to associates, so a power `tau^{jm}` fixes each
+up to associates, and (a) applies to `tau^{jm}`: they are monomials. So `f = c' t^m`,
 `A^j m = m`, `m = 0`. (c) Let `g = z^a w^b != 1` and `pi` a generator of a
 height-one prime of `C` with `g(pi)` associated to `pi`. If `b != 0`, choose
 `pi` irreducible in `F_p[mu^{±1},u^{±1}]` by Gauss's lemma; `g` acts on the
@@ -197,7 +204,8 @@ whose residue field is `L_2`, where Lemma 3.1 applies. Let
 `lambda = (3+sqrt 5)/2`, and `x -> <e_+,x>` is injective on `Z^2`.
 `T = ⊕_x K[z^{±1}] u^x` is a domain graded by `Z^2`, so
 `nu(sum_x c_x u^x) = min{<e_+,x> : c_x != 0}` is a valuation of `T` and extends
-to `D`. Let `V_nu` be its valuation ring and `m_nu` the maximal ideal. Elements
+to `D` by `nu(ab^{-1}) := nu(a) - nu(b)`, well defined by the Ore condition and
+ultrametric via a common right denominator. Let `V_nu` be its valuation ring and `m_nu` the maximal ideal. Elements
 of value `0` have the form `ab^{-1}` with leading terms `c u^y`, `c' u^y`, so
 `V_nu/m_nu = L_2`, and `k` lies in `V_nu`. Since
 `nu(alpha^{-1}(a)) = lambda nu(a)` and `lambda > 0`, `alpha^{-1}` preserves
@@ -503,7 +511,8 @@ Section 1); if `q` is one of them and `qc` lies in `M` with `c != 0` in
 `K[z^{±1}]`, then `qc = 0`, so `q = 0`. `[]`
 
 **The anchor `d_0 = w^2 + zw + 1 + z` is covered.** For `p = 2` it is
-`(w+1)(w+1+z)`. For odd `p`, [W9-R1](lane-W9-R1-unit-end-r1.md), Proposition E
+`(w+1)(w+1+z)`, covered by W9-R1, Proposition E (p = 2 case: W4 Theorem W,
+class 𝒮 and extension closure). For odd `p`, [W9-R1](lane-W9-R1-unit-end-r1.md), Proposition E
 (PR-42) proves that `M_2` is simple and that the affine identity holds. It
 satisfies (H) for odd `p`, so Theorem 6.4 is a second proof.
 
@@ -522,7 +531,8 @@ prime `p`.
 | Producer | Hypothesis | At `d_N` |
 | --- | --- | --- |
 | (H) | irreducible, `s >= 1` | linear in `z` with coprime coefficients (`(w^2+w+1) - (w^2+1) = w` is a unit); `s = 2` |
-| PR-49, finite over `T` | both ends units of `T` | `delta_0 = delta_2 = 1+z`; fails by 7.1(a) |
+| PR-49, finite over `T` | both ends units of `T` | `delta_0 = delta_2 = 1+z`; fails by 7.1(a). No nonzero submodule J of M is finitely generated over T either: otherwise `JA_z = JF = b (x) F` (Theorem 5.3) would be finitely generated over `A_z`, hence `b`, and with `O/b` finite also `O`, over `F_p[z^{±1}]`, contradicting 7.1(a) |
+| PR-9, PR-16, PR-25 | finite-length semisimple head of R/dR; R/dR of finite length; singular d | the `S_m` are infinitely many pairwise non-isomorphic simple quotients (Theorem 6.3(b)), so the head is infinite and M has infinite length; `d_N` is regular |
 | PR-36, PR-40, end dominance | strict unique minimum of `-deg_z` or `ord_z` at an end | rows `(-1,0,-1)` and `(0,0,0)`; fails |
 | PR-47, rank reduction | `E_d` reducible | irreducible, 7.1(b) |
 | PR-46, seeds | a seed for some `gamma` | none, 7.1(c): the support `{1, z, w, w^2, zw^2}` lies in no coset of a cyclic subgroup |
@@ -538,8 +548,8 @@ statements, and the route of the Remark is not available either. The new input
 is Theorem 5.3. It has two consumers: the window theorem through Corollary 5.4,
 and Theorem E through Theorem 6.3. If `M_2` has infinite length, `d_N` lies in the
 residue class (ii) of W10-R1, Section 6, named in packet P-C1 (irreducible
-generic fibre, infinite length, no seeds). Whether `M_2` is simple is not
-decided here; if it is, the finite-length transfer (PR-30) would give the
+generic fibre, infinite length, no seeds). Whether `M_2` has finite length is
+not decided here; if it has, the finite-length transfer (PR-30) would give the
 identity as well. Theorem 6.4 gives it in either case:
 
 **Corollary 7.2.** For every prime `p`, all `a != 0` and all `B` in `R_P` there
@@ -556,14 +566,15 @@ is `H` with `1` in `d_N R + (B + Ha) d_N R`.
   that `d` divides `pi_V(z)`.
 * *Where the coboundary question is settled.* A character of `Gamma` with
   values in a finite quotient of `O` has finite order, and
-  `F^{theta^a alpha^b} = F_p` for `b != 0` (Lemma 2.2). At the generic point a
+  `F^{theta^a alpha^b} = F_p` for `b != 0` (Lemma 2.1(b), applications). At the generic point a
   twisted line would need `sigma^{-q}(l) = c l` with `c != 1` constant, which
   Lemma 2.1(b) excludes (Lemma 3.1), after reduction modulo `nu`
   (Theorem 3.2). The subgroup `<z>`, with `F^theta = K`, is the only place
-  where the descent can fail (previous item); under (H) it contributes only
+  where the descent can fail (heuristic; not a theorem; previous item); under (H) it contributes only
   vectors killed by a polynomial in `z` over `F_p` (Proposition 4.1).
 * *Integrally, `O`-stability fails.* The submodules `J` of `M` with
-  `JF = b (x) F` and `J != b (x) C` are not `O`-stable in general; as at `w - 1`
+  `JF = b (x) F` and `J != b (x) C` are not `O`-stable in general (at w - 1,
+  by W13-E1, Proposition 3(c), only F_p preserves every submodule); as at `w - 1`
   they differ from `b (x) C` by a `C`-torsion module of finite length.
 * *The pencil is not the only consumer.* Corollary 5.4 obtains the identity
   from Theorem 5.3 and the window theorem alone. At group-algebra anchors the
@@ -606,33 +617,34 @@ CLAIM AND SCOPE: R_P, P = [[2,1],[1,1]], every prime p, d irreducible in
   theorem W5-A Theorem 3.1). Named anchor d_N = (1+z)(w^2+1) + w (Corollary 7.2).
 EVIDENCE: written proofs, Sections 1-7; imported: L4b Lemma 2.2, Lemma 3.1; W7-H
   Theorem P; W19-M Theorem E; W5-A Theorem 3.1 (Corollary 5.4 only, PR-7 review
-  level); W10-R1 Section 1 (producer check only).
+  level); W10-R1 Section 1, W9-R1 Proposition E, W8-P Theorem FL and W6-P
+  Theorem 4 (producer check only).
   research/lane_W20_G_check.py, exact, PASS (identities and controls only).
-FIRST GAP: none found in the chain (H) => Theorem 6.4. Not decided: whether M_2 is
-  simple at d_N (this only affects whether PR-30 would also apply).
-SURVIVING CONDITIONAL SUFFIX: Theorem E applies to any 1-critical module whose
-  localization at C satisfies the descent of Theorem 5.3 and whose C-torsion
-  cyclic subquotients satisfy Lemma 6.1. The descent alone gives (B').
+FIRST GAP: none found in the chain (H) => Theorem 6.4 (two independent audits). Not
+  decided: whether M_2 has finite length at d_N (this only affects whether PR-30
+  would also apply).
+SURVIVING CONDITIONAL SUFFIX: For d a nonzero non-unit of Lambda0 such that O is a
+  domain of Krull dimension one and every R_F-submodule of M_F is b (x) F (the
+  conclusion of Theorem 5.3), Theorems 6.3 and 6.4 hold with the same proofs;
+  Lemmas 6.1 and 6.2 hold for every nonzero non-unit d. The descent alone gives
+  (B') (Corollary 5.4, W5-A at PR-7 review level).
 NON-CLAIMS: no statement for d in F_p[z^±] (descent false there), for reducible d,
   for anchors outside F_p[z^±,w^±], or for other P; no decision on the length of
   M_2; the Remark of Section 7 is not audited and not used; the endomorphism
   pencil is not shown to reach beyond the window theorem; E1 is not removed in
   general; nothing on E2 or G1-G3; no novelty claim; no formalization.
-LEDGER: proposed rows below.
-NEXT DISTINCT ACTION: independent proof-audit with separate scopes: (i) Lemma 3.1
-  and Theorem 3.2; (ii) Proposition 4.1 and its use of W7-H Theorem P; (iii)
-  Lemmas 5.1, 5.2 and Theorem 5.3; (iv) Lemmas 6.1, 6.2 and Theorem 6.3; (v) the
-  producer check at d_N. After that: anchors in the centralizer K[z^±][w^±;sigma]
+LEDGER: PR-57, CF-52; notes on CF-49, PR-28, PR-46, PR-47 (rows below).
+NEXT DISTINCT ACTION: anchors in the centralizer K[z^±][w^±;sigma]
   of z with coefficients outside F_p, where O is replaced by a K-form.
 ```
 
-## 11. Proposed ledger rows
+## 11. Ledger rows
 
 | Id | Mechanism | Status | Obstruction or open point; reopen condition | Source |
 | --- | --- | --- | --- | --- |
-| PR-57 (proposed) | Group-algebra anchors of `R_P`: for irreducible `d` in `F_p[z^±,w^±]` of positive `w`-length, `R/dR = O (x) C`, every submodule after inverting `C` is `b (x) F` (generic irreducibility by a valuation with residue field `K(z)`, torsion vectors by W7-H Theorem P); hence (B') and S by the window theorem (PR-28), and independently 1-criticality, `O`-scalar fibres, `O`-wide `C`-torsion quotients and S by Theorem E (CF-49) | PROVED-POSITIVE, worker proof, audit pending | Every `p`; named anchor `(1+z)(w^2+1) + w`, outside PR-49, end dominance, seeds and rank reduction. Open: reducible `d`, coefficients in `K` | W20-G §§3-7 |
+| PR-57 | Group-algebra anchors of `R_P`: for irreducible `d` in `F_p[z^±,w^±]` of positive `w`-length, `R/dR = O (x) C`, every submodule after inverting `C` is `b (x) F` (generic irreducibility by a valuation with residue field `K(z)`, torsion vectors by W7-H Theorem P); hence (B') and S by the window theorem (PR-28), and independently 1-criticality, `O`-scalar fibres, `O`-wide `C`-torsion quotients and S by Theorem E (CF-49) | PROVED-POSITIVE, audited (W20-G-RA PASS, W20-G-RB wording REPAIR applied) | Every `p`; named anchor `(1+z)(w^2+1) + w`, outside PR-49, end dominance, seeds and rank reduction. Open: reducible `d`, coefficients in `K` | W20-G §§3-7 |
 | CF-49 (note) | Endomorphism pencil | unchanged | Hypotheses of Theorem E verified at all group-algebra anchors of PR-57 with `Lambda = O`; the same descent gives (B'), so no anchor is reached there that the window theorem does not reach | W20-G §§5, 6, 8 |
 | PR-28 (note) | Window theorem | unchanged | New source of (B'): the descent to `b (x) F` (PR-57) | W20-G §5 |
 | PR-47 (note) | Rank reduction | unchanged | The generic fibre is irreducible for every irreducible group-algebra anchor of positive `w`-length (valuation with residue field `K(z)` and a one-variable descent) | W20-G §3 |
 | PR-46 (note) | Seeds | unchanged | No seeds at irreducible group-algebra anchors whose support lies in no coset of a cyclic subgroup | W20-G §7 |
-| CF-52 (proposed) | Descent to `O`-stable submodules at horizontal anchors | PROVED-OBSTRUCTION | At `d = z - 1` a cofinite submodule of `R_F/dR_F` is not `O`-stable (`F^theta = K`); method level only, horizontal anchors are covered by PR-30 to PR-32; no reopen | W20-G §8 |
+| CF-52 | Descent to `O`-stable submodules at horizontal anchors | PROVED-OBSTRUCTION | At `d = z - 1` a cofinite submodule of `R_F/dR_F` is not `O`-stable (`F^theta = K`); method level only, horizontal anchors are covered by PR-30 to PR-32; no reopen | W20-G §8 |
