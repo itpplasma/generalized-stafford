@@ -898,3 +898,18 @@ tasks:
     accept: S at a named group-algebra anchor outside the audited producers via Theorem E with all hypotheses proved, or the first invalid step, for example a submodule of R/dR that is not O-stable and breaks 1-criticality or the wide/scalar dichotomy.
     reject: Assuming every submodule is O-stable; descent for twisted characters without excluding coboundaries in Frac(C); bounded searches as a universal conclusion; anchors already covered by FL, PR-49 or rank reduction presented as new.
     budget: one distinct mechanism
+  - id: W18-T2-b-free
+    lane: W18-T
+    rung: G3
+    mode: FALSIFY
+    role: controller
+    status: done
+    outcome: "FA-18: d in C[x;epsilon], x-degree >= 1, unit leading coefficient: Kdim(T/dT) >= omega; includes every x+gamma; independent audit REPAIR (wording) applied"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: "P-D\u03C9"
+    mechanism: Test whether coefficient-only residues x+gamma can reach finite quotient dimension; left multiplication by tail coefficients commutes with every theta'-free anchor.
+    inputs: [lane-W18-T-b-monic.md, lane-W5-T-transfinite-testbed.md, lane-W4-C-transfinite-testbed.md]
+    allowed_files: [docs/lane-W18-T2-*.md, research/lane_W18_T2_*]
+    accept: A proof that the quotient dimension is finite or at least omega, with an independent audit.
+    reject: Bounded searches as a dimension statement.
+    budget: one distinct mechanism

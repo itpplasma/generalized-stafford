@@ -2,16 +2,18 @@
 
 In the Nagata differential ring T, let d lie in `C[x;epsilon]`, with x-degree
 n >= 1 and a unit of C as leading coefficient. Then
-`Kdim_T(T/dT) >= omega`. In particular every coefficient-only residue
-`x + gamma`, gamma in C, lies outside Theorem A: its affine identity can come
-only from a transfinite producer (fixed-ideal transfer, windows), never from a
-finite quotient dimension. Together with
-[the theta'-monic note](lane-W18-T-b-monic.md) this separates the two operator
-variables: monic in theta' gives dimension at most one, free of theta' gives
-dimension at least omega.
+`Kdim_T(T/dT) >= omega`. Hence every coefficient-only residue `x + gamma`,
+gamma in C, lies outside Theorem A, whose hypothesis of finite quotient
+dimension fails there; among the currently audited producers only the
+transfinite ones (one-anchor localization transfer, windows) can apply.
+Together with [the theta'-monic note](lane-W18-T-b-monic.md) this separates
+the two operator variables: monic in theta' with lower coefficients in
+`C0[x;epsilon]` gives dimension at most one, while free of theta' with a unit
+leading x-coefficient gives dimension at least omega.
 
-10 November 2026. Task W18-T2-b-free, mode FALSIFY. Self-checked;
-independent proof-audit pending. No claim about the affine identity at these
+10 November 2026. Task W18-T2-b-free, mode FALSIFY. Independent
+proof-audit (task W18-T2-R, at commit cb0c4c8): REPAIR, mathematics PASS in
+every scope; two framing sentences replaced by the auditor's text. No claim about the affine identity at these
 anchors; no upper bound on the dimension.
 
 ## 1. Notation
@@ -97,7 +99,8 @@ has deviation at least m for every m >= 2, again by (F1). Hence
 1. Every `x + gamma`, gamma in C, has `delta >= omega`. The fixed-ideal
    theorem needs a finite integer dimension, so these anchors are E2
    territory, like x itself. Windows and localization transfer
-   ([PLAN.md, Section 4, P-Domega](../PLAN.md)) are the only audited producers there.
+   ([PLAN.md, Section 4, P-Domega](../PLAN.md)) are currently the only
+   audited producers there.
 2. The same holds for every x-monic `d` in `C[x;epsilon]` of positive
    x-degree, for instance `x^2 + gamma x + gamma'`.
 3. Mechanism. Left multiplication by an element of C that does not involve
@@ -115,7 +118,7 @@ checks the Ore product and that right division by two x-monic anchors keeps
 remainders in epsilon-stable ideals, with a negative control at `(z_1)`.
 
 ```text
-TASK / MODE / RESULT: W18-T2-b-free / FALSIFY / route-changing obstruction, self-checked
+TASK / MODE / RESULT: W18-T2-b-free / FALSIFY / route-changing obstruction, audited (REPAIR applied)
 CLAIM AND SCOPE: d in C[x;epsilon], x-degree >= 1, unit leading coefficient:
   Kdim(T/dT) >= omega; includes every coefficient-only residue x + gamma
 EVIDENCE: epsilon-stable ideals embed in the submodule lattice by x-division;
@@ -123,7 +126,7 @@ EVIDENCE: epsilon-stable ideals embed in the submodule lattice by x-division;
 FIRST GAP: none within the stated scope
 SURVIVING CONDITIONAL SUFFIX: none needed; the result is unconditional
 NON-CLAIMS: no upper bound, no affine identity, no universal statement
-LEDGER: proposed FA-18 (finite-delta route closed for theta'-free anchors)
-NEXT DISTINCT ACTION: independent proof-audit; then test the transfinite
+LEDGER: FA-18 (Theorem A does not apply to theta'-free anchors with unit leading x-coefficient)
+NEXT DISTINCT ACTION: test the transfinite
   producers (localization transfer, windows) on x + gamma with gamma in the tail
 ```
