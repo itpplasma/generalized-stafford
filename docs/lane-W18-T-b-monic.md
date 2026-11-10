@@ -120,7 +120,7 @@ this localization faithful on submodule lattices.
 
 Let `B = A0 (x)_{C''} K'' = (L (x) K'')[x; partial_1]`. It is the
 localization of the Weyl algebra `A_1(K'') = K''[z_1][x; partial_1]` at the
-polynomials in z_1 with nonzero constant term; these form an Ore set because
+polynomials in z_1 with rational coefficients and nonzero constant term; these form an Ore set because
 for such s, `ad_s` kills `K''[z_1]` and lowers x-degree by one, so `ad_s` is
 locally nilpotent on `A_1(K'')`. So `Kdim B <= Kdim A_1(K'') = 1` (Weyl algebra
 over a field of characteristic zero, [MR 6.6.15]; contraction of right ideals

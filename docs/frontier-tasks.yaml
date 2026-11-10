@@ -956,3 +956,17 @@ tasks:
     allowed_files: [docs/lane-W20-G2-*.md]
     accept: G(R/dR) at every group-algebra anchor with an independent audit.
     budget: one distinct mechanism
+  - id: W18-T5-b-leading
+    lane: W18-T
+    rung: G3
+    mode: DISCOVER
+    role: controller
+    status: done
+    outcome: "PR-55 extended: theta'-leading coefficient c in C0 \\ 0, lower coefficients in A0: Kdim(T/dT) <= Kdim(C/cC)+4, S; audit W18-T5-R REPAIR applied"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: "P-D\u03C9"
+    mechanism: Invert the leading coefficient to reach the theta'-monic case and bound the torsion with the W17 lemmas.
+    inputs: [lane-W18-T-b-monic.md, lane-W17-T-fixed-localization.md]
+    allowed_files: [docs/lane-W18-T5-*.md]
+    accept: Finite quotient dimension with an independent audit.
+    budget: one distinct mechanism
