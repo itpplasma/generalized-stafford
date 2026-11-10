@@ -884,3 +884,17 @@ tasks:
     allowed_files: []
     accept: Scoped proof-audit PASS or exact repairs; only then CF-51 enters the ledger.
     budget: one audit per load-bearing scope
+  - id: W20-G
+    lane: W20-G
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Group-algebra anchors in R_P. R_P = C * Z^2 with Z^2 = <z, w>, so for d in F_p[z^±, w^±] the module R/dR is O (x)_{F_p} C with O = F_p[z^±, w^±]/(d), and left multiplication gives Lambda = O inside End_R(R/dR), transcendental over F_p. (1) Decide whether such anchors of w-length >= 2 with non-monomial ends, first w^2 + z w + 1 + z for odd p, lie outside the audited producers: W8-P names it as not end-dominant; check rank reduction (E_d reducible?), seeds (W10-R1 Theorem T), PR-49 and the one-dimensional-quotient classification (no S_{C,kappa} quotient for odd p). (2) If open, generalize L4b Theorem 1 ((B.1), (B.2)) and W19-M Proposition 3.2 from O = F_p[z^±] (the anchor w-1) to O: 1-criticality, simple quotients either C-torsion (Lambda-wide by infinite theta-orbits) or fibres M/mM (Lambda-scalar, one class per maximal ideal), then Theorem E (CF-49) gives S."
+    inputs: [lane-L4b-rp-critical-anchor.md, lane-W19-M-noncentral-merge.md, lane-W8-P-end-dominance.md, lane-W10-R1-rank-s.md, lane-W13-C-quotient-classification.md]
+    allowed_files: [docs/lane-W20-G-*.md, research/lane_W20_G_*]
+    accept: S at a named group-algebra anchor outside the audited producers via Theorem E with all hypotheses proved, or the first invalid step, for example a submodule of R/dR that is not O-stable and breaks 1-criticality or the wide/scalar dichotomy.
+    reject: Assuming every submodule is O-stable; descent for twisted characters without excluding coboundaries in Frac(C); bounded searches as a universal conclusion; anchors already covered by FL, PR-49 or rank reduction presented as new.
+    budget: one distinct mechanism
