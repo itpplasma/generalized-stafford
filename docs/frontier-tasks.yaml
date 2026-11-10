@@ -942,3 +942,17 @@ tasks:
     allowed_files: []
     accept: Scoped proof-audit PASS or exact repairs; only then PR-57 and CF-52 enter the ledger.
     budget: one audit per load-bearing scope
+  - id: W20-G2-reducible
+    lane: W20-G
+    rung: G3
+    mode: DISCOVER
+    role: controller
+    status: done
+    outcome: "PR-57 extended: G(R/dR) and S at every nonzero non-unit d of F_p[z^±,w^±], every p; audit W20-G2-R REPAIR (wording) applied"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Factor d in the commutative ring F_p[z^±,w^±]; climb the W3 Cor. 5(ii) filtration with extension closure.
+    inputs: [lane-W20-G-group-algebra-anchors.md, lane-L1b-fs-delta1.md, lane-W3-A-two-charts.md]
+    allowed_files: [docs/lane-W20-G2-*.md]
+    accept: G(R/dR) at every group-algebra anchor with an independent audit.
+    budget: one distinct mechanism
