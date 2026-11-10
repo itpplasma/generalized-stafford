@@ -970,3 +970,17 @@ tasks:
     allowed_files: [docs/lane-W18-T5-*.md]
     accept: Finite quotient dimension with an independent audit.
     budget: one distinct mechanism
+  - id: W18-T4-closed-shifts
+    lane: W18-T
+    rung: G3
+    mode: DISCOVER
+    role: controller
+    status: done
+    outcome: "PR-58: fixed-I and S at x + sum beta_i g_i(z_1) (beta_i in C_b, g_i in Q[z_1]_(z_1)) and at closed shifts; supersedes PR-56; audit W18-T4-R REPAIR applied"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: "P-D\u03C9"
+    mechanism: Automorphisms of T shifting x by gamma with eta(gamma) in epsilon(C), combined with the W9-T regular-point window.
+    inputs: [lane-W6-T-localization-transfer.md, lane-W9-T-regular-window.md, lane-W8-T-euler-window.md]
+    allowed_files: [docs/lane-W18-T4-*.md, research/lane_W18_T4_*]
+    accept: S at a family of anchors with an independent audit.
+    budget: one distinct mechanism

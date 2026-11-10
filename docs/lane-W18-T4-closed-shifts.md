@@ -10,8 +10,13 @@ automorphism of T that shifts x by gamma, combined with the regular-point window
 of [W9-T](lane-W9-T-regular-window.md). This supersedes the polynomial case
 ([W18-T3](lane-W18-T3-shifted-x.md), PR-56).
 
-10 November 2026. Task W18-T4-closed-shifts, mode DISCOVER. Self-checked;
-independent proof-audit pending. No formalization or novelty claim.
+10 November 2026. Task W18-T4-closed-shifts, mode DISCOVER. Independent
+proof-audit (W18-T4-R, at commit 3849f54): mathematics of Lemmas 1-2,
+Theorem 3 and Corollary 4 PASS, with an independent check of Lemma 1 in the
+Ore normal form of T; REPAIR of citations, of the statement of Corollary 4 and
+of the scope section, applied. The automorphism family of Lemma 1 already
+appears in [W8-T, Section 4](lane-W8-T-euler-window.md) (non-isomorphism
+paragraph). No formalization or novelty claim.
 
 ## 1. Notation and inputs
 
@@ -35,7 +40,9 @@ regular at zero; `L subset C` and `C_b L subset C` (W9-T, proof of Theorem 4.1(a
   Theorem 3.1 for arbitrary `beta_i` in `C_b` (they commute, and `ad_{beta_i}`
   is locally nilpotent on S_1); steps (a) and (c) use only `g_i` in L.
 * (W8) [W8-T](lane-W8-T-euler-window.md), Theorem 4.1: fixed-I at
-  `(x + beta (z_1 - c)^{-1})T` for beta, c in `C_b` with `z_1 - c` in E.
+  `(x + beta (z_1 - c)^{-1})T` for beta in `C_b` and c in `P_b \ {0}` (the
+  audited scope; the note states it for c in `C_b` with `z_1 - c` in E, a
+  version not separately audited).
 
 ## 2. The automorphism
 
@@ -68,7 +75,7 @@ holds at `phi(d)T`, and the affine identity holds at `phi(d)`.
 *Proof.* Given f and nonzero t, apply fixed-I at dT to `phi^{-1}(f)` and
 `phi^{-1}(t)` and apply phi. The affine identity follows from fixed-I with
 `f = B phi(d)`, `t = a phi(d)`, which is nonzero because T is a domain
-(W6-T, Theorem 4.1). QED.
+([W15-T, Section 1](lane-W15-T-invariant-ideals.md)). QED.
 
 ## 3. The theorem
 
@@ -98,7 +105,7 @@ with `c_j, beta'_k` in `C_b`. Since `eta(z_1) = 0` and eta equals delta on `C_b`
 Fixed-I holds at `(x + gamma_res)T` by (W9) if `m >= 1`, and by (W6) if `m = 0`.
 Lemma 2 transfers it to `(x + gamma)T`. QED.
 
-**Corollary 4.** Let fixed-I hold at `(x + gamma_0)T`, for instance by Theorem 3
+**Corollary 4.** Let gamma_0 lie in C and let fixed-I hold at `(x + gamma_0)T`, for instance by Theorem 3
 or (W8), and let gamma in C satisfy `eta(gamma) in epsilon(C)`. Then fixed-I and
 the affine identity hold at `x + gamma_0 + gamma`. This applies in particular to
 every gamma in `epsilon(C)` (because `[epsilon, eta] = 0`) and to every gamma in
@@ -111,7 +118,10 @@ phi fixes `gamma_0`. For gamma = epsilon(g), take h = eta(g); for
 ## 4. Scope
 
 1. Theorem 3 contains PR-56 (polynomials in z_1 over `C_b`) and W9-T
-   Theorem 4.1 (`g_i = 1/(z_1 - p_i)`), and removes (H_res) from the latter.
+   Theorem 4.1 (`g_i = 1/(z_1 - p_i)`, distinct `p_i` in Q \ {0}), and extends
+   the latter to arbitrary `g_i` in L (higher-order poles, poles at irrational
+   algebraic points, any Q-span), so the window's application to T no longer
+   needs (H_res).
    All these anchors have quotient dimension at least omega
    ([theta'-free anchors](lane-W18-T2-b-free.md), FA-18).
 2. What remains among the coefficient-only residues `x + gamma`, gamma in C, is
@@ -119,11 +129,19 @@ phi fixes `gamma_0`. For gamma = epsilon(g), take h = eta(g); for
    beyond the single pole of (W8), for example
    `x + z_3 (z_1 - z_2)^{-1} + z_5 (z_1 - z_4)^{-1}`, and denominators such as
    `1 + z_1 z_2`, whose zero `z_1 = -1/z_2` does not lie in `C_b`. The window of
-   W9-T needs coefficients that commute with theta', and the Euler window of
-   W8-T is centred at one pole.
-3. Lemma 1 also moves anchors that contain theta'; on the families already
-   proved (PR-53 to PR-55) it produces nothing outside them, because it fixes C
-   and sends theta' to `theta' + h` with h in C.
+   W9-T needs the pole functions `g_i` in L, that is, poles at points
+   independent of the tail variables, and the Euler window of W8-T is centred
+   at one pole. For the example, `eta(z_5 (z_1 - z_4)^{-1})` contains
+   `(1+z_6)(z_1 - z_4)^{-1}`, which has no rational z_1-antiderivative, so
+   Corollary 4 does not reach it from W8-T.
+3. Lemma 1 also moves anchors that contain theta'. For gamma, h in `C_b L`
+   (the case of Theorem 3) it maps the families PR-53 to PR-55 into themselves.
+   For general gamma in C (Corollary 4) it does not: with
+   `g = 1/(1+z_1 z_2)`, `gamma = epsilon(g)`, `h = eta(g)`, the image of the
+   PR-55 anchor `b + x^2` has x-coefficient `-2 z_2 (1+z_1 z_2)^{-2}`, outside
+   `C0`. S transfers to such images by Lemma 2, and the quotient dimension is
+   preserved because phi carries submodules of `T/dT` bijectively to
+   submodules of `T/phi(d)T`.
 4. No statement about E2: the method is a symmetry of one testbed.
 
 Oracle: [research/lane_W18_T4_check.py](../research/lane_W18_T4_check.py)
@@ -133,9 +151,9 @@ of one gamma into exact and residue parts, and, as a control, that the residue
 part has only a logarithmic antiderivative.
 
 ```text
-TASK / MODE / RESULT: W18-T4-closed-shifts / DISCOVER / theorem, self-checked
+TASK / MODE / RESULT: W18-T4-closed-shifts / DISCOVER / theorem, audited (REPAIR applied)
 CLAIM AND SCOPE: fixed-I and S at x + sum beta_i g_i(z_1), beta_i in C_b, g_i in
-  Q[z_1]_(z_1); and at x + gamma_0 + gamma whenever fixed-I holds at x + gamma_0
+  Q[z_1]_(z_1); and at x + gamma_0 + gamma whenever gamma_0 in C, fixed-I holds at x + gamma_0
   and eta(gamma) lies in epsilon(C)
 EVIDENCE: automorphism of T (Lemma 1); W9-T Theorem 3.1 with (H_res) after
   splitting off the exact part; W6-T, W8-T; lane_W18_T4_check.py PASS
@@ -143,6 +161,6 @@ FIRST GAP: none within the stated scope
 SURVIVING CONDITIONAL SUFFIX: none
 NON-CLAIMS: several tail-dependent poles; denominators whose zeros are not in
   C_b; E2 not removed
-LEDGER: proposed PR-58 (supersedes PR-56)
-NEXT DISTINCT ACTION: independent proof-audit
+LEDGER: PR-58 (supersedes PR-56)
+NEXT DISTINCT ACTION: residues with several tail-dependent poles (a new window)
 ```
