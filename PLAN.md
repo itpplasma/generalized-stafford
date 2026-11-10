@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 2 November 2026. Mode: **DISCOVER** (W17: positive-degree residues; higher x-degree next).
+Updated: 10 November 2026. Mode: **DISCOVER** (research only; paper and formal repository frozen).
 Baseline: `6c63522b9903e5d331a71fbd12d053915d2fd1f7`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
@@ -169,7 +169,7 @@ are covered independently by PR-49, without resolving universal G2.
 
 | Lane | Mode | Target |
 | --- | --- | --- |
-| Paper | INTEGRATE | Formal freeze; prior-art and citation audit; then the paper per §6 (extensions stay out) |
+| Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
 | Finite-centre quotient classification | FALSIFY | At the CF-42 instance, one-dimensional simple quotients of K_0 are excluded (W13-C); classify simple finite-dimensional S of dimension >=2 with Hom(K_0,S) !=0, or prove none exist |
 | W18-T-higher-x | DISCOVER | Check d=x^2+theta' against existing producers, then analyze its rank-two companion action over C[theta';eta]. The positive-degree residue class x+beta is settled (PR-52/53/54); swapping the two operator variables needs its own hypotheses |
 | W19-M noncentral merge | DISCOVER | Endomorphism pencil (CF-49, audited): Theorem E gives G for 1-critical modules with wide-or-scalar simple quotients, any centre, and needs endomorphisms transcendental over the prime field. At the CF-42 instance End_R = F_p on every nonzero submodule of R/dR and the other subquotients are already good, so it adds nothing there (CF-51). Next: an open anchor whose 1-critical subquotients carry a transcendental endomorphism, if one exists |

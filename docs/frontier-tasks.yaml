@@ -74,7 +74,8 @@ tasks:
     rung: G0
     mode: INTEGRATE
     role: implementer
-    status: running
+    status: done
+    outcome: merged in the formal repository (PLAN.md Section 3); frozen with the paper by Chris on 10 November 2026 until new research results exist
     gate: >-
       AGENTS.md formalization gate. Both conditions: (1) frozen reviewed note;
       (2) necessity: only graph nodes marked formalize: required, after the
