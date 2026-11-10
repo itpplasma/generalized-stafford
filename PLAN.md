@@ -113,6 +113,7 @@ novelty or priority is claimed.
 | Wave 13 (finite centre and limit levels) | Natural pencil: infinite centre replaceable by infinite category-centre Schur characters (CF-45, conditional; collapses to F_p at R_P w-1); limit levels: avoidance form (DI-47), finite tests cannot force the bound (DI-48), graded counting criterion sharp at the top level (DI-49), tail-local least level (DI-50), endomorphism pencils at the T anchor (FA-17). E1, E2 not removed; no counterexample | [W13-E1](docs/lane-W13-E1-natural-pencil.md), [W13-E2](docs/lane-W13-E2-limit-compactness.md) |
 | Invariant ideals in T | For d=x+r(z_1)theta'+s(z_1), r nonzero and r,s rational regular at zero, the entire submodule lattice of T/dT is Q[theta']'s ideal lattice; the quotient is 1-critical and S holds at every such anchor (PR-50). This corrects the former omega-critical reading at x+theta'/(z_1-1). The polynomial monic-element criterion is now produced in every positive degree by PR-52 (DI-51) | [W15-T](docs/lane-W15-T-invariant-ideals.md), independent proof-audit PASS |
 | Positive-degree residues in T | Every d=x+beta, beta in C[theta';eta] of positive theta'-degree with arbitrary coefficient variables, has finite integer quotient dimension and satisfies S for every nonzero tail and offset. Degree >=2 uses one fixed coefficient localization (PR-53); degree one uses a uniform bound on the exceptional coefficient blocks (PR-54). For beta with coefficients rational in z_1 and regular at zero, the full submodule lattice is Q[theta']'s ideal lattice and the dimension is exactly one, in every positive degree (PR-52) | [fixed localization](docs/lane-W17-T-fixed-localization.md), [linear coefficients](docs/lane-W17-T-linear-coefficients.md), [polynomial classification](docs/lane-W17-T-polynomial-residues.md); component proof-audits PASS |
+| Theta'-monic anchors in T | Every T0-module finitely generated over C0[x;epsilon] (C0 = Q[z_1]_(z_1) C'', C'' the tail Nagata ring) is torsion-free over the eta-simple ring C'' and has Kdim <= 1; so every d monic in theta' with such coefficients, in every x-degree, has Kdim(T/dT) <= 1 and satisfies S; Kdim(T/(x^2+theta')T) = 1 (PR-55) | [b-monic anchors](docs/lane-W18-T-b-monic.md); proof-audit REPAIR applied |
 | Method obstructions | Bounded central pencils, linear/norm/Galois descent, additive invariants, numerical states, (Alg), uncountable counting, base change, merges, finite-length routes in R_P | [idea ledger](docs/idea-ledger.md), Part B |
 | Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md) |
 | Manuscript | The paper lives in `generalized-stafford-paper` (formal freeze e633219; reviewed draft); the earlier writer draft is deleted, see git history at 540bc57 | [paper repository](https://github.com/itpplasma/generalized-stafford-paper) |
@@ -155,9 +156,10 @@ one, including x+theta'/(z_1-1). PR-52 extends that exact classification
 to all positive polynomial degrees with rational z_1 coefficients regular
 at zero. PR-53/54 prove finite quotient dimension for every x+beta with
 beta in C[theta';eta] of positive degree, including arbitrary coefficient
-variables. The remaining testbed targets are coefficient-only residues
-not already covered by a window and higher x-degree anchors, beginning
-with x^2+theta' after checking the declared producers. Neither E2 nor
+variables. PR-55 proves Kdim <= 1 for every anchor monic in theta' with
+coefficients in C0[x;epsilon], including x^2+theta'. The remaining testbed
+targets are coefficient-only residues x+gamma not already covered by a
+window, and higher x-degree anchors that are not theta'-monic over C0. Neither E2 nor
 the universal colon-transversality gap has been removed.
 
 **P-G2 (unmarked).** G2 iff R/dR ⊕ R/J cyclic for regular d, critical R/J; exact
@@ -171,7 +173,7 @@ are covered independently by PR-49, without resolving universal G2.
 | --- | --- | --- |
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
 | Finite-centre quotient classification | FALSIFY | At the CF-42 instance, one-dimensional simple quotients of K_0 are excluded (W13-C); classify simple finite-dimensional S of dimension >=2 with Hom(K_0,S) !=0, or prove none exist |
-| W18-T-higher-x | DISCOVER | Check d=x^2+theta' against existing producers, then analyze its rank-two companion action over C[theta';eta]. The positive-degree residue class x+beta is settled (PR-52/53/54); swapping the two operator variables needs its own hypotheses |
+| W18-T next | DISCOVER | Coefficient-only residues x+gamma, gamma in C, outside the Euler/Fuchsian windows; the theta'-monic class is settled (PR-55), and its mechanism (torsion-free localization at an eta-simple central subring) fails at x, where Kdim is omega |
 | W19-M noncentral merge | DISCOVER | Endomorphism pencil (CF-49, audited): Theorem E gives G for 1-critical modules with wide-or-scalar simple quotients, any centre, and needs endomorphisms transcendental over the prime field. At the CF-42 instance End_R = F_p on every nonzero submodule of R/dR and the other subquotients are already good, so it adds nothing there (CF-51). Next: an open anchor whose 1-critical subquotients carry a transcendental endomorphism, if one exists |
 | Trace construction | DISCOVER | A simple Noetherian trace ring with Kdim >= omega+1 (DI-46), tested against all existing producers |
 | Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |

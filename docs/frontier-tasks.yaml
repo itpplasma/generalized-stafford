@@ -804,7 +804,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
+    outcome: "PR-55: every theta'-monic anchor with coefficients in C0[x;epsilon] has Kdim(T/dT) <= 1 (torsion-free localization to A_1(Frac C'')), so S; Kdim(T/(x^2+theta')T) = 1; independent audit REPAIR applied"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-Dω
     mechanism: Check x^2+theta' against existing producers, then analyze its rank-two companion action over C[theta';eta], preserving the affine source and distinguishing the two coefficient derivations.

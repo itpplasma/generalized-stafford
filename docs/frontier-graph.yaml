@@ -378,3 +378,12 @@ nodes:
     additional_inputs: [Block maximal ideals and finite character of C, finite-support coefficient avoidance]
     review: Independent proof-audit PASS; exact dimension and global invariant-ideal classification are not asserted.
     not_a_dependency_of: unrestricted-S
+  - id: T-b-monic-anchors
+    kind: supported-scope
+    statement: Every T0-module finitely generated over A0 = C0[x;epsilon], C0 = Q[z_1]_(z_1) C'', has Kdim <= 1; every d monic in theta' with coefficients in A0 has Kdim(T/dT) <= 1 and the affine identity for every nonzero tail and offset; Kdim(T/(x^2+theta')T) = 1.
+    source: lane-W18-T-b-monic.md
+    location: Lemmas 1--2, Theorem, Corollary
+    depends_on: [supported-fixed-ideal]
+    additional_inputs: [Eta-simplicity of the tail Nagata ring, Kdim of the Weyl algebra over a field (MR 6.6.15), Ore localization of T0 at E]
+    review: Independent proof-audit REPAIR applied (injectivity of left x, a sign, Ore wording); no statement changed.
+    not_a_dependency_of: unrestricted-S
