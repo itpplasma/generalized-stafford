@@ -1258,7 +1258,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: "audited (W22-F-R: Sections 2-4 PASS, Lemma 5.1 hypothesis repaired, wording): CF-32 now PROVED-OBSTRUCTION scoped to the R_P coefficient windows, with the window group as a reusable tool; open at finite endomorphism rings"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: "Lang's theorem for the descent from R ⊗ F_{q^n} to R (CF-29, CF-30, CF-32): find a connected algebraic group over F_q, built from unit groups of finite-dimensional quotient algebras or unipotent corrections, acting with an open orbit on the generators in a marked affine coset; calibrate at finite length, then test at a 1-critical module, or prove that the generators are not such a homogeneous space."
@@ -1306,4 +1307,17 @@ tasks:
     inputs: [lane-W22-E-monoid-avoidance.md, lane-W22-A-bottom-rung.md]
     allowed_files: []
     accept: Scoped proof-audit PASS or exact repairs; only then SJ-21 and SJ-22 enter the ledger.
+    budget: one audit
+  - id: W22-F-R
+    lane: W22-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "Scopes 1, 2, 4 PASS; Scope 3 REPAIR: the final bound of Lemma 5.1 needs e injective on V_0 (counterexample e = 0), Proposition 5.2 unaffected; wording repairs; all applied"
+    packet: docs/lane-W22-F-lang-descent.md
+    mechanism: Independent proof-audit at commit 0dbb800 with exact tests of the window group over F_2 and F_4 and an independent recount of the generator orbits.
+    inputs: [lane-W22-F-lang-descent.md, lane-W4-B-galois-descent.md, lane-W21-E-window-sieve.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then CF-32 changes status.
     budget: one audit

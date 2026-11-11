@@ -1,7 +1,9 @@
 # W22-F: Lang descent through window groups
 
 Wave-22 lane evidence (task W22-F, mode DISCOVER with a falsifier duty), 11 November
-2026. Unreviewed. Checker: `python3 -I research/lane_W22_F_check.py` (24 assertions,
+2026. Independent proof-audit at 0dbb800 (task W22-F-R): Sections 2-4 PASS, Lemma 5.1
+REPAIR (a missing injectivity hypothesis for its final bound; Proposition 5.2 unaffected),
+wording repairs; all applied. Checker: `python3 -I research/lane_W22_F_check.py` (24 assertions,
 illustrating Lemma 4.1 and Proposition 5.2(c) only).
 
 ## 0. Outcome in brief
@@ -20,7 +22,7 @@ illustrating Lemma 4.1 and Proposition 5.2(c) only).
   orbit that meets the geometric generators.
 * **Calibration at finite length (Section 4).** If M has finite length and every simple
   subquotient has a finite endomorphism field, then P_Y is transitive on the geometric
-  generators of a suitable window, by Jacobson density, and Lang gives a rational
+  generators of a suitable window of the head M/rad M, by Jacobson density, and Lang gives a rational
   generator. This recovers a special case of PR-16 and adds nothing to it.
 * **Obstruction in the 1-critical testbed (Section 5).** In R_P at the anchor w − 1
   (End = F_p[z^±]), every window group of a coefficient window W_{n,B}t acts diagonally
@@ -246,7 +248,9 @@ number is claimed.
 finite-dimensional k-subspace and n ≥ 1, such that V = Σ_{i<n} e^iV_0 is a direct sum and
 {v ∈ V : e^{n−1}v ∈ V} = V_0. Then every r ∈ Σ_V satisfies V_0r ⊆ V_0 and
 (Σ_i e^ic_i)r = Σ_i e^i(c_ir). Hence restriction to V_0 is an injective algebra
-homomorphism A_V → End_k(V_0), and dim A_V ≤ (dim V_0)² = (dim V/n)².
+homomorphism A_V → End_k(V_0), and dim A_V ≤ (dim V_0)². If moreover e is injective on
+V_0, so that (c_i) ↦ Σ_i e^ic_i is a bijection V_0^n → V, then dim V_0 = dim V/n and
+dim A_V ≤ (dim V/n)². (Without injectivity the last bound fails: for e = 0, V = V_0.)
 
 *Proof.* For c ∈ V_0, cr ∈ V and e^{n−1}(cr) = (e^{n−1}c)r ∈ Vr ⊆ V, so cr ∈ V_0. Since e
 is R-linear, (e^ic)r = e^i(cr). The action on V is thus determined by the action on V_0. ∎
@@ -257,8 +261,8 @@ multiplication, k = F_p. Every element of T is uniquely Σ_l z^l x_l with x_l �
 0 ≠ t ∈ C_0, a finite set B ⊆ Z² with Δ = |B|, U_B = Σ_{b∈B} F_p u^b, n ≥ 1, and
 W = W_{n,B} = Σ_{i<n} z^iU_B. For h = Σ_i z^ih_i ∈ W with h_i = Σ_b h_{i,b}u^b let H(h) be
 the n × Δ matrix (h_{i,b}); its columns are the coefficient vectors of the polynomials
-h^{(b)} = Σ_i h_{i,b}z^i of degree < n. The window is Y = Wt, the case x̄ = 0, that is the
-coset Nt of claim C.
+h^{(b)} = Σ_i h_{i,b}z^i of degree < n. The window is Y = Wt, a window inside the coset Nt
+of claim C (x̄ = 0).
 
 **Proposition 5.2.** (a) Every a ∈ A_V (V = Wt) acts by H(h) ↦ H(h)Φ_a for a Δ × Δ
 matrix Φ_a over F_p. Hence dim P_Y ≤ Δ², and the column space L(h) ⊆ F_p[z]_{<n} ⊗ k̄ is
@@ -298,7 +302,7 @@ full-rank generators have at least [n−1, Δ−1]_p column spaces. For p = 2, �
 there are 174 generators and 27 column spaces.
 
 **Remarks.** (1) Lemma 5.1 is general: whenever a window is an e-string of length n for
-some e ∈ End_R(M), its window group has dimension at most (dim V/n)², so an open orbit
+some e ∈ End_R(M) injective on V_0, its window group has dimension at most (dim V/n)², so an open orbit
 needs dim V ≥ n². Long strings defeat the mechanism.
 (2) The strings cannot be shortened in R_P when ν_0(t) ≥ 1: for n = 1, Theorem 4.1(d)
 shows that c ∈ U_B gives a generator only if ν_0(ct) = 0, which fails because every
