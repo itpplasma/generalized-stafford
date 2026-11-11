@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 10 November 2026. Mode: **DISCOVER** (research only; paper and formal repository frozen).
+Updated: 11 November 2026. Mode: **DISCOVER** (research only; paper and formal repository frozen).
 Baseline: `6c63522b9903e5d331a71fbd12d053915d2fd1f7`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
@@ -48,7 +48,8 @@ G3 implies G2 (finite-generator merge, [proof ledger](docs/proof-ledger-generato
 G2 implies G1 in every simple right Noetherian ring (complement device,
 [unmarked cyclicity](docs/unmarked-cyclicity-2026-11-01.md), audited, likely folklore).
 G2 already holds in 'rank room' cells such as M_n(S) with n >= Kdim S, any
-centre, where G3 is as open as for S. **A counterexample to G3 does not refute G1
+centre, and whenever the Goldie rank of R is at least Kdim R (UM-13); there G3
+is as open as for tails of Goldie rank one. **A counterexample to G3 does not refute G1
 or G2.** A counterexample to G2 refutes G3. Rungs G1--G3 are each groundbreaking
 at universal scope; G0 is the publishable theorem now in hand.
 
@@ -106,7 +107,7 @@ novelty or priority is claimed.
 | Generator bounds | Infinite centre: torsion modules of dim < omega·k are k-generated; Kdim R <= omega·k gives (k+1)-generated right ideals (UM-9); G2 => G1 in prime rings (UM-2); rank room (UM-4, UM-10) | [W3-D](docs/lane-W3-D-two-slot-absorption.md), [unmarked](docs/unmarked-cyclicity-2026-11-01.md) |
 | Transfinite (infinite centre) | One descent step at every ordinal; k slots below omega·k; bilateral merge, colon transversality, stratified reduction (DI-20..31); Kdim R = sup_c(Kdim R/cR + 1) (DI-35); testbed T outside finite-stage transfer (FA-15) with S at its omega-anchor via one-anchor localization transfer (PR-33) and noncentral Euler windows (PR-38) | [transfinite descent](docs/transfinite-descent-2026-11-01.md), [bilateral merge](docs/bilateral-merge-2026-11-01.md), [colon transversality](docs/colon-transversality-2026-11-01.md), [W4-C](docs/lane-W4-C-transfinite-testbed.md), [W5-T](docs/lane-W5-T-transfinite-testbed.md), [W6-T](docs/lane-W6-T-localization-transfer.md), [W8-T](docs/lane-W8-T-euler-window.md) |
 | Finite centre: interface | S at delta = 1 equals one step FS; reduction to 1-critical subquotients; base change and Galois descent equal S (CF-21..35) | [interface](docs/finite-centre-interface-2026-11-01.md), [L1b](docs/lane-L1b-fs-delta1.md), [W4-B](docs/lane-W4-B-galois-descent.md) |
-| Finite centre: testbed R_P | Class-N ring, centre F_p, Kdim <= 4, outside Theorem A and the field/division crossed-product producers, and outside the semilocal producer at the anchors checked (w+1; u+1 for p = 2) (FA-12). S proved at: chart-filtered anchors (PR-26), w-anchors (PR-27), non-horizontal segments (PR-28), all horizontal anchors (PR-30..32), class 𝒮 incl. 1+w+z (PR-34, PR-41), end-dominant unit-end anchors of any w-length (PR-36), unit-square anchors via isogeny (PR-37), one-unit-end dominance (PR-39, PR-40), every unit-end anchor of w-length one (PR-42) | lane notes `docs/lane-W3-A-*` .. `docs/lane-W9-R1-*` |
+| Finite centre: testbed R_P | Class-N ring, centre F_p, Kdim <= 4, outside Theorem A and the field/division crossed-product producers, and outside the semilocal producer at the anchors checked (w+1; u+1 for p = 2) (FA-12). S proved at: chart-filtered anchors (PR-26), w-anchors (PR-27), non-horizontal segments (PR-28), all horizontal anchors (PR-30..32), class 𝒮 incl. 1+w+z (PR-34, PR-41), end-dominant unit-end anchors of any w-length (PR-36), unit-square anchors via isogeny (PR-37), one-unit-end dominance (PR-39, PR-40), every unit-end anchor of w-length one (PR-42), the former discriminating instance w^2 + w(u1-3-z) + 1 + z of w-length two, every p, whose chart module is uniserial of length two (PR-59) | lane notes `docs/lane-W3-A-*` .. `docs/lane-W9-R1-*`, [W21-C](docs/lane-W21-C-cf42-quotients.md) |
 | Finite centre: independent finite-T producer | Every R_P-module finitely generated over T has prescribed affine cyclicity; integral S at every regular anchor with finite-T quotient, all nonzero a and all B. Includes w-1 and unit extreme coefficients in T, e.g. w^2+(u1+u2+z)w+1 (PR-49). Exact delta(w-1)=1 is separate structural evidence (FA-16) | [difference source](docs/lane-L4c-difference-generic-source.md), [critical anchor](docs/lane-L4b-rp-critical-anchor.md); independent component and integration audits PASS |
 | Finite centre: group-algebra anchors | For every nonzero non-unit d in F_p[z^±,w^±], every p, S holds (reducible d by factorization and extension closure, [W20-G2](docs/lane-W20-G2-reducible.md)). For irreducible d of positive w-length: after inverting C every submodule of R/dR is b (x) Frac(C) for an ideal b of O = F_p[z^±,w^±]/(d); R/dR is 1-critical; S holds, by Theorem E with Lambda = O and independently by the window theorem (PR-57). Named anchor (1+z)(w^2+1)+w, with no other verified producer. The descent fails at horizontal anchors (CF-52) | [group-algebra anchors](docs/lane-W20-G-group-algebra-anchors.md); two independent proof-audits, repairs applied |
 | Crossed products | Centrally finite division crossed products D*G, any centre | [division mixing](docs/centrally-finite-division-mixing-2026-11-01.md) |
@@ -117,6 +118,7 @@ novelty or priority is claimed.
 | Theta'-monic anchors in T | Every T0-module finitely generated over C0[x;epsilon] (C0 = Q[z_1]_(z_1) C'', C'' the tail Nagata ring) is torsion-free over the eta-simple ring C'' and has Kdim <= 1; so every d monic in theta' with such coefficients, in every x-degree, has Kdim(T/dT) <= 1 and satisfies S; Kdim(T/(x^2+theta')T) = 1 (PR-55). With leading theta'-coefficient c in C0 \\ 0 instead of 1, Kdim(T/dT) <= Kdim(C/cC)+4 and S, e.g. x^2 + z_2 theta' ([W18-T5](docs/lane-W18-T5-b-leading.md)) | [b-monic anchors](docs/lane-W18-T-b-monic.md); proof-audit REPAIR applied |
 | Theta'-free anchors in T | For d in C[x;epsilon] of positive x-degree with unit leading coefficient, Kdim(T/dT) >= omega: epsilon-stable coefficient ideals embed in the submodule lattice (FA-18). Every x+gamma is outside Theorem A | [theta'-free anchors](docs/lane-W18-T2-b-free.md); proof-audit REPAIR (wording) applied |
 | Shifted x in T | S and fixed-I at x + sum beta_i g_i(z_1) for all beta_i in C_b and g_i in Q[z_1]_(z_1), and at closed shifts x+gamma_0+gamma (eta(gamma) in epsilon(C)) of known cases, at Kdim >= omega, via automorphisms of T and the W9-T window without (H_res) (PR-58, supersedes PR-56) | [closed shifts](docs/lane-W18-T4-closed-shifts.md); proof-audit REPAIR applied |
+| Wave 21 (rank of the tail; a covering model) | Tails of Goldie rank >= k: fixed-ideal theorem for Kdim R/I < omega·k (infinite centre) and for rank >= n+1, Kdim <= n (any centre); G2, G1 and S for regular a when the Goldie rank is at least Kdim R (UM-13); nothing in a domain. A non-simple, non-Noetherian Ore domain with a 1-critical module, scalar F_p places and a full tail where the analogue of C fails while the dimension-one lemmas hold for full tails (BD-20); a simple right Noetherian subring containing that tail would refute G3 (FA-19, none known). Offset freedom reduced to an exact criterion (DI-52); scalar-place criterion for C' (CF-53); one-sided avoidance abandoned (CF-54). No universal proof, no counterexample | [W21-B](docs/lane-W21-B-offset-freedom.md), [W21-D](docs/lane-W21-D-independence.md); independent proof-audits, repairs applied |
 | Method obstructions | Bounded central pencils, linear/norm/Galois descent, additive invariants, numerical states, (Alg), uncountable counting, base change, merges, finite-length routes in R_P | [idea ledger](docs/idea-ledger.md), Part B |
 | Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md) |
 | Manuscript | The paper lives in `generalized-stafford-paper` (formal freeze e633219; reviewed draft); the earlier writer draft is deleted, see git history at 540bc57 | [paper repository](https://github.com/itpplasma/generalized-stafford-paper) |
@@ -135,14 +137,20 @@ every H. FORBIDDEN INFERENCES: [ledger Part D](docs/idea-ledger.md#part-d-forbid
 **P-C1 (finite centre).** General first gap: G on 1-critical cyclic subquotients of
 R/dR with zero socle and infinite heads (CF-26). The independent producer PR-49
 covers every finite-T anchor of R_P; in particular, ends that are units in T
-qualify without a generic-fibre or seed condition. The remaining R_P candidates
+qualify without a generic-fibre or seed condition. Tails of Goldie rank >= 2 are
+settled in this cell (UM-13), so the cell concerns rank-one tails, in particular
+every tail of a domain. A proof cannot use the dimension-one lemmas for full
+tails alone (BD-20). The remaining R_P candidates
 below must lie outside that finite-T scope. In the testbed R_P the open anchors
 are only: unit ends of w-length >= 2 whose generic fibre is irreducible with infinite
 length and no seeds ([W10-R1](docs/lane-W10-R1-rank-s.md), audited; reducible fibres
 reduce to shorter anchors including (R2b), PR-47), (R2a) one unit end without dominance or
 with non-monomial initial form, and (R2b) both w-ends non-units outside the
 orbit-ideal class ([W10-R2](docs/lane-W10-R2-residues.md), audited: goodness reduction PR-44,
-orbit ideals PR-45, w-length-one partners excluded for (R2a), CF-41).
+orbit ideals PR-45, w-length-one partners excluded for (R2a), CF-41). The
+former discriminating instance w^2 + w(u1-3-z) + 1 + z is settled: its chart
+module has length two for every p (PR-59). The three classes above keep their
+other members; the class of w + t anchors of CF-46 is still undecided.
 
 **P-Dω (transfinite, infinite centre).** First gap: colon transversality with the
 corrected quantifier (DI-27): for gamma-critical R/I and every source with residual
@@ -169,19 +177,26 @@ T shift x by gamma whenever eta(gamma) is a z_1-derivative. The remaining
 testbed targets are x+gamma with several tail-dependent poles, for example
 x + z_3/(z_1-z_2) + z_5/(z_1-z_4), and anchors whose theta'-leading
 coefficient lies outside C0 or involves x. Neither E2 nor
-the universal colon-transversality gap has been removed.
+the universal colon-transversality gap has been removed. Tails of Goldie rank
+>= k are settled below omega·k (UM-13); at a rank-one tail a failure of C at an
+omega-critical module forces every nonzero submodule to have zero radical, and
+the exact missing statement is a submodule fixed before the source (DI-52).
 
 **P-G2 (unmarked).** G2 iff R/dR ⊕ R/J cyclic for regular d, critical R/J; exact
 gaps (O1) finite centre with 2-critical K and (O2) infinite centre with
 dim K >= omega·2, the same crux as P-C1 and P-Dω. R_P-modules finite over T
-are covered independently by PR-49, without resolving universal G2.
+are covered independently by PR-49, without resolving universal G2. G2 and G1
+hold when the Goldie rank is at least Kdim R (finite, any centre) or at least k
+with Kdim R <= omega·k (infinite centre) (UM-13).
 
 ## 5. Next work
 
 | Lane | Mode | Target |
 | --- | --- | --- |
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
-| Finite-centre quotient classification | FALSIFY | At the CF-42 instance, one-dimensional simple quotients of K_0 are excluded (W13-C); classify simple finite-dimensional S of dimension >=2 with Hom(K_0,S) !=0, or prove none exist |
+| Unit-end anchors of w-length >= 2 | DISCOVER | The CF-42 instance is settled (PR-59). Apply the same test (K-form at infinity, and at 0 where needed, plus the coefficient recursion) to the remaining unit-end anchors of w-length >= 2 with irreducible generic fibre, and find one whose chart module has infinite length |
+| Covering-model falsifier | FALSIFY | Decide whether the model of BD-20 has a simple right Noetherian subring containing u - z (FA-19): start from subrings maximal among those meeting every m_a B in zero |
+| Multiplicative input | DISCOVER | An argument at a scalar-place 1-critical module that uses an input BD-20 does not cover (a non-full difference of tails, or ACC on right ideals of the ring), for instance a multiplicative covering lemma for the products Ra (CF-54) |
 | W18-T next | DISCOVER | x+gamma with several tail-dependent poles (needs a window at moving singular points; W9-T needs pole functions in Q[z_1]_(z_1), W8-T one pole); anchors with theta'-leading coefficient outside C0 or involving x |
 | W20-G next | DISCOVER | Group-algebra anchors are settled (PR-57) by a descent theorem. Next: anchors in the centralizer K[z^±][w^±;sigma] of z with coefficients outside F_p (O replaced by a K-form), and reducible d in F_p[z^±,w^±]; separately, whether the descent method reaches the CF-42 instance, which is not centralized by z |
 | Trace construction | DISCOVER | A simple Noetherian trace ring with Kdim >= omega+1 (DI-46), tested against all existing producers |

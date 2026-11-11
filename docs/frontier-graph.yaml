@@ -387,3 +387,20 @@ nodes:
     additional_inputs: [Eta-simplicity of the tail Nagata ring, Kdim of the Weyl algebra over a field (MR 6.6.15), Ore localization of T0 at E]
     review: Independent proof-audit REPAIR applied (injectivity of left x, a sign, Ore wording); no statement changed.
     not_a_dependency_of: unrestricted-S
+  - id: rank-k-tails
+    kind: supported-scope
+    statement: For a tail of Goldie rank at least k and Kdim R/I < omega·k with infinite centre, or rank at least n+1 and Kdim at most n with any centre, some H has I + (X+Ht)R = R; if the Goldie rank of R is at least Kdim R (finite, any centre), or at least k with Kdim R <= omega·k (infinite centre), finite Goldie-torsion modules are cyclic and right ideals are two-generated
+    source: lane-W21-B-offset-freedom.md
+    location: Lemmas 2.1--2.2, Proposition 3.1, Theorems 3.3--3.4, Corollary 3.5
+    depends_on: [supported-fixed-ideal]
+    additional_inputs: [Transfinite one-source theorem (transfinite-descent Theorem 3.2), finite-length theorem with prescribed tail, left flatness of the right quotient ring]
+    review: Independent proof-audit PASS for Sections 1--3 with exhaustive exact checks of the rank lemma; no Lean or human verification.
+    not_a_dependency_of: unrestricted-S
+  - id: full-tail-covering-model
+    kind: proved-method-obstruction
+    statement: In the Ore domain K[z^(±1/p^∞)][u^±; Frobenius], which is neither simple nor one-sided Noetherian, the cyclic 1-critical module B/(u-1)B with scalar F_p places and the full tail u - z admit no generating source, while the dimension-one lemmas hold for full tails on the subquotients of that module
+    source: lane-W21-D-independence.md
+    location: Theorem 3.2, Proposition 3.4, Corollary 4.3
+    depends_on: []
+    review: Independent proof-audit PASS for Sections 3--4 with an independent implementation; textual repairs applied.
+    not_a_counterexample_to: unrestricted-S

@@ -1,10 +1,12 @@
-# Lane W21-D: claim C at dimension one is not a consequence of the lemma list read for full tails
+# Lane W21-D: a non-simple, non-Noetherian model in which the dimension-one lemma list holds for full tails while the analogue of claim C fails
 
-Lane W21-D (wave 21, Cell F), mode FALSIFY, 11 November 2026. Written proofs with one
-independent model proof-audit of the first version (verdict REPAIR, textual; repairs
-applied, the repaired text is not re-audited). Not formalized, no novelty or priority
-claim. Mechanism: independence of claim C from the lemmas that the audited
-dimension-one theory uses. Exact checker for the identities of Section 3:
+Lane W21-D (wave 21, Cell F), mode FALSIFY, 11 November 2026. Written proofs.
+Independent proof-audit at 7faadee (task W21-D-R): Sections 3 and 4 PASS; Sections 2
+and 5 and the reader pass REPAIR (textual and statement scope); all repairs applied,
+no lemma changed. Not formalized, no novelty or priority claim. Mechanism: a model
+outside the class of simple right Noetherian rings in which the listed lemmas hold,
+for the subquotients of one module and for full tails, while the analogue of claim C
+fails. Exact checker for the identities of Section 3:
 `python3 research/lane_W21_D_check.py`.
 
 Cited repository results: [P] = [PLAN](../PLAN.md) Sections 1 and 4 (goal G3, packet
@@ -25,17 +27,21 @@ a right and left Ore domain `B`, a faithful cyclic Noetherian uniform 1-critical
 every `H`. The ring `B` is neither simple nor one-sided Noetherian. Every lemma of the
 dimension-one list of Section 1 holds for every subquotient of `N` when "nonzero tail"
 is read as "full tail" (a tail generating `B` as a two-sided ideal) and "regular
-annihilator" as "full annihilator"; full elements are closed under products. Hence no
-argument that uses simplicity only through the listed lemmas, applied to subquotients
-of `N`, to full tails and to full annihilators, and right Noetherianity only through
-the Ore condition and the ascending chain condition on `N`, proves C at 1-critical
-modules.
+annihilator" as "full annihilator"; full elements are closed under products. The restriction to
+subquotients of `N` cannot be dropped: the Ore condition read with "full" fails for
+the module `B/(z-1)B`, whose generator has annihilator `(z-1)B`, which contains no full
+element. Interpretation (not a theorem): an argument that uses simplicity only through
+the listed lemmas, applied to subquotients of the module at hand, to full tails and to
+full annihilators, and right Noetherianity only through the Ore condition and the
+ascending chain condition on the module, cannot prove C at 1-critical modules. The
+note does not show that the list exhausts the dimension-one theory of the repository.
 
 (B) **Restriction (Lemma 4.1, Proposition 4.2, Corollary 4.3).** For every subring `R` of
 `B` that contains `t`, the right ideal `ann_R(1) + HtR` of `R` is proper for every `H`
 in `R`. If such an `R` is simple and right Noetherian with `ann_R(1) != 0`, then G3
-fails for `R`. A subring whose places are faithful, in particular a simple one,
-contains no field other than `F_p` and is not spanned by its units, so it is not a
+fails for `R`. A subring `R` containing `t` whose places are faithful (`R ∩ m_a B = 0` for
+every `a`, equivalently every `S_a` is a faithful `R`-module), in particular a simple
+one, contains no field other than `F_p` and is not spanned by its units, so it is not a
 crossed product of a division ring by a group. No simple subring containing `t` is
 known.
 
@@ -48,7 +54,8 @@ occur if `R` contains, as a unital subring, a division ring with more than `q` e
 
 (D) **Filter for prime rings (Lemma 5.1).** In a prime right Noetherian ring whose
 nonzero ideals each contain a nonzero normal element, claim C at a module with only
-faithful subquotients is the same statement over a simple right Noetherian localization.
+faithful subquotients follows from the same statement over a simple right Noetherian
+localization `R'` (the direction from `R` to `R'`, for the fixed module).
 
 (E) Two statements about maximal submodules and about the passage from `C'` to C hold
 only with a qualifier (Remark 2.5).
@@ -59,7 +66,13 @@ Rings are nonzero, associative and unital; subrings share the identity; modules 
 right modules; products keep their displayed order. Regular means regular on both
 sides. A module is **Goldie-torsion** if each of its elements is annihilated by a
 regular element. `Kdim` is the Gabriel--Rentschler (deviation) dimension. A module `N`
-is **1-critical** if `Kdim N = 1` and every proper quotient of `N` has finite length.
+is **critical** if `Kdim N/N_1 < Kdim N` for every nonzero submodule `N_1`, and
+**1-critical** if moreover `Kdim N = 1`, that is, every proper quotient of `N` has
+finite length. A family of proper subgroups of `N` whose union is `N` is a **covering**
+of `N`. For an element `sum u^n c_n` of the ring `B` of Section 3, its `u`-degree is the
+largest and its `u`-order the smallest `n` with `c_n != 0`. In Sections 3 and 4 the
+letter `B` denotes the model ring and `a` a point of `K^x`; where the identity G3 is
+quoted there, its offset is written out as `0` and its tail as `t`.
 
 **The claims ([P]).** Let `R` be simple and right Noetherian. **G3**: for every regular
 `d`, every `a != 0` and every `B` there are `H, U, V` with `1 = dU + (B + Ha)dV`.
@@ -130,7 +143,8 @@ finite direct sum of simple modules. The last assertion is Lemma 2.1(1) applied 
 representative `H` of `h`. `[]`
 
 This sharpens the infinite-head condition of [H] (theorem, item 4) for 1-critical
-modules; the same fact is statement (D) of [lane W21-B](lane-W21-B-offset-freedom.md).
+modules; the `omega`-critical analogue under an infinite centre is Corollary 4.2 of
+[lane W21-B](lane-W21-B-offset-freedom.md).
 
 **Lemma 2.3 (scalar places).** Let `R` be a ring, `I` a right ideal, `N = R/I`.
 
@@ -170,7 +184,8 @@ unital subring has at most `q` elements, and no element `H^q - H` of `R` is a un
 characteristic `p` and lie in one `F_q`, `q = p^n`, `n` the least common multiple of
 their degrees. `[]`
 
-Corollary 2.4 concerns the tail `I` only. In the model of Section 3 the places are
+Corollary 2.4 concerns the claim `C'(I)` only (the right ideal `I` in the place of the
+tail). In the model of Section 3 the places are
 scalar with residue field `F_p`, `C'(I)` holds with `H` a constant outside `F_p`, and
 `C(I,t)` fails for another tail (Remark 3.5); an infinite subfield does not exclude a
 failure of `C(I,t)`.
@@ -413,7 +428,7 @@ and right Noetherian and `I' != 0`, then G3 fails for `R`.
 
 *Proof.* Lemma 4.1 with `n_0 = 1` and the family `(m_a)`, by Theorem 3.2(6); the module
 `1·R` is `R/I'`. `R` is a domain, so a nonzero `d` in `I'` is regular, and G3 at
-`(d, a = t, B = 0)` would give `1 = dU + HtdV`, an element of `I' + HtR`. `[]`
+the anchor `d` with tail `t` and offset `0` would give `1 = dU + HtdV`, an element of `I' + HtR`. `[]`
 
 ## 5. A filter for prime rings
 
@@ -441,8 +456,13 @@ may assume `a_1 = 1`; its commutators with `R_0 ⊗ 1` have fewer terms, so they
 all `a_j` are central, and the element lies in `C`. Hence `R` is prime and Lemma 5.1
 applies with `X` the nonzero elements of `C` (compare ledger rows BD-12, TA-6, PR-33).
 
-In the rings of Lemma 5.1 a failure of C at a module with only faithful subquotients is
-a failure over the simple right Noetherian ring `R'`; such rings cannot separate the
+In the rings of Lemma 5.1 a failure of C at a module `N` with only faithful
+subquotients is a failure over the simple right Noetherian ring `R'`. Indeed every
+nonzero `t'` in `R'` is `t x^{-1}` with `t` in `R` and `x` in `X`, and `ht'R' = htR'`
+because `x^{-1}` is a unit; a regular `c` in `R` stays regular in `R'` (`c r x^{-1} = 0`
+gives `cr = 0`, and `y^{-1} r c = 0` gives `rc = 0`), so annihilators over `R'` still
+contain regular elements; and the submodule lattices coincide, so `Kdim` and
+criticality coincide. Hence such rings cannot separate the
 second relaxation from the original problem. Directed unions of simple right Noetherian
 rings that satisfy G3 cannot separate the first relaxation from it: for a regular `d`
 in `I` and a stage `R_i` containing `d` and `t`, G3 in `R_i` at `(d, t, 0)` gives `1`
@@ -459,7 +479,7 @@ in `I + HtR` (compare ledger rows PR-6, BD-6).
 - Proposition 3.4 concerns the listed lemmas only. It says nothing about arguments
   that use the ascending chain condition on right ideals of the ring, the fullness of
   sums of tails, an infinite centre, or endomorphism pencils.
-- Lemma 2.3 and Corollary 2.4 concern the tail `I` (claim `C'(I)`) and scalar places.
+- Lemma 2.3 and Corollary 2.4 concern the claim `C'(I)` and scalar places.
 - No simple subring as in Corollary 4.3 is known, and none is shown not to exist.
 
 **First gap (towards a counterexample).** The existence of a simple subring of `B`

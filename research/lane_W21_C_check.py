@@ -6,16 +6,16 @@ d = w^2 + w(u1 - 3 - z) + 1 + z, so v.d = W(W v) + U_1(W v) - (3+z) W v + (1+z) 
 
 Parts 1-4 are exact identity checks in a characteristic-zero generic model (the identities are polynomial in the
 structure constants and hold in every characteristic).  Part 5 is a finite-field control with a declared range;
-it illustrates Proposition I and is not part of any proof.
+it illustrates Proposition 5.1 and is not part of any proof.
 
 (1) arithmetic of P: the invariant form q, the vectors P^{-1}e1, P^{-2}e1, the commutant of P;
 (2) the module at a torsion-twisted orbit in nu-coordinates (mu = nu^N, N = 2, zeta of order 2, period 3,
     C = P): defining relations, a non-commuting C fails, and the z-coefficients of v.d agree with the system
-    used in Proposition I;
-(3) case (II) of Proposition E: the obstruction polynomial A_{-1}(kappa0 + gamma(mu1 - 1)) and the orbit of (0,-1);
-(4) case (III) of Proposition E: defining relations of the extension, e1.d, and A^T_{-1}(y) = y theta^{-1} mu1^{-1};
+    used in Proposition 5.1 (one numeric instance, not an identity in symbolic zeta, N, C);
+(3) Case 1 of Proposition 6.1: the obstruction polynomial A_{-1}(kappa0 + gamma(mu1 - 1)) and the orbit of (0,-1);
+(4) Case 2 of Proposition 6.1: defining relations of the extension, e1.d, and A_{-1}(y) = y theta^{-1} mu1^{-1};
 (5) control: for q in {4, 3, 5, 7, 9, 11, 13} and every character zeta: Z^2 -> F_q^x, the two top inhomogeneous
-    orders of the system of Proposition I (with n = 0, C = 0) are solvable by Laurent polynomials with exponents
+    orders of the system of Proposition 5.1 (with n = 0, C = 0) are solvable by Laurent polynomials with exponents
     in the box [-2,2]^2 only for zeta = 1; for q = 4 a nontrivial zeta passes the first order alone.
 """
 import itertools
@@ -75,7 +75,7 @@ for i in range(L):
         assert sp.simplify(zcoef(vd[i], k) - rhs) == 0
 ok += 1
 
-# ---------------------------------------------------------------- (3) case (II): trivial by trivial
+# ---------------------------------------------------------------- (3) Case 1: trivial by trivial
 mu1, mu2, gam, kap = sp.symbols('mu1 mu2 gam kap')
 def sigm(f, k=1):
     Mk = P ** k
@@ -88,7 +88,7 @@ assert supp[(0, -1)] == gam; ok += 1
 assert [e for e in supp if q(*e) == -1] == [(0, -1)]; ok += 1
 assert sp.simplify(supp[(0, 0)] - (gam - kap)) == 0; ok += 1
 
-# ---------------------------------------------------------------- (4) case (III): the theta-twisted extension
+# ---------------------------------------------------------------- (4) Case 2: the theta-twisted extension
 th, a1, y0 = sp.symbols('th a1 y0')
 rel = th ** 2 - 3 * th + 1
 thinv = 3 - th                                   # th * (3 - th) = 1 modulo rel
@@ -194,6 +194,7 @@ def control(F, z1, z2, box, orders):
         rhsd[('E0', i, (0, 0))] = F.add(zi[i], F.neg(F.one))
     keys = sorted(set(eqs) | set(rhsd), key=str)
     return consistent(F, [eqs.get(k, {}) for k in keys], [rhsd.get(k, F.zero) for k in keys])
+n_ident = ok                                      # identity checks end here; the rest is the control
 first_only = 0
 for F in (GF(2, 2, (1, 1)), GF(3), GF(5), GF(7), GF(3, 2, (1, 0)), GF(11), GF(13)):
     units = [u for u in F.elems if u != F.zero]
@@ -204,4 +205,4 @@ for F in (GF(2, 2, (1, 1)), GF(3), GF(5), GF(7), GF(3, 2, (1, 0)), GF(11), GF(13
             if (z1, z2) != (F.one, F.one) and control(F, z1, z2, 2, 1): first_only += 1
     ok += 1
 assert first_only > 0; ok += 1                    # the first order alone does not exclude all torsion orbits
-print(f"lane_W21_C_check: {ok} PASS")
+print(f"lane_W21_C_check: {n_ident} identity checks PASS, {ok - n_ident} control assertions PASS")

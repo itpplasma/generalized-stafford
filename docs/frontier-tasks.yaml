@@ -984,3 +984,154 @@ tasks:
     allowed_files: [docs/lane-W18-T4-*.md, research/lane_W18_T4_*]
     accept: S at a family of anchors with an independent audit.
     budget: one distinct mechanism
+  - id: W21-A-one-sided-avoidance
+    lane: W21-A
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "no proof, no counterexample, no note; finite unions excluded (CF-34 in left-ideal form), additive covering carries no information for infinite unions; CF-54 ABANDONED-WITHOUT-PROOF with reopen condition"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: One-sided prime avoidance at a cyclic 1-critical module with no hypothesis on the centre; C fails at (I, A) iff every left ideal Ra, a in A, lies in the union of the maximal right ideals over I; exchange that needs no smaller tail.
+    inputs: [lane-L1b-fs-delta1.md, core-theorem.md]
+    allowed_files: [docs/lane-W21-A-*.md]
+    accept: A proof of G on every cyclic 1-critical Goldie-torsion module over every simple right Noetherian ring, or a proved abstract class with the exact first gap.
+    reject: Infinite centre, finite head, a commutative ring of scalars, crossed-product or testbed structure.
+    budget: one distinct mechanism
+  - id: W21-B-offset-freedom
+    lane: W21-B
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited (W21-B-R: Sections 1-3 PASS, later sections REPAIR applied): UM-13 (tails of Goldie rank >= k; G2, G1 when the Goldie rank is at least Kdim R), DI-52 (submodule fixed before the source; zero-radical normal form); nothing in a domain"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: "P-Dω"
+    mechanism: Offset freedom against the shrinking tail at an omega-critical cyclic module with infinite centre; use the fixed-ideal theorem on every proper quotient to obtain a uniform bound on the least residual dimension over all tails, or a source containing a submodule fixed in advance.
+    inputs: [core-theorem.md, transfinite-descent-2026-11-01.md, colon-transversality-2026-11-01.md, lane-W13-E2-limit-compactness.md]
+    allowed_files: [docs/lane-W21-B-*.md]
+    accept: The fixed-ideal theorem at every omega-critical cyclic quotient with infinite centre, or a proved statement with the exact first gap.
+    reject: Windows, localization transfer, finite-stage transfer, testbed structure; integer approximation of a limit ordinal.
+    budget: one distinct mechanism
+  - id: W21-C-cf42-quotients
+    lane: W21-C
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    outcome: "audited (W21-C-RA Sections 1-3 PASS, W21-C-RB Sections 4-7 PASS, wording repairs applied): PR-59; every finite-dimensional quotient of M_2 at the CF-42 instance has dimension <= 1 for every p, M_2 has length two, S at d at PR-7 review level; CF-42, CF-44, CF-47 updated"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Classify the simple finite-dimensional quotients of K_0 of dimension at least 2 at the CF-42 instance by coupling the v_0 and v_inf lattices, or exhibit one and decide what it implies for S at d.
+    inputs: [lane-L4-rp-candidate.md, lane-W10-R1-rank-s.md, lane-W12-C-designed-counterexample.md, lane-W13-C-quotient-classification.md, lane-W19-E-endomorphisms.md, lane-W6-H-horizontal-anchors.md, lane-W9-R1-unit-end-r1.md]
+    allowed_files: [docs/lane-W21-C-*.md, research/lane_W21_C_*]
+    accept: S decided at d = w^2 + w(u1-3-z) + 1 + z with a complete proof, or an explicit simple quotient with its consequence.
+    reject: A bounded computation presented as a classification; a method failure presented as a refutation.
+    budget: one distinct mechanism
+  - id: W21-D-independence
+    lane: W21-D
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    outcome: "audited (W21-D-R: Sections 3-4 PASS, textual REPAIR applied): BD-20 (covering model outside the simple case), FA-19 (conditional falsifier, open), CF-53 (scalar-place criterion for C'); no counterexample in a simple ring"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Independence from the known lemmas; decide whether C at a cyclic 1-critical module can fail when exactly one hypothesis is dropped in a controlled way (simple right Ore without Noetherianity, or prime with a faithful module), and derive checkable necessary conditions on a true counterexample.
+    inputs: [hereditary-monoform-obstruction-2026-10-31.md, proof-search-audit-2026-11-01.md, lane-L1b-fs-delta1.md]
+    allowed_files: [docs/lane-W21-D-*.md, research/lane_W21_D_*]
+    accept: An explicit failure with every retained hypothesis proved, or proved necessary conditions excluding named ring classes.
+    reject: A covered ring presented as a candidate; a bounded search presented as an all-H obstruction.
+    budget: one distinct mechanism
+  - id: W21-E-window-sieve
+    lane: W21-E
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Density sieve over growing finite-dimensional windows at a cyclic 1-critical module with finite centre; codimension-weighted union bound over the active maximal submodules, with ranks growing by escape; decide whether windows with summable tails exist.
+    inputs: [lane-W12-B-generic-Mt.md, lane-L1b-fs-delta1.md, lane-L4b-rp-critical-anchor.md, lane-L4c-difference-generic-source.md]
+    allowed_files: [docs/lane-W21-E-*.md, research/lane_W21_E_*]
+    accept: A window satisfying the weighted criterion for every 1-critical module, or the theorem under an exact growth hypothesis tested at an audited anchor, or a verified obstruction.
+    reject: A heuristic density presented as a theorem; counting in one fixed window by the number of traces alone (CF-43).
+    budget: one distinct mechanism
+  - id: W21-F-weakest-toy
+    lane: W21-F
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-G2
+    mechanism: Weakest implied statement at a cyclic 1-critical module, with equal weight on proof and refutation; W0, two nonzero elements with comaximal annihilators (implied by G2, false in every commutative ring), then W(I) and a generator outside End(N) m_0; find the principle behind the witnesses in A_2 and at the R_P anchor w - 1.
+    inputs: [lane-L1b-fs-delta1.md, hereditary-monoform-obstruction-2026-10-31.md, lane-L4-rp-candidate.md, lane-L4b-rp-critical-anchor.md]
+    allowed_files: [docs/lane-W21-F-*.md, research/lane_W21_F_*]
+    accept: A universal proof of W0 (then W or T0), or an explicit simple right Noetherian ring and 1-critical module where W0 fails with every hypothesis proved.
+    reject: Infinite centre, central pencils or testbed structure in a universal proof; a bounded search presented as an all-pairs obstruction.
+    budget: one distinct mechanism
+  - id: W21-B-R
+    lane: W21-B
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "Sections 1-3 PASS; Sections 4-6 REPAIR (one statement scope, wording); reader pass REPAIR; all applied"
+    packet: docs/lane-W21-B-offset-freedom.md
+    mechanism: Independent proof-audit at commit add9f94 with exhaustive exact checks of the rank lemma over small matrix rings and in M_2(A_1(Q)).
+    inputs: [lane-W21-B-offset-freedom.md, core-theorem.md, transfinite-descent-2026-11-01.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then UM-13 and DI-52 enter the ledger.
+    budget: one audit
+  - id: W21-C-R
+    lane: W21-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "RA (Sections 1-3: finite-orbit rigidity, K-form at infinity): PASS; RB (Sections 4-7, Corollary 7.2, checker): PASS given RA; wording and statement-scope repairs from both applied"
+    packet: docs/lane-W21-C-cf42-quotients.md
+    mechanism: Two independent proof-audits at commit 09b7565, split between the formal constant form (Sections 1-3) and the coefficient recursion with the transfer (Sections 4-7), each with its own exact recomputation.
+    inputs: [lane-W21-C-cf42-quotients.md, lane-W12-C-designed-counterexample.md, lane-W13-C-quotient-classification.md, lane-W6-H-horizontal-anchors.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then PR-59 enters the ledger.
+    budget: one audit per load-bearing scope
+  - id: W21-D-R
+    lane: W21-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "model (Section 3) PASS, restriction (Section 4) PASS, necessary conditions and filter REPAIR (textual, one statement scope), reader pass REPAIR (title and summary overstated independence); all applied"
+    packet: docs/lane-W21-D-independence.md
+    mechanism: Independent proof-audit at commit 7faadee with an independent implementation of the model over four finite fields and negative controls on the module action.
+    inputs: [lane-W21-D-independence.md, hereditary-monoform-obstruction-2026-10-31.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then BD-20, FA-19 and CF-53 enter the ledger.
+    budget: one audit
+  - id: W21-E-R
+    lane: W21-E
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: running
+    packet: docs/lane-W21-E-window-sieve.md
+    mechanism: Independent proof-audit at commit 036578d, split between the general window criterion and the exact place structure at the anchor w - 1.
+    inputs: [lane-W21-E-window-sieve.md, lane-W12-B-generic-Mt.md, lane-L4b-rp-critical-anchor.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then rows for the window criterion enter the ledger.
+    budget: one audit
+  - id: W21-F-R
+    lane: W21-F
+    rung: G2
+    mode: REVIEW
+    role: reviewer
+    status: running
+    packet: docs/lane-W21-F-weakest-toy.md
+    mechanism: Independent proof-audit at commit a230dd7 of every implication of the ladder, the automatic cases and the worked controls.
+    inputs: [lane-W21-F-weakest-toy.md, lane-L1b-fs-delta1.md, lane-W21-D-independence.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then rows for the ladder enter the ledger.
+    budget: one audit

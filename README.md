@@ -51,6 +51,18 @@ For coefficients rational in z_1 and regular at zero, the
 gives dimension exactly one. These proofs have independent model audits;
 arbitrary anchors and the universal theorem remain open.
 
+**Tails of higher Goldie rank.** The [rank theorems](docs/lane-W21-B-offset-freedom.md) prove the fixed-ideal
+identity for every tail of Goldie rank at least `k` when the quotient dimension is below `omega·k` (infinite
+centre), and for every tail of rank at least `n+1` at dimension at most `n` (any centre). When the Goldie rank
+of the ring is at least its Krull dimension, finite torsion modules are cyclic and right ideals are
+two-generated. The theorems say nothing in a domain. A [non-simple model](docs/lane-W21-D-independence.md)
+shows that the lemmas of the dimension-one theory, used for full tails only, cannot prove the open claim.
+Both notes have independent model audits.
+
+**A finite-length chart module.** At the anchor `w^2 + w(u1-3-z) + 1 + z` of the class-N ring R_P, for every
+prime, the [chart module has length two](docs/lane-W21-C-cf42-quotients.md), so the affine identity holds
+there by the finite-length transfer, at that transfer's review level. Two independent model audits passed.
+
 **Infinite-centre intrinsic compression.** [The intrinsic extension](docs/universal-frontier-audit-2026-10-31.md) removes the embedded-field hypothesis: an infinite centre and finite intrinsic anchor dimension suffice, even when ordinary dimensions are infinite. Central localization preserves the entire intrinsic quotient category.
 
 **Beyond global dimension bounds.** [Finite-data compression](docs/finite-data-compression-2026-10-31.md) passes the scalar identity through eligible simple stages, further Ore-domain localizations, and ultraproducts. It proves ALL anchors in the existing simple Noetherian Nagata differential example, whose coordinate anchor has intrinsic dimension at least omega. It also covers arbitrary-index Weyl algebras and unbounded-dimension Weyl ultraproducts; no global Noetherianity is assumed for these applications.
