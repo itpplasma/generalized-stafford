@@ -1335,3 +1335,84 @@ tasks:
     allowed_files: []
     accept: Scoped proof-audit PASS or exact repairs; only then PR-62 enters the ledger.
     budget: one audit
+  - id: W23-A-inverse-theorem
+    lane: W23-A
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited (W23-A-R1, R2: REPAIR, applied): EQ-13 (C iff N cyclic over the idealizer P_t) and SJ-23 (window covers carry no information about C); no new cell"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Inverse theorem for window covers (structure versus randomness): from a failure of C, every finite window is covered by the X_j; derive rigid structure (pencils, repeated tops) and push it to an R-linear polynomial in t (W22-C Lemma 6.1)."
+    inputs: [lane-W21-E-window-sieve.md, lane-W22-A-bottom-rung.md, lane-W22-C-covering-subrings.md]
+    allowed_files: [docs/lane-W23-A-*.md, research/lane_W23_A_*]
+    accept: A structure theorem for failures pushed to a contradiction with simplicity, or the exact first gap.
+    budget: one distinct mechanism
+  - id: W23-A-R
+    lane: W23-A
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "two scoped audits at dacc3c5 (Sections 0-2; Sections 3-7): both REPAIR, every mathematical statement correct; repairs applied"
+    packet: docs/lane-W23-A-inverse-theorem.md
+    mechanism: "Independent proof-audits of the idealizer theorems and of the finite-geometry and model statements, with exact spot checks in matrix rings and finite fields."
+    inputs: [lane-W23-A-inverse-theorem.md, lane-W21-D-independence.md, lane-W21-E-window-sieve.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then EQ-13 and SJ-23 enter the ledger.
+    budget: one audit
+  - id: W23-B-endomorphism-free-windows
+    lane: W23-B
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited (W23-B-R1, R2: REPAIR, applied): SJ-24 (windows transverse to End_Q, density tending to 1 at w - 1); End_Q = F_p at the CF-42 instance on submodules without finite-length submodules (CF-51 note); the requested endomorphism-free count is not reached"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Calibration near-example: exact window counts where all endomorphism rings are F_p, comparing the generator density with the Euler product and locating what parametrizes the places."
+    inputs: [lane-W21-E-window-sieve.md, lane-W21-C-cf42-quotients.md, lane-W19-E-endomorphisms.md]
+    allowed_files: [docs/lane-W23-B-*.md, research/lane_W23_B_*]
+    accept: An exact count with a stated growth regime at an endomorphism-free module, or the exact obstruction.
+    budget: one distinct mechanism
+  - id: W23-B-R
+    lane: W23-B
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "two scoped audits at 745b533: REPAIR (End_Q clause narrowed; Euler comparison proved for n >= 2 and for n = 1 when |E| <= 2); repairs applied"
+    packet: docs/lane-W23-B-endomorphism-free-windows.md
+    mechanism: "Independent proof-audits of Sections 0-2 and 3 onward, with exact spot checks in T, orbit recomputation in larger torsion groups and a finite-field recount."
+    inputs: [lane-W23-B-endomorphism-free-windows.md, lane-W21-E-window-sieve.md, lane-W19-E-endomorphisms.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then SJ-24 enters the ledger.
+    budget: one audit
+  - id: W23-C-function-field-dichotomy
+    lane: W23-C
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "audited (W23-C-R1: REPAIR, applied; W23-C-R2: PASS): CF-55 (the dichotomy does not close Cell F; bounded colength never occurs) and FA-20 (rigid testbed with D_N = F_p where C holds)"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Structure/rigidity dichotomy through the quotient category: pencils over quotient-category endomorphisms versus bounded colength."
+    inputs: [lane-W19-M-noncentral-merge.md, lane-W19-E-endomorphisms.md, lane-L4c-difference-generic-source.md]
+    allowed_files: [docs/lane-W23-C-*.md, research/lane_W23_C_*]
+    accept: C on one side of a proved dichotomy, or the exact obstruction with a calibration example.
+    budget: one distinct mechanism
+  - id: W23-C-R
+    lane: W23-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "two scoped audits at 38c0320: Theorem 3 PASS (independent implementation of the twisted ring); the rest REPAIR (Remark 2.1 argument made characteristic-free, F_p replaced by Z(R), checker controls fixed); repairs applied"
+    packet: docs/lane-W23-C-function-field-dichotomy.md
+    mechanism: "Independent proof-audits of the dichotomy statements and of the rigid testbed, as for a counterexample candidate."
+    inputs: [lane-W23-C-function-field-dichotomy.md, lane-L4b-rp-critical-anchor.md, lane-L4c-difference-generic-source.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then CF-55 and FA-20 enter the ledger.
+    budget: one audit

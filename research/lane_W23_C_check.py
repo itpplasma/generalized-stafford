@@ -4,12 +4,14 @@
 Ring of Theorem 3: K = F_p(mu1, mu2), C = K[u1^+-1, u2^+-1], T = C[z^+-1; theta]
 with z c = theta(c) z, theta(u_i) = mu_i u_i; alpha(u^x) = u^(Px), alpha(mu^m) =
 mu^(Pm), P = [[2,1],[1,1]]; alpha' = alpha on C and alpha'(z) = lam z with
-lam = 1 + mu1.  The identities below hold over Z[mu^+-1, u^+-1] (no division by
-an integer), hence modulo every prime.
+lam = 1 + mu1.  The identities below are checked in sympy over Q; they involve
+only Z[mu^+-1, u^+-1, lam^-1, alpha^-1(lam)^-1] (no division by an integer),
+hence they hold modulo every prime.
 
 (1) alpha and theta commute on the generators of C.
-(2) alpha' respects z c = theta(c) z and is multiplicative on random elements
-    of T; alpha'^{-1} inverts it.
+(2) Multiplicativity on random elements of T of the coefficient formula
+    alpha'(sum c_i z^i) = sum alpha(c_i) lam^i z^i, which equals
+    sum alpha(c_i) (lam z)^i because theta(lam) = lam; alpha'^{-1} inverts it.
 (3) The right action t.w = alpha'^{-1}(t) on T satisfies (t.w).s = (t alpha'(s)).w.
 (4) Normalization identity used for (B.1'): alpha'(g) lam^{-m} has coefficients
     alpha(c_i) lam^(i-m).
@@ -18,6 +20,8 @@ an integer), hence modulo every prime.
     non-associate, as in L4c Lemma 6.1).
 (6) The ideals I_n = (u1^n - 1, u2^n - 1) of C are alpha- and alpha^{-1}-stable
     for n = 1..4 (Groebner reduction over Q after clearing monomial units).
+(7) Negative control, required to FAIL: with lam = 1 + u1, not fixed by theta,
+    the coefficient formula of (2) is not multiplicative (it is not (lam z)^i).
 """
 import random
 import sympy as sp
@@ -63,8 +67,8 @@ def mul(a, b):
     return out
 
 
-def ap(a):          # alpha'(sum c_i z^i) = sum alpha(c_i) lam^i z^i
-    return {i: alpha(c) * lam**i for i, c in a.items()}
+def ap(a, lm=lam):  # alpha'(sum c_i z^i) = sum alpha(c_i) lm^i z^i
+    return {i: alpha(c) * lm**i for i, c in a.items()}
 
 
 def ap_inv(a):      # alpha'^{-1}(z) = alpha^{-1}(lam)^{-1} z
@@ -94,12 +98,7 @@ for g in (mu1, mu2, u1, u2):
     check(is_zero(alpha(theta(g)) - theta(alpha(g))), f"alpha theta != theta alpha on {g}")
     check(is_zero(alpha_inv(alpha(g)) - g), f"alpha^-1 alpha != id on {g}")
 
-# (2) alpha' is a ring automorphism of T
-z = {1: sp.Integer(1)}
-for c in (u1, u2, mu1, 1 + u1 * mu2):
-    lhs = ap(mul(z, {0: c}))
-    rhs = ap(mul({0: theta(c)}, z))
-    check(eq(lhs, rhs), f"alpha' breaks z c = theta(c) z at c = {c}")
+# (2) the coefficient formula for alpha' is multiplicative and inverted by alpha'^{-1}
 rng = random.Random(23)
 for _ in range(6):
     a, b = rand_T(rng), rand_T(rng)
@@ -137,6 +136,17 @@ for n in range(1, 5):
               u1**n - u2**n, u2**(2 * n) - u1**n]                    # alpha^{-1}, units cleared
     for f in images:
         check(G.reduce(sp.expand(f))[1] == 0, f"I_{n} not stable: {f}")
+
+# (7) negative control: lam = 1 + u1 is not theta-fixed; the formula must fail
+bad = 1 + u1
+neg_rng = random.Random(7)
+neg_failures = 0
+for _ in range(6):
+    a, b = rand_T(neg_rng), rand_T(neg_rng)
+    if not eq(ap(mul(a, b), bad), mul(ap(a, bad), ap(b, bad))):
+        neg_failures += 1
+check(neg_failures > 0, "negative control (lam = 1 + u1) did not fail")
+print(f"negative control: {neg_failures} of 6 products not multiplicative (expected > 0)")
 
 print(f"{checks} checks, {len(fails)} failures")
 for f in fails:

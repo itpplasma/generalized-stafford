@@ -7,11 +7,12 @@ Pure Python, exact arithmetic over prime fields and small extensions, well under
 minute. The checks are finite instances of statements proved in the note; they
 prove no quantified statement.
 
-A. Lemma 3.1 (covers by q + 1 subspaces): for (q, d) in a declared range, every
-   cover of F_q^d by q + 1 proper subspaces is a pencil (pairwise distinct
-   hyperplanes with one common intersection of codimension two); F_q^d is never a
-   union of q proper subspaces; weights of pencils and of line partitions
-   (Remark 3.3).
+A. Lemma 3.1 (covers by q + 1 subspaces): for prime q and (q, d) in a declared
+   range, every cover of F_q^d by q + 1 distinct nonzero proper subspaces is a pencil
+   (pairwise distinct hyperplanes with one common intersection of codimension two);
+   F_q^d is never a union of q distinct nonzero proper subspaces; weights of pencils
+   and of line partitions (Remark 3.3). Covers with repeated or zero members are not
+   enumerated (they reduce to covers with fewer members).
 
 B. Lemma 3.2 (rank-one spaces): every subspace of F_q^2 (x) F_q^m all of whose
    elements have rank <= 1 lies in F_q^2 (x) u or in v (x) F_q^m.
@@ -26,7 +27,7 @@ D. Proposition 5.1 (private places in the covering model): for windows W of
    constants inside F_{p^k}, the places m_a met by W are a = f^(p-1), one per line,
    W cap X_a = F_p f, and the first moment equals |W| - 1.
 
-E. Remark 5.4 (orientation model): the ideal (2, 1 + sqrt(-5)) of Z[sqrt(-5)] has
+E. Remark 2.5 (orientation model): the ideal (2, 1 + sqrt(-5)) of Z[sqrt(-5)] has
    index 2, and 2 is not a norm a^2 + 5 b^2.
 """
 import itertools
