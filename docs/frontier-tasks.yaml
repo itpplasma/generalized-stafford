@@ -1144,7 +1144,8 @@ tasks:
     rung: G2
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: "audited (W22-A-R: all scopes PASS, wording and statement-scope repairs applied): SJ-19, SJ-20, EQ-12 updated; Winf neither proved nor refuted; first gap: a contradiction from C_m acting injectively on N"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-G2
     mechanism: The universal eigen-place; a failure of Winf (EQ-12) is a simple module S and a vector s_0 to which every nonzero element n of N is sent by a homomorphism from nR; show this compatible system contradictory in a simple right Noetherian ring, or find the ring structure that makes it consistent. Equal weight on proof and refutation.
@@ -1209,3 +1210,16 @@ tasks:
     allowed_files: []
     accept: Scoped proof-audit PASS or exact repairs; only then PR-60 enters the ledger.
     budget: one audit per load-bearing scope
+  - id: W22-A-R
+    lane: W22-A
+    rung: G2
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "all four scopes PASS with no invalid implication; brute force over nine finite rings and 179 modules for the any-ring statements; wording and three statement-scope repairs applied"
+    packet: docs/lane-W22-A-bottom-rung.md
+    mechanism: Independent proof-audit at commit 724c064 with an independent faithful model of A_1, an implementation of the ring of W21-F Remark 3.6, and brute force over finite rings.
+    inputs: [lane-W22-A-bottom-rung.md, lane-W21-F-weakest-toy.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then SJ-19 and SJ-20 enter the ledger.
+    budget: one audit

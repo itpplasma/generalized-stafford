@@ -1,7 +1,9 @@
 # Lane W22-A: the statement Winf and the universal eigen-place
 
-Lane W22-A (wave 22), mode DISCOVER with a falsifier duty, 11 November 2026. NOT
-AUDITED, not formalized, no novelty or priority claim. Proved here (written proofs):
+Lane W22-A (wave 22), mode DISCOVER with a falsifier duty, 11 November 2026.
+Independent proof-audit at 724c064 (task W22-A-R): all four scopes PASS, no invalid
+implication; wording and three statement-scope repairs applied. Not formalized, no
+novelty or priority claim. Proved here (written proofs):
 the forms and idealizer structure of a failure of `Winf` (Sections 2, 3), unbounded
 tops in a failure over any simple non-Artinian ring (Theorem 4.1) and its orbit form
 with the finite-colength corollary (Theorem 7.1, Corollary 7.2), the dense orbit in a
@@ -10,7 +12,9 @@ worked examples (Section 6). `Winf` is neither proved nor refuted for the standi
 class; the first unproved implication is stated in Section 7.5.
 
 Cited repository results: [W21-F] = [lane W21-F](lane-W21-F-weakest-toy.md) facts (N1),
-(N4), Proposition 3.4 and Remark 3.6.
+(N4), Propositions 3.4 and 3.5, and Remark 3.6. The statements W(I) and W0(N) used in
+Section 6.1 are defined there: W(I) asks for a nonzero `n` with `ann(n) + I = R`, W0(N)
+for two nonzero elements of `N` with comaximal annihilators.
 
 ## 0. Results
 
@@ -44,8 +48,8 @@ ideal `I = ann(m_0)` and every principal left ideal `Rr`, `r` outside `m`, satis
 `I ∩ Rr = Ir`.
 
 (E) **Two worked examples (Section 6).** In `A_2` at `x_1` the Weyl relation itself is
-the obstruction to an eigen-place, and the conclusion of Theorem 4.1 holds for many
-simple modules although `Winf` holds. In the ring of [W21-F] Remark 3.6, which is
+the obstruction to an eigen-place, and the module-level conclusion of Theorem 4.1
+(Section 0(B)) holds for many simple modules although `Winf` holds. In the ring of [W21-F] Remark 3.6, which is
 neither simple nor right Noetherian, `Winf` holds for `N` and fails for every proper
 nonzero submodule `Y = fO`; there `a_Y = uB' + f^(p-1)B'` is a two-sided ideal of
 finite colength that is not the annihilator of an element and not idempotent, and the
@@ -57,8 +61,8 @@ hence in a simple non-Artinian ring every right ideal of finite colength contain
 product of elements outside any given maximal right ideal (Corollary 7.2). In the
 standing class the orbit `m_0 C_m` meets every nonzero submodule of `N`, and a failure
 at `m` says exactly that no orbit `n C_m`, `n != 0`, reaches `0` (Proposition 7.3).
-Bounded generation, the finite length of `R/a` and the projectivity of `R` over `P`
-yield no contradiction on their own (Section 7.4).
+For bounded generation, the finite length of `R/a` and the projectivity of `R` over
+`P`, the direct arguments give no contradiction (Section 7.4).
 
 ## 1. Conventions and notation
 
@@ -106,7 +110,8 @@ ideal.
    a surjection `nR -> X` with kernel `na`; and `Ra = R`, `a^2 = a`, `P != R`.
 
 *Proof.* (1) If `n lambda s = 0` then `lambda s` kills `n`. (2) (i) and (ii) say the
-same; (i) and (v) are equivalent by [W21-F] Proposition 3.4(2). (i) to (iv): if
+same; (i) and (v) are equivalent because a homomorphism `nR -> S` with `n -> s_0`
+exists iff `ann(n)` lies in `m = ann(s_0)`. (i) to (iv): if
 `n = n x mu`, put `n' = nx`; then `n' != 0` and `n'(1 - mu x) = 0`, so `1 - mu x` is in
 `Z(N)`, hence in `m`, and `1` is in `m`. (iv) to (iii): take `x = 1`. (iii) to (i): if
 `nc = 0` with `n != 0` and `c` outside `m`, write `1 = cr + mu`; then `n = n mu`.
@@ -330,7 +335,8 @@ modulo `I`, and `x_1` lies in `I`, which lies in every maximal right ideal over 
 So no maximal right ideal carries an eigen-place, and the reason is the relation
 `d_1 x_1 - x_1 d_1 = 1` itself. With the opposite convention `x_1 d_1 - d_1 x_1 = 1` the
 same computation gives `m_0 = m_0 (-d_1) x_1` and `ann(m_0 d_1)` contains
-`1 + x_1 d_1`. (Checked symbolically in `research/lane_W22_A_check.py`.)
+`1 + x_1 d_1`. (The convention `d_1 x_1 - x_1 d_1 = 1` is checked symbolically in
+`research/lane_W22_A_check.py`; the opposite convention was checked by the audit.)
 
 *Unbounded tops without a failure.* Let `T` be a simple right `B`-module and
 `S = L ⊗ T`. By the argument above (with `T` in place of `B`), `S` is a simple
@@ -343,8 +349,8 @@ same computation gives `m_0 = m_0 (-d_1) x_1` and `ann(m_0 d_1)` contains
 For every `k` choose `t_1, ..., t_k` in `T`, linearly independent over `End_B(T)`
 (Lemma 4.0(2) for `A_1`, with `r = 1`); then `B -> T^k`, `1 -> (t_1, ..., t_k)`, is onto
 by Lemma 4.0(1), and tensoring with `L` gives a surjection `L ⊗ bB -> S^k`. So the
-conclusion of Theorem 4.1 holds in `A_2` at `x_1` for every simple module of the form
-`L ⊗ T`, although `Winf(N)` holds, and the hypothesis of Corollary 4.2 fails for these
+module-level conclusion of Theorem 4.1 holds in `A_2` at `x_1` for every simple module of
+the form `L ⊗ T`, although `Winf(N)` holds, and the hypothesis of Corollary 4.2 fails for these
 `S`.
 
 ### 6.2 The ring of [W21-F] Remark 3.6
@@ -454,13 +460,13 @@ simplicity enters.
 its own.
 
 - *Number of generators.* Quotients of cyclic modules are cyclic, and `S^k` is cyclic
-  for every `k` (Lemma 4.0). The conclusion of Theorem 4.1 holds in `A_2` at `x_1`
-  for every simple module `L ⊗ T` (Section 6.1), where `Winf` holds.
+  for every `k` (Lemma 4.0). The module-level conclusion of Theorem 4.1 holds in
+  `A_2` at `x_1` for every simple module `L ⊗ T` (Section 6.1), where `Winf` holds.
 - *Finite length of `X = R/a`.* In a failure each homomorphism `yr -> s_0 lambda_j r` of
   Theorem 4.1 is the restriction of `beta_(n_j)` followed by `X -> S`,
   `x_0 -> s_0`, so the surjection `yR -> S^(k+1)` factors through the submodule of
   `X^(k+1)` generated by `(x_0 lambda_1, ..., x_0 lambda_(k+1))`, and `X^(k+1)` has
-  length `(k+1)` times that of `X`. There is no conflict. The one interaction found is
+  length `(k+1)` times that of `X`. The direct argument gives no conflict. The one interaction found is
   with `P`: a `lambda` in `P` has `s_0 lambda` in `Omega`, so at most
   `dim_E Omega <= length(X)` of the independent vectors `s_0 lambda_j` come from
   elements of `P`, and for large `k` the products `lambda_j` leave `P`.
@@ -478,8 +484,8 @@ its own.
 condition `(R \ I)(R \ m) ⊆ R \ I`: `ur` in `I` and `r` outside `m` force `u` in `I`
 (Proposition 2.1(2) with `ann(m_0 u) = (I : u)`). The tools of this note turn a
 failure into contradiction only when some cyclic submodule has bounded multiplicity of
-`S` (Corollaries 4.2, 7.2), and in natural 1-critical modules the multiplicities are
-unbounded (Section 6.1). The first unproved implication is:
+`S` (Corollaries 4.2, 7.2), and in the 1-critical module of Section 6.1 the
+multiplicities are unbounded. The first unproved implication is:
 
 > Let `R` be simple and right Noetherian, `N = m_0 R` cyclic, 1-critical and
 > Goldie-torsion, and `m` a maximal right ideal. If the orbit `n C_m` avoids `0` for
@@ -493,7 +499,8 @@ every `(I : u)`, `u` outside `I`, is maximal among the right ideals avoiding `C_
 A stronger statement that would suffice, and that is the natural target of the orbit
 mechanism, is `Worb(N)`: for every maximal right ideal `m`, `C_m` meets `I`. It holds
 in `A_2` at `x_1`: for `m` containing `I`, `d_1` and `1 - x_1 d_1` lie outside `m`
-(otherwise `1 = d_1 x_1 - x_1 d_1` lies in `m`) and `d_1 (1 - x_1 d_1) = -x_1 d_1^2`
+(for `d_1`: otherwise `1 = d_1 x_1 - x_1 d_1` lies in `m`; for `1 - x_1 d_1`: `x_1 d_1`
+lies in `I`, which lies in `m`) and `d_1 (1 - x_1 d_1) = -x_1 d_1^2`
 lies in `I`; for other `m` an element of `I` outside `m` suffices. `Worb` implies
 `Winf`; the converse is not known.
 
