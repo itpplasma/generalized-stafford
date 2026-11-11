@@ -153,7 +153,9 @@ module has length two for every p (PR-59). The three classes above keep their
 other members. In the class of w + t anchors of CF-46 the named anchor
 w - 1 + (1 - u1) z is settled (PR-60); its other named member w + t',
 whose chart-C1 module has a one-dimensional quotient, is settled by peeling
-(length two, PR-61); the class as a whole is not.
+(length two, PR-61). On the whole class a resonance test settles S
+outside a resonant sub-class U_res and on an infinite family inside it
+(PR-62); the rest of U_res is open.
 
 **P-Dω (transfinite, infinite centre).** First gap: colon transversality with the
 corrected quantifier (DI-27): for gamma-critical R/I and every source with residual
@@ -200,6 +202,7 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Unit-end anchors of w-length >= 2 | DISCOVER | The CF-42 instance is settled (PR-59). Apply the same test (K-form at infinity, and at 0 where needed, plus the coefficient recursion) to the remaining unit-end anchors of w-length >= 2 with irreducible generic fibre, and find one whose chart module has infinite length |
 | Covering-model falsifier | FALSIFY | FA-19 is impossible over the algebraic closure of F_p (BD-21); it remains only for transcendental coefficients, where a candidate must not be finitely generated. Low priority unless a construction of a simple subring of K[u^±; Frobenius] containing u - 1 with no subfield beyond F_p appears |
 | Bottom rung | DISCOVER | Winf at a cyclic 1-critical module (EQ-12). A failure at m means no product of elements outside m kills a nonzero element of N, forces unbounded multiplicities of R/m in the tops of cyclic submodules, and makes every annihilator maximal among right ideals avoiding those products (SJ-19); bounded tops cannot give the contradiction (SJ-20). The one-sided prime ideal principle adds nothing (SJ-21); a simple non-division subring with a simple submodule in N gives the rung (SJ-22). Next: in prime characteristic with finite centre, decide whether every 1-critical Goldie-torsion R/I has a simple non-Artinian subring A with A/(I ∩ A) of finite length, or find a ring where it fails |
+| Resonant sub-class U_res | DISCOVER | Finite length of the chart-C1 module on U_res (PR-62): bound the tau-periodic part of the initial forms along a peeling chain, possibly by an asymptotic contraction lemma plus exact certificates for short chains; or find an anchor of U with infinite length |
 | Lang descent at finite endomorphism rings | DISCOVER | Compute the window groups (CF-32) at a 1-critical module whose endomorphism ring is F_p (CF-16 testbed, or a 1-critical subquotient at the CF-42 instance, End = F_p by CF-51): an open orbit meeting the geometric generators gives the generator over F_q by Lang's theorem |
 | Window count without endomorphisms | FALSIFY | First moment (SJ-18) on windows of a 1-critical subquotient whose endomorphism rings are all F_p, where the windows of W21-E are not available |
 | Multiplicative input | DISCOVER | An argument at a scalar-place 1-critical module that uses an input BD-20 does not cover (a non-full difference of tails, or ACC on right ideals of the ring), for instance a multiplicative covering lemma for the products Ra (CF-54) |

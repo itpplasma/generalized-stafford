@@ -1,8 +1,11 @@
 # W22-G: submodules of chart modules are chart modules, a resonance criterion on the class U, and a family of length two
 
-Task W22-G, mode DISCOVER (with falsifier duty), 11 November 2026, packet P-C1. Worker note, no independent
-review, not formalized, no novelty or priority claim. Checker: `python3 -I research/lane_W22_G_check.py`
-(exact identities of the family and of Example 5.1 over `Z` for six matrices `P`, and the sets of
+Task W22-G, mode DISCOVER (with falsifier duty), 11 November 2026, packet P-C1. Independent proof-audit at
+db06db6 (task W22-G-R): Scopes 1-3 PASS, no invalid implication; wording repairs to the checker
+description and Section 6 applied. Every statement "S holds" rests on the imported finite-length transfer
+(I5) at its recorded PR-7 review level. Not formalized, no novelty or priority claim. Checker: `python3 -I research/lane_W22_G_check.py`
+(exact identities of the family and of Example 5.1 over `Z` for six matrices `P`, all with `ρ > 0`; the
+case `ρ < 0` is not machine-checked here, only by the audit's own code, and the sets of
 Theorem 3 for the anchors treated; ALL PASS; it does not verify the written proofs).
 
 **Question.** For an anchor `d = w + t` of the class `𝒰` (W16: `t in T` not `z`-free, extreme
@@ -357,7 +360,7 @@ holds at `d` by (I5). ∎
 
 The peeling replaced the resonant root `-mu_1` of the `-ξ` part (valuation `-1`) by the root
 `-mu_1^2 mu_2^{-1}` (valuation `-(1 + ρ)`), whose value `1 + ρ` no longer pairs with `a = -1` to a sum
-`<= 0`. Pushing a resonant root along `λ ↦ mu^{x}σ^{-1}(λ)` until it leaves the admissible window is the mechanism behind every terminating case known so far (Section 6).
+`<= 0`. Pushing a resonant root along `λ ↦ mu^{x}σ^{-1}(λ)` until it leaves the admissible window is the mechanism behind the two terminating resonant cases worked out here (Section 6).
 
 ## 6. The open resonant sub-class and the obstruction to a uniform proof
 
@@ -365,10 +368,7 @@ The peeling replaced the resonant root `-mu_1` of the `-ξ` part (valuation `-1`
 `b in 𝒜_{-ξ}(t)` satisfy `a + b <= 0`. By Corollary 3.1, S holds on `𝒰 \ 𝒰_res` for every prime and every
 hyperbolic `P`. On `𝒰_res`, finite length of `M_1` is decided here only for the family of Theorem 4 and for
 Example 5.1. Membership in `𝒰_res` is a necessary condition for a finite-dimensional quotient, not a
-sufficient one. *Control (not persisted):* for `P = [[2,1],[1,1]]`, among the 52500 anchors
-`w + u^{x_1}(α_1 + β_1 z) + u^{x_2}(α_2 + β_2 z)` with `x_1 != x_2` in
-`{0, ±e_1, ±e_2, e_1 ± e_2}` and `α_i, β_i in ±mu^m`, `m in {0, ±e_1, ±e_2}` (all in `𝒰`), 20580 lie in
-`𝒰_res`. So the open sub-class is not small.
+sufficient one.
 
 **Proposition 6.1 (initial forms under peeling, `ε = +1`).** Let `ε = +1`, `ξ' in {ξ, -ξ}`, and
 `t, h, t̂ in A_T \ {0}` with `t α^{-1}(h) = h t̂`. For `s = Σ_l s_l z^l in A_T \ {0}` let
@@ -403,19 +403,19 @@ the root `1` becomes `mu^{-q}`; in Example 5.1 (`H = z + mu_1`, `y = 0`, `x = e_
 **The obstruction.** (6.1) does not bound `ℓ_z(H) = ℓ_z(in(h))`, and hence does not bound the dimension of
 a finite-dimensional quotient. If the multiset `D_H` is `τ`-invariant, for instance `x = 0`, `y = 0` and
 `H` with roots in the algebraic closure of `F_p` (on which `σ̃` can be taken trivial), then
-`τ(D_H) = D_H` and `ĝ = g`: the peeling leaves the initial data on that side unchanged. Such factors sit
-exactly at the fixed valuation `ν*`, i.e. at the non-resonant value `A_{ξ'}` of Theorem 3. It is the
+`τ(D_H) = D_H` and `ĝ = g` up to a scalar in `K^×`: the peeling leaves the initial data on that side unchanged. Such factors sit
+exactly at the fixed valuation `ν* = -A_{ξ'}`, i.e. at the non-resonant order `A_{ξ'}` of Theorem 3. It is the
 phenomenon recorded in ledger row CF-38 for `d = 1 + w + z`, and in `R_P` it can be seen directly: here
 `t = 1 + z`, `X(t) = {0}`, `wd(t) = 0` and `A_ξ + A_{-ξ} = 0`, so Theorem 3(ii) fails exactly there; for
-every `n`, the field `L_1 ⊗_{F_p} F_{p^n}` (of degree `n` over `L_1`, since `F_p` is algebraically closed in
+every `n >= 2`, the field `L_1 ⊗_{F_p} F_{p^n}` (of degree `n` over `L_1`, since `F_p` is algebraically closed in
 `L_1`) with `Z = κθ^{-1}`, `W = -(1 + κ)α^{-1}` (`θ^{-1}`, `α^{-1}` acting on the first factor) and `κ`
-a generator of the field `F_{p^n}` is an `A`-module (`ZW = WZ` because `κ` is fixed), `1·d = 1 - (1 + κ) + κ = 0`,
+a generator of the field `F_{p^n}`, so that `κ` lies outside `{0, -1}`, is an `A`-module (`ZW = WZ` because `κ` is fixed), `1·d = 1 - (1 + κ) + κ = 0`,
 and `1·A` contains `Z^l(1) = κ^l`, which span `F_{p^n}` over `F_p`. So `M_1(1 + w + z)` has quotients of
 every dimension and infinite length (Corollary 1.1). That anchor is not in `𝒰` (its top coefficient `1`
 is a monomial). On `𝒰`, Theorem 3(ii) forces at least one resonant side
-for every finite-dimensional quotient, but the other side may be of type A, where Theorem 3 constrains the
-order of the generator and nothing else. A proof of finite length on `𝒰_res` therefore needs a bound on the
-`τ`-periodic part of the initial forms of the peelings `h` on an A-type side, together with control of the
+for every finite-dimensional quotient, but the other side may fall under Case A of the proof of Theorem 3, where Theorem 3 constrains the
+order of the generator and nothing else. A proof of finite length on `𝒰_res` along this route needs a bound on the
+`τ`-periodic part (roots fixed by a power of `τ`) of the initial forms of the peelings `h` on a side in Case A, together with control of the
 resonant side over a whole peeling chain; neither is supplied here.
 
 **Status of S on `𝒰`.** S holds on `𝒰 \ 𝒰_res` (Corollary 3.1), for the family `w + t_q` (Theorem 4), at
@@ -435,7 +435,8 @@ of `V` on random pairs of group elements, `(z + mu_1)(w + t̂) = d(z + mu_1mu_2^
 `u_1^{-1}·(z + mu_1) = 0`; (D) the sets `𝒜_{±ξ}` of Theorem 3 in floating point from Newton polygons, with
 formula (i) compared to a direct computation of `t α^{-1}(t)` over `Z`: `d_*` and `w - 1 + (u_1 + u_2^{-1})z`
 non-resonant for all six `P`, `t'` resonant with the admissible pair `(0, -1)`, `d̂_q` non-resonant for all
-thirty pairs `(P, q)`, Example 5.1 resonant with the single pair `(-1, 1)`, its kernel `t̂` non-resonant.
+thirty pairs `(P, q)`, Example 5.1 resonant with an admissible pair (the checker asserts only that one exists; the audit
+confirmed that `(-1, 1)` is the only one), its kernel `t̂` non-resonant.
 It does not verify Proposition 1, Lemma 2, Theorem 3 or Proposition 6.1; those rest on the written proofs.
 
 **Non-claims.**

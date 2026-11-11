@@ -1286,7 +1286,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: "audited (W22-G-R: Scopes 1-3 PASS, wording repairs applied): PR-62; S on the non-resonant part of U, on an infinite resonant family and one further anchor; U_res open"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: "Peel, then canonical orders, on the whole class U of CF-46: derive the resonance conditions on the extreme coefficients of t under which a finite-dimensional module has a nonzero solution of v·(w + t) = 0, peel the resulting quotients, and prove finite length of the chart-C1 module, or isolate the sub-class where it fails and decide S there."
@@ -1320,4 +1321,17 @@ tasks:
     inputs: [lane-W22-F-lang-descent.md, lane-W4-B-galois-descent.md, lane-W21-E-window-sieve.md]
     allowed_files: []
     accept: Scoped proof-audit PASS or exact repairs; only then CF-32 changes status.
+    budget: one audit
+  - id: W22-G-R
+    lane: W22-G
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "Scopes 1-3 PASS, Scope 4 REPAIR (checker description, an unpersisted count dropped, wording in Section 6); all applied"
+    packet: docs/lane-W22-G-class-U.md
+    mechanism: Independent proof-audit at commit db06db6 with an independent implementation for seven matrices of both eigenvalue signs and an adversarial search with positive controls.
+    inputs: [lane-W22-G-class-U.md, lane-W22-B-w-plus-t-anchors.md, lane-W22-D-w-plus-t-prime.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then PR-62 enters the ledger.
     budget: one audit
