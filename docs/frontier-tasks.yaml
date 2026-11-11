@@ -1174,7 +1174,8 @@ tasks:
     rung: G3
     mode: FALSIFY
     role: falsifier
-    status: running
+    status: done
+    outcome: "audited (W22-C-R: Sections 2-5 PASS, Section 6 and summary REPAIR applied): BD-21; FA-19 impossible over the algebraic closure of F_p, open for transcendental coefficients"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-S
     mechanism: Subrings of the covering model of BD-20 maximal among those avoiding the point ideals m_a B; decide FA-19 (a simple right Noetherian subring containing u - z that meets (u-1)B), or extract the exact reason it is impossible as a lemma about simple rings.
@@ -1222,4 +1223,31 @@ tasks:
     inputs: [lane-W22-A-bottom-rung.md, lane-W21-F-weakest-toy.md]
     allowed_files: []
     accept: Scoped proof-audit PASS or exact repairs; only then SJ-19 and SJ-20 enter the ledger.
+    budget: one audit
+  - id: W22-E-monoid-avoidance
+    lane: W22-E
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-G2
+    mechanism: "Maximal right ideals disjoint from a monoid; in a failure of Winf every colon right ideal (I : u) is maximal among right ideals disjoint from the monoid C_m of products of elements outside m; combine with ACC, the left form and Reyes's one-sided prime ideal principle, or construct a failure in a simple right Noetherian ring that is not left Noetherian."
+    inputs: [lane-W22-A-bottom-rung.md, lane-W21-F-weakest-toy.md, hereditary-monoform-obstruction-2026-10-31.md]
+    allowed_files: [docs/lane-W22-E-*.md, research/lane_W22_E_*]
+    accept: A universal proof of Winf, or an explicit simple right Noetherian ring with a failure and every hypothesis proved, or a proved necessary condition excluding a named class.
+    reject: Infinite centre, central pencils or testbed structure in a universal proof; a failed construction presented as impossibility.
+    budget: one distinct mechanism
+  - id: W22-C-R
+    lane: W22-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "Scopes 1-3 PASS, Scope 4 REPAIR (missing hypothesis t in R in Corollary 6.2, overstated interpretation, p >= 3 in the summary); all applied"
+    packet: docs/lane-W22-C-covering-subrings.md
+    mechanism: Independent proof-audit at commit 9f24967 with an independent implementation of the model over finite fields and exact centralizer computations on windows.
+    inputs: [lane-W22-C-covering-subrings.md, lane-W21-D-independence.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then BD-21 enters the ledger and FA-19 is updated.
     budget: one audit
