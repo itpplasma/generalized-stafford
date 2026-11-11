@@ -9,6 +9,10 @@ sharpness) PASS. REPAIR applied below: the Cor 2.2 parenthetical now requires k 
 algebraically closed with dim_k R countable (Lemma 1.3 alone gives E_S algebraic, not finite).
 Lemma 2.0 is the classical Neumann covering fact (no novelty). Examples 1.5/1.6 refute methods,
 not S. Checker: `python3 -I research/lane_W12_B_check.py` (16 assertions, §3 only).
+Correction of 11 November 2026 (found by the audit W21-E-R of lane W21-E): the remark after
+Proposition 1.2 asserted that dim_{E_S} Hom(M,S) is always finite, which is false; the remark, the
+last clause of Lemma 1.3, the parenthetical of Corollary 2.2 and the Control paragraph are corrected.
+Proposition 1.2, Theorem 2.1, Proposition 3.1 and Example 3.2 are unaffected.
 
 ---
 
@@ -137,12 +141,14 @@ of Λ_c has rank < N. This is the common zero set of the N×N minors (all of W i
 dim V < N), and it is stable under k^×. If H = E_S φ_0, every nonzero φ is eφ_0 with
 e in E_S invertible, so ker φ = ker φ_0. ∎
 
-Remark. m_S := dim_{E_S} Hom(M,S) is always finite, since M/rad_S M ↪ S^{m_S} is a
-Noetherian semisimple module. So dim_k H < ∞ iff dim_k E_S < ∞.
+Remark. m_S := dim_{E_S} Hom(M,S) can be infinite although M is Noetherian: M/rad_S M embeds
+in a product of copies of S, not in a finite direct sum ([W19-M](lane-W19-M-noncentral-merge.md)
+Proposition 3.2(i); [W21-E](lane-W21-E-window-sieve.md) Lemma 3.2(e)). So dim_k H < ∞ iff both
+dim_k E_S < ∞ and m_S < ∞. For a 1-critical M, m_S < ∞ iff rad_S M != 0.
 
 **Lemma 1.3 (Amitsur-type, self-contained).** If k is uncountable and dim_k R is
 countable, then every E_S is algebraic over k. If k is moreover algebraically closed,
-then E_S = k, and every B_S(W) is closed by Prop 1.2.
+then E_S = k, and B_S(W) is closed by Prop 1.2 for every S with dim_{E_S} Hom(M,S) finite.
 
 *Proof.* S = sR is a quotient of R, so dim_k S is countable. The map E_S → S, e ↦ e(s),
 is injective because S is simple, so dim_k E_S is countable. If e in E_S were
@@ -253,14 +259,14 @@ by x̄ + W) holds with fewer than |k| affine subspaces, for finite k as well.
 **Corollary 2.2 (uncountable centre).** Let k be uncountable and W ⊆ Mt generating. If
 B(W) ⊆ ∪_{j in J} Z_j with J countable and each Z_j a proper Zariski-closed subset, then
 S holds at (M,t). In particular, S holds if M has only countably many simple quotient
-types S, each with dim_k Hom(M,S) < ∞ (automatic when k is uncountable and algebraically closed and dim_k R is countable: then Lemma 1.3 gives E_S = k; slice argument: for each of the countably many f_j only finitely many c make f_j(·,c) vanish identically), and some single
+types S, each with dim_k Hom(M,S) < ∞ (when k is uncountable and algebraically closed and dim_k R is countable, Lemma 1.3 gives E_S = k, so the condition becomes dim_{E_S} Hom(M,S) < ∞, which is not automatic; slice argument: for each of the countably many f_j only finitely many c make f_j(·,c) vanish identically), and some single
 generating W ⊆ Mt satisfies B_S(W) != W for every type S.
 
 *Proof.* k^n over uncountable k is not a countable union of proper hypersurfaces: by
 induction on n, a line avoiding containment in each meets each in finitely many points.
 Prop 1.2 makes each B_S(W) closed. ∎
 
-*Control.* With finitely many types the uniform W exists. For each type pick w_S in Mt
+*Control.* With finitely many types, each with m_S finite, the uniform W exists. For each type pick w_S in Mt
 mapping to an E_S-independent m_S-tuple in (St)^{m_S}, which is possible by Lemma 0.1(iii)
 and density. Add these to W. That case is the semilocal head, already covered by PR-9
 for any centre. So Cor 2.2 is new only for infinitely many types, and there its

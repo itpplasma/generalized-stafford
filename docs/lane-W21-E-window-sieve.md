@@ -1,10 +1,10 @@
 # Lane W21-E: a first-moment sieve over finite windows, and its exact place count at the anchor w - 1 of R_P
 
-Lane W21-E (wave 21, Cell F), mode DISCOVER, 11 November 2026. Written proofs with one
-independent model read of the first version (reader pass and proof check; verdict
-REPAIR: Remark 2.2(d) was false as stated, the sharpness claim after Corollary 2.6 was
-not well posed, the other repairs were textual; all repairs are applied, the repaired
-text is not re-audited). Not formalized, no novelty or priority claim. Mechanism:
+Lane W21-E (wave 21, Cell F), mode DISCOVER, 11 November 2026. Written proofs. Independent
+proof-audit at 036578d (task W21-E-R): Section 2 REPAIR (every proof valid; the
+comparison with [W12-B] Proposition 3.1 was wrong and is corrected; wording), Sections
+3-4 PASS with an independent count of generators in 148 windows; all repairs applied.
+Not formalized, no novelty or priority claim. Mechanism:
 counting generators inside a finite-dimensional window, with every maximal submodule
 weighted by its codimension in the window. Exact checker:
 `python3 -I research/lane_W21_E_check.py`.
@@ -28,12 +28,13 @@ given. Terms are defined in Section 1. The note proves:
 number of nonzero `w` in `W` with `wA != N` is at most `sum_j (|W ∩ X_j| - 1)`, the sum
 over the maximal submodules `N_j` of `N`, with `X_j = {y : yA ⊆ N_j}`. If the sum is
 smaller than `|W| - 1`, then `W` contains `h` with `hA = N`. The sum is the number of
-pairs (nonzero element `w` of `W`, maximal submodule containing `wA`). It contains the
-bound of [W12-B] Proposition 3.1 (at most `q` maximal submodules meeting a generating
-window; ledger CF-43, SJ-15) and is sharp on the example that makes that bound sharp.
+pairs (nonzero element `w` of `W`, maximal submodule containing `wA`). It counts maximal
+submodules, whereas [W12-B] Proposition 3.1 (ledger CF-43, SJ-15) counts the distinct
+proper subspaces they cut out of the window; neither bound contains the other (Remark
+2.2(d)). It is sharp on the example that makes that bound sharp.
 
-(B) **What the criterion does not give (Proposition 2.4, Lemma 2.5, Section 5).** A
-window satisfying the criterion exists if and only if C holds at `(N, A)`: a
+(B) **What the criterion does not give (Proposition 2.4, Lemma 2.5, Section 5).** Let
+the centre contain a finite field `F`. An `F`-window satisfying the criterion exists if and only if C holds at `(N, A)`: a
 one-dimensional window spanned by a generator satisfies it. For `R` simple and right
 Noetherian, `N` Goldie-torsion and `A != 0`, escape makes the rank of a growing window
 unbounded at each single maximal submodule, but gives no bound for the sum over all
@@ -45,7 +46,7 @@ and rank at least `rho m` in `W`, then `rho > eta` and `c < q^{rho - eta} - 1` g
 criterion. An affine variant restricts the sum to the maximal submodules of one
 quotient of `N`, at the price of a common annihilator for the window.
 
-(D) **Exact test at `R_P`, anchor `w - 1` (Theorem 4.1).** For a nonzero tail `t` in
+(D) **Exact test at the anchor `w - 1` of `R_P`, for the windows `W_{n,B}` (Theorem 4.1).** For a nonzero tail `t` in
 `C_0 = F_p[u_1^{±1}, u_2^{±1}]` and the windows `W_{n,B}` spanned by the `z^i u^b`
 (`i < n`, `b` in a finite set `B` of `Delta` exponents), every maximal submodule
 meeting the window, its rank and the whole sum are computed, and the elements `h` of
@@ -55,8 +56,8 @@ exactly `Delta m`; the others meet the window only in elements with a single pow
 `z`. For `Delta = 1`, `n = 2` and a tail lying in exactly one maximal `alpha`-stable
 ideal of `C_0` (Section 3), the window is covered exactly once by `p + 1` maximal
 submodules of rank one. For `Delta >= 2` the criterion holds for all large `n`, and the
-proportion of generators tends to `(1 - p^{1-Delta})/(1 - p^{-Delta})`. So in `R_P`,
-whose centre is `F_p`, the condition of (C) is met with rank rate `Delta >= 2` above
+proportion of generators tends to `(1 - p^{1-Delta})/(1 - p^{-Delta})`. So at the anchor
+`w - 1` of `R_P` (centre `F_p`), for these windows, the condition of (C) is met with rank rate `Delta >= 2` above
 the entropy bound `1`, it fails when the two are equal, and the generators found
 involve no scalar from the field `K`.
 
@@ -144,9 +145,16 @@ is infinite and Theorem 2.1(3) is void on every window containing `w`.
 3.2(e)); then the places with quotient isomorphic to `S` are infinite in number.
 (d) If at most `q` places meet an `F`-window `W` and none of the `X_j` contains `W`,
 every rank is at least one and the first moment is at most
-`q(q^{d-1} - 1) < q^d - 1`. This is [W12-B] Proposition 3.1, where `A = R` and `W`
-generates `N`, so that no place contains `W`. Theorem 2.1 is stronger when the ranks
-exceed one (Theorem 4.1(g)).
+`q(q^{d-1} - 1) < q^d - 1`. This is the special case of [W12-B] Proposition 3.1 (where `A = R` and `W`
+generates `N`, so that no place contains `W`) in which the bound `q` is on the number
+of places. That proposition bounds the number of distinct proper subspaces `W ∩ X_j`,
+and several places can cut out the same subspace: in `R_P` at `w - 1` with `p = 2`,
+`t = 1` and `W = F_2 + F_2 u_1^3`, three places meet `W`, all in the line
+`F_2(1 + u_1^3)`, so the first moment is `3 = |W| - 1` and the criterion fails although
+one proper subspace covers the bad set and `1` generates. Summing in Theorem 2.1 over
+the distinct nonzero subgroups `W ∩ X_j` instead of the places (same proof) gives a
+bound that contains both. Where the ranks exceed one, Theorem 2.1 can succeed with
+more than `q` places (Theorem 4.1(g)).
 
 **Example 2.3 (sharpness).** In [W12-B] Example 3.2 (ledger CF-43), `N = S^2` with
 `E_S = F_q`; take `A = R` and `W = F(s,0) + F(0,s)` for a nonzero `s` in `S`. The
@@ -156,7 +164,8 @@ over `F_q`; each meets `W` in a line, so each has rank one, and distinct lines m
 by Theorem 2.1(2) no element of `W` generates. Theorem 4.1(f) contains the same
 configuration inside a 1-critical module.
 
-**Proposition 2.4 (the existence form is C).** The following are equivalent:
+**Proposition 2.4 (the existence form is C).** Let the centre of `R` contain the finite
+field `F`. The following are equivalent:
 (a) C at `(N, A)`; (b) some `F`-window satisfies the criterion.
 
 *Proof.* (b) implies (a) by Theorem 2.1(3). If `hA = N`, put `W = hF`; `h != 0`
@@ -185,7 +194,7 @@ of `W` in `N/X_j` grows with `W`; a finite sum of `F`-windows, one of rank at le
 
 **Corollary 2.6 (class form).** Let `W` be a nonzero `F`-window. Suppose the places
 meeting `W` are distributed into finitely many classes `J_1, J_2, ...` with
-`|J_m| <= a_m` and `r_j(W) >= rho_m >= 1` for `j` in `J_m`. If
+`|J_m| <= a_m` and `r_j(W) >= rho_m` for `j` in `J_m`. If
 `sum_m a_m q^{-rho_m} < 1`, then `W` contains `h` with `hA = N`. In particular this
 holds if `a_m <= c q^{eta m}` and `rho_m >= rho m` for real numbers `eta < rho` and
 `c < q^{rho - eta} - 1`.
@@ -194,6 +203,10 @@ holds if `a_m <= c q^{eta m}` and `rho_m >= rho m` for real numbers `eta < rho` 
 `d = dim W`, `sum_j (q^{d - r_j(W)} - 1) <= q^d sum_m a_m q^{-rho_m} - 1 < q^d - 1`,
 because at least one term `-1` occurs. Apply Theorem 2.1(3),(4). For the last
 assertion, `sum_m c q^{(eta - rho)m} = c/(q^{rho - eta} - 1) < 1`. `[]`
+
+With the bound `i_p(m) <= p^m/m` of Section 3 (`c = 1`, `eta = 1`) the last clause
+needs `1 < p^{Delta - 1} - 1`, which fails for `p = 2`, `Delta = 2`; there the first
+clause applies directly, or one takes `c = 1/2`.
 
 We call `eta` an *entropy bound* for the places and `rho` a *rank rate* of `W`. The
 bound `1` for `sum_m a_m q^{-rho_m}` cannot be replaced by a bound of the order of the
@@ -362,7 +375,8 @@ give `theta^{l-k}(m)` in `O` for some `m` in `O`, which is excluded as in (a). S
 `theta^{-k}(I_O)`. An endomorphism of `S_O` commutes with `C` and therefore preserves
 the degree summands. The elements `phi_k(1)` are nonzero and lie in pairwise distinct
 degree summands, so the `phi_k` are linearly independent over `End_R(S_O)`. (This is
-the statement that `S_O` is wide in [W19-M] Proposition 3.2(i).) `[]`
+the statement in [W19-M] Proposition 3.2(i) that `S_O` is wide, that is, that
+`Hom_R(N, S_O)` is infinite-dimensional over `End(S_O)`.) `[]`
 
 **Lemma 3.3 (orbits meeting `C_0`).**
 (a) A nonzero `alpha`-stable ideal `a` of `C_0` has finite index in `C_0` and contains
@@ -642,8 +656,8 @@ although `W` contains generators, so Theorem 2.1 is sufficient and not necessary
 1. The polynomial places are parametrized by the closed points of
    `Spec F_p[z^{±1}]`, the spectrum of `End_R(N)` (R5), and the rank of `W_{n,B}` at
    `pi` is the dimension of `(F_p[z]/pi)^Delta` for `deg pi < n`. The window itself is
-   built from the endomorphism `lambda` of left multiplication by `z`:
-   `W_{n,B} = sum_{i<n} lambda^i(U_B)`. At the anchor
+   built from the endomorphism `ell_z` of left multiplication by `z`:
+   `W_{n,B} = sum_{i<n} ell_z^i(U_B)`. At the anchor
    `d = w^2 + w(u_1 - 3 - z) + 1 + z` of `R_P` every nonzero submodule of `R/dR` has
    endomorphism ring `F_p` ([W19-E] Corollary 2); there this construction supplies
    neither the family of places nor the windows.

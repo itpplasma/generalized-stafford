@@ -1049,7 +1049,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: "audited (W21-E-R: Section 2 REPAIR applied, Sections 3-4 PASS): SJ-18; criterion proved, existence form equivalent to C, exact at R_P w - 1; no new case of C; a false remark in W12-B found and corrected"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: Density sieve over growing finite-dimensional windows at a cyclic 1-critical module with finite centre; codimension-weighted union bound over the active maximal submodules, with ranks growing by escape; decide whether windows with summable tails exist.
@@ -1063,7 +1064,8 @@ tasks:
     rung: G2
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: "audited (W21-F-R: ladder and automatic cases PASS, examples and wording REPAIR applied): EQ-12, SJ-17; every rung undecided for the class, no counterexample"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-G2
     mechanism: Weakest implied statement at a cyclic 1-critical module, with equal weight on proof and refutation; W0, two nonzero elements with comaximal annihilators (implied by G2, false in every commutative ring), then W(I) and a generator outside End(N) m_0; find the principle behind the witnesses in A_2 and at the R_P anchor w - 1.
@@ -1116,7 +1118,8 @@ tasks:
     rung: G3
     mode: REVIEW
     role: reviewer
-    status: running
+    status: done
+    outcome: "Section 2 REPAIR (comparison with W12-B Prop 3.1 wrong, corrected; wording), Sections 3-4 PASS with an independent generator count in 148 windows; found the remark after W12-B Prop 1.2 false, corrected there"
     packet: docs/lane-W21-E-window-sieve.md
     mechanism: Independent proof-audit at commit 036578d, split between the general window criterion and the exact place structure at the anchor w - 1.
     inputs: [lane-W21-E-window-sieve.md, lane-W12-B-generic-Mt.md, lane-L4b-rp-critical-anchor.md]
@@ -1128,7 +1131,8 @@ tasks:
     rung: G2
     mode: REVIEW
     role: reviewer
-    status: running
+    status: done
+    outcome: "Scopes 1-2 PASS with no invalid implication (22 finite rings tested), Scopes 3-4 REPAIR (Remark 3.6 scope, checker coverage, wording); all applied"
     packet: docs/lane-W21-F-weakest-toy.md
     mechanism: Independent proof-audit at commit a230dd7 of every implication of the ladder, the automatic cases and the worked controls.
     inputs: [lane-W21-F-weakest-toy.md, lane-L1b-fs-delta1.md, lane-W21-D-independence.md]
