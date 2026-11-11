@@ -1,7 +1,9 @@
 # W22-B: the chart module at the anchor d_* = w - 1 + (1 - u_1) z is simple
 
-Task W22-B, mode FALSIFY, 11 November 2026, packet P-C1. Worker note, no independent review. Not
-formalized, no novelty or priority claim. Checker: `python3 -I research/lane_W22_B_check.py` (exact
+Task W22-B, mode FALSIFY, 11 November 2026, packet P-C1. Two independent proof-audits
+at 8709d8d: Sections 1-3 PASS (task W22-B-RA), Sections 4-7 PASS (task W22-B-RB); wording and
+statement-scope remarks applied, no proof step changed. Corollary 2 inherits the PR-7 review level of the
+imported transfer. Not formalized, no novelty or priority claim. Checker: `python3 -I research/lane_W22_B_check.py` (exact
 identities of the ring `R_P`, the eigen data used in Section 5, and one control identity; ALL PASS).
 
 **Question.** In the test ring `R_P` let `d_* = w - 1 + (1 - u_1) z`, the first anchor of the class `𝒰`
@@ -54,7 +56,8 @@ there is `h in X` with `X = (x + hs)R`.
   For `s in A_T \ {0}`, `ℓ_z(s)` is the top minus the bottom `z`-degree; it is additive on products
   (W16, proof of Theorem O) and `ℓ_z∘α = ℓ_z`. `dim_{L_1} A_T/sA_T = ℓ_z(s)` (division with remainder).
 * `d_* = w + t_*`, `t_* = -1 + (1 - u_1) z = -1 + z(1 - mu_1^{-1} u_1)` (checker B3).
-  For `d = w + t` with `t in A_T \ {0}`, `M_1(d) = A/dA = (R/dR) ⊗_R A`, with generator `ē`.
+  For `d = w + t` with `t in A_T \ {0}`, `M_1(d) := A/dA`, with generator `ē`; when `t` lies in `T`, so
+  that `d` lies in `R`, `M_1(d) = (R/dR) ⊗_R A`.
 * *Finite-dimensional `A`-modules.* An `A`-module `V` with `dim_{L_1} V = n < ∞` carries the additive
   bijections `Z(x) = x·z` and `W(x) = x·w`. They satisfy `Z(xc) = Z(x) θ^{-1}(c)`,
   `W(xc) = W(x) α^{-1}(c)` for `c in L_1`, and `ZW = WZ`. For `x in V`,
@@ -108,15 +111,15 @@ spaces have dimension `e_0` by (d), so the map is onto: `P_L^{-1}A_T ⊆ P_{L-1}
 `P_L^{-1}A_T ⊆ A_T + Y` for all `L`, so `𝔇 = A_T + Y` and `𝔇/Y ≅ A_T / (Y ∩ A_T)` has dimension `e_0`. ∎
 
 **Corollary 2.2.** Let `d = w + t`, `t in A_T \ {0}`. If no finite-dimensional `A`-module `V` contains a
-vector `v != 0` with `v·d = 0`, then `M_1(d)` is simple. Conversely, if `ℓ_z(t) >= 1` and such `V, v`
-exist, then `M_1(d)` is not simple.
+vector `v != 0` with `v·d = 0`, then `M_1(d)` is simple. Conversely, if such `V, v` exist, then
+`M_1(d)` is not simple.
 
 *Proof.* `M_1(d) ≅ 𝔇 ⊇ A_T` is nonzero by (I1). Let `0 != Y ⊊ M_1(d)`. By Lemma 2.1,
 `V = M_1(d)/Y` is a nonzero finite-dimensional `A`-module, and the image `v` of `ē` is nonzero (it
 generates `V`) with `v·d = 0`. For the converse, `ē ↦ v` defines
 a homomorphism `M_1(d) → V` with nonzero finite-dimensional image `vA`. Its kernel is a proper submodule,
-and it is nonzero because `M_1(d)` is infinite-dimensional when `ℓ_z(t) >= 1`:
-`P_L^{-1}A_T / A_T ≅ A_T / P_L A_T` has dimension `ℓ_z(P_L) = L ℓ_z(t)`. ∎
+and it is nonzero because `M_1(d) ≅ 𝔇` contains `A_T = ⊕_l z^l L_1`, which is infinite-dimensional
+over `L_1`. ∎
 
 ## 3. Stable lattices
 
@@ -152,8 +155,9 @@ For every family with (i) and (ii), `Λ = ⋂_q Λ_q` is a `C_1`-lattice with `Z
 finitely many steps of the transport fail to preserve `std` and that the plane grid stays connected
 outside a finite box. Let `M_Z, M_W in GL_n(L_1)` be the matrices of `Z, W` in the basis `e`. Since
 `Z(Σ e_j c_j) = Σ_i e_i Σ_j (M_Z)_{ij} θ^{-1}(c_j)`, we have `Z(std_q) = std_{θ^{-1}q}` whenever
-`M_Z in GL_n(C_{1,θ^{-1}q})`, which holds for all but the finitely many `q` at which an entry of `M_Z` or
-`M_Z^{-1}` has a pole. The same holds for `W` and `α^{-1}`.
+`M_Z in GL_n(C_{1,θ^{-1}q})`, which holds for all but the finitely many `q` such that an entry of `M_Z` or
+`M_Z^{-1}` has a pole at `θ^{-1}q` (finitely many, because `θ^{-1}` is a bijection). The same holds for `W`
+and `α^{-1}q`.
 
 `Z^2` acts on `𝒫` by `(a,b)·q = θ^{-a}α^{-b}(q)`, freely by Lemma 3.1. Fix an orbit `O`; for `q_0 in O`,
 `g ↦ g·q_0` is a bijection `Z^2 → O`. Consider the grid graph on `Z^2` with edges `{g, g + (1,0)}` and
@@ -301,7 +305,7 @@ Hence
     Ô_ξ(Z(v) - v) > a.                                                                      (5.4)
 
 *Step 4 (`a < 0`).* If `ε = +1`, `a <= -b < 0` by (5.2) and (5.3). If `ε = -1`, (5.3) gives
-`b = |ρ| a + ξ_1`, and (5.2) gives `(1 + |ρ|) a <= -ξ_1 < 0`. (Checker D3, D4 for six matrices `P`.)
+`b = |ρ| a + ξ_1`, and (5.2) gives `(1 + |ρ|) a <= -ξ_1 < 0`. (Checker D3 for six matrices `P`; D4 asserts the case `ε = -1` for two of them.)
 
 *Step 5 (infinitely many eigenvectors in `G_a`).* By (G2) some `m_0 >= 1` has
 `ρ^{2m_0} a ≡ a (mod Γ_ξ)`. By induction and (V4), `a - ρ^{2m_0 k} a in Γ_ξ` for all `k >= 0`:
@@ -366,8 +370,10 @@ has value `0`, the case that Step 5 cannot use. Whether `M_1(d')` has finite len
   finite length, or that S holds or fails at `d'`.
 * Corollary 2 is only as strong as the imported transfer (I2), recorded at PR-7 review level, and (I3).
 * The checker verifies ring identities, the transport identity `α^{-1}(P_L) = P_{L-1}t_*` for `L <= 4`, the
-  eigen data and the arithmetic of Steps 2-4 for six matrices `P`, and the control identity. It does not
+  eigen data for six matrices `P` (the inequality `a < 0` of Step 4 is asserted only for the two
+  matrices with `ε = -1`), and the control identity. Checks B1, B2 and C1 run for `P = [[2,1],[1,1]]`
+  only; for general `P` those identities follow directly from the definitions. It does not
   verify Lemmas 3.1-3.3, Proposition 4.1 or Lemma 4.2; those rest on the written proofs.
-* No independent proof-audit yet; no formalization; no literature search, so no novelty or attribution
+* Independent proof-audits PASS (Sections 1-3 and 4-7, two auditors); no formalization; no literature search, so no novelty or attribution
   claim for the lattice, pole or canonical-order arguments (canonical orders are modelled on the
   Néron-Tate telescoping construction).

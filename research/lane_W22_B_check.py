@@ -11,8 +11,8 @@ Coefficients in Z (so every characteristic is covered by reduction).
      d_* = w - 1 + z (1 - mu1^{-1} u1), hence v.d_* = W v - v + Z(v)(1 - mu1^{-1} u1).
   C. Lemma 1 transport: alpha^{-1}(P_L) = P_{L-1} t for t = -1 + (1 - u1) z, L = 1..4.
   D. eigen data for several hyperbolic P (positive, negative eigenvalues, det -1): the eigenform xi
-     with xi o P^{-1} = rho xi, 0 < |rho| < 1, is injective on Z^2, and the case analysis of Step 5
-     (Section 4 of the note) forces a = Ohat_xi(v) < 0 and excludes the equality branch.
+     with xi o P^{-1} = rho xi, 0 < |rho| < 1, is injective on Z^2, and the case analysis of Steps 2-4
+     of Section 5 of the note forces a = Ohat_xi(v) < 0 and excludes the equality branch.
   E. control (not part of the proof): for P = [[2,1],[1,1]] the one-dimensional module
      V = L1 (Z = theta^{-1}, W = k alpha^{-1}, k = 1 - mu1^{-1}) has eta = 1 + u1 with
      eta.(w + t') = 0 for t' = -(u1^-1 + u2^-1) + (mu1^-1 u1^-1 + mu2^-1 u2^-1) z.
