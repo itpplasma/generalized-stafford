@@ -151,8 +151,9 @@ orbit ideals PR-45, w-length-one partners excluded for (R2a), CF-41). The
 former discriminating instance w^2 + w(u1-3-z) + 1 + z is settled: its chart
 module has length two for every p (PR-59). The three classes above keep their
 other members. In the class of w + t anchors of CF-46 the named anchor
-w - 1 + (1 - u1) z is settled (PR-60); the class keeps other members, among
-them w + t' of PR-60, whose chart-C1 module has a one-dimensional quotient.
+w - 1 + (1 - u1) z is settled (PR-60); its other named member w + t',
+whose chart-C1 module has a one-dimensional quotient, is settled by peeling
+(length two, PR-61); the class as a whole is not.
 
 **P-Dω (transfinite, infinite centre).** First gap: colon transversality with the
 corrected quantifier (DI-27): for gamma-critical R/I and every source with residual

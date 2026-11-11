@@ -1189,7 +1189,8 @@ tasks:
     rung: G3
     mode: FALSIFY
     role: falsifier
-    status: running
+    status: done
+    outcome: "audited (W22-D-R: all scopes PASS, wording repairs applied): PR-61; M_1(w + t') has length two for every p, S there at PR-7 review level"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: Decide S at w + t' with t' = -(u1^-1 + u2^-1) + (mu1^-1 u1^-1 + mu2^-1 u2^-1) z, where the chart-C1 module has a one-dimensional quotient (W22-B Prop. 7.1); classify its finite-dimensional quotients with the stable lattice and canonical orders, or find an all-H obstruction.
@@ -1250,4 +1251,31 @@ tasks:
     inputs: [lane-W22-C-covering-subrings.md, lane-W21-D-independence.md]
     allowed_files: []
     accept: Scoped proof-audit PASS or exact repairs; only then BD-21 enters the ledger and FA-19 is updated.
+    budget: one audit
+  - id: W22-F-lang-descent
+    lane: W22-F
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Lang's theorem for the descent from R ⊗ F_{q^n} to R (CF-29, CF-30, CF-32): find a connected algebraic group over F_q, built from unit groups of finite-dimensional quotient algebras or unipotent corrections, acting with an open orbit on the generators in a marked affine coset; calibrate at finite length, then test at a 1-critical module, or prove that the generators are not such a homogeneous space."
+    inputs: [lane-W4-B-galois-descent.md, lane-W12-B-generic-Mt.md, finite-centre-interface-2026-11-01.md, lane-L4b-rp-critical-anchor.md, lane-L4c-difference-generic-source.md]
+    allowed_files: [docs/lane-W22-F-*.md, research/lane_W22_F_*]
+    accept: An honest connected group action defined over F_q with an open orbit inside the marked coset at a 1-critical module, or a verified obstruction at an explicit example.
+    reject: Lang applied without a proved algebraic group action or without connectedness; counting in one fixed window (CF-43).
+    budget: one distinct mechanism
+  - id: W22-D-R
+    lane: W22-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "all three scopes PASS; independent ring implementation in another normal form, adversarial search over 298890 one-dimensional modules with a positive control; wording repairs applied"
+    packet: docs/lane-W22-D-w-plus-t-prime.md
+    mechanism: Independent proof-audit at commit 7b143d4.
+    inputs: [lane-W22-D-w-plus-t-prime.md, lane-W22-B-w-plus-t-anchors.md, lane-W6-H-horizontal-anchors.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then PR-61 enters the ledger.
     budget: one audit

@@ -1,7 +1,8 @@
 # W22-D: the chart module at w + t' has length two, and S holds there
 
-Task W22-D, mode FALSIFY, 11 November 2026, packet P-C1. Worker note, no independent review. Not
-formalized, no novelty or priority claim. Checker: `python3 -I research/lane_W22_D_check.py` (exact ring
+Task W22-D, mode FALSIFY, 11 November 2026, packet P-C1. Independent proof-audit at
+7b143d4 (task W22-D-R): all scopes PASS, wording repairs applied, no proof step changed. Corollary 2
+inherits the PR-7 review level of the imported transfer. Not formalized, no novelty or priority claim. Checker: `python3 -I research/lane_W22_D_check.py` (exact ring
 identities over `Z`, the module `V_1`, the rearranged relation of Section 3 and the eigen arithmetic; ALL PASS).
 
 **Question.** In the test ring `R_P` with `P = [[2,1],[1,1]]` let
@@ -19,7 +20,7 @@ identities over `Z`, the module `V_1`, the rearranged relation of Section 3 and 
    transfer (W6-H Theorem A, chart C1) and W3 Proposition 6, at their recorded review levels.
 3. *Reusable.* Lemma 2.1 (peeling a quotient off an anchor `w + t` by a twisted factorization
    `t α^{-1}(g) = g t̂`) and Lemma 3.1 (a leading term of canonical order `a` that is a `Z`-eigenvector with a
-   monomial eigenvalue `mu^c` forces `a = -ξ(c)`), which extends Step 5 of W22-B from `c = 0` to all `c`.
+   monomial eigenvalue `mu^c` forces `a = -ξ'(c)` for the eigenform `ξ'` in `{ξ, -ξ}` that defines the order), which extends Step 5 of W22-B from `c = 0` to all `c`.
 
 The proof of Theorem 1 runs as follows. The element `t'` factors as `(z - 1)(u_1^{-1} + u_2^{-1})`. After
 replacing `d'` by the associate `d̃ = (1 + u_1) d' (1 + u_1u_2^{-1})^{-1}`, an exact identity
@@ -56,8 +57,8 @@ Right modules; products in the order written. Notation as in
 
 * (I1) W22-B Corollary 2.2 (audited): for `t in A_T \ {0}`, if no finite-dimensional `A`-module contains a
   vector `v != 0` with `v·(w + t) = 0`, then `M_1(w + t)` is simple. W22-B Lemma 2.1 (audited): every
-  nonzero submodule of `M_1(w + t)` has finite `L_1`-codimension. If `ℓ_z(t) >= 1`, `M_1(w + t)` is
-  infinite-dimensional (proof of W22-B Corollary 2.2).
+  nonzero submodule of `M_1(w + t)` has finite `L_1`-codimension. `M_1(w + t)` is
+  infinite-dimensional for every `t != 0`, because it contains `A_T` (proof of W22-B Corollary 2.2).
 * (I2) W22-B Lemmas 3.2, 3.3 (audited): every finite-dimensional `A`-module has a `C_1`-lattice `Λ` with
   `Z(Λ) = Λ = W(Λ)`, and every `v` with `W(v) in Σ_l Z^l(v) C_1` lies in `Λ`.
 * (I3) W22-B Proposition 4.1 and Lemma 4.2 (audited), for both forms `ξ` and `-ξ`, in particular:
@@ -76,7 +77,8 @@ Here `G(X)` means: for every `x in X` and every `s != 0` in `R` there is `h in X
 ## 2. Peeling a quotient off the anchor
 
 **Lemma 2.1 (peeling).** Let `d = w + t` and `d̂ = w + t̂` with `t, t̂ in A_T`, and let `g in A_T` satisfy
-`t α^{-1}(g) = g t̂`. Then `g d̂ = d α^{-1}(g)`, and `r ↦ g r` induces a homomorphism of right `A`-modules
+`t α^{-1}(g) = g t̂`, where `α^{-1}` acts on `A_T` on the coefficients and fixes `z` (conjugation by
+`w^{-1}`). Then `g d̂ = d α^{-1}(g)`, and `r ↦ g r` induces a homomorphism of right `A`-modules
 `ψ: M_1(d̂) → M_1(d)` with image `Y_g = (gA + dA)/dA` and cokernel `A/(gA + dA)`.
 
 *Proof.* `g w = w α^{-1}(g)` because `c w = w α^{-1}(c)` for `c in L_1` and `zw = wz`. Hence
