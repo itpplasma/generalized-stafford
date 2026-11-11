@@ -1230,7 +1230,8 @@ tasks:
     rung: G2
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: "audited (W22-E-R: Sections 2-5 PASS, wording repairs applied): SJ-21 (the prime ideal principle route closed), SJ-22 (subring transfer), EQ-12 updated; Winf undecided"
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-G2
     mechanism: "Maximal right ideals disjoint from a monoid; in a failure of Winf every colon right ideal (I : u) is maximal among right ideals disjoint from the monoid C_m of products of elements outside m; combine with ACC, the left form and Reyes's one-sided prime ideal principle, or construct a failure in a simple right Noetherian ring that is not left Noetherian."
@@ -1278,4 +1279,31 @@ tasks:
     inputs: [lane-W22-D-w-plus-t-prime.md, lane-W22-B-w-plus-t-anchors.md, lane-W6-H-horizontal-anchors.md]
     allowed_files: []
     accept: Scoped proof-audit PASS or exact repairs; only then PR-61 enters the ledger.
+    budget: one audit
+  - id: W22-G-class-U
+    lane: W22-G
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Peel, then canonical orders, on the whole class U of CF-46: derive the resonance conditions on the extreme coefficients of t under which a finite-dimensional module has a nonzero solution of v·(w + t) = 0, peel the resulting quotients, and prove finite length of the chart-C1 module, or isolate the sub-class where it fails and decide S there."
+    inputs: [lane-W22-B-w-plus-t-anchors.md, lane-W22-D-w-plus-t-prime.md, lane-W16-RP-w-plus-t.md, lane-W6-H-horizontal-anchors.md]
+    allowed_files: [docs/lane-W22-G-*.md, research/lane_W22_G_*]
+    accept: S on all of U for every p and hyperbolic P with a complete proof, or the exact open sub-class with S decided elsewhere.
+    reject: A bounded search presented as a classification.
+    budget: one distinct mechanism
+  - id: W22-E-R
+    lane: W22-E
+    rung: G2
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "Scopes 1-3 PASS, Scope 4 REPAIR (wording: a reversed inclusion in a remark, undefined s_0, an overbroad heading); Reyes items checked at the cited pages; all applied"
+    packet: docs/lane-W22-E-monoid-avoidance.md
+    mechanism: Independent proof-audit at commit 6a49cb2 with a source check of Reyes (2010), an independent operator model of A_1 and a brute-force test of the subring statement in M_4(F_2).
+    inputs: [lane-W22-E-monoid-avoidance.md, lane-W22-A-bottom-rung.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then SJ-21 and SJ-22 enter the ledger.
     budget: one audit

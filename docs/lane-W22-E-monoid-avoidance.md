@@ -1,7 +1,9 @@
 # Lane W22-E: right ideals avoiding the monoid C_m
 
 Lane W22-E (wave 22), mode DISCOVER with a falsifier duty, 11 November 2026. Written
-proofs, not audited, not formalized, no novelty or priority claim. `Winf` is neither
+proofs. Independent proof-audit at 6a49cb2 (task W22-E-R): Sections 2-5 PASS, reader pass
+REPAIR (wording); repairs applied; the cited items of Reyes (2010) were checked against
+the author text. Not formalized, no novelty or priority claim. `Winf` is neither
 proved nor refuted for the standing class.
 
 Cited repository results: [W22-A] = [lane W22-A](lane-W22-A-bottom-rung.md), Corollary
@@ -14,7 +16,8 @@ text https://www.math.uci.edu/~mreyes/cpip.pdf .
 
 ## 0. Results
 
-(A) **The Oka route gives nothing beyond 1-criticality (Proposition 2.3).** Every
+(A) **The Completely Prime Ideal Principle gives nothing beyond 1-criticality
+(Proposition 2.3).** Every
 `(I : u)`, `u` outside `I`, is comonoform and hence completely prime in the sense of [Re]
 whether or not `Winf` fails, because `N` is 1-critical. The family `F_m` of right ideals
 `J` such that every element of `R/J` is killed by an element of `C_m` is a right Gabriel
@@ -40,8 +43,8 @@ particular of `Winf`) therefore needs a module `N` that has no simple `A`-submod
 any such subring, and on which every simple non-Artinian subring `A` whose nonzero right
 ideals all have finite colength acts freely: `nA` is isomorphic to `A` for every
 `n != 0`. Since `W0` already holds when the centre of `R` is infinite ([W21-F]
-Proposition 3.3(2)), which includes every ring containing a copy of `A_1` over a field
-of characteristic 0, these conditions matter only for subrings of prime characteristic.
+Proposition 3.3(2)), which includes every simple ring containing a copy of `A_1` over a
+field of characteristic 0, these conditions matter only for subrings of prime characteristic.
 
 (D) **The example `A_2` at `x_1` to the end (Section 5).** Every element of
 `N = A_2/x_1A_2` is killed by an element of `C_m`, for every maximal right ideal `m`;
@@ -54,7 +57,7 @@ kills it. The mechanism is Corollary 7.2 of [W22-A] inside the subring `<x_1, d_
 Rings are associative and unital, subrings share the identity, modules are right modules
 and products keep their displayed order. A module is 1-critical if its
 Gabriel--Rentschler dimension is 1 and every proper quotient has finite length; it is
-Goldie-torsion if each element is killed by a regular element. **Standing class:** `R`
+Goldie-torsion if each element is killed by a regular element (regular on both sides). **Standing class:** `R`
 simple and right Noetherian, `N = m_0 R` cyclic, 1-critical and Goldie-torsion,
 `I = ann(m_0)`. By [W21-F] (N1) every nonzero submodule of `N` is 1-critical of finite
 colength, and by (N4) `R` is not Artinian.
@@ -63,7 +66,7 @@ colength, and by (N4) `R` is not Artinian.
 | --- | --- |
 | `(J : u)` | `{x in R : ux in J}`; `ann(nu) = (ann(n) : u)`; [Re] writes `u^(-1)J` |
 | `Z_A(M)` | for a subring `A`: the elements of `A` that kill some nonzero element of `M`; `Z(M) = Z_R(M)` |
-| `m`, `S`, `C_m` | a maximal right ideal, `S = R/m`, the monoid of finite products of elements outside `m` (it contains 1) |
+| `m`, `S`, `s_0`, `C_m` | a maximal right ideal, `S = R/m`, `s_0 = 1 + m`, the monoid of finite products of elements outside `m` (it contains 1) |
 | `T_m` | the class of modules `M` such that every element of `M` is killed by some element of `C_m` |
 | `F_m`, `G_m` | `F_m = {J : R/J in T_m}`; `G_m = {J : J meets C_m}` (right ideals `J`) |
 | `Winf(N)` | `Z(N)` lies in no maximal right ideal; it *fails at* `m` if `Z(N)` lies in `m` |
@@ -237,8 +240,8 @@ The criterion of Proposition 4.1(2) is of a different kind from the unit criteri
 uses a simple subring rather than units or idempotents of `R`. It does not settle `Winf`:
 nothing here produces, in a general simple right Noetherian ring, a simple subring over
 which `N` has a simple submodule. Its reach in the open part of the problem is limited:
-a ring containing a copy of the Weyl algebra `A_1` over a field of characteristic 0 has
-characteristic 0, so its centre, a field, contains the rationals and is infinite, and
+a simple ring containing a copy of the Weyl algebra `A_1` over a field of characteristic 0
+has characteristic 0, so its centre, a field because the ring is simple, contains the rationals and is infinite, and
 there `W0` holds already by [W21-F] Proposition 3.3(2). With finite centre the subrings
 `A` of Corollary 4.3 have prime characteristic.
 
@@ -288,8 +291,8 @@ finite colength.
 ## 6. The remaining questions, the falsifier side and the first gap
 
 *Sums of two annihilators.* For nonzero `n`, `n'` with `ann(n) != ann(n')`, the right ideal
-`ann(n) + ann(n')` strictly contains `ann(n)` (if `ann(n) ⊊ ann(n')`, then `n'R` would be
-a proper quotient of `nR`, of finite length by (N1), although it is 1-critical), so in a
+`ann(n) + ann(n')` strictly contains `ann(n)` (if `ann(n') ⊊ ann(n)`, then `nR`, isomorphic to `R/ann(n)`, would be a proper
+quotient of `n'R`, of finite length by (N1), although it is 1-critical), so in a
 failure at `m` it contains some `c` in
 `C_m`, and `c` lies in `m`; then `nc` and `n'c` are nonzero. This is the case
 `J = ann(n) + ann(n')` of [W22-A] Proposition 7.3(1) and of Proposition 2.3(3), and no
