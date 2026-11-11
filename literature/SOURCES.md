@@ -1195,3 +1195,315 @@ mechanism do not appear in this corpus. Still unsearched before any novelty
 statement: Stafford 1976, 1977, 1978 (Stable structure II), Coutinho Trans. AMS 323
 (1991), McConnell--Robson Ch. 11, and post-1991 work on generator counts over
 simple rings with infinite centre.
+
+## Finite centres, finite residue fields and closed-point sieves (checked 11 November 2026)
+
+Question: does any source state, refute or supply a mechanism for C, G1 or G2
+when the centre Z(R) is finite? R is simple right Noetherian; C is the first
+gap of PLAN Section 4 (for a proper right ideal I containing a regular element
+with R/I critical and every t != 0, some H gives I + HtR = R); G1 says that
+right ideals are two-generated and G2 that finite Goldie-torsion modules are
+cyclic. A place of a module N is a maximal submodule of N. Searched: the local
+PDF corpus, the local Zotero library (it holds only the Stafford and Coutinho
+items already listed above) and web sources. Bibliographic data were checked
+against Crossref and arXiv metadata.
+
+Each entry separates what the source states from our reading for C. Status
+tags: **primary, re-checked** = read in the primary text and checked a second
+time, independently, against the PDF; **primary** = read once in the primary
+text; **secondary only** = known only through the named secondary source.
+Re-checked on 11 November 2026 against the local PDFs in `literature/pdfs/`:
+McConnell-Robson 1.5.12, 1.8.5, 6.7.4, 6.7.6, 6.7.8, 6.9.22, 6.9.24, 11.3.4
+and 11.3.7 (page images), Bell arXiv v2 pp.1-2, Warfield p.20 and Goodearl
+LNM 734 pp.123-124 (text layer).
+
+**Conclusion.** No source read states, poses or refutes C, G1 or G2 for simple
+right Noetherian rings with finite centre or of characteristic p, and no
+counterexample was found; this concerns the sources read and is not a claim
+that none exists. Every finite-residue-field device found needs central
+separators: Forster's Hilfssatz 1, Eisenbud-Evans Lemma 3 and Swan Lemma 4
+separate places by central elements and use corrections uniform over all
+central units, and the Nagata-ring and closed-point-sieve devices are
+commutative. The other producers found bound the number of correction slots
+by Krull dimension (Stafford 1978 II, McConnell-Robson 6.7, Stafford 1981) or
+use the size of the field (Goodearl-Menal). No source found replaces, for a
+simple right Noetherian ring with finite centre, the step that separates places
+by central elements; such a step would have to handle infinitely many places
+with finite endomorphism rings (F_p in the testbeds) using one correction
+slot. No noncommutative analogue of the high-degree step of Poonen's sieve
+(Lemma 2.6) was found, and a positive lower density of good h in growing
+windows at a 1-critical module with finite endomorphism rings is unproved
+(reopen condition of ledger rows SJ-18 and CF-43).
+
+### Generation and stable range without field or centre hypotheses
+
+- **Stafford, stable structure II.** J. T. Stafford, *Stable structure of
+  noncommutative Noetherian rings, II*, J. Algebra 52 (1978) 218-235,
+  doi:10.1016/0021-8693(78)90270-3. Primary, re-checked (Theorem 5.1 on the
+  page image).
+  - *States.* Theorem 5.1, p.232, credited to Robson: let R be simple left
+    Noetherian with Kdim R > r, M a torsion left module with Kdim M <= r, and
+    a, b in M with Kdim M/(Ra+Rb) < r; then for every d != 0 some f gives
+    Kdim M/R(a+dfb) < r. Theorem 5.5, p.234: if R is simple left Noetherian
+    with Kdim R = n and I_0, ..., I_n are nonzero left ideals with I_0
+    essential, then R = I_0 + I_1 r_1 + ... + I_n r_n for some r_i. Neither
+    statement assumes anything about the centre or a base field. Stafford
+    calls his 1982 Proposition 1.3 a special case of Theorem 5.1, which the
+    1 November 2026 reading above left to be checked.
+  - *Reading for C.* Through R^op the right-module form is
+    Kdim M/(a+bfd)R < r: the classical strict drop with a prescribed right
+    tail, valid for every centre (compare ledger row DI-7), which drives
+    extension closure. At an r-critical module with a = 0 the conclusion
+    reduces to htR != 0 for some h, so it gives nothing toward C at critical
+    modules.
+- **Stafford, stable range.** J. T. Stafford, *On the stable range of right
+  Noetherian rings*, Bull. London Math. Soc. 13 (1981) 39-41,
+  doi:10.1112/blms/13.1.39. Primary, re-checked (theorem on the page image).
+  - *States.* Theorem, p.39: if R is right Noetherian with Kdim R <= n-1 and
+    R = a_0R + ... + a_nR, then R = sum_{i=0}^{n-1} (a_i + a_n f_i)R for some
+    f_i. Remark, p.40: Kdim may be replaced by Kmax, the Krull dimension of the
+    semilattice of right ideals that are intersections of maximal right
+    ideals; for commutative R, Kmax R <= dim(max R). The proof chooses no
+    scalars.
+  - *Reading for C.* Kmax is the noncommutative analogue of dim(max R), the
+    invariant behind the j-spectrum devices of Swan and Eisenbud-Evans. Like
+    the other results of this subsection, the theorem bounds the number of
+    correction slots by a dimension.
+- **McConnell-Robson, stable range and Krull dimension.** J. C. McConnell and
+  J. C. Robson, *Noncommutative Noetherian Rings*, Graduate Studies in
+  Mathematics 30, American Mathematical Society, 2001, doi:10.1090/gsm/030
+  (local PDF page = book page + 21). Primary, re-checked (6.7.4, 6.7.6, 6.7.8,
+  11.3.4 and 11.3.7 on the page images; 11.3.2 in the text layer).
+  - *States.* 6.7.4(ii), p.221: for R right Noetherian, if K(R/J(R)_R) = n
+    then n+1 is in the stable range of R_R, where J(R) is the Jacobson
+    radical. With 11.3.4, p.414 (sr R is the least positive integer in the
+    stable range of R_R, and the left and right stable ranks are equal), this
+    gives sr R <= K(R/J(R)_R) + 1 <= Kdim R + 1; for simple R, J(R) = 0. The
+    stable-rank bound is 6.7.4(ii), not 11.3.7(ii): 11.3.7, p.415, states
+    (i) glr R <= sr R and (ii) glr R <= K(R/J(R)_R) + 1 for R right
+    Noetherian, a bound on the general linear rank glr.
+    6.7.6, p.222: for R right Noetherian and n in N the following are
+    equivalent: no nonzero factor ring has Krull dimension <= n; some k bounds
+    the number of generators of every finitely generated module of Krull
+    dimension <= n; every such module is (n+1)-generated; n+1 is in the stable
+    range of every such module. 6.7.8, p.222, for R simple right Noetherian:
+    (i) if M is finitely generated with K(M) < K(R), then K(M)+1 is in the
+    stable range of M; (ii) if K(R) = n < infinity, every right ideal is
+    (n+1)-generated; (iii) if R is not right Artinian, every module of finite
+    length is cyclic. 11.3.2, p.413: over Z the unimodular row (5,2) is
+    stable and (2,5) is not.
+  - *Reading for C.* None of these results uses a field or the centre, and
+    each bounds the number of correction slots by Krull dimension. Finite
+    length is settled by 6.7.8(iii) for every centre, so the finite-centre case
+    begins at 1-critical modules with infinite head.
+
+### Finite-centre test rings
+
+- **McConnell-Robson, Ore extensions and crossed products.** Same book.
+  Primary, re-checked (1.5.12, 1.8.5, 6.9.22 and 6.9.24 on the page images).
+  - *States.* 6.9.24, p.242: if R is commutative Noetherian and not Artinian
+    and S = R[x; delta] or R[x, x^{-1}; sigma] (the setting fixed in 6.9.12,
+    p.235) is simple, then K(S) = K(R); the book refers to Goodearl-Warfield
+    1982 and Daintree 1984. 6.9.22, p.241: if R is commutative Noetherian with
+    K(R) < infinity, then K(S) = sup{K(R), ht Q + 1 : Q a semistable prime}.
+    1.8.5, p.36: R[x, x^{-1}; sigma] is simple iff R has no proper nonzero
+    sigma-stable ideals and no power of sigma is inner. 1.5.12, p.25: a
+    crossed product R*G with R right Noetherian and G polycyclic-by-finite is
+    right Noetherian.
+  - *Reading for C.* One simple Ore step over a commutative Noetherian base
+    that is not Artinian does not raise Krull dimension. Finite-centre test
+    rings of Krull dimension >= 2 therefore come from crossed products of
+    fields with transcendental coefficients by polycyclic-by-finite groups
+    (1.5.12, 1.8.5; Goodearl, LNM 734, Proposition 1, the simplicity criterion
+    used in Example II below), the class of the testbed R_P; no ready-made
+    alternative was found. This is a reading, not a theorem: it is not shown
+    that every finite-centre simple right Noetherian ring of Krull dimension
+    >= 2 has this form.
+- **Bell, quadratic growth.** J. P. Bell, *Simple algebras of Gelfand-Kirillov
+  dimension two*, Proc. Amer. Math. Soc. 137 (2009) 877-883,
+  doi:10.1090/S0002-9939-08-09724-4, arXiv:0712.3794. The local arXiv v2 is
+  titled *A note on simple domains of GK dimension two*; page numbers are
+  those of v2. Primary, re-checked (text layer of v2).
+  - *States.* Theorem 1.1, p.2: for any field k, a finitely generated simple
+    Goldie k-algebra of quadratic growth (C_1 n^2 <= dim_k V^n <= C_2 n^2 for
+    a frame V) is Noetherian of Krull dimension 1. Corollary 1.2, p.2: the
+    same holds for a domain without the Goldie hypothesis, and then every left
+    and right ideal is two-generated, which Bell attributes to Stafford. Bell
+    defines Goldie by conditions on right ideals and measures Krull dimension
+    on left ideals (pp.1-2).
+  - *Reading for C.* A simple test algebra that is affine over F_p and of
+    quadratic growth has Krull dimension 1, where C reduces to finite length.
+    A finite-centre test ring of Krull dimension >= 2 must therefore be
+    non-affine over F_p, like R_P with coefficients F_p(mu1, mu2), or fail to
+    have quadratic growth. The reading uses right Krull dimension, which
+    follows from Theorem 1.1 for the opposite algebra once that algebra is
+    Goldie in Bell's sense; this side condition is not checked here.
+- **Differential operators in characteristic p.** S. P. Smith, *Differential
+  operators on the affine and projective lines in characteristic p > 0*,
+  Séminaire d'Algèbre Paul Dubreil et Marie-Paule Malliavin, LNM 1220,
+  Springer 1986, 157-177, doi:10.1007/BFb0099511: primary for p.158 (read
+  once), secondary only for Table 1. J. Öinert, J. Richter and S. D.
+  Silvestrov, *Maximal commutative subrings and simplicity of Ore
+  extensions*, J. Algebra Appl. 12 (2013), no. 4, 1250192, arXiv:1111.1292:
+  abstract only.
+  - *States.* Smith, p.158: for char k = p > 0, D(A^1_k) is neither finitely
+    generated nor Noetherian; it is the union of the rings
+    End_{k[t^{p^n}]} k[t]. Its simplicity (Table 1) was seen only in a
+    secondary listing. Öinert-Richter-Silvestrov, abstract: R[x; id, delta]
+    is simple iff its centre is a field and R is delta-simple.
+  - *Reading for C.* D(A^1_k) in characteristic p is excluded as a test ring
+    because it is not Noetherian; the cited source covers A^1 only. Our own
+    argument, not from a source and not audited: for commutative R of
+    characteristic p, R^p lies in the centre of R[x; delta], so simple
+    differential polynomial rings over commutative coefficient rings of
+    characteristic p have infinite centre (consistent with ledger row FA-13).
+
+### Closed-point sieves
+
+- **Poonen.** B. Poonen, *Bertini theorems over finite fields*, Ann. of Math.
+  (2) 160 (2004), no. 3, 1099-1127, doi:10.4007/annals.2004.160.1099,
+  arXiv:math/0204002. Primary, read once in arXiv v1; page numbers are those
+  of v1, and the Annals version was not compared.
+  - *States.* Theorem 1.1, p.2: for X smooth of dimension m over F_q, the set
+    of homogeneous f with H_f ∩ X smooth has density zeta_X(m+1)^{-1}.
+    Theorem 1.2, p.2, adds Taylor conditions on a finite subscheme Z;
+    Theorem 1.3, p.3, allows infinitely many local conditions. Section 2, "The
+    closed point sieve", p.3: Lemma 2.1, p.3 (the forms S_d of degree d
+    surject onto H^0 of a finite subscheme for d >> 1); Lemma 2.2, p.4 (low
+    degree); Lemma 2.4, p.5 (medium degree, via #U(F_{q^e}) <= c q^{em});
+    Lemma 2.6, pp.5-7 (high degree, via the decoupling
+    f = f_0 + sum g_i^p t_i + h^p and Bézout).
+  - *Reading for C.* The low range matches the finite-length theorem, and the
+    medium range is the prototype of the first-moment window criterion (ledger
+    row SJ-18). The high range uses commutativity, central p-th powers and a
+    filtration by finite-dimensional F_q-spaces; no noncommutative analogue
+    was identified, and no noncommutative use of the sieve was found.
+
+### Finite residue fields in generator and stable-range arguments
+
+- **Eisenbud-Evans.** D. Eisenbud and E. G. Evans, Jr., *Generating modules
+  efficiently: theorems from algebraic K-theory*, J. Algebra 27 (1973)
+  278-305, doi:10.1016/0021-8693(73)90106-3. Primary, re-checked (text
+  layer).
+  - *States.* p.279 names three techniques, among them a Chinese remainder
+    theorem for finitely many primes "even with containment relations", going
+    back to Forster's Hilfssatz 1. In the proof of Lemma 3, p.291, the
+    multiplier r is chosen in the earlier primes p_i (i < v) and outside p_v,
+    and condition (*) must hold for every r in R - p_v. Lemma 5, p.292, holds
+    for all central units r. Lemma 6, p.293: if A is semisimple Artinian and
+    the cyclic module M is Am_1 + Am_2, then some a gives M = A(m_1 + a r m_2)
+    for all central units r; the authors say that this is "(essentially)"
+    Swan's Lemma 4.
+  - *Reading for C.* Finite residue fields cost nothing here: places are
+    separated by central ring elements, and the correction is uniform over
+    central units. A simple ring with finite centre has only the nonzero
+    elements of that centre as central multipliers, so this separation is not
+    available.
+- **Swan.** R. G. Swan, *The number of generators of a module*, Math. Z. 102
+  (1967) 318-322, doi:10.1007/BF01110912. Primary, re-checked (text layer).
+  - *States.* Theorem 1, p.318: the Forster-Swan bound for modules over an
+    algebra that is module-finite over a commutative ring. Lemma 3 (Bass),
+    p.321: if A is semilocal and A = Au + 𝔄 for a left ideal 𝔄, then u + a is
+    a unit for some a in 𝔄; the proof uses Krull-Schmidt cancellation.
+    Lemma 4, pp.321-322: if N is cyclic over semilocal A and N = Au + Q, then
+    some q in Q gives N = A(u + aq) for every central unit a.
+  - *Reading for C.* The semilocal case is free of field size, as in the
+    semilocal-head producer (ledger rows PR-9, BD-10). The finite-centre case
+    is hard because of infinitely many places without central separators, not
+    because residue fields are small.
+- **Lombardi-Quitté, local-global rings.** H. Lombardi and C. Quitté,
+  *Commutative Algebra: Constructive Methods. Finite Projective Modules*,
+  Algebra and Applications 20, Springer 2015, arXiv:1605.04832. Primary, read
+  once in the arXiv text; pages as in that text.
+  - *States.* Chapter IX, Section 6. Definition 6.1, pp.513-514: a ring is
+    local-global if every polynomial whose values generate the unit ideal
+    represents a unit; "every primitive polynomial represents a unit" is the
+    stronger, older notion. Fact 6.2: local rings and residually
+    zero-dimensional rings are local-global. Fact 6.7, pp.516-517: the Nagata
+    ring A(X) is faithfully flat over A, and over it every primitive
+    polynomial represents a unit. 6.8: a local-global principle for
+    equivalence of matrices.
+  - *Reading for C.* Over a residue field F_q the polynomial X^q - X takes no
+    unit value: the commutative form of the specialization obstruction of
+    ledger row CF-12. The commutative repair passes to A(X) and then descends
+    an isomorphism class. For C this would mean descending a source through an
+    extension, which the forbidden inferences (ledger Part D) do not allow as
+    an automatic step. The original papers of McDonald-Waterhouse and
+    Estes-Guralnick were not read.
+- **Vaserstein-Suslin (secondary only).** L. N. Vaserstein and A. A. Suslin,
+  *Serre's problem on projective modules over polynomial rings, and algebraic
+  K-theory*, Math. USSR Izv. 10 (1976) 937-1001,
+  doi:10.1070/IM1976v010n05ABEH001822, known only through S. Sharma,
+  *Unimodular rows over affine algebras over algebraic closure of a finite
+  field*, arXiv:2210.05554v3, Section 2.3.
+  - *States (Sharma, Theorem 2.1, citing Vaserstein-Suslin Corollary 17.3,
+    Corollary 18.1 and Theorem 18.2).* Let R be affine of dimension d >= 2
+    over a subfield of the algebraic closure of F_p, or over Z. For d = 2,
+    E_3 acts transitively on Um_3; for d >= 3, sr R <= d. Sharma's
+    Corollary 2.10 cites Vaserstein: if R/rad R is a product of matrix rings
+    over division rings, then sr R = 1.
+  - *Reading for C.* In K-theory finite residue fields improve Bass's bound
+    d + 1 by one, so there they help. The mechanism was not checked in the
+    primary text.
+- **Goodearl-Menal (secondary only).** K. R. Goodearl and P. Menal, *Stable
+  range one for rings with many units*, J. Pure Appl. Algebra 54 (1988)
+  261-287, doi:10.1016/0022-4049(88)90034-5, known only through P. A. A. B.
+  Carvalho, C. Lomp and J. Matczuk, *Stable range one for rings with central
+  units*, arXiv:1910.04410, Section 4.
+  - *States (as reported there, citing Goodearl-Menal Theorem 2.4).* An
+    algebra over an uncountable field with countably many right (or left)
+    primitive ideals, all of whose primitive factors are Artinian, has unit
+    1-stable range.
+  - *Reading for C.* The field's cardinality is used to avoid countably many
+    bad scalars, the mechanism of the infinite-centre step E1 (ledger rows
+    DI-32, SJ-15, SJ-16); it gives nothing over a finite centre.
+- **Warfield, commutative calibration.** R. B. Warfield, Jr., *Stable
+  generation of modules*, in Module Theory, LNM 700, Springer 1979, 16-33,
+  doi:10.1007/BFb0063457. Primary, re-checked (text layer of the local PDF).
+  - *States.* p.20: Z is generated by 2 and 5 but by no integer 2 + 5n, so Z
+    is not stably generated by one element (compare McConnell-Robson 11.3.2).
+  - *Reading for C.* In a commutative ring C fails at once, because
+    htR + I = R forces t to be a unit modulo I. The nearest commutative
+    statement is affine stable range one, which holds for semilocal rings
+    (Swan, Lemma 3) and fails for Z. C can only come from simplicity.
+
+### Open problems and candidate counterexamples
+
+- The only open-problem statements found are the general ones already
+  recorded above (Stafford 1978 JLMS, Section 5, Questions 3 and 4;
+  Caro-Levcovitz, arXiv:1005.4427). None is specific to a finite centre or to
+  characteristic p, and no counterexample was found.
+- J. Cozzens and C. Faith, *Simple Noetherian Rings*, Cambridge Tracts in
+  Mathematics 69, Cambridge University Press 1975, section "Open problems",
+  pp.113-117, doi:10.1017/CBO9780511565700.010. Primary for p.113 only: its
+  problems (1)-(4) concern Morita equivalence and idempotents.
+- W. D. Blair, *Rings with a bounded number of generators for right ideals*,
+  Proc. Amer. Math. Soc. 98 (1986) 1-6,
+  doi:10.1090/S0002-9939-1986-0848862-0. Primary (p.1, read once):
+  Jategaonkar's example concerns classical Krull dimension in rings that are
+  only right Noetherian. Reading: not relevant to simple rings.
+- D. B. Webber, *Ideals and modules of simple Noetherian hereditary rings*,
+  J. Algebra 16 (1970) 239-242, doi:10.1016/0021-8693(70)90029-3: metadata
+  only; the content was not read.
+- K. R. Goodearl, *Simple Noetherian rings — the Zalesskii-Neroslavskii
+  examples*, Ring Theory Waterloo 1978, LNM 734, Springer 1979, 118-130,
+  doi:10.1007/BFb0103156. Primary, re-checked (text layer of the local PDF).
+  Example II, pp.123-124: a simple Noetherian ring of Krull dimension 1 that
+  is not Morita equivalent to a domain, built over F(z)[a, a^{-1}], with F of
+  characteristic 2, by F(z)-automorphisms, so its centre contains F(z).
+  Reading: the centre is infinite, so this is not a finite-centre example.
+
+### Not read in the primary text
+
+- Webber 1970 (metadata only).
+- Cozzens-Faith, pp.114-117.
+- Vaserstein-Suslin, Sections 17-18 (reported through Sharma).
+- Goodearl-Menal, Theorem 2.4 (reported through Carvalho-Lomp-Matczuk).
+- McDonald-Waterhouse and Estes-Guralnick, the original papers behind the
+  commutative local-global repair.
+- Brookes, Theorem A: the reading that quantum tori over finite fields are
+  not simple rests on a secondary account of this theorem.
+- Smith, Table 1 (simplicity of D(A^1_k), seen only in a secondary listing).
+- Also not checked in the primary text: McConnell-Pettit 1988 and Jordan 1984
+  (named without further record), and the body of Öinert-Richter-Silvestrov
+  (abstract only).
