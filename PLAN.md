@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 11 November 2026. Mode: **DISCOVER** (research only; paper and formal repository frozen).
+Updated: 12 November 2026. Mode: **DISCOVER** (research only; paper and formal repository frozen).
 Baseline: `6c63522b9903e5d331a71fbd12d053915d2fd1f7`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
@@ -120,6 +120,7 @@ novelty or priority is claimed.
 | Shifted x in T | S and fixed-I at x + sum beta_i g_i(z_1) for all beta_i in C_b and g_i in Q[z_1]_(z_1), and at closed shifts x+gamma_0+gamma (eta(gamma) in epsilon(C)) of known cases, at Kdim >= omega, via automorphisms of T and the W9-T window without (H_res) (PR-58, supersedes PR-56) | [closed shifts](docs/lane-W18-T4-closed-shifts.md); proof-audit REPAIR applied |
 | Wave 21 (rank of the tail; a covering model) | Tails of Goldie rank >= k: fixed-ideal theorem for Kdim R/I < omega·k (infinite centre) and for rank >= n+1, Kdim <= n (any centre); G2, G1 and S for regular a when the Goldie rank is at least Kdim R (UM-13); nothing in a domain. A non-simple, non-Noetherian Ore domain with a 1-critical module, scalar F_p places and a full tail where the analogue of C fails while the dimension-one lemmas hold for full tails (BD-20); a simple right Noetherian subring containing that tail would refute G3 (FA-19, none known). Offset freedom reduced to an exact criterion (DI-52); scalar-place criterion for C' (CF-53); one-sided avoidance abandoned (CF-54). A ladder of statements implied by the open claim at a 1-critical module, down to Winf (the zero-divisors on N lie in no maximal right ideal), every rung open and each automatic in the catalogue rings (EQ-12, SJ-17). A first-moment window criterion, whose existence form is C itself; exact at R_P, w - 1, with positive generator density for windows of width >= 2 (SJ-18). No universal proof, no counterexample | [W21-B](docs/lane-W21-B-offset-freedom.md), [W21-D](docs/lane-W21-D-independence.md), [W21-E](docs/lane-W21-E-window-sieve.md), [W21-F](docs/lane-W21-F-weakest-toy.md); independent proof-audits, repairs applied |
 | Wave 23 (structure versus randomness in Cell F) | C(N, t) holds iff N is cyclic over the idealizer P_t of tR; over P_t every failure would be a 2-generated, locally cyclic, finite-type, non-cyclic module, a global obstruction (EQ-13). Window covers by pencils of places exist iff N has a quotient S^2 and carry no information about C (SJ-23). At R_P, w - 1, windows built from the module action of z meet finitely many places with density of generators tending to 1; the Euler product and exact covers occur only along the quotient-category endomorphisms, so the endomorphism-free regime must be stated with End_Q (SJ-24). Bounded colength never occurs, finite D_N = End_Q(N) occurs with C true, and the quotient pencil adds nothing to CF-22 (CF-55); rigid testbed R' = T[w^±; alpha'] with D_X' = F_p where C holds (FA-20). No universal proof, no counterexample | [W23-A](docs/lane-W23-A-inverse-theorem.md), [W23-B](docs/lane-W23-B-endomorphism-free-windows.md), [W23-C](docs/lane-W23-C-function-field-dichotomy.md); independent proof-audits, repairs applied |
+| Recorded, not yet audited (waves 23-24) | W23-D: conditional closed-point sieve for generator densities. W23-F: no counterexample; a polycyclic-by-finite field crossed product with a Frobenius element and infinite kernel is not simple (Theorem 2.1). W23-G: diagonal choice and compactness do not bound residual minima at limit levels. W24-A: every orbit identity is of Frobenius type; G on modules finite over K*H in simple field crossed products with infinite cyclic image. W24-D: G3 in simple right Noetherian D*G, D finite over its centre, with finite kernel on the centre. W24-E: S at every x+gamma in T with two poles of unit difference, including x + z_3/(z_1-z_2) + z_5/(z_1-z_4). Parts of W24-A and W24-D are conditional on W23-F Theorem 2.1. None of these enters the ledger before its audit | [W23-D](docs/lane-W23-D-closed-point-sieve.md), [W23-F](docs/lane-W23-F-falsifier.md), [W23-G](docs/lane-W23-G-limit-compactness.md), [W24-A](docs/lane-W24-A-difference-generic.md), [W24-D](docs/lane-W24-D-finite-kernel.md), [W24-E](docs/lane-W24-E-two-poles.md); skeptic checks only (W23), self-audit only (W24) |
 | Method obstructions | Bounded central pencils, linear/norm/Galois descent, additive invariants, numerical states, (Alg), uncountable counting, base change, merges, finite-length routes in R_P | [idea ledger](docs/idea-ledger.md), Part B |
 | Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md) |
 | Manuscript | The paper lives in `generalized-stafford-paper` (formal freeze e633219; reviewed draft); the earlier writer draft is deleted, see git history at 540bc57 | [paper repository](https://github.com/itpplasma/generalized-stafford-paper) |
@@ -185,9 +186,12 @@ has Kdim >= omega (FA-18), so Theorem A cannot reach it. Nevertheless S
 holds at every x + sum beta_i g_i(z_1) with beta_i in C_b and g_i in
 Q[z_1]_(z_1), and at closed shifts of known cases (PR-58): automorphisms of
 T shift x by gamma whenever eta(gamma) is a z_1-derivative. The remaining
-testbed targets are x+gamma with several tail-dependent poles, for example
-x + z_3/(z_1-z_2) + z_5/(z_1-z_4), and anchors whose theta'-leading
-coefficient lies outside C0 or involves x. Neither E2 nor
+testbed targets are x+gamma with several tail-dependent poles and anchors
+whose theta'-leading coefficient lies outside C0 or involves x. Pending
+audit, W24-E settles two poles with unit difference, including
+x + z_3/(z_1-z_2) + z_5/(z_1-z_4), by Möbius changes of slice; the next
+target is four or more poles with nonconstant cross-ratio, for example
+x + z_3/(z_1-z_2) + z_5/(z_1-z_4) + z_8/(z_1-z_7), and colliding poles. Neither E2 nor
 the universal colon-transversality gap has been removed. Tails of Goldie rank
 >= k are settled below omega·k (UM-13); at a rank-one tail a failure of C at an
 omega-critical module forces every nonzero submodule to have zero radical, and
@@ -213,9 +217,10 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Window count without endomorphisms | FALSIFY | First moment (SJ-18) and Lang window descent (CF-32) on windows of a 1-critical module with End_Q = F_p (SJ-24): first on the rigid testbed FA-20, where C is known, then on the maximal submodules of R/dR at the CF-42 instance that meet right windows |
 | Idealizer class | DISCOVER | An invariant of P_t-modules, analogous to an ideal class, whose vanishing is the cyclicity of R/I over P_t (EQ-13); test it on the model of BD-20 (where it must be nonzero) and on FA-20 (where it must vanish) |
 | Twin-rigid modules | DISCOVER | C at cyclic 1-critical twin-rigid modules (CF-55 first gap), using an input that twin-rigidity supplies and the model of BD-20 lacks; calibrate at FA-20 |
-| Wave 23 workflow | DISCOVER, FALSIFY, REVIEW | Running: W23-D (Poonen's closed-point sieve for source selection), W23-F (falsifier with the candidate filter), W23-G (diagonal choice and compactness at limit levels, Cell T), W23-H (literature on finite centres and finite residue fields), each with two adversarial checks |
+| Audit queue | REVIEW | Waves 23-24 are recorded but not integrated. Audit first W23-F Theorem 2.1 (W23-F-R), on which W24-A Theorem 3.1(ii) and W24-D Corollary 5.2 depend; then W24-D-R, W24-E-R, W24-A-R, W23-D-R, W23-G-R; integrate the surviving rows in one commit |
+| Crossed-product falsifier | FALSIFY | Pending W23-F-R and W24-D-R, the only polycyclic-by-finite field crossed products that can still hold a counterexample have infinite kernel and no Frobenius element (class N, e.g. R_P); search there, through the candidate filter |
 | Multiplicative input | DISCOVER | An argument at a scalar-place 1-critical module that uses an input BD-20 does not cover (a non-full difference of tails, or ACC on right ideals of the ring), for instance a multiplicative covering lemma for the products Ra (CF-54) |
-| W18-T next | DISCOVER | x+gamma with several tail-dependent poles (needs a window at moving singular points; W9-T needs pole functions in Q[z_1]_(z_1), W8-T one pole); anchors with theta'-leading coefficient outside C0 or involving x |
+| W18-T next | DISCOVER | Two poles with unit difference are settled pending audit (W24-E). Next: a window for one moving pole added to a rational Fuchsian anchor (four or more poles with nonconstant cross-ratio), colliding poles; anchors with theta'-leading coefficient outside C0 or involving x |
 | W20-G next | DISCOVER | Group-algebra anchors are settled (PR-57) by a descent theorem. Next: anchors in the centralizer K[z^±][w^±;sigma] of z with coefficients outside F_p (O replaced by a K-form), and reducible d in F_p[z^±,w^±]; separately, whether the descent method reaches the CF-42 instance, which is not centralized by z |
 | Trace construction | DISCOVER | A simple Noetherian trace ring with Kdim >= omega+1 (DI-46), tested against all existing producers |
 | Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |
@@ -224,6 +229,17 @@ Candidate filter for falsification: prove simplicity, right Noetherianity,
 regularity and the target cell first; rings covered by any audited producer are
 controls. Quantum tori and twisted group algebras over finite fields are never
 simple; skew polynomial rings over division rings are covered (FA-13).
+Pending audit (W24-D-R, W23-F-R), simple right Noetherian crossed products
+of a centrally finite division ring with finite kernel on the centre are
+controls as well.
+
+**Assessment (12 November 2026).** Waves 20-24 settled special classes and
+testbed anchors and closed routes, but neither hypothesis E1 or E2 of Theorem A
+nor the general first gaps of P-C1 (C at 1-critical modules over a finite
+centre) and P-Dω (colon transversality at limit levels) has moved. Further
+testbed anchors are calibration, not progress on G1-G3; after the audit queue,
+lanes should target those general gaps directly or the crossed-product
+falsifier.
 
 ## 6. Gates
 

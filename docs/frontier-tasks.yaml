@@ -1416,3 +1416,173 @@ tasks:
     allowed_files: []
     accept: Scoped proof-audit PASS or exact repairs; only then CF-55 and FA-20 enter the ledger.
     budget: one audit
+  - id: W23-D-closed-point-sieve
+    lane: W23-D
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "recorded at 7af3149 after two adversarial skeptic checks (REPAIR, applied); not independently proof-audited: conditional density theorem for generators ht in a window tower under (H-low), (H-med), (H-high); first gap (H-low) in the endomorphism-free regime"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Poonen's closed-point sieve over finite fields, transferred to the events that ht lies in a maximal submodule N_j."
+    inputs: [lane-W21-E-window-sieve.md, lane-W22-F-lang-descent.md, lane-W23-A-inverse-theorem.md, lane-W23-B-endomorphism-free-windows.md]
+    allowed_files: [docs/lane-W23-D-*.md, research/lane_W23_D_*]
+    accept: A positive generator density giving C, or the exact first gap.
+    budget: one distinct mechanism
+  - id: W23-D-R
+    lane: W23-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: ready
+    packet: docs/lane-W23-D-closed-point-sieve.md
+    mechanism: "Independent proof-audit at 7af3149 of the sieve assembly (Theorem 2.2) and the calibration at R_P, w - 1, with the Poonen item numbers checked against the source."
+    inputs: [lane-W23-D-closed-point-sieve.md, lane-W21-E-window-sieve.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then a ledger row enters.
+    budget: one audit
+  - id: W23-F-falsifier
+    lane: W23-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    outcome: "recorded at 7af3149 after two adversarial skeptic checks (REPAIR, applied); not independently proof-audited: no counterexample; Theorem 2.1 (a polycyclic-by-finite field crossed product with a Frobenius element and infinite kernel is not simple); tensor class of Proposition 4.1 satisfies C on product modules"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Falsifier search among simple right Noetherian rings with finite centre, through the PLAN candidate filter."
+    inputs: [lane-L4-rp-candidate.md, lane-L4c-difference-generic-source.md, lane-W23-C-function-field-dichotomy.md]
+    allowed_files: [docs/lane-W23-F-*.md, research/lane_W23_F_*]
+    accept: A candidate passing the filter with all hypotheses proved, or the exact obstruction.
+    budget: one distinct mechanism
+  - id: W23-F-R
+    lane: W23-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: ready
+    packet: docs/lane-W23-F-falsifier.md
+    mechanism: "Independent proof-audit at 7af3149, first of Theorem 2.1 and Corollary 2.6 (conditional inputs of W24-A Theorem 3.1(ii) and W24-D Corollary 5.2), then Proposition 4.1."
+    inputs: [lane-W23-F-falsifier.md, lane-W24-A-difference-generic.md, lane-W24-D-finite-kernel.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then FA-21 enters the ledger and the W24 conditionals become unconditional.
+    budget: one audit
+  - id: W23-G-limit-compactness
+    lane: W23-G
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "recorded at 7af3149, self-audited only: obstruction; diagonal choice, compactness and the zero-radical form do not bound the residual minima (DI-27 unchanged); reduction to countable centres (Proposition 2.6)"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    mechanism: "Diagonal choice and compactness at limit levels over an uncountable centre."
+    inputs: [ordinal-source-minima-2026-11-01.md, lane-L2d-dynamic-merge.md]
+    allowed_files: [docs/lane-W23-G-*.md, research/lane_W23_G_*]
+    accept: A bound on residual minima at limit levels, or the exact obstruction.
+    budget: one distinct mechanism
+  - id: W23-G-R
+    lane: W23-G
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: ready
+    packet: docs/lane-W23-G-limit-compactness.md
+    mechanism: "Independent proof-audit at 7af3149 of Proposition 2.6, Theorem 3.2 and Corollary 3.5."
+    inputs: [lane-W23-G-limit-compactness.md, ordinal-source-minima-2026-11-01.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then the obstruction enters the ledger.
+    budget: one audit
+  - id: W23-H-literature
+    lane: W23-H
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    outcome: "literature appended to literature/SOURCES.md at 7af3149: no source states or refutes C, G1 or G2 for finite centres; every finite-residue-field device found needs central separators"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Literature search on finite centres and finite residue fields, with locations checked where marked."
+    inputs: [../literature/SOURCES.md]
+    allowed_files: [../literature/SOURCES.md]
+    accept: Sources with checked locations, classified by relevance to C, G1, G2.
+    budget: one wave
+  - id: W24-A-difference-generic
+    lane: W24-A
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "recorded at 4eeeae7, not audited: every orbit identity is of Frobenius type (Theorem 2.2, Corollary 2.3); G for modules finite over K*H in simple field crossed products with infinite cyclic image (Theorem 3.1, part (ii) conditional on W23-F Theorem 2.1); first gap L4c Lemma 3.2 for modules finite over R but not over K*H"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Classify the orbit identities that defeat L4c hypothesis 3 and extend the difference-generic source to simple field crossed products."
+    inputs: [lane-L4c-difference-generic-source.md, lane-W23-F-falsifier.md, lane-W23-C-function-field-dichotomy.md]
+    allowed_files: [docs/lane-W24-A-*.md, research/lane_W24_A_*]
+    accept: A new orbit identity usable as a covering candidate, or its exclusion plus the class theorem.
+    budget: one distinct mechanism
+  - id: W24-A-R
+    lane: W24-A
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: ready
+    packet: docs/lane-W24-A-difference-generic.md
+    mechanism: "Independent proof-audits at 4eeeae7 of Sections 2-3 (orbit identities, class theorem) and Sections 4-5 (Noetherian tensor products, Proposition 5.1, Corollary 5.2), with the McConnell-Robson items checked."
+    inputs: [lane-W24-A-difference-generic.md, lane-L4c-difference-generic-source.md, lane-W23-F-falsifier.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then PR-63 and the orbit-identity obstruction enter the ledger.
+    budget: one audit
+  - id: W24-D-finite-kernel
+    lane: W24-D
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "recorded at 4eeeae7, not audited: G3 in simple right Noetherian D*G with D finite over its centre and finite kernel on the centre (Theorem 5.1); field crossed products with a Frobenius element (Corollary 5.2, conditional on W23-F Theorem 2.1); the falsifier frontier among polycyclic-by-finite field crossed products is infinite kernel without a Frobenius element"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: "Corner transfer from the kernel span to the division-mixing producer PR-8."
+    inputs: [centrally-finite-division-mixing-2026-11-01.md, corner-transfer-torsion-absorption-2026-10-31.md, lane-W23-F-falsifier.md]
+    allowed_files: [docs/lane-W24-D-*.md, research/lane_W24_D_*]
+    accept: G3 on the finite-kernel class, or a candidate in it.
+    budget: one distinct mechanism
+  - id: W24-D-R
+    lane: W24-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: ready
+    packet: docs/lane-W24-D-finite-kernel.md
+    mechanism: "Independent proof-audit at 4eeeae7 of Lemma 2.1(c), Lemma 3.1, Lemma 4.1 and Theorem 5.1, with left versus right sidedness of the imported corner results as a named scope."
+    inputs: [lane-W24-D-finite-kernel.md, centrally-finite-division-mixing-2026-11-01.md, corner-transfer-torsion-absorption-2026-10-31.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then the finite-kernel class enters the candidate filter as a control.
+    budget: one audit
+  - id: W24-E-two-poles
+    lane: W24-E
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    outcome: "recorded at 4eeeae7, self-audited only: fixed-I and S at x + gamma in T for every gamma with poles at two points of C_b with unit difference, including x + z_3/(z_1-z_2) + z_5/(z_1-z_4), via Möbius changes of slice; first gap four or more poles with nonconstant cross-ratio, and colliding poles"
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    mechanism: "Change of slice by unimodular Möbius coordinates over C_b, reducing to the W9-T regular-point window."
+    inputs: [lane-W9-T-regular-window.md, lane-W15-T-invariant-ideals.md, lane-W18-T4-closed-shifts.md]
+    allowed_files: [docs/lane-W24-E-*.md, research/lane_W24_E_*]
+    accept: S at the two-pole anchor, or the exact obstruction.
+    budget: one distinct mechanism
+  - id: W24-E-R
+    lane: W24-E
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: ready
+    packet: docs/lane-W24-E-two-poles.md
+    mechanism: "Independent proof-audit at 4eeeae7 of Lemmas 1-2 (frame change, Möbius slices, unit criterion), Proposition 3 and Theorem 4, with an exact symbolic spot check of the frame change."
+    inputs: [lane-W24-E-two-poles.md, lane-W9-T-regular-window.md, lane-W18-T4-closed-shifts.md]
+    allowed_files: []
+    accept: Scoped proof-audit PASS or exact repairs; only then the Möbius-frame row enters the ledger.
+    budget: one audit
