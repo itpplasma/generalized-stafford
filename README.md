@@ -47,6 +47,21 @@ domain has centre \(\mathbb F_p\) and contains the field
 right module is cyclic, and every right ideal has at most two generators.
 [Ring definition and proof](docs/lane-W27-R-mixed-ends.md)
 
+**Multipliers fixed before the offset.** Fix a two-sided regular nonunit \(d\)
+and \(a\ne0\) in a simple ring. Let \(s\) be the supremum of the lengths of
+finite semisimple quotients of \(R/dR\). If \(s\) is finite, exactly \(s+1\)
+choices of \(H\) suffice to cover all offsets \(B\) in the Stafford identity.
+If \(s\) is infinite, every finite list fails at some offset, even with
+unrestricted \(U,V\). The latter case occurs at \(w-1\) in \(R_P\).
+[Proof and examples](docs/lane-W28-F-fixed-multipliers.md)
+
+**Transverse coefficients in differential operator rings.** For a simple
+right Noetherian differential Ore extension \(R=C[y;\partial]\) in
+characteristic zero, let \(d\) be central in \(C\). If \(C/dC\) is left
+Noetherian and \(\partial(d)\) is invertible modulo \(dC\), then every
+\(f\) and \(t\ne0\) admit \(dR+(f+Ht)R=R\) in any quotient dimension.
+[Theorem and polynomial corollary](docs/lane-W28-D-transverse-coefficients.md)
+
 **All operators in the Nagata differential ring.** Let T be the simple
 Noetherian differential operator ring over the Nagata block localization,
 with centre Q. Every nonzero d, t and every f admit H with

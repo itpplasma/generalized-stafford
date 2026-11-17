@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 17 November 2026. Mode: **DISCOVER** (research only; paper and formal repository frozen).
+Updated: 18 November 2026. Mode: **DISCOVER** (research only; paper and formal repository frozen).
 Baseline: `6c63522b9903e5d331a71fbd12d053915d2fd1f7`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
@@ -41,6 +41,8 @@ The plan before simultaneous field-chart selection is preserved in the
 
 The plan before the all-operator theorem for the finite-centre ring is preserved in the
 [17 November snapshot](PLAN.history-through-2026-11-17-rp-operators.md).
+
+The [plan before the multiplier bounds](PLAN.history-through-2026-11-18-coefficient-windows.md) contains the two all-operator theorems.
 
 ## 1. Goal ladder
 
@@ -121,6 +123,8 @@ novelty or priority is claimed.
 | Transfinite (infinite centre) | One descent step at every ordinal; k slots below omega·k; bilateral merge, colon transversality, stratified reduction (DI-20..31); Kdim R = sup_c(Kdim R/cR + 1) (DI-35); testbed T outside finite-stage transfer (FA-15) with S at its omega-anchor via one-anchor localization transfer (PR-33) and noncentral Euler windows (PR-38) | [transfinite descent](docs/transfinite-descent-2026-11-01.md), [bilateral merge](docs/bilateral-merge-2026-11-01.md), [colon transversality](docs/colon-transversality-2026-11-01.md), [W4-C](docs/lane-W4-C-transfinite-testbed.md), [W5-T](docs/lane-W5-T-transfinite-testbed.md), [W6-T](docs/lane-W6-T-localization-transfer.md), [W8-T](docs/lane-W8-T-euler-window.md) |
 | Finite centre: interface | S at delta = 1 equals one step FS; reduction to 1-critical subquotients; base change and Galois descent equal S (CF-21..35) | [interface](docs/finite-centre-interface-2026-11-01.md), [L1b](docs/lane-L1b-fs-delta1.md), [W4-B](docs/lane-W4-B-galois-descent.md) |
 | All operators in the finite-centre ring R_P | Every nonzero d,t and arbitrary f admit dR_P + (f + (h_u + h_z)t)R_P = R_P with h_u in K[u_1] and h_z in K[z]. The degree bound for h_u depends only on d and t. G3, G2 and G1 hold for R_P, including every mixed-end operator (PR-71). | [Two-rectangle proof](docs/lane-W27-R-mixed-ends.md) |
+| Multipliers chosen before the offset | Fix a regular nonunit d and a nonzero a in a simple ring. Let s be the supremum of the lengths of the finite semisimple quotients of R/dR. The least number of H covering every B is s+1 if s is finite. If s is infinite, every finite list fails at some B even when U,V are unrestricted (PR-74). Fixing finite-dimensional spaces over the centre for both H and V always fails at some B (DI-54). | [Exact number of multipliers](docs/lane-W28-F-fixed-multipliers.md), [two fixed spaces](docs/lane-W28-S-coefficient-windows.md) |
+| Transverse differential coefficients | In a characteristic-zero differential Ore extension, suppose d is central in the coefficient ring C, its derivative is invertible modulo dC, C/dC is left Noetherian and R/dR is right Noetherian as a module. Then every tail generating R as a two-sided ideal gives prescribed generation at d, in every quotient dimension. Regular polynomials in a central x with derivative one qualify when C is left Noetherian and R is simple right Noetherian (PR-73). | [Transverse coefficients](docs/lane-W28-D-transverse-coefficients.md) |
 | Finite centre: independent finite-T producer | Every R_P-module finitely generated over T has prescribed affine cyclicity; integral S at every regular anchor with finite-T quotient, all nonzero a and all B. Includes w-1 and unit extreme coefficients in T, e.g. w^2+(u1+u2+z)w+1 (PR-49). Exact delta(w-1)=1 is separate structural evidence (FA-16) | [difference source](docs/lane-L4c-difference-generic-source.md), [critical anchor](docs/lane-L4b-rp-critical-anchor.md); independent component and integration audits PASS |
 | Finite centre: group-algebra anchors | For every nonzero non-unit d in F_p[z^±,w^±], every p, S holds (reducible d by factorization and extension closure, [W20-G2](docs/lane-W20-G2-reducible.md)). For irreducible d of positive w-length: after inverting C every submodule of R/dR is b (x) Frac(C) for an ideal b of O = F_p[z^±,w^±]/(d); R/dR is 1-critical; S holds, by Theorem E with Lambda = O and independently by the window theorem (PR-57). Named anchor (1+z)(w^2+1)+w, with no other verified producer. The descent fails at horizontal anchors (CF-52) | [group-algebra anchors](docs/lane-W20-G-group-algebra-anchors.md); two independent proof-audits, repairs applied |
 | Crossed products | Centrally finite division crossed products D*G, any centre | [division mixing](docs/centrally-finite-division-mixing-2026-11-01.md) |
@@ -198,6 +202,7 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Lane | Mode | Target |
 | --- | --- | --- |
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
+| Common source at unbounded semisimple quotient lengths | DISCOVER | At a cyclic critical R/I and nonzero t, find an element of (R/I)t that avoids every maximal submodule at once, or construct a ring where all such elements fail. Any finite family admits a common source and also misses a nongenerator in (R/I)t (PR-74). A transfer needs an input relating the remaining simple quotients to the chosen source. |
 | Covering-model falsifier | FALSIFY | FA-19 is impossible over the algebraic closure of F_p (BD-21); it remains only for transcendental coefficients, where a candidate must not be finitely generated. Low priority unless a construction of a simple subring of K[u^±; Frobenius] containing u - 1 with no subfield beyond F_p appears |
 | Bottom rung | DISCOVER | Winf at a cyclic 1-critical module (EQ-12). A failure at m means no product of elements outside m kills a nonzero element of N, forces unbounded multiplicities of R/m in the tops of cyclic submodules, and makes every annihilator maximal among right ideals avoiding those products (SJ-19); bounded tops cannot give the contradiction (SJ-20). The one-sided prime ideal principle adds nothing (SJ-21); a simple non-division subring with a simple submodule in N gives the rung (SJ-22). Next: in prime characteristic with finite centre, decide whether every 1-critical Goldie-torsion R/I has a simple non-Artinian subring A with A/(I ∩ A) of finite length, or find a ring where it fails |
 | Lang descent at finite endomorphism rings | DISCOVER | Compute the window groups (CF-32) at a 1-critical module whose endomorphism ring is F_p (CF-16 testbed, or a 1-critical subquotient at the CF-42 instance, End = F_p by CF-51): an open orbit meeting the geometric generators gives the generator over F_q by Lang's theorem |
@@ -218,12 +223,22 @@ Simple right Noetherian crossed products
 of a centrally finite division ring with finite kernel on the centre are
 controls as well.
 
-**Unrestricted critical source.** The two-rectangle argument uses independent
-coefficient evaluations on a bounded number of rows at each shift degree,
-and a second localization with complementary right denominators. The remaining
-general problem is to find a generator in the image of multiplication by each
-nonzero tail on a critical cyclic quotient. In a ring without the two field
-presentations, the row bound and the passage back to the ring require new input.
+**Unrestricted critical source.** For a fixed offset, a single multiplier must
+generate in all simple quotients simultaneously. Every finite family of simple
+quotients admits a common choice. At unbounded semisimple quotient lengths,
+even at zero offset and for each nonzero tail, a nongenerator can pass any
+specified finite family of tests. Every finite list of multipliers fixed
+before the offset can fail, even at
+\(w-1\) in \(R_P\), where the identity holds (PR-74). Finite tests alone do
+not supply the required common choice. Over an infinite centre, two
+data-dependent coefficient spaces suffice under the separation and dimension
+conditions in PR-72. Simplicity supplies separation for a given right space.
+The simultaneous dimension bound on a general critical quotient is open.
+The differential argument supplies a different construction when corrections
+away from any prescribed finite set of degrees still generate (PR-73).
+[Multiplier bounds](docs/lane-W28-F-fixed-multipliers.md) ·
+[Coefficient spaces](docs/lane-W28-S-coefficient-windows.md) ·
+[Degree projections](docs/lane-W28-D-transverse-coefficients.md)
 
 The Nagata test ring T satisfies the
 full identity despite its infinite-dimensional principal quotient. Its

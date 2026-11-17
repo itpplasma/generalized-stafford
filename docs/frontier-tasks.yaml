@@ -1807,10 +1807,89 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-S
     mechanism: Test a finite-dimensional right multiplier space in the original algebra. Extract left multiples from a generic right relation, and test whether both multiplier spaces can be fixed before the offset.
     inputs: [lane-W27-R-mixed-ends.md, additive-rank-source-selection-2026-10-31.md, effective-construction.md]
     allowed_files: [docs/lane-W28-S-*.md, research/lane_W28_S_*]
     accept: A sufficient finite-dimensional criterion checked on an actual quotient, or a quantified obstruction to fixing both multiplier spaces in advance.
+    outcome: PR-72 and DI-54. Simplicity supplies separation for a given space. A compatible dimension bound suffices and can be attained in the Weyl example. Fixing both spaces before the offset always fails.
+  - id: W28-S-R
+    lane: W28-S
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W28-S-coefficient-windows.md
+    packet_id: P-S
+    mechanism: Audit the generic kernel derivative, scalar extension, rank theorem over small fields, and the offset quantifiers at 584fc44.
+    inputs: [lane-W28-S-coefficient-windows.md]
+    allowed_files: []
+    accept: Check the two results independently and isolate the first implication missing on an arbitrary critical quotient.
+    outcome: PASS. The separation and dimension inequalities must hold for the same spaces. With both spaces fixed an offset defeats every ordered certificate.
+  - id: W28-D-transverse-coefficients
+    lane: W28-D
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    mechanism: In a differential Ore extension invert the derivative on the quotient and recover complementary degrees of one generator.
+    inputs: [lane-W25-T-differential-jets.md, integral-coefficient-compression.md, lane-L1b-fs-delta1.md]
+    allowed_files: [docs/lane-W28-D-transverse-coefficients.md, research/lane_W28_D_check.py]
+    accept: Prove the affine identity at the stated coefficients with no quotient dimension bound, including regular polynomial products.
+    outcome: PR-73. Corrections off any finite support generate. A unit derivative modulo d suffices even if no commutator with d equals one in the ring.
+  - id: W28-D-R
+    lane: W28-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W28-D-transverse-coefficients.md
+    packet_id: P-Dω
+    mechanism: Audit the inverse action, right submodule stability, product extension, zero-divisor tails and the hypotheses at fcfaf98.
+    inputs: [lane-W28-D-transverse-coefficients.md, lane-L1b-fs-delta1.md]
+    allowed_files: []
+    accept: Check the conclusion at every full tail and the precise input missing at the general critical quotient.
+    outcome: PASS. The proof uses fullness of the tail, Noetherianity of the right quotient and left coefficient quotient, and no regularity of the transverse d. The product corollary uses regularity.
+  - id: W28-F-fixed-multipliers
+    lane: W28-F
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Detect a finite list of multipliers in separate simple quotients, and test a matching upper bound in the isotypic components.
+    inputs: [lane-W28-S-coefficient-windows.md, lane-W21-E-window-sieve.md, lane-W27-R-mixed-ends.md]
+    allowed_files: [docs/lane-W28-F-fixed-multipliers.md, research/lane_W28_F_check.py]
+    accept: Determine exactly when finitely many H cover all B with unrestricted U,V, and compute the sharp number if finite.
+    outcome: PR-74. One more than the maximum finite semisimple quotient length is sharp. Unbounded lengths preclude a finite list even at w−1 in R_P.
+  - id: W28-F-R
+    lane: W28-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W28-F-fixed-multipliers.md
+    packet_id: P-S
+    mechanism: Audit both cardinality bounds, simple-component multiplicities, regular anchor, unrestricted right witnesses and the finite-test corollary at 506c7d3.
+    inputs: [lane-W28-F-fixed-multipliers.md, lane-W21-E-window-sieve.md, lane-W27-R-mixed-ends.md]
+    allowed_files: []
+    accept: Check the quantifier order and the transfer limit to a general critical quotient.
+    outcome: PASS after requiring distinct monic irreducibles in the finite-centre application. At unbounded lengths a nongenerator in Nt can pass any specified finite list, independently of the existence of a generator.
+  - id: W28-I-critical-source
+    lane: W28-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Test whether the finite semisimple quotients, the two coefficient-space results, or either all-operator argument produces a common source on every critical quotient.
+    inputs: [lane-W28-F-fixed-multipliers.md, lane-W28-S-coefficient-windows.md, lane-W28-D-transverse-coefficients.md, lane-W27-R-mixed-ends.md, lane-W25-T-differential-jets.md]
+    allowed_files: []
+    accept: Prove the simultaneous step or exhibit the first unsupported inference with the exact input needed to reopen it.
+    outcome: At 506c7d3 the finite-test corollary passes. The five arguments leave open a single H working on all maximal quotients at unbounded lengths for each nonzero t, even with zero offset. Reopen with a uniform residual bound, compatible coefficient spaces, a submodule-preserving separation, or a different direct construction for those critical modules.

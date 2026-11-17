@@ -494,3 +494,32 @@ nodes:
     depends_on: []
     additional_inputs: [Finite diagonal mixing, paired field localizations, complementary right ideals, orbit specialization]
     not_a_dependency_of: unrestricted-S
+  - id: data-dependent-coefficient-spaces
+    kind: written-conditional-lemma
+    statement: Over an infinite centre, simultaneous separation and the quotient dimension inequality for finite coefficient spaces give a prescribed generator.
+    source: lane-W28-S-coefficient-windows.md
+    location: Proposition 1 and the Weyl example
+    depends_on: []
+    not_a_dependency_of: unrestricted-S
+  - id: fixed-coefficient-spaces-obstruction
+    kind: proved-method-obstruction
+    statement: For a fixed regular nonunit d and fixed a, no pair of finite-dimensional spaces over the centre for H and V can certify every offset.
+    source: lane-W28-S-coefficient-windows.md
+    location: Theorem 2
+    depends_on: []
+    additional_inputs: [Meshulam and Šemrl Theorem 2.2]
+    not_a_dependency_of: unrestricted-S
+  - id: transverse-differential-coefficient
+    kind: supported-scope
+    statement: In characteristic zero a unit derivative modulo dC, left Noetherianity of C/dC and right Noetherianity of R/dR give prescribed generation for any full tail at a central coefficient d in a differential Ore extension.
+    source: lane-W28-D-transverse-coefficients.md
+    location: Theorem and polynomial corollary
+    depends_on: []
+    not_a_dependency_of: unrestricted-S
+  - id: number-of-affine-multipliers
+    kind: supported-scope
+    statement: In a simple ring the optimal number of H covering all offsets at a regular nonunit d and nonzero a is one plus the maximum semisimple quotient length of R/dR when bounded. Otherwise every finite list fails.
+    source: lane-W28-F-fixed-multipliers.md
+    location: Theorem, finite tests at zero offset, and two applications
+    depends_on: []
+    not_a_dependency_of: unrestricted-S
