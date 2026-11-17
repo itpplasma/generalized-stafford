@@ -64,6 +64,24 @@ some \(j\) avoids all these intersections. Independence of each block
 modulo \(W_i\) shows \(p(eBd)+q_j\) generates \(Q\). Thus
 \(e(B+H_j a)d\) generates \(N\), giving (1). \(\square\)
 
+**Corollary (finite tests at zero offset).** Let \(R\) be simple and
+non-Artinian, \(N=R/I\ne0\) a cyclic right module, \(e=1+I\), and
+\(t\ne0\). If \(s(N)<\infty\), there is \(H\) with \((eHt)R=N\).
+If \(s(N)=\infty\), then for every finite family of simple quotients
+there is \(H\) for which \(eHt\) generates their joint image and
+vanishes in another simple quotient.
+
+*Proof.* Write \(q:N\to Q\) for the map onto the image in the finite
+direct sum of specified simple quotients. This image is semisimple.
+The independence criterion above gives \(u\in Q\) with \((ut)R=Q\):
+choose the coordinates in \(S_i t\) independently for each simple type.
+When \(s(N)<\infty\), apply this to a quotient of maximum length and
+lift \(u\) as above. When \(s(N)=\infty\), some maximal submodule \(L\)
+fails to contain \(\ker q\). Otherwise every finite semisimple quotient
+would factor through \(Q\), bounding its length. Thus \(N\) maps onto
+\(Q\oplus N/L\). Lift \((u,0)\) to \(eH\). Its right multiple by \(t\)
+has images \(ut\) and zero, respectively. \(\square\)
+
 **Two applications.** In the rational first Weyl algebra
 \(R=\mathbb Q\langle x,y\rangle/(yx-xy-1)\), let
 \(d=\prod_{i=1}^r(x-c_i)\) for \(r\ge1\) distinct \(c_i\in\mathbb Q\)
