@@ -479,3 +479,10 @@ nodes:
     location: Theorem and covering model
     depends_on: []
     not_a_dependency_of: unrestricted-S
+  - id: simultaneous-field-shift-charts
+    kind: supported-scope
+    statement: A single integral source works in the two charts of R_P when a w-end has a single z-degree or a unit coefficient at one z-extreme. This covers all old R1 and R2a cases.
+    source: lane-W27-G-field-chart-source.md
+    location: Theorem 1 and Lemma 2
+    depends_on: [one-sided-difference-shifts, complementary-coefficient-denominators]
+    not_a_dependency_of: unrestricted-S

@@ -1749,3 +1749,41 @@ tasks:
     allowed_files: []
     accept: Verify all quantifiers, right multiplication order, and the scope at the named obstruction.
     outcome: SJ-26. One window gives arbitrary evaluation rank simultaneously for all nonzero vectors. Pointwise rank does not force a generator.
+  - id: W27-G-field-chart-source
+    lane: W27-G
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Separate all row evaluations in one field chart by Vandermonde blocks and use one-sided extraction in the complementary chart.
+    inputs: [lane-W26-B-complementary-denominators.md, lane-W3-A-two-charts.md, multiaffine-crossed-products-2026-10-31.md]
+    allowed_files: [docs/lane-W27-G-field-chart-source.md, research/lane_W27_G_check.py]
+    accept: A quantified proof for the stated operator class with source order and chart denominators checked, or an exact obstruction to the proposed implication.
+    outcome: PR-70. All R1 and R2a are covered, as well as the stated R2b subset. The independent audit passed.
+  - id: W27-G-R
+    lane: W27-G
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W27-G-field-chart-source.md
+    packet_id: P-C1
+    mechanism: Independent proof audit at cce34b6 of the Ore sets, field-chart minor, order of the two variable families, descent and old class boundaries.
+    inputs: [lane-W26-B-complementary-denominators.md, lane-W3-A-two-charts.md, multiaffine-crossed-products-2026-10-31.md]
+    allowed_files: []
+    accept: A quantified proof for the stated operator class with source order and chart denominators checked, or an exact obstruction to the proposed implication.
+    outcome: PR-70. All R1 and R2a are covered, as well as the stated R2b subset. The independent audit passed.
+  - id: W27-R-mixed-ends
+    lane: W27-R
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Test a remaining operator with only mixed nonunit z-extremes at both w-ends. Seek an integral recovery that survives enlarging the parameter family in a second field chart.
+    inputs: [lane-W26-B-complementary-denominators.md, lane-W3-A-two-charts.md, multiaffine-crossed-products-2026-10-31.md]
+    allowed_files: [docs/lane-W27-R-*.md, research/lane_W27_R_*]
+    accept: A quantified proof for the stated operator class with source order and chart denominators checked, or an exact obstruction to the proposed implication.
