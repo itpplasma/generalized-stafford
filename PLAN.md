@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 12 November 2026. Mode: **DISCOVER** (research only; paper and formal repository frozen).
+Updated: 17 November 2026. Mode: **DISCOVER** (research only; paper and formal repository frozen).
 Baseline: `6c63522b9903e5d331a71fbd12d053915d2fd1f7`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
@@ -29,6 +29,9 @@ The plan before the invariant-ideal integration is preserved verbatim in
 [PLAN.history-through-2026-11-02-invariant-ideals.md](PLAN.history-through-2026-11-02-invariant-ideals.md).
 The plan before the polynomial-residue integration is preserved in
 [PLAN.history-through-2026-11-02-polynomial-residues.md](PLAN.history-through-2026-11-02-polynomial-residues.md).
+
+The plan before the all-operator Nagata theorem is preserved in
+[the 12 November snapshot](PLAN.history-through-2026-11-17-nagata-operators.md).
 
 ## 1. Goal ladder
 
@@ -90,9 +93,10 @@ The hypotheses enter at exactly two points:
   bounded over the recursive inputs ([source-minimum control](docs/ordinal-source-minima-2026-11-01.md)).
 
 **Elegance rule.** Every extension must enter as "Lemma X' replaces Lemma X" at
-E1 or E2, leaving the rest of the core verbatim. Applications (Weyl, D(X),
-quantizations, enveloping quotients, crossed products, Nagata) are hypothesis
-checks that delta is finite, collected in one table, never new proofs.
+E1 or E2, leaving the rest of the core verbatim. Applications with finite
+delta verify that hypothesis in the applications table. For the Nagata ring T,
+PR-64 replaces the initial dimension bound in (3). The same two-call step
+then terminates for every nonzero d, including d = x with delta = omega.
 
 ## 3. Established scope
 
@@ -117,7 +121,7 @@ novelty or priority is claimed.
 | Positive-degree residues in T | Every d=x+beta, beta in C[theta';eta] of positive theta'-degree with arbitrary coefficient variables, has finite integer quotient dimension and satisfies S for every nonzero tail and offset. Degree >=2 uses one fixed coefficient localization (PR-53); degree one uses a uniform bound on the exceptional coefficient blocks (PR-54). For beta with coefficients rational in z_1 and regular at zero, the full submodule lattice is Q[theta']'s ideal lattice and the dimension is exactly one, in every positive degree (PR-52) | [fixed localization](docs/lane-W17-T-fixed-localization.md), [linear coefficients](docs/lane-W17-T-linear-coefficients.md), [polynomial classification](docs/lane-W17-T-polynomial-residues.md); component proof-audits PASS |
 | Theta'-monic anchors in T | Every T0-module finitely generated over C0[x;epsilon] (C0 = Q[z_1]_(z_1) C'', C'' the tail Nagata ring) is torsion-free over the eta-simple ring C'' and has Kdim <= 1; so every d monic in theta' with such coefficients, in every x-degree, has Kdim(T/dT) <= 1 and satisfies S; Kdim(T/(x^2+theta')T) = 1 (PR-55). With leading theta'-coefficient c in C0 \\ 0 instead of 1, Kdim(T/dT) <= Kdim(C/cC)+4 and S, e.g. x^2 + z_2 theta' ([W18-T5](docs/lane-W18-T5-b-leading.md)) | [b-monic anchors](docs/lane-W18-T-b-monic.md); proof-audit REPAIR applied |
 | Theta'-free anchors in T | For d in C[x;epsilon] of positive x-degree with unit leading coefficient, Kdim(T/dT) >= omega: epsilon-stable coefficient ideals embed in the submodule lattice (FA-18). Every x+gamma is outside Theorem A | [theta'-free anchors](docs/lane-W18-T2-b-free.md); proof-audit REPAIR (wording) applied |
-| Shifted x in T | S and fixed-I at x + sum beta_i g_i(z_1) for all beta_i in C_b and g_i in Q[z_1]_(z_1), and at closed shifts x+gamma_0+gamma (eta(gamma) in epsilon(C)) of known cases, at Kdim >= omega, via automorphisms of T and the W9-T window without (H_res) (PR-58, supersedes PR-56) | [closed shifts](docs/lane-W18-T4-closed-shifts.md); proof-audit REPAIR applied |
+| All operators in the Nagata ring T | For every nonzero d, t and every f, some H gives dT + (f+Ht)T = T. Thus G3, G2 and G1 hold for T. If h is the greatest height of a block where the leading coefficient of d vanishes (zero if there is none), one can meet every finite list of integer-level tests with residual dimension at most h+5 (PR-64) | [Differential jets and degree reduction](docs/lane-W25-T-differential-jets.md) |
 | Wave 21 (rank of the tail; a covering model) | Tails of Goldie rank >= k: fixed-ideal theorem for Kdim R/I < omega·k (infinite centre) and for rank >= n+1, Kdim <= n (any centre); G2, G1 and S for regular a when the Goldie rank is at least Kdim R (UM-13); nothing in a domain. A non-simple, non-Noetherian Ore domain with a 1-critical module, scalar F_p places and a full tail where the analogue of C fails while the dimension-one lemmas hold for full tails (BD-20); a simple right Noetherian subring containing that tail would refute G3 (FA-19, none known). Offset freedom reduced to an exact criterion (DI-52); scalar-place criterion for C' (CF-53); one-sided avoidance abandoned (CF-54). A ladder of statements implied by the open claim at a 1-critical module, down to Winf (the zero-divisors on N lie in no maximal right ideal), every rung open and each automatic in the catalogue rings (EQ-12, SJ-17). A first-moment window criterion, whose existence form is C itself; exact at R_P, w - 1, with positive generator density for windows of width >= 2 (SJ-18). No universal proof, no counterexample | [W21-B](docs/lane-W21-B-offset-freedom.md), [W21-D](docs/lane-W21-D-independence.md), [W21-E](docs/lane-W21-E-window-sieve.md), [W21-F](docs/lane-W21-F-weakest-toy.md); independent proof-audits, repairs applied |
 | Wave 23 (structure versus randomness in Cell F) | C(N, t) holds iff N is cyclic over the idealizer P_t of tR; over P_t every failure would be a 2-generated, locally cyclic, finite-type, non-cyclic module, a global obstruction (EQ-13). Window covers by pencils of places exist iff N has a quotient S^2 and carry no information about C (SJ-23). At R_P, w - 1, windows built from the module action of z meet finitely many places with density of generators tending to 1; the Euler product and exact covers occur only along the quotient-category endomorphisms, so the endomorphism-free regime must be stated with End_Q (SJ-24). Bounded colength never occurs, finite D_N = End_Q(N) occurs with C true, and the quotient pencil adds nothing to CF-22 (CF-55); rigid testbed R' = T[w^±; alpha'] with D_X' = F_p where C holds (FA-20). No universal proof, no counterexample | [W23-A](docs/lane-W23-A-inverse-theorem.md), [W23-B](docs/lane-W23-B-endomorphism-free-windows.md), [W23-C](docs/lane-W23-C-function-field-dichotomy.md); independent proof-audits, repairs applied |
 | Recorded, not yet audited (waves 23-24) | W23-D: conditional closed-point sieve for generator densities. W23-F: no counterexample; a polycyclic-by-finite field crossed product with a Frobenius element and infinite kernel is not simple (Theorem 2.1). W23-G: diagonal choice and compactness do not bound residual minima at limit levels. W24-A: every orbit identity is of Frobenius type; G on modules finite over K*H in simple field crossed products with infinite cyclic image. W24-D: G3 in simple right Noetherian D*G, D finite over its centre, with finite kernel on the centre. W24-E: S at every x+gamma in T with two poles of unit difference, including x + z_3/(z_1-z_2) + z_5/(z_1-z_4). Parts of W24-A and W24-D are conditional on W23-F Theorem 2.1. None of these enters the ledger before its audit | [W23-D](docs/lane-W23-D-closed-point-sieve.md), [W23-F](docs/lane-W23-F-falsifier.md), [W23-G](docs/lane-W23-G-limit-compactness.md), [W24-A](docs/lane-W24-A-difference-generic.md), [W24-D](docs/lane-W24-D-finite-kernel.md), [W24-E](docs/lane-W24-E-two-poles.md); skeptic checks only (W23), self-audit only (W24) |
@@ -170,30 +174,18 @@ e >= 0, a good second source whose induced top-stratum endomorphism has small
 cokernel for infinitely many lambda. Dynamic cancellation alone does not
 retain the old bilateral closure, even in a 2-critical module (DI-43,
 [exact cycle](docs/lane-L2d-dynamic-merge.md)); a successful third correction
-exists in the same fibre. Testbed status: S proved at (T, x) and at the
-Euler anchors x + beta/(z_1 - gamma) and at every rational Fuchsian anchor including
-d_2 ([regular window](docs/lane-W9-T-regular-window.md), audited, PR-48).
-The noncentral linear family x+r(z_1)theta'+s(z_1), for nonzero r and r,s
-rational regular at zero, is now covered by PR-50: its quotient has dimension
-one, including x+theta'/(z_1-1). PR-52 extends that exact classification
-to all positive polynomial degrees with rational z_1 coefficients regular
-at zero. PR-53/54 prove finite quotient dimension for every x+beta with
-beta in C[theta';eta] of positive degree, including arbitrary coefficient
-variables. PR-55 proves Kdim <= 1 for every anchor monic in theta' with
-coefficients in C0[x;epsilon], including x^2+theta'. Conversely every
-theta'-free anchor with unit leading x-coefficient, including every x+gamma,
-has Kdim >= omega (FA-18), so Theorem A cannot reach it. Nevertheless S
-holds at every x + sum beta_i g_i(z_1) with beta_i in C_b and g_i in
-Q[z_1]_(z_1), and at closed shifts of known cases (PR-58): automorphisms of
-T shift x by gamma whenever eta(gamma) is a z_1-derivative. The remaining
-testbed targets are x+gamma with several tail-dependent poles and anchors
-whose theta'-leading coefficient lies outside C0 or involves x. Pending
-audit, W24-E settles two poles with unit difference, including
-x + z_3/(z_1-z_2) + z_5/(z_1-z_4), by Möbius changes of slice; the next
-target is four or more poles with nonconstant cross-ratio, for example
-x + z_3/(z_1-z_2) + z_5/(z_1-z_4) + z_8/(z_1-z_7), and colliding poles. Neither E2 nor
-the universal colon-transversality gap has been removed. Tails of Goldie rank
->= k are settled below omega·k (UM-13); at a rank-one tail a failure of C at an
+exists in the same fibre. In the Nagata ring T the prescribed identity now holds
+at every nonzero operator, including all shifts x+gamma and all mixed
+operators (PR-64). The quotient T/xT is omega-critical (FA-15), and a
+positive-order operator in x alone with unit leading coefficient has
+quotient dimension at least omega (FA-18). Derivatives of rational
+polynomial multipliers reduce the degree in the second operator away from
+finitely many blocks fixed by d. Their heights bound the residual uniformly
+for both calls of the finite descent. The open step beyond T is to obtain
+such a starting bound at an arbitrary critical quotient of limit dimension.
+[Differential jets, §§3–5](docs/lane-W25-T-differential-jets.md)
+
+Tails of Goldie rank >= k are settled below omega·k (UM-13). At a rank-one tail a failure of C at an
 omega-critical module forces every nonzero submodule to have zero radical, and
 the exact missing statement is a submodule fixed before the source (DI-52).
 
@@ -220,7 +212,7 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Audit queue | REVIEW | Waves 23-24 are recorded but not integrated. Audit first W23-F Theorem 2.1 (W23-F-R), on which W24-A Theorem 3.1(ii) and W24-D Corollary 5.2 depend; then W24-D-R, W24-E-R, W24-A-R, W23-D-R, W23-G-R; integrate the surviving rows in one commit |
 | Crossed-product falsifier | FALSIFY | Pending W23-F-R and W24-D-R, the only polycyclic-by-finite field crossed products that can still hold a counterexample have infinite kernel and no Frobenius element (class N, e.g. R_P); search there, through the candidate filter |
 | Multiplicative input | DISCOVER | An argument at a scalar-place 1-critical module that uses an input BD-20 does not cover (a non-full difference of tails, or ACC on right ideals of the ring), for instance a multiplicative covering lemma for the products Ra (CF-54) |
-| W18-T next | DISCOVER | Two poles with unit difference are settled pending audit (W24-E). Next: a window for one moving pole added to a rational Fuchsian anchor (four or more poles with nonconstant cross-ratio), colliding poles; anchors with theta'-leading coefficient outside C0 or involving x |
+| Transfinite descent beyond T | DISCOVER | At a cyclic omega-critical module without a differential slice, construct a finite starting bound valid for every tail, offset and finite integer-level test list. Finite tests alone cannot force the bound (DI-48). PR-64 supplies it for T |
 | W20-G next | DISCOVER | Group-algebra anchors are settled (PR-57) by a descent theorem. Next: anchors in the centralizer K[z^±][w^±;sigma] of z with coefficients outside F_p (O replaced by a K-form), and reducible d in F_p[z^±,w^±]; separately, whether the descent method reaches the CF-42 instance, which is not centralized by z |
 | Trace construction | DISCOVER | A simple Noetherian trace ring with Kdim >= omega+1 (DI-46), tested against all existing producers |
 | Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |
@@ -233,13 +225,12 @@ Pending audit (W24-D-R, W23-F-R), simple right Noetherian crossed products
 of a centrally finite division ring with finite kernel on the centre are
 controls as well.
 
-**Assessment (12 November 2026).** Waves 20-24 settled special classes and
-testbed anchors and closed routes, but neither hypothesis E1 or E2 of Theorem A
-nor the general first gaps of P-C1 (C at 1-critical modules over a finite
-centre) and P-Dω (colon transversality at limit levels) has moved. Further
-testbed anchors are calibration, not progress on G1-G3; after the audit queue,
-lanes should target those general gaps directly or the crossed-product
-falsifier.
+**Assessment (17 November 2026).** The Nagata test ring T satisfies the
+full identity despite its infinite-dimensional principal quotient. Its
+project-specific inputs are the differential slice, simultaneous choice
+of rational parameters over the blocks, and a dimension bound for modules
+finite over the one-operator subring. The general transfinite problem
+(P-Dω) and the finite-centre problem (P-C1) remain open.
 
 ## 6. Gates
 

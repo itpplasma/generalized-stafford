@@ -1586,3 +1586,56 @@ tasks:
     allowed_files: []
     accept: Scoped proof-audit PASS or exact repairs; only then the Möbius-frame row enters the ledger.
     budget: one audit
+  - id: W25-T-differential-jets
+    lane: W25-T
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    mechanism: Prescribe one source by polynomial jets and reduce the degree in the second operator above the leading term of d.
+    inputs: [core-theorem.md, lane-W5-T-transfinite-testbed.md, lane-W17-T-fixed-localization.md, lane-W18-T-b-monic.md, lane-W18-T2-b-free.md, lane-W24-E-two-poles.md]
+    allowed_files: [docs/lane-W25-T-differential-jets.md, research/lane_W25_T_check.py]
+    accept: A uniform residual bound for all recursive tails at an infinite-dimensional anchor, or an exact obstruction to the jet construction.
+    outcome: Theorem and Lemmas 1–4 at 8f622e3 establish the full prescribed identity for every nonzero operator in T, including mixed operators. The bound h+5 depends only on d. PR-64.
+    budget: one distinct mechanism
+  - id: W25-T-R
+    lane: W25-T
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W25-T-differential-jets.md
+    mechanism: Audit the prescribed jet lemma at possibly non-differential maximal ideals, simultaneous specialization, exceptional blocks, and the integer bound at an ordinary operator.
+    inputs: [lane-W25-T-differential-jets.md, core-theorem.md, lane-W17-T-fixed-localization.md]
+    allowed_files: []
+    accept: Scoped proof-audit at e4aeaf3 with an exact repair for any unsupported inference.
+    outcome: REPAIR applied at 8f622e3. The jet and specialization lemmas pass. The operator presentation cites the change of generators, and the induction explicitly uses only integer-level tests in both calls. The ordinary-operator conclusion is contained in the full theorem.
+    budget: one audit
+  - id: W25-T-MR
+    lane: W25-T
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W25-T-differential-jets.md
+    mechanism: Audit the mixed-degree filtration, right multiplication before and after recovery modulo L, localized dimension, both descent calls, and the generator consequences.
+    inputs: [lane-W25-T-differential-jets.md, core-theorem.md, lane-W18-T-b-monic.md, proof-ledger-generators-2026-11-01.md]
+    allowed_files: []
+    accept: Scoped proof-audit at 8f622e3 with an independent exact normal-form test at a mixed operator of nonunit leading coefficient.
+    outcome: PASS at 8f622e3. Exact Ore multiplication at leading coefficient z1*z2 recovers the required relation. The proof covers n=0, the localized unit, arbitrary tails and every offset.
+    budget: one audit
+  - id: W25-T-I-R
+    lane: W25-T
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W25-T-differential-jets.md
+    mechanism: Check that the earlier jet proof applies to M/L, the integral bound satisfies every quantifier of both core calls, and all generator corollaries have the claimed scope.
+    inputs: [lane-W25-T-differential-jets.md, core-theorem.md, proof-ledger-generators-2026-11-01.md]
+    allowed_files: []
+    accept: Independent assembly and reader audit at 8f622e3.
+    outcome: PASS. The all-operator theorem follows. The two-call implication extends whenever the integral bound is uniform over all offsets, nonzero tails and finite test lists. Section 5 names this condition and the bound for torsion on the exceptional blocks.
+    budget: one audit

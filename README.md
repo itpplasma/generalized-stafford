@@ -40,16 +40,18 @@ for all nonzero d,a and arbitrary B. The actual symbol algebra is a commutative 
 
 **Finite-centre difference modules.** The independently audited [difference-source theorem](docs/lane-L4c-difference-generic-source.md) proves prescribed affine cyclicity for every module over the class-N ring R_P that is finite over its quantum-torus coefficient ring T. It gives integral `1=dU+(B+Ha)dV` for every regular anchor with finite-T quotient, including `d=w-1` (also settled independently by W4-A) and unit-extreme-coefficient anchors with 2-dimensional support, with every nonzero tail a and every offset B. The [structural note](docs/lane-L4b-rp-critical-anchor.md) proves that this anchor has quotient dimension exactly one. Arbitrary anchors and the universal goals remain open.
 
-**Positive-degree residues.** In the Nagata differential test ring T, every
-anchor `d=x+beta`, with beta a polynomial of positive theta'-degree and
-arbitrary coefficients in the Nagata ring C, has finite integer quotient
-dimension. The affine identity holds for every nonzero tail and every
-offset, by the [fixed-localization](docs/lane-W17-T-fixed-localization.md)
-and [linear-coefficient](docs/lane-W17-T-linear-coefficients.md) arguments.
-For coefficients rational in z_1 and regular at zero, the
-[complete submodule classification](docs/lane-W17-T-polynomial-residues.md)
-gives dimension exactly one. These proofs have independent model audits;
-arbitrary anchors and the universal theorem remain open.
+**All operators in the Nagata differential ring.** Let T be the simple
+Noetherian differential operator ring over the Nagata block localization,
+with centre Q. Every nonzero d, t and every f admit H with
+`dT + (f+Ht)T = T`, even though `T/xT` has Krull dimension omega.
+Consequently every finitely generated torsion right T-module is cyclic,
+and every right ideal of T has at most two generators.
+[Proof](docs/lane-W25-T-differential-jets.md) · [Dimension at x](docs/lane-W5-T-transfinite-testbed.md)
+
+For the operators \(x+\beta\) with \(\beta\) of positive degree in the
+second operator, the quotient has finite integer dimension. When the
+coefficients of \(\beta\) are rational in \(z_1\) and regular at zero, its
+dimension is exactly one. [Arbitrary coefficients](docs/lane-W17-T-fixed-localization.md) · [Linear case](docs/lane-W17-T-linear-coefficients.md) · [Exact dimension](docs/lane-W17-T-polynomial-residues.md)
 
 **Tails of higher Goldie rank.** The [rank theorems](docs/lane-W21-B-offset-freedom.md) prove the fixed-ideal
 identity for every tail of Goldie rank at least `k` when the quotient dimension is below `omega·k` (infinite

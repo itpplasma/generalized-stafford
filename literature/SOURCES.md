@@ -1507,3 +1507,16 @@ windows at a 1-critical module with finite endomorphism rings is unproved
 - Also not checked in the primary text: McConnell-Pettit 1988 and Jordan 1984
   (named without further record), and the body of Öinert-Richter-Silvestrov
   (abstract only).
+
+## Cyclic vectors for modules with connection
+
+Nicholas M. Katz, *A Simple Algorithm for Cyclic Vectors*, American Journal
+of Mathematics 109 (1987), 65–70. Theorems 1 and 2 on p. 65 concern a
+free module of rank n with connection over a differential ring R with a
+slice z (its derivative is 1) and (n−1)! invertible. Given a basis, the
+construction gives a cyclic basis locally. In Theorem 2 a list of translates
+of z suffices when the constant subfield has more than n(n−1) elements.
+The determinant argument is on pp. 66–67. The Nagata proof uses a vector
+constrained by a prescribed differential expression, a finite presentation
+that allows relations, and one choice of rational parameters over every
+surviving block. [Katz, pp. 65–67](https://web.math.princeton.edu/~nmk/old/simplealgorithm.pdf) · [Prescribed expressions, Lemmas 1–2](../docs/lane-W25-T-differential-jets.md)

@@ -1,6 +1,6 @@
 """Exact jet, ordering and Stafford certificate checks for the Nagata ring."""
 
-from math import comb, factorial
+from math import comb
 
 import sympy as sp
 
@@ -76,9 +76,48 @@ def check_mixed_anchor():
     assert [sp.expand(c + e) for c, e in zip(initial, correction)] == [1, 0, 0, 0]
 
 
+def check_mixed_reduction():
+    # On 1 the shifted derivations return the exact left normal symbol.
+    z = sp.symbols("z1:10")
+    z1, z2, z3, z4 = z[:4]
+    xi, beta = sp.symbols("xi beta")
+    c = z1 * z2
+
+    def x(v):
+        return xi*v + sp.diff(v, z1)
+
+    def b(v):
+        return beta*v + sum((1 + z[i+1]) * sp.diff(v, z[i])
+                            for i in range(1, len(z) - 1))
+
+    def u2(v):
+        return c*x(x(v)) + (z1 + z2)*x(v) + z3*v
+
+    def u1(v):
+        return z3*x(v) + z1*v
+
+    def u0(v):
+        return c*x(v) + v
+
+    def d(v):
+        return b(b(u2(v))) + b(u1(v)) + u0(v)
+
+    # c vanishes on blocks 1 and 2. After cancelling b^4 u2,
+    # the leading coefficient in d b^2 is u1 - 2 eta(u2).
+    residual = sp.Poly(d(b(b(1))) - b(b(b(b(u2(1))))), beta)
+    leading = -2*z1*(1 + z3)*xi**2 - (z3 + 2)*xi + z1 - 2*(1 + z4)
+    assert residual.degree() == 3 and sp.expand(residual.LC() - leading) == 0
+
+    # Recover b^2 modulo dT and the two lowest b-degrees from w = b^2 x.
+    recovered = d(1) - b(u1(1)) - u0(1) - b(b(x(c*xi + z1)))
+    assert sp.expand(recovered - b(b(z3 - 1))) == 0
+
+
 if __name__ == "__main__":
     check_jet_rank()
     check_commutator_expansion()
     check_three_poles()
     check_mixed_anchor()
-    print("PASS: jet minor, right ordering through degree five, three-pole and mixed certificates")
+    check_mixed_reduction()
+    print("PASS: jet minor, right ordering through degree five, three-pole "
+          "and mixed certificates, mixed reduction at a nonunit leading coefficient")
