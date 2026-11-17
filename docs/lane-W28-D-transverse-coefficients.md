@@ -2,13 +2,13 @@
 
 Let \(C\) be a unital algebra over a central field \(k\) of characteristic
 zero, let \(\partial\) be a \(k\)-derivation of \(C\), and put
-\(R=C[y;\partial]\), with \(yc=cy+\partial(c)\). Assume \(R\) is
-simple and right Noetherian. A regular element is regular on both sides.
+\(R=C[y;\partial]\), with \(yc=cy+\partial(c)\). A regular element
+is regular on both sides.
 
-**Theorem.** Let \(d\in Z(C)\) be regular in \(R\). Suppose
-\(A=C/dC\) is left Noetherian and \(\partial(d)\) is invertible in
-\(A\) after reduction modulo \(dC\). Then for all \(t\ne0\) and
-\(f\in R\) there is \(H\in R\) such that
+**Theorem.** Let \(d\in Z(C)\). Suppose \(R/dR\) is a Noetherian
+right \(R\)-module, \(A=C/dC\) is left Noetherian, and the image of
+\(\partial(d)\) in \(A\) is a unit. For every \(f,t\in R\) with
+\(RtR=R\), there is \(H\in R\) such that
 \[
                          dR+(f+Ht)R=R.                               \tag{1}
 \]
@@ -66,7 +66,7 @@ The submodule \(Z_F R\) is left \(A\)-stable. In the quotient
 \(Q=M/Z_F R\), the left \(A\)-module \(Qt\) is a quotient of
 \(Mt/Z_F\cong\pi_F(Mt)\). The latter is finitely generated over
 \(A\), as a submodule of a finite free left \(A\)-module. Write
-\(1=\sum_i a_i t b_i\) by simplicity of \(R\). Then
+\(1=\sum_i a_i t b_i\) since \(RtR=R\). Then
 \(Q=\sum_i(Qt)b_i\) is finitely generated over \(A\). On the other
 hand \(Z_F R\) splits by degree by (4) and the interpolation above,
 and the induced adjacent degree components of \(Q\) are isomorphic
@@ -82,8 +82,9 @@ Interpolation on the disjoint supports recovers \(m\) and \(z\) from
 the same affine family. Lifting the coefficient of \(t\) from \(M\)
 gives (1). \(\square\)
 
-**Corollary.** Assume \(C\) is also left Noetherian. If \(x\in Z(C)\)
-satisfies \(\partial(x)=1\), (1) holds at every regular
+**Corollary.** Suppose \(R\) is simple and right Noetherian and \(C\)
+is left Noetherian. If \(x\in Z(C)\) satisfies \(\partial(x)=1\),
+(1) holds for all \(t\ne0\) and \(f\in R\) at every regular
 \(d=g(x)\) for \(0\ne g\in k[X]\). In particular
 \(1=dU+(B+Ha)dV\) for every \(B\in R\) and \(0\ne a\in R\).
 
@@ -91,11 +92,16 @@ satisfies \(\partial(x)=1\), (1) holds at every regular
 is coprime to \(h\) in characteristic zero. Evaluating a Bézout
 identity at \(x\) makes \(\partial(h(x))=h'(x)\) invertible modulo
 \(h(x)C\). The factors commute, so regularity of the product implies
-regularity of each. Apply the theorem to every factor. For a product
-\(d_1d_2\), the quotient by its right ideal is an extension of
-\(R/d_1R\) by \(R/d_2R\), via left multiplication by \(d_1\).
-Prescribed generation at every tail and offset passes through these
-extensions of finitely generated Goldie-torsion modules. Taking
+regularity of each. Every nonzero tail generates \(R\) as a two-sided
+ideal, so the theorem applies to each factor. For \(D=d_1d_2\), left
+multiplication by \(d_1\) identifies \(A_2=R/d_2R\) with the kernel of
+\(R/DR\to R/d_1R\). Suppose (1) holds for \(d_1,d_2\). In \(R/DR\),
+choose \(m\in (1+DR)f+(R/DR)t\) generating modulo \(A_2\). Right
+multiplication by the central coefficient \(D\) lowers polynomial degree
+on \(R/DR\), so \(mb=0\) for some regular power \(b=D^s\).
+As \(tb\ne0\), choose \(n\in A_2\) with \(A_2=(ntb)R\). The element
+\(m+nt\) lies in the original affine family, generates modulo \(A_2\),
+and satisfies \((m+nt)b=ntb\). Thus it generates \(R/DR\). Taking
 \(f=Bd\), \(t=ad\ne0\), gives the ordered identity. A nonzero constant
 \(g\) gives a unit.
 [Extension argument, §1.1](lane-L1b-fs-delta1.md) \(\square\)
