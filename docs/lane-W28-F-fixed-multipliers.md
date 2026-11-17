@@ -80,7 +80,7 @@ at most one choice there.
 
 In the finite-centre ring \(R_P\), take \(d=w-1\). Here \(N\) identifies
 with the coefficient ring \(T\) as a right \(T\)-module. For every
-irreducible \(\pi\in\mathbb F_p[z]\) other than \(z\), \(\pi T\) is a
+monic irreducible \(\pi\in\mathbb F_p[z]\) other than \(z\), \(\pi T\) is a
 maximal \(R_P\)-submodule. Any finite list of distinct such polynomials
 gives a surjection \(T\to\bigoplus_i T/\pi_iT\): for prescribed
 representatives \(b_i\), lift them by \(\sum_i l_i(z)b_i\) with
