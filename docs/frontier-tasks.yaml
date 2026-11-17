@@ -1422,7 +1422,7 @@ tasks:
     mode: DISCOVER
     role: creative
     status: done
-    outcome: "recorded at 7af3149 after two adversarial skeptic checks (REPAIR, applied); not independently proof-audited: conditional density theorem for generators ht in a window tower under (H-low), (H-med), (H-high); first gap (H-low) in the endomorphism-free regime"
+    outcome: SJ-25. The three-hypothesis theorem and its calibrated density pass. Finite fibres require a finite-dimensional scalar fibre. High-place control remains necessary.
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: "Poonen's closed-point sieve over finite fields, transferred to the events that ht lies in a maximal submodule N_j."
@@ -1435,7 +1435,8 @@ tasks:
     rung: G3
     mode: REVIEW
     role: reviewer
-    status: ready
+    status: done
+    outcome: SJ-25. The three-hypothesis theorem and its calibrated density pass. Finite fibres require a finite-dimensional scalar fibre. High-place control remains necessary.
     packet: docs/lane-W23-D-closed-point-sieve.md
     mechanism: "Independent proof-audit at 7af3149 of the sieve assembly (Theorem 2.2) and the calibration at R_P, w - 1, with the Poonen item numbers checked against the source."
     inputs: [lane-W23-D-closed-point-sieve.md, lane-W21-E-window-sieve.md]
@@ -1448,7 +1449,7 @@ tasks:
     mode: FALSIFY
     role: falsifier
     status: done
-    outcome: "recorded at 7af3149 after two adversarial skeptic checks (REPAIR, applied); not independently proof-audited: no counterexample; Theorem 2.1 (a polycyclic-by-finite field crossed product with a Frobenius element and infinite kernel is not simple); tensor class of Proposition 4.1 satisfies C on product modules"
+    outcome: FA-21. A Frobenius element forces a finite kernel, with the finite-orbit restriction stated for nonzero maximal ideals. Infer no counterexample from the tensor controls.
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: "Falsifier search among simple right Noetherian rings with finite centre, through the PLAN candidate filter."
@@ -1461,7 +1462,8 @@ tasks:
     rung: G3
     mode: REVIEW
     role: reviewer
-    status: ready
+    status: done
+    outcome: FA-21. A Frobenius element forces a finite kernel, with the finite-orbit restriction stated for nonzero maximal ideals. Infer no counterexample from the tensor controls.
     packet: docs/lane-W23-F-falsifier.md
     mechanism: "Independent proof-audit at 7af3149, first of Theorem 2.1 and Corollary 2.6 (conditional inputs of W24-A Theorem 3.1(ii) and W24-D Corollary 5.2), then Proposition 4.1."
     inputs: [lane-W23-F-falsifier.md, lane-W24-A-difference-generic.md, lane-W24-D-finite-kernel.md]
@@ -1474,7 +1476,7 @@ tasks:
     mode: DISCOVER
     role: creative
     status: done
-    outcome: "recorded at 7af3149, self-audited only: obstruction; diagonal choice, compactness and the zero-radical form do not bound the residual minima (DI-27 unchanged); reduction to countable centres (Proposition 2.6)"
+    outcome: DI-53. The reflection, finite forcing and uniform-bound results pass. An eligible child permits a decrease outside a finite exceptional set. A generating realization descends by elementarity.
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-Dω
     mechanism: "Diagonal choice and compactness at limit levels over an uncountable centre."
@@ -1487,7 +1489,8 @@ tasks:
     rung: G3
     mode: REVIEW
     role: reviewer
-    status: ready
+    status: done
+    outcome: DI-53. The reflection, finite forcing and uniform-bound results pass. An eligible child permits a decrease outside a finite exceptional set. A generating realization descends by elementarity.
     packet: docs/lane-W23-G-limit-compactness.md
     mechanism: "Independent proof-audit at 7af3149 of Proposition 2.6, Theorem 3.2 and Corollary 3.5."
     inputs: [lane-W23-G-limit-compactness.md, ordinal-source-minima-2026-11-01.md]
@@ -1514,7 +1517,7 @@ tasks:
     mode: DISCOVER
     role: creative
     status: done
-    outcome: "recorded at 4eeeae7, not audited: every orbit identity is of Frobenius type (Theorem 2.2, Corollary 2.3); G for modules finite over K*H in simple field crossed products with infinite cyclic image (Theorem 3.1, part (ii) conditional on W23-F Theorem 2.1); first gap L4c Lemma 3.2 for modules finite over R but not over K*H"
+    outcome: PR-63 and FA-21. The orbit-existence criterion and the infinite cyclic image theorem pass with Frobenius elements restricted to positive characteristic.
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: "Classify the orbit identities that defeat L4c hypothesis 3 and extend the difference-generic source to simple field crossed products."
@@ -1527,7 +1530,8 @@ tasks:
     rung: G3
     mode: REVIEW
     role: reviewer
-    status: ready
+    status: done
+    outcome: PR-63 and FA-21. The orbit-existence criterion and the infinite cyclic image theorem pass with Frobenius elements restricted to positive characteristic.
     packet: docs/lane-W24-A-difference-generic.md
     mechanism: "Independent proof-audits at 4eeeae7 of Sections 2-3 (orbit identities, class theorem) and Sections 4-5 (Noetherian tensor products, Proposition 5.1, Corollary 5.2), with the McConnell-Robson items checked."
     inputs: [lane-W24-A-difference-generic.md, lane-L4c-difference-generic-source.md, lane-W23-F-falsifier.md]
@@ -1540,7 +1544,7 @@ tasks:
     mode: DISCOVER
     role: creative
     status: done
-    outcome: "recorded at 4eeeae7, not audited: G3 in simple right Noetherian D*G with D finite over its centre and finite kernel on the centre (Theorem 5.1); field crossed products with a Frobenius element (Corollary 5.2, conditional on W23-F Theorem 2.1); the falsifier frontier among polycyclic-by-finite field crossed products is infinite kernel without a Frobenius element"
+    outcome: PR-68. The finite-kernel G3 theorem and its Frobenius corollary pass. For division kernel span use the division-mixing theorem after regrouping.
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: "Corner transfer from the kernel span to the division-mixing producer PR-8."
@@ -1553,7 +1557,8 @@ tasks:
     rung: G3
     mode: REVIEW
     role: reviewer
-    status: ready
+    status: done
+    outcome: PR-68. The finite-kernel G3 theorem and its Frobenius corollary pass. For division kernel span use the division-mixing theorem after regrouping.
     packet: docs/lane-W24-D-finite-kernel.md
     mechanism: "Independent proof-audit at 4eeeae7 of Lemma 2.1(c), Lemma 3.1, Lemma 4.1 and Theorem 5.1, with left versus right sidedness of the imported corner results as a named scope."
     inputs: [lane-W24-D-finite-kernel.md, centrally-finite-division-mixing-2026-11-01.md, corner-transfer-torsion-absorption-2026-10-31.md]
@@ -1566,7 +1571,7 @@ tasks:
     mode: DISCOVER
     role: creative
     status: done
-    outcome: "recorded at 4eeeae7, self-audited only: fixed-I and S at x + gamma in T for every gamma with poles at two points of C_b with unit difference, including x + z_3/(z_1-z_2) + z_5/(z_1-z_4), via Möbius changes of slice; first gap four or more poles with nonconstant cross-ratio, and colliding poles"
+    outcome: PR-69. The coordinate and two-pole theorems pass with denominator nonzero at zero and correct left rescaling. The checker verifies the right certificate. PR-64 covers the whole ring.
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-Dω
     mechanism: "Change of slice by unimodular Möbius coordinates over C_b, reducing to the W9-T regular-point window."
@@ -1579,7 +1584,8 @@ tasks:
     rung: G3
     mode: REVIEW
     role: reviewer
-    status: ready
+    status: done
+    outcome: PR-69. The coordinate and two-pole theorems pass with denominator nonzero at zero and correct left rescaling. The checker verifies the right certificate. PR-64 covers the whole ring.
     packet: docs/lane-W24-E-two-poles.md
     mechanism: "Independent proof-audit at 4eeeae7 of Lemmas 1-2 (frame change, Möbius slices, unit criterion), Proposition 3 and Theorem 4, with an exact symbolic spot check of the frame change."
     inputs: [lane-W24-E-two-poles.md, lane-W9-T-regular-window.md, lane-W18-T4-closed-shifts.md]
@@ -1639,3 +1645,107 @@ tasks:
     accept: Independent assembly and reader audit at 8f622e3.
     outcome: PASS. The all-operator theorem follows. The two-call implication extends whenever the integral bound is uniform over all offsets, nonzero tails and finite test lists. Section 5 names this condition and the bound for torsion on the exceptional blocks.
     budget: one audit
+  - id: W26-I-coefficient-annihilators
+    lane: W26-I
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Use uniform right annihilators in the centralizer of a coefficient field.
+    inputs: [core-theorem.md, lane-W13-E1-natural-pencil.md]
+    allowed_files: [docs/lane-W26-I-coefficient-annihilators.md, research/lane_W26_I_check.py]
+    accept: Verify all quantifiers, right multiplication order, and the scope at the named obstruction.
+    outcome: PR-65. Theorems 1 and 3 and the scalar lemma pass with the finitely generated submodule convention for the Gabriel quotient.
+  - id: W26-I-R
+    lane: W26-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W26-I-coefficient-annihilators.md
+    packet_id: P-C1
+    mechanism: Independent proof audit at c88de7f. Use uniform right annihilators in the centralizer of a coefficient field.
+    inputs: [lane-W26-I-coefficient-annihilators.md, core-theorem.md, lane-W13-E1-natural-pencil.md]
+    allowed_files: []
+    accept: Verify all quantifiers, right multiplication order, and the scope at the named obstruction.
+    outcome: PR-65. Theorems 1 and 3 and the scalar lemma pass with the finitely generated submodule convention for the Gabriel quotient.
+  - id: W26-L-one-sided-shifts
+    lane: W26-L
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Extract independent shifted variables in the intersection with a fixed finite coefficient module.
+    inputs: [lane-L4c-difference-generic-source.md, lane-W16-RP-w-plus-t.md]
+    allowed_files: [docs/lane-W26-L-one-sided-shifts.md, research/lane_W26_L_check.py]
+    accept: Verify all quantifiers, right multiplication order, and the scope at the named obstruction.
+    outcome: PR-66. Arbitrary original-T unit-end anchors of the finite-centre test ring, including all resonant w+s.
+  - id: W26-L-R
+    lane: W26-L
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W26-L-one-sided-shifts.md
+    packet_id: P-C1
+    mechanism: Independent proof audit at a6a84d9. Extract independent shifted variables in the intersection with a fixed finite coefficient module.
+    inputs: [lane-W26-L-one-sided-shifts.md, lane-L4c-difference-generic-source.md, lane-W16-RP-w-plus-t.md]
+    allowed_files: []
+    accept: Verify all quantifiers, right multiplication order, and the scope at the named obstruction.
+    outcome: PR-66. Arbitrary original-T unit-end anchors of the finite-centre test ring, including all resonant w+s.
+  - id: W26-B-complementary-denominators
+    lane: W26-B
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Clear two distinct right denominator sets on the same generic source, then combine their right ideals.
+    inputs: [lane-W26-L-one-sided-shifts.md, lane-W10-R2-residues.md]
+    allowed_files: [docs/lane-W26-B-complementary-denominators.md, research/lane_W26_B_check.py]
+    accept: Verify all quantifiers, right multiplication order, and the scope at the named obstruction.
+    outcome: PR-67. Both nonunit ends are allowed. The named anchor (1+u1 z)+w(1+u2) is settled for all supported P and p.
+  - id: W26-B-R
+    lane: W26-B
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W26-B-complementary-denominators.md
+    packet_id: P-C1
+    mechanism: Independent proof audit at 6e3ef59. Clear two distinct right denominator sets on the same generic source, then combine their right ideals.
+    inputs: [lane-W26-B-complementary-denominators.md, lane-W26-L-one-sided-shifts.md, lane-W10-R2-residues.md]
+    allowed_files: []
+    accept: Verify all quantifiers, right multiplication order, and the scope at the named obstruction.
+    outcome: PR-67. Both nonunit ends are allowed. The named anchor (1+u1 z)+w(1+u2) is settled for all supported P and p.
+  - id: W26-U-uniform-evaluation-rank
+    lane: W26-U
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Build a finite subalgebra generating set excluding all bounded finite-field representations.
+    inputs: [lane-W21-E-window-sieve.md, lane-W21-D-independence.md]
+    allowed_files: [docs/lane-W26-U-uniform-evaluation-rank.md]
+    accept: Verify all quantifiers, right multiplication order, and the scope at the named obstruction.
+    outcome: SJ-26. One window gives arbitrary evaluation rank simultaneously for all nonzero vectors. Pointwise rank does not force a generator.
+  - id: W26-U-R
+    lane: W26-U
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W26-U-uniform-evaluation-rank.md
+    packet_id: P-C1
+    mechanism: Independent proof audit at 42149ee. Build a finite subalgebra generating set excluding all bounded finite-field representations.
+    inputs: [lane-W26-U-uniform-evaluation-rank.md, lane-W21-E-window-sieve.md, lane-W21-D-independence.md]
+    allowed_files: []
+    accept: Verify all quantifiers, right multiplication order, and the scope at the named obstruction.
+    outcome: SJ-26. One window gives arbitrary evaluation rank simultaneously for all nonzero vectors. Pointwise rank does not force a generator.

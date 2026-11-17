@@ -38,7 +38,14 @@ for all nonzero d,a and arbitrary B. The actual symbol algebra is a commutative 
 
 **Prime-spectrum generation.** [Stratified generation](docs/stratified-generation.md) globalizes local torsion absorption over relevant prime factors. It is conditional on that local property. Unrestricted TA/C1 and transfinite intrinsic descent are NOT proved.
 
-**Finite-centre difference modules.** The independently audited [difference-source theorem](docs/lane-L4c-difference-generic-source.md) proves prescribed affine cyclicity for every module over the class-N ring R_P that is finite over its quantum-torus coefficient ring T. It gives integral `1=dU+(B+Ha)dV` for every regular anchor with finite-T quotient, including `d=w-1` (also settled independently by W4-A) and unit-extreme-coefficient anchors with 2-dimensional support, with every nonzero tail a and every offset B. The [structural note](docs/lane-L4b-rp-critical-anchor.md) proves that this anchor has quotient dimension exactly one. Arbitrary anchors and the universal goals remain open.
+**Prescribed generators in the finite-centre ring \(R_P\).** Write an operator
+as a Laurent polynomial in its shift \(w\), with coefficients in the quantum
+torus \(T\). A unit at either end in \(T\) gives the full affine identity at
+that operator. This covers every \(w+s\), including the cases with quotient
+infinitely generated over \(T\). Two complementary denominator sets also
+give the identity at operators with two nonunit ends, including
+\((1+u_1z)+w(1+u_2)\). [One-sided shifts](docs/lane-W26-L-one-sided-shifts.md) ·
+[Complementary denominators](docs/lane-W26-B-complementary-denominators.md)
 
 **All operators in the Nagata differential ring.** Let T be the simple
 Noetherian differential operator ring over the Nagata block localization,

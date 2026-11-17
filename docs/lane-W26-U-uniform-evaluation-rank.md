@@ -47,7 +47,12 @@ have evaluations \(c\mapsto c^p-ac\) indexed by \(a\in K^\times\).
 On the single window \(\mathbb F_{p^{m+1}}\) each such map has kernel
 of dimension at most one and hence rank at least \(m\). Yet every
 \(c\ne0\) vanishes at \(a=c^{p-1}\), and zero vanishes everywhere.
-The model's ring is neither simple nor right Noetherian. Its role is
-to test the inference from the simultaneous rank bound to a generator.
+In fact the same window gives (1) for this tail on every unital right
+module over the model ring: \((sc)t=(su)c^p-(sz)c\). The vectors \(su\)
+and \(sz\) are nonzero for \(s\ne0\) because \(u,z\) are units. If they
+are independent over \(K\) the kernel is zero. If they are dependent
+the equation on \(c\) is \(c^p=\lambda c\) with \(\lambda\in K^\times\),
+whose solutions have \(\mathbb F_p\)-dimension at most one.
+The model's ring is neither simple nor right Noetherian.
 [Covering model, §3](lane-W21-D-independence.md)
 [Earlier finite-place rank bound, Lemma 2.5](lane-W21-E-window-sieve.md)

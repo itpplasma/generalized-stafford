@@ -83,8 +83,8 @@ Then \((x+ht)b_0=htb_0\) generates \(N\). \(\square\)
 Let \(M=R/I\), where the right ideal \(I\) contains a regular element.
 Dimension is right Gabriel–Rentschler Krull dimension. At integer level
 \(e\ge0\), let \(F_e\) be the functor from Goldie-torsion modules to the
-Gabriel quotient by modules of dimension less than \(e\), and \(G_e\) its
-section functor. When \(X\) has dimension at most \(e\), \(F_eX\) has
+Gabriel quotient by modules all of whose finitely generated submodules have dimension less than \(e\), and \(G_e\) its
+section functor. When \(X\) is finitely generated and has dimension at most \(e\), \(F_eX\) has
 finite length and its vanishing means \(\dim X<e\). For \(J\supseteq I\)
 with \(\dim R/J\le e\), write \(q_J\in G_eF_e(R/J)\) for the image of
 \(1+J\) under the adjunction unit. A test \((e,J)\) asks that the image

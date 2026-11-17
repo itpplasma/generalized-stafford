@@ -33,6 +33,9 @@ The plan before the polynomial-residue integration is preserved in
 The plan before the all-operator Nagata theorem is preserved in
 [the 12 November snapshot](PLAN.history-through-2026-11-17-nagata-operators.md).
 
+The plan before the coefficient-shift results is preserved in the
+[17 November snapshot](PLAN.history-through-2026-11-17-coefficient-shifts.md).
+
 ## 1. Goal ladder
 
 All rings are nonzero, associative, unital, simple and right Noetherian unless
@@ -124,7 +127,10 @@ novelty or priority is claimed.
 | All operators in the Nagata ring T | For every nonzero d, t and every f, some H gives dT + (f+Ht)T = T. Thus G3, G2 and G1 hold for T. If h is the greatest height of a block where the leading coefficient of d vanishes (zero if there is none), one can meet every finite list of integer-level tests with residual dimension at most h+5 (PR-64) | [Differential jets and degree reduction](docs/lane-W25-T-differential-jets.md) |
 | Wave 21 (rank of the tail; a covering model) | Tails of Goldie rank >= k: fixed-ideal theorem for Kdim R/I < omega·k (infinite centre) and for rank >= n+1, Kdim <= n (any centre); G2, G1 and S for regular a when the Goldie rank is at least Kdim R (UM-13); nothing in a domain. A non-simple, non-Noetherian Ore domain with a 1-critical module, scalar F_p places and a full tail where the analogue of C fails while the dimension-one lemmas hold for full tails (BD-20); a simple right Noetherian subring containing that tail would refute G3 (FA-19, none known). Offset freedom reduced to an exact criterion (DI-52); scalar-place criterion for C' (CF-53); one-sided avoidance abandoned (CF-54). A ladder of statements implied by the open claim at a 1-critical module, down to Winf (the zero-divisors on N lie in no maximal right ideal), every rung open and each automatic in the catalogue rings (EQ-12, SJ-17). A first-moment window criterion, whose existence form is C itself; exact at R_P, w - 1, with positive generator density for windows of width >= 2 (SJ-18). No universal proof, no counterexample | [W21-B](docs/lane-W21-B-offset-freedom.md), [W21-D](docs/lane-W21-D-independence.md), [W21-E](docs/lane-W21-E-window-sieve.md), [W21-F](docs/lane-W21-F-weakest-toy.md); independent proof-audits, repairs applied |
 | Wave 23 (structure versus randomness in Cell F) | C(N, t) holds iff N is cyclic over the idealizer P_t of tR; over P_t every failure would be a 2-generated, locally cyclic, finite-type, non-cyclic module, a global obstruction (EQ-13). Window covers by pencils of places exist iff N has a quotient S^2 and carry no information about C (SJ-23). At R_P, w - 1, windows built from the module action of z meet finitely many places with density of generators tending to 1; the Euler product and exact covers occur only along the quotient-category endomorphisms, so the endomorphism-free regime must be stated with End_Q (SJ-24). Bounded colength never occurs, finite D_N = End_Q(N) occurs with C true, and the quotient pencil adds nothing to CF-22 (CF-55); rigid testbed R' = T[w^±; alpha'] with D_X' = F_p where C holds (FA-20). No universal proof, no counterexample | [W23-A](docs/lane-W23-A-inverse-theorem.md), [W23-B](docs/lane-W23-B-endomorphism-free-windows.md), [W23-C](docs/lane-W23-C-function-field-dichotomy.md); independent proof-audits, repairs applied |
-| Recorded, not yet audited (waves 23-24) | W23-D: conditional closed-point sieve for generator densities. W23-F: no counterexample; a polycyclic-by-finite field crossed product with a Frobenius element and infinite kernel is not simple (Theorem 2.1). W23-G: diagonal choice and compactness do not bound residual minima at limit levels. W24-A: every orbit identity is of Frobenius type; G on modules finite over K*H in simple field crossed products with infinite cyclic image. W24-D: G3 in simple right Noetherian D*G, D finite over its centre, with finite kernel on the centre. W24-E: S at every x+gamma in T with two poles of unit difference, including x + z_3/(z_1-z_2) + z_5/(z_1-z_4). Parts of W24-A and W24-D are conditional on W23-F Theorem 2.1. None of these enters the ledger before its audit | [W23-D](docs/lane-W23-D-closed-point-sieve.md), [W23-F](docs/lane-W23-F-falsifier.md), [W23-G](docs/lane-W23-G-limit-compactness.md), [W24-A](docs/lane-W24-A-difference-generic.md), [W24-D](docs/lane-W24-D-finite-kernel.md), [W24-E](docs/lane-W24-E-two-poles.md); skeptic checks only (W23), self-audit only (W24) |
+| Field and division-ring crossed products | A simple right Noetherian crossed product of a centrally finite division ring satisfies G3 when the kernel on its centre is finite. In the polycyclic-by-finite field case a nontrivial Frobenius action forces a finite kernel. For infinite cyclic image, modules finite over the kernel algebra have prescribed generators (PR-63, PR-68, FA-21) | [Frobenius kernel](docs/lane-W23-F-falsifier.md), [corner theorem](docs/lane-W24-D-finite-kernel.md), [orbit identities](docs/lane-W24-A-difference-generic.md) |
+| Finite-centre coefficient shifts | In R_P every anchor with a unit w-end in the original coefficient algebra satisfies G3 at that anchor, in particular all w+s. Two complementary localizations cover additional anchors with two nonunit ends, including (1+u1 z)+w(1+u2) (PR-66, PR-67) | [One-sided shifts](docs/lane-W26-L-one-sided-shifts.md), [complementary denominators](docs/lane-W26-B-complementary-denominators.md) |
+| Coefficient annihilators and simultaneous ranks | A common annihilator commuting with an infinite coefficient field gives prescribed generation on 1-critical modules with finitely many maximal submodules in each nonzero proper quotient, and a finite-dimensional descent under the stratum hypotheses of PR-65. In prime characteristic a uniform finite window gives arbitrarily high evaluation ranks simultaneously at all places (SJ-26) | [Coefficient annihilators](docs/lane-W26-I-coefficient-annihilators.md), [uniform rank](docs/lane-W26-U-uniform-evaluation-rank.md) |
+| Closed-point counts and ordinal bounds | A three-range density theorem requires finite-block independence and both tail estimates (SJ-25). Finite forcing controls every realization of an avoidance type. A uniform finite bound over all required datum classes suffices in arbitrary dimension (DI-53). The two-pole coordinate calculation is a separate Nagata application (PR-69) | [Sieve](docs/lane-W23-D-closed-point-sieve.md), [finite forcing](docs/lane-W23-G-limit-compactness.md), [two-pole coordinates](docs/lane-W24-E-two-poles.md) |
 | Method obstructions | Bounded central pencils, linear/norm/Galois descent, additive invariants, numerical states, (Alg), uncountable counting, base change, merges, finite-length routes in R_P | [idea ledger](docs/idea-ledger.md), Part B |
 | Sharp boundaries | Prime instead of simple; singular d; a = 0; infinite generation; rank-one cancellation | [structural boundaries](docs/sharp-affine-structural-boundary-2026-10-31.md) |
 | Manuscript | The paper lives in `generalized-stafford-paper` (formal freeze e633219; reviewed draft); the earlier writer draft is deleted, see git history at 540bc57 | [paper repository](https://github.com/itpplasma/generalized-stafford-paper) |
@@ -141,27 +147,17 @@ a regular element with R/I critical and every t != 0, some H has I + HtR = R
 every H. FORBIDDEN INFERENCES: [ledger Part D](docs/idea-ledger.md#part-d-forbidden-inferences).
 
 **P-C1 (finite centre).** General first gap: G on 1-critical cyclic subquotients of
-R/dR with zero socle and infinite heads (CF-26). The independent producer PR-49
-covers every finite-T anchor of R_P; in particular, ends that are units in T
-qualify without a generic-fibre or seed condition. Tails of Goldie rank >= 2 are
-settled in this cell (UM-13), so the cell concerns rank-one tails, in particular
-every tail of a domain. A proof cannot use the dimension-one lemmas for full
-tails alone (BD-20). The remaining R_P candidates
-below must lie outside that finite-T scope. In the testbed R_P the open anchors
-are only: unit ends of w-length >= 2 whose generic fibre is irreducible with infinite
-length and no seeds ([W10-R1](docs/lane-W10-R1-rank-s.md), audited; reducible fibres
-reduce to shorter anchors including (R2b), PR-47), (R2a) one unit end without dominance or
-with non-monomial initial form, and (R2b) both w-ends non-units outside the
-orbit-ideal class ([W10-R2](docs/lane-W10-R2-residues.md), audited: goodness reduction PR-44,
-orbit ideals PR-45, w-length-one partners excluded for (R2a), CF-41). The
-former discriminating instance w^2 + w(u1-3-z) + 1 + z is settled: its chart
-module has length two for every p (PR-59). The three classes above keep their
-other members. In the class of w + t anchors of CF-46 the named anchor
-w - 1 + (1 - u1) z is settled (PR-60); its other named member w + t',
-whose chart-C1 module has a one-dimensional quotient, is settled by peeling
-(length two, PR-61). On the whole class a resonance test settles S
-outside a resonant sub-class U_res and on an infinite family inside it
-(PR-62); the rest of U_res is open. Equivalently, C(N, t) says that N is
+R/dR with zero socle and infinite heads (CF-26). In R_P, write a w-Laurent operator with coefficients in
+the original quantum torus T. Every anchor with at least one unit end in T
+is settled (PR-66), including every w+s and its resonant subclass U_res.
+PR-67 also settles anchors whose ends become units in two complementary
+localizations, including (1+u1 z)+w(1+u2). The earlier finite-T theorem
+is PR-49. A unit over the larger localized coefficient algebra B need not
+be a unit in T. The remaining chart-unit, one-chart-unit and two-nonunit
+cases must be outside both new criteria and the previous chart producers
+(PR-36..47, PR-59..62). Chart lengths may remain unknown at settled anchors.
+Tails of Goldie rank at least two are settled in the one-dimensional
+finite-centre cell (UM-13). Equivalently, C(N, t) says that N is
 cyclic over the idealizer P_t of tR, over which N is always 2-generated and
 locally cyclic (EQ-13). The endomorphism-free regime is the one with
 quotient-category endomorphism ring D_N = End_Q(N) finite (SJ-24, CF-55); there
@@ -201,16 +197,14 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Lane | Mode | Target |
 | --- | --- | --- |
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
-| Unit-end anchors of w-length >= 2 | DISCOVER | The CF-42 instance is settled (PR-59). Apply the same test (K-form at infinity, and at 0 where needed, plus the coefficient recursion) to the remaining unit-end anchors of w-length >= 2 with irreducible generic fibre, and find one whose chart module has infinite length |
+| Anchors outside both coefficient localizations | DISCOVER | For a remaining operator, recover the generic source integrally when one localization has two nonunit ends. A unit only in the larger chart coefficient algebra need not satisfy PR-66. Test a module whose coefficients cannot all be recovered by PR-67 |
 | Covering-model falsifier | FALSIFY | FA-19 is impossible over the algebraic closure of F_p (BD-21); it remains only for transcendental coefficients, where a candidate must not be finitely generated. Low priority unless a construction of a simple subring of K[u^±; Frobenius] containing u - 1 with no subfield beyond F_p appears |
 | Bottom rung | DISCOVER | Winf at a cyclic 1-critical module (EQ-12). A failure at m means no product of elements outside m kills a nonzero element of N, forces unbounded multiplicities of R/m in the tops of cyclic submodules, and makes every annihilator maximal among right ideals avoiding those products (SJ-19); bounded tops cannot give the contradiction (SJ-20). The one-sided prime ideal principle adds nothing (SJ-21); a simple non-division subring with a simple submodule in N gives the rung (SJ-22). Next: in prime characteristic with finite centre, decide whether every 1-critical Goldie-torsion R/I has a simple non-Artinian subring A with A/(I ∩ A) of finite length, or find a ring where it fails |
-| Resonant sub-class U_res | DISCOVER | Finite length of the chart-C1 module on U_res (PR-62): bound the tau-periodic part of the initial forms along a peeling chain, possibly by an asymptotic contraction lemma plus exact certificates for short chains; or find an anchor of U with infinite length |
 | Lang descent at finite endomorphism rings | DISCOVER | Compute the window groups (CF-32) at a 1-critical module whose endomorphism ring is F_p (CF-16 testbed, or a 1-critical subquotient at the CF-42 instance, End = F_p by CF-51): an open orbit meeting the geometric generators gives the generator over F_q by Lang's theorem |
 | Window count without endomorphisms | FALSIFY | First moment (SJ-18) and Lang window descent (CF-32) on windows of a 1-critical module with End_Q = F_p (SJ-24): first on the rigid testbed FA-20, where C is known, then on the maximal submodules of R/dR at the CF-42 instance that meet right windows |
 | Idealizer class | DISCOVER | An invariant of P_t-modules, analogous to an ideal class, whose vanishing is the cyclicity of R/I over P_t (EQ-13); test it on the model of BD-20 (where it must be nonzero) and on FA-20 (where it must vanish) |
 | Twin-rigid modules | DISCOVER | C at cyclic 1-critical twin-rigid modules (CF-55 first gap), using an input that twin-rigidity supplies and the model of BD-20 lacks; calibrate at FA-20 |
-| Audit queue | REVIEW | Waves 23-24 are recorded but not integrated. Audit first W23-F Theorem 2.1 (W23-F-R), on which W24-A Theorem 3.1(ii) and W24-D Corollary 5.2 depend; then W24-D-R, W24-E-R, W24-A-R, W23-D-R, W23-G-R; integrate the surviving rows in one commit |
-| Crossed-product falsifier | FALSIFY | Pending W23-F-R and W24-D-R, the only polycyclic-by-finite field crossed products that can still hold a counterexample have infinite kernel and no Frobenius element (class N, e.g. R_P); search there, through the candidate filter |
+| Crossed-product falsifier | FALSIFY | By FA-21 and PR-68, the only polycyclic-by-finite field crossed products that can still hold a counterexample have infinite kernel and no Frobenius element (class N, e.g. R_P); search there, through the candidate filter |
 | Multiplicative input | DISCOVER | An argument at a scalar-place 1-critical module that uses an input BD-20 does not cover (a non-full difference of tails, or ACC on right ideals of the ring), for instance a multiplicative covering lemma for the products Ra (CF-54) |
 | Transfinite descent beyond T | DISCOVER | At a cyclic omega-critical module without a differential slice, construct a finite starting bound valid for every tail, offset and finite integer-level test list. Finite tests alone cannot force the bound (DI-48). PR-64 supplies it for T |
 | W20-G next | DISCOVER | Group-algebra anchors are settled (PR-57) by a descent theorem. Next: anchors in the centralizer K[z^±][w^±;sigma] of z with coefficients outside F_p (O replaced by a K-form), and reducible d in F_p[z^±,w^±]; separately, whether the descent method reaches the CF-42 instance, which is not centralized by z |
@@ -221,11 +215,13 @@ Candidate filter for falsification: prove simplicity, right Noetherianity,
 regularity and the target cell first; rings covered by any audited producer are
 controls. Quantum tori and twisted group algebras over finite fields are never
 simple; skew polynomial rings over division rings are covered (FA-13).
-Pending audit (W24-D-R, W23-F-R), simple right Noetherian crossed products
+Simple right Noetherian crossed products
 of a centrally finite division ring with finite kernel on the centre are
 controls as well.
 
-**Assessment (17 November 2026).** The Nagata test ring T satisfies the
+**Assessment (17 November 2026).** The coefficient-shift argument applies to a fixed finite submodule in each localized calculation. Combining two such calculations requires that their denominators generate the unit right ideal. Neither supply follows from simplicity and right Noetherianity in the unrestricted critical-source problem.
+
+ The Nagata test ring T satisfies the
 full identity despite its infinite-dimensional principal quotient. Its
 project-specific inputs are the differential slice, simultaneous choice
 of rational parameters over the blocks, and a dimension bound for modules

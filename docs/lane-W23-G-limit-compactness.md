@@ -1,11 +1,6 @@
 # Lane W23-G: diagonal scalars, ultrapowers and the zero-radical normal form at limit levels
 
-Lane W23-G (mode DISCOVER, packet P-Dω, Cell T), 11 November 2026. Written
-proofs, self-audited only: no independent proof-audit, not formalized, no
-novelty or priority claim. Two adversarial skeptic reviews, which are not
-proof-audits, returned REPAIR; the hypotheses and scope restrictions they
-identified are applied here. No computation is load-bearing, so there is no
-checker.
+Lane W23-G (mode DISCOVER, packet P-Dω, Cell T), 11 November 2026. Proposition 2.6, Theorem 3.2 and Corollary 3.5 passed independent audit W23-G-R. The finite-forcing and scalar qualifications appear below.
 
 **Question.** In Cell T (infinite centre, `N = R/I` `omega`-critical), can one of
 three mechanisms bound the residual dimensions that the two-call descent meets
@@ -146,8 +141,7 @@ the merge of [TD] Thm 3.1 would give a source at `D` of residual `< e`; the merg
 takes a nonzero `lambda` outside finitely many values (pencil stability, [core]
 Lemma 3.6), which exists because `k` is infinite. `[]`
 
-This is [TD] Prop. 4.2(b) in a scalar-free form. A descent started at any source
-of `D` stops at `m(D)`, whatever scalars it chooses. The finite exceptional sets
+This is [TD] Prop. 4.2(b) in a scalar-free form. Every source of `D` has residual at least `m(D)`. An eligible second source gives a strict drop outside a finite exceptional set. The finite exceptional sets
 of [TD] Thm 3.1 (one from the epic germ at level `e`, finitely many from the
 tests, by [core] Lemma 3.6) arise only after a second source of residual `<= e`
 has been found; at the steps where that is impossible the set of scalars that
@@ -248,8 +242,7 @@ is `omega`-critical. `[]`
 
 This sharpens DI-5 in Cell T: the reflected witness is itself `omega`-critical,
 without a second critical reduction. Consequently Cell T over countable centres
-implies Cell T over every infinite centre, while the converse is not available
-by this route.
+implies Cell T over every infinite centre, and restriction gives the converse.
 
 Prop. 2.6 rests on [CR] Theorem 1 (items 2-5, and the remark after its proof that
 seeding countably many distinct central elements keeps `Z(S)` infinite). The audit
@@ -394,14 +387,12 @@ submodule is nonzero and finitely many of them have nonzero intersection. Hence
 infinitely many meet the subfamily. If only finitely many maximal submodules meet a
 subfamily, their intersection `Rad_{f_0,t'}(N)` is nonzero. `[]`
 
-**Corollary 3.5 (uniform finite forcing gives G).** Let `k` be infinite and
-`dim R/I < omega·2` (in particular Cell T). Suppose an integer `e` is such that for each
+**Corollary 3.5 (uniform finite forcing gives G).** Let `k` be infinite. Suppose a finite integer `e` is such that for each
 datum class `x + Rt` and `Rts` (`s` regular) of `D_{x,t}`, some subfamily of its image
 in `N` meets only finitely many members of `N_{e+1}(N)`. Then `G(N; x, t)` holds.
 
 *Proof.* By Cor. 3.4(i) (whose proof uses only `k` infinite and Theorem 3.2), every
-single-test minimum on `D_{x,t}` is at most `e`. [W13] Prop. 3.1(b) gives, for every
-single test, a source in `x + Rt` with `I + fR = R`; take the empty test. `[]`
+single-test minimum on `D_{x,t}` is at most `e`. By [W13] Prop. 3.1(a) their supremum is either `-1` or a nonzero limit ordinal. The finite bound forces `-1`. The empty test gives a source in `x + Rt` with `I + fR = R`. `[]`
 
 If `N_{e+1}(N)` is finite, the hypothesis holds for every datum; that case follows
 from [W13] Thm 4.1 (finitely many traces are fewer than `|k|`), and for
@@ -466,8 +457,7 @@ on `m` over every `D_{x,t}`. A finite bound on `m` over one `D_{x,t}` already gi
 a second source of residual `<= e` at a source of minimal residual": the exceptional
 sets presuppose such a second source, and there is none (Prop. 2.2).
 (b) "A source realized in an ultrapower, or in any elementary extension, with the
-residual bounded by a type, descends to `R`": it descends exactly under finite forcing
-(Theorem 3.2, Cor. 3.3), and the merge cannot be run in `R^U` (Lemma 3.1(iii)).
+residual bounded by avoidance of old kernels, descends to `R`": at level `-1` finite forcing says precisely when every realization of that avoidance type generates. Existence of a generating realization descends by elementarity. At higher levels the avoidance type gives no first-order formula for the residual bound (Theorem 3.2, Cor. 3.3).
 (c) "The zero-radical normal form makes (a) or (b) applicable": at a failure, at
 level `-1`, (a) is inapplicable at a failing datum of every nonzero submodule and
 (b) on every subfamily of `Nt` (Prop. 4.1); at levels `e >= 0` Prop. 4.1 gives no

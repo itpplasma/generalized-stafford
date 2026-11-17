@@ -135,7 +135,7 @@ def frob_sigma(f, images, p):
 
 def in_ideal(f, gens, p):
     G = sp.groebner(gens, x, y, s, order="lex", modulus=p)
-    return G.reduce(sp.Poly(f, x, y, s, modulus=p))[1].is_zero, G
+    return G.reduce(f)[1] == 0, G
 
 
 def check_stable_ideals():

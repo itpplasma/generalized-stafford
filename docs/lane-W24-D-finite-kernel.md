@@ -1,12 +1,11 @@
 # Lane W24-D: crossed products with a finite kernel
 
-Lane W24-D (wave 24, Cell F), mode DISCOVER, 11 November 2026. Written proofs, not
-audited, not formalized, no novelty or priority claim. Exact spot checks of the corner
+Lane W24-D (wave 24, Cell F), mode DISCOVER, 11 November 2026. Theorem 5.1 and Corollary 5.2 passed the independent proof audit W24-D-R. Exact spot checks of the corner
 construction on two instances: `python3 -I research/lane_W24_D_check.py`.
 
 Cited repository results: [P] = [PLAN](../PLAN.md) Section 1 (G1, G2, G3 and the
 implications G3 => G2 => G1); [W23-F] = [lane W23-F](lane-W23-F-falsifier.md) at commit
-7af3149, Theorem 2.1, Corollary 2.6, Sections 5.3 and 5.5 (input under audit);
+7af3149, Theorem 2.1, Corollary 2.6, Sections 5.3 and 5.5 (Theorem 2.1 passed W23-F-R);
 [DM] = [division mixing](centrally-finite-division-mixing-2026-11-01.md) Theorems A and B
 (ledger PR-8); [CT] = [corner transfer](corner-transfer-torsion-absorption-2026-10-31.md)
 Theorem part 1 and Sections 2, 3, 5 (ledger PR-10, TA-2); [FCP] =
@@ -25,8 +24,7 @@ elements form a right Ore set).
 `F`, `G` any group, and `R = D*G` a crossed product that is simple and right Noetherian.
 If the kernel `H` of the induced action of `G` on `F` is finite, then G3 holds in `R`:
 for every regular `d`, every `a != 0` and every `B` there are `X, U, V` in `R` with
-`1 = dU + (B + Xa)dV`. Hence G2 and G1 hold in `R`. The case `D = K` a field is the
-class of [W23-F].
+`1 = dU + (B + Xa)dV`. Hence G2 and G1 hold in `R`. The field case overlaps [W23-F] for polycyclic-by-finite groups with a Frobenius element.
 
 (B) **Corollary 5.2.** If `K` is an infinite field of characteristic `p`, `G` is
 polycyclic-by-finite, `R = K*G` is simple, and some element of `G` acts on `K` as a
@@ -311,8 +309,7 @@ right Noetherian and `e != 0`, gives G3 in `R`. G3 implies G2 and G2 implies G1 
 right Noetherian rings ([P] Section 1). `[]`
 
 For `H = 1` Theorem 5.1 is [DM] Theorem B itself (and [FCP] Theorem 1 for `D` a field);
-when `D'` is a division ring, `e = 1`, `S = Gbar` and the theorem is [W23-F] Corollary
-2.6(2). The cases with `D'` not a division ring are the new ones.
+when `D'` is a division ring, regrouping as `R = D'*(G/H)` gives the assertion directly by [DM] Theorem B. In the overlapping field case with a Frobenius element and a polycyclic-by-finite group this is [W23-F] Corollary 2.6(2).
 
 **Corollary 5.2 (Frobenius elements).** Let `K` be an infinite field of characteristic
 `p > 0`, `G` a polycyclic-by-finite group and `R = K*G` a simple crossed product in which

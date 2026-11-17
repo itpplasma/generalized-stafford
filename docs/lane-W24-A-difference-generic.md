@@ -1,14 +1,12 @@
 # Lane W24-A: orbit identities and the difference-generic source
 
-Lane W24-A (wave 24, Cell F), mode DISCOVER, 11 November 2026. Written proofs,
-not audited, not formalized; no novelty or priority claim. Exact spot checks:
+Lane W24-A (wave 24, Cell F), mode DISCOVER, 11 November 2026. Independent proof audit W24-A-R passed the orbit criterion, tensor-product criterion and crossed-product applications with the positive-characteristic convention below. Exact spot checks:
 `python3 -I research/lane_W24_A_check.py` (77 checks, including negative controls).
 
 Cited repository results: [L4c] = [lane L4c](lane-L4c-difference-generic-source.md)
 Theorem 1 with hypotheses 1-3, Sections 2-5 and 7 (ledger PR-49); [W23-F] =
 [lane W23-F](lane-W23-F-falsifier.md) at commit 7af3149: Theorem 2.1, Corollary
-2.6(3), Example 2.5, Proposition 4.1 and Remark 4.2 (under independent audit; Theorem
-2.1 and Corollary 2.6(3) are used only in Theorem 3.1(ii), as conditional inputs);
+2.6(3), Example 2.5, Proposition 4.1 and Remark 4.2 (Theorem 2.1 and Corollary 2.6(3) are used in Theorem 3.1(ii));
 [W23-C] = [lane W23-C](lane-W23-C-function-field-dichotomy.md) Theorem 3 (ledger
 FA-20); [H] = [hereditary monoform](hereditary-monoform-obstruction-2026-10-31.md)
 Sections 2 and 3 (finite-length Goldie-torsion modules satisfy `G`). Literature:
@@ -62,7 +60,7 @@ there is `h` in `M` with `M = (x + hs)R`.
 | Frobenius type | `(K, sigma)` with `Fr^a ∘ sigma^k = Fr^b` on `K` for some `k >= 1`, `a, b >= 0`; this includes `sigma` of finite order (`a = b = 0`) |
 | additive polynomial | `D` with `D(X + Y) = D(X) + D(Y)` in the polynomial ring in two sets of variables |
 | `K*G`, `tau`, `H`, `u_g` | crossed product as in [W23-F] Section 1: `u_g lambda u_g^{-1} = tau_g(lambda)`, `u_g u_h` in `K^× u_(gh)`, `H = ker tau` |
-| Frobenius element | `g` in `G` with `tau_g = Fr^e` for an integer `e != 0` (this requires `K` perfect) |
+| Frobenius element | `g` in `G` with `tau_g = Fr^e` for an integer `e != 0`, with `K` perfect of positive characteristic |
 | `tr.deg_k K` | transcendence degree of the field extension `K/k` |
 
 **Hypothesis 3 of [L4c] Theorem 1 (full orbit separation).** For every `r >= 1` and
@@ -161,8 +159,8 @@ polynomial in `Y_(r,0), ..., Y_(r,n)`, which (ii) does not let vanish on all orb
 (ii) is equivalent to (iii) by Theorem 2.2. For the last sentence, `Fr^a sigma^k = Fr^b`
 gives `Fr^b sigma^(-k) = Fr^a` after composing with `sigma^(-k)` on the right. `[]`
 
-*Remark 2.4 (literature).* When the fixed field `K^sigma` is infinite, the maps
-`sigma^0, ..., sigma^n` are distinct `K^sigma`-algebra endomorphisms of `K`, and the
+*Remark 2.4 (literature).* When the fixed field `K^sigma` is infinite and the powers
+`sigma^0, ..., sigma^n` are pairwise distinct, these maps are `K^sigma`-algebra endomorphisms of `K`, and the
 absence of orbit identities is an instance of the classical algebraic independence of
 distinct algebra homomorphisms over an infinite base field, usually attributed to
 Artin; its location in the literature was not checked here. Over a finite base field
@@ -187,8 +185,7 @@ right `T`-module.
 taken as `h = sum_i m_i c_i` with `m_i` in `M` and `c_i` in `K`. There is no Frobenius
 element when `K` has characteristic 0 or is imperfect.
 
-(ii) If `G` contains a Frobenius element, then, provided [W23-F] Theorem 2.1 holds,
-`H` is finite, `M` has finite length and `G(M)` holds; moreover every finitely
+(ii) If `G` contains a Frobenius element, then by [W23-F] Theorem 2.1, `H` is finite, `M` has finite length and `G(M)` holds; moreover every finitely
 generated Goldie-torsion `R`-module has finite length and G3 holds in `R`
 ([W23-F] Corollary 2.6(3)).
 
@@ -364,7 +361,7 @@ powers of `1 + mu_1`. Theorem 3.1(i) gives `G` on every module finitely generate
 `T`, and at `R_P/(w - 1)R_P ≅ T_T` this is [L4c] Corollary 7.1. The ring
 `R' = T[w^±; alpha']` of FA-20 has the same `K`, `H` and `sigma` (`w u_z w^(-1)` is
 `(1 + mu_1) u_z`), and [W23-C] Theorem 3(e) is Theorem 3.1(i) applied to the
-submodules of `X' = R'/(w - 1)R'`. Checker part 3 confirms (c) of Theorem 2.2 for
+submodules of `X' = R'/(w - 1)R'`. Checker part 3 verifies absence of the collisions in Theorem 2.2(c) for
 these `sigma` in a finite range (`i <= 12`, `j <= 6`, `p <= 7`); this is a spot check
 only.
 

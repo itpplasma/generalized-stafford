@@ -416,3 +416,66 @@ nodes:
     depends_on: []
     review: Independent proof-audit PASS for Sections 3--4 with an independent implementation; textual repairs applied.
     not_a_counterexample_to: unrestricted-S
+  - id: finite-frobenius-kernel
+    kind: proved-method-obstruction
+    statement: A nonzero Frobenius power in a simple polycyclic-by-finite crossed product over an infinite field of positive characteristic forces a finite kernel on the field.
+    source: lane-W23-F-falsifier.md
+    location: Theorem 2.1 and Corollary 2.6
+    depends_on: []
+    not_a_dependency_of: unrestricted-S
+  - id: finite-kernel-corner
+    kind: supported-scope
+    statement: G3 holds for simple right Noetherian crossed products of centrally finite division rings with finite kernel on the centre.
+    source: lane-W24-D-finite-kernel.md
+    location: Lemmas 2.1, 3.1 and 4.1 and Theorem 5.1
+    depends_on: []
+    not_a_dependency_of: unrestricted-S
+  - id: difference-orbit-separation
+    kind: written-equivalence
+    statement: A finite orbit polynomial identity exists precisely when a Frobenius-type binomial identity exists.
+    source: lane-W24-A-difference-generic.md
+    location: Theorem 2.2 and Corollary 2.3
+    depends_on: []
+    not_a_dependency_of: unrestricted-S
+  - id: finite-forcing
+    kind: written-conditional-lemma
+    statement: A uniform integer bound forced by finitely many cocritical kernels on subfamilies of every required datum class proves the prescribed identity for that datum.
+    source: lane-W23-G-limit-compactness.md
+    location: Theorem 3.2 and Corollary 3.5
+    depends_on: []
+    not_a_dependency_of: unrestricted-S
+  - id: closed-point-generator-density
+    kind: written-conditional-lemma
+    statement: Finite-block independence, summable intermediate losses and negligible high-place mass give the product density of generators.
+    source: lane-W23-D-closed-point-sieve.md
+    location: Theorems 2.2 and 5.1
+    depends_on: []
+    not_a_dependency_of: unrestricted-S
+  - id: common-coefficient-annihilators
+    kind: supported-scope
+    statement: A centralizing regular annihilator for each finite list in a nonzero submodule and the finite maximal-submodule hypothesis give prescribed generation for a 1-critical module over the stated coefficient-field ring.
+    source: lane-W26-I-coefficient-annihilators.md
+    location: Lemma 2 and Theorems 1 and 3
+    depends_on: [goldie-ore]
+    not_a_dependency_of: unrestricted-S
+  - id: one-sided-difference-shifts
+    kind: supported-scope
+    statement: One-sided returns of every finite list to a fixed finite coefficient module give prescribed generators under difference-orbit separation and coefficient Noetherianity after scalar extension. All original coefficient unit-end anchors in R_P qualify.
+    source: lane-W26-L-one-sided-shifts.md
+    location: Theorem 1 and Corollary 2
+    depends_on: []
+    not_a_dependency_of: unrestricted-S
+  - id: complementary-coefficient-denominators
+    kind: supported-scope
+    statement: A unit end in each of two coefficient localizations with right comaximal denominators gives a prescribed generator. The shifts may have opposite signs.
+    source: lane-W26-B-complementary-denominators.md
+    location: Theorem 1, Lemma 2 and Corollary 3
+    depends_on: [one-sided-difference-shifts]
+    not_a_dependency_of: unrestricted-S
+  - id: uniform-finite-field-evaluation-rank
+    kind: supported-scope
+    statement: One finite source window has arbitrarily high evaluation rank at all nonzero module vectors simultaneously over an infinite simple finite-field algebra.
+    source: lane-W26-U-uniform-evaluation-rank.md
+    location: Theorem and covering model
+    depends_on: []
+    not_a_dependency_of: unrestricted-S

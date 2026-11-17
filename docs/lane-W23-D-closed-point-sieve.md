@@ -1,7 +1,6 @@
 # Lane W23-D: a closed-point sieve for source selection, after Poonen
 
-Lane W23-D (wave 23, Cell F), mode DISCOVER, 11 November 2026. Written proofs; not
-audited, not formalized, no novelty or priority claim. Mechanism: Poonen's closed-point
+Lane W23-D (wave 23, Cell F), mode DISCOVER, 11 November 2026. Independent proof audit W23-D-R passed Theorems 2.2 and 5.1. The fibre, counting and high-range qualifications are incorporated here. Mechanism: Poonen's closed-point
 sieve over finite fields, transferred from hypersurface sections to the events
 "`ht` lies in the maximal submodule `N_j`". Exact checker (identities and finite counts
 only): `python3 -I research/lane_W23_D_check.py`.
@@ -43,7 +42,7 @@ remainder theorem whenever a commutative algebra `Lambda` acts on the tower, pre
 the traces of the places and gives them pairwise comaximal annihilators (Lemma 3.1).
 Through a commutative algebra of endomorphisms of `N` the annihilators are maximal
 ideals, and the blocks are the fibres over closed points of `Spec Lambda`
-(Proposition 3.2); finite fibres are necessary (Proposition 3.3). Places with
+(Proposition 3.2); finite-dimensional scalar fibres force finitely many places above the point (Proposition 3.3). Places with
 isomorphic simple quotients form pencils; the exact local factor of a pencil of
 dimension `l` and rank `c` is `prod_{i<l} (1 - Q^{i-c})`, zero for `c < l`, strictly
 below the independent prediction for `l >= 2` and `c >= 1`, with the same first moment
@@ -67,7 +66,7 @@ fails, and the density is `0`. At the same anchor, right towers inside
 maximal `alpha`-stable ideals) and violate it when `Lambda = F_p[t]` (infinite fibres)
 (Example 5.3). The tower separated by `C_0` is `1·C_0`, a right tower with the single
 base point `1`; it contains an `h` with `htR = N` only if `1` is one (Lemma 4.5(2)), so it
-calibrates the sieve and supplies no source beyond its base point.
+calibrates the sieve and contains a source exactly when 1 is already a source.
 
 (D) **First gap in the endomorphism-free regime (Section 6): (H-low)**, for towers with
 infinitely many places of finite rank. If `End_R(N) = F_p`, the endomorphism route puts
@@ -219,7 +218,7 @@ and Proposition 2.1 gives `delta^+(Good) <= D`. If every `mu_beta > 0`: by (H-me
 of single places, the first-moment criterion ([W21-E] Theorem 2.1, ledger SJ-18) bounds
 the bad proportion by `sum q^{-c_j}`, while (H-low) gives the exact value
 `1 - prod (1 - q^{-c_j})`. The second is smaller as soon as two terms are nonzero, and
-the resulting density is positive whenever every `c_j >= 1` and `sum q^{-c_j} < inf`,
+the low-range product is positive whenever every `c_j >= 1` and `sum q^{-c_j} < inf`,
 whereas the first moment needs `sum q^{-c_j} < 1`. For example, if exactly ten places
 meet the tower, all independent of saturated rank one over `F_2`, the first moment is `5`
 and the generator density `2^{-10}`. On the
@@ -271,7 +270,7 @@ Under Proposition 3.2 the saturated rank factors as `c_j = kappa_j e_j`, with
 `e_j = dim_F Lambda/p_j` the degree of the closed point and
 `kappa_j = dim_{Lambda/p_j} Lambda_j`: Poonen's `(m+1) deg P`.
 
-**Proposition 3.3 (finite fibres are necessary).** Let `Lambda` act as in Lemma 3.1 and
+**Proposition 3.3 (finite-dimensional scalar fibres).** Let `Lambda` act as in Lemma 3.1 and
 let `p` be a maximal ideal of `Lambda` with `d_p = dim_F(W_inf/pW_inf)` finite. If
 (H-low) holds for some block partition, then at most `d_p/dim_F(Lambda/p)` blocks
 contain a place `j` with `Lambda_j != p Lambda_j`. In particular only finitely many
@@ -304,7 +303,7 @@ only finitely many finite-rank places.
    each of them has bad proportion `Q^{-c}`, and the expected number of bad places of
    `L` is `N_l Q^{-c}`, the value for `N_l` independent places of the same rank.
 3. `mu_L = 0` if and only if `c < l`. Always `mu_L <= (1 - Q^{-c})^{N_l}`; for
-   `c >= 1` equality holds if and only if `l = 1`, and for `c = 0` both sides are `0`.
+   `c >= 1` and `l >= 1` equality holds if and only if `l = 1`, and for `c = 0` both sides are `0`, provided `l >= 1`. For `l = 0` both products are 1.
    For `c >= l`,
 
         log[(1 - Q^{-c})^{N_l} / mu_L] = sum_{k>=2} (1/k) Q^{-kc} sum_{i<l} (Q^{ki} - Q^i).
@@ -381,7 +380,7 @@ moment of the high places, `sum_{j in High_n} q^{-r_j(W_n)}`.
 {y : yA'_n = 0}` for right ideals `A'_n ⊆ A`, and `G_n ⊆ {h' : h'A'_n != 0}`. Every place
 reachable from `h'` contains `h'A'_n`. If `N` is 1-critical, these places are among the
 maximal submodules of the finite-length module `N/h'A'_n`, and if every `E_S` is finite
-their number is `sum_S (|E_S|^{delta_S} - 1)/(|E_S| - 1)` with
+the number of reachable places is at most the total number of maximal submodules, `sum_S (|E_S|^{delta_S} - 1)/(|E_S| - 1)` with
 `delta_S = dim_{E_S} Hom_R(N/h'A'_n, S)`.
 
 *Proof.* If `h' + h''` is in `X_j`, then for `a` in `A'_n`, `h'a = (h' + h'')a` lies in
@@ -414,8 +413,7 @@ it is saturated exactly when its places are. Independence: each
 `W_inf ∩ X_j = P_j W_inf` is a submodule with
 `Ann(Lambda_j) = (P_j)`, and distinct `(P_j)` are comaximal; apply Lemma 3.1. `[]`
 
-This is the case `dim X = 1` of Poonen's Lemma 2.5, where high degree points cannot meet
-low degree polynomials at all.
+In ambient affine one-space a closed point of degree greater than a nonzero polynomial's degree cannot be a zero of that polynomial. Poonen's Lemma 2.5 uses the ambient dimension in its degree estimate.
 
 **Lemma 4.5 (right action of the idealizer of `tR`).** Let
 `Sigma_t = {r in R : rt in tR}`, a subring containing `t` and the centralizer `C_R(t)`.
@@ -452,7 +450,7 @@ excludes a high range for single-place blocks, this means that `c_1 t` is alread
 generator.
 
 **Remark 4.6 (`p`-th powers and Frobenius).** The `q`-power map is the identity on `F`,
-so it acts trivially on windows; `x -> x^p` is additive on commutative subrings of `R`,
+so it fixes the scalar coefficients of a window; `x -> x^p` is additive on commutative subrings of `R`,
 not in general. Poonen's decoupling separates the `m` first-order conditions
 `D_i f(P) = 0` from the value `f(P) = 0`: it uses that the local condition lives in the
 non-reduced ring `O_P/m_P^2`, that derivations kill `p`-th powers (so
@@ -466,14 +464,14 @@ places with non-reduced annihilator in a right algebra `Lambda ⊆ C_R(t)` (wher
 Proposition 3.2 is unavailable), and algebras `Lambda` of dimension at least two, where
 unsaturated places can meet the window; neither is analysed here. Powers of `t` act by
 Lemma 4.5(1); sources `h = h_0 + sum_i c_i g_i` with `g_i` in `Lambda ⊆ C_R(t)` are the
-affine right towers, whose high range consists of the mixed places of Lemma 4.5(3).
+affine right towers. Mixed places of Lemma 4.5(3) and unsaturated finite-rank places can both meet their high range.
 
 ## 5. The anchor `w - 1` of `R_P`
 
 Setting and notation of [W21-E] Sections 3 and 4: `R = R_P`, centre `F = F_p`,
 `N = R/(w-1)R = T`, `C_0 = F_p[u_1^{±1}, u_2^{±1}]`, a tail `0 != t` in `C_0`, a finite
-set `B ⊆ Z^2` with `Delta = |B|`, `U_B = sum_{b in B} F_p u^b`, and the tower
-`W_n = W_{n,B} = sum_{i<n} z^i U_B`, so `W_inf = F_p[z] U_B`. For `h` in `W_inf`,
+nonempty set `B ⊆ Z^2` with `Delta = |B|`, `U_B = sum_{b in B} F_p u^b`, and the tower
+`W_n = W_{n,B} = sum_{0<=i<n} z^i U_B`, so `W_inf = F_p[z] U_B`. For `h` in `W_inf`,
 `h^{(b)}` in `F_p[z]` is its `b`-th coefficient polynomial. `zeta_{G_m}` denotes the
 product `prod_{pi != z} (1 - y^{deg pi})^{-1}` over monic irreducible `pi` in `F_p[z]`
 other than `z`, evaluated at `y = p^{-s}` (the closed points of `G_m = Spec F_p[z^{±1}]`).
@@ -569,7 +567,7 @@ Proposition 5.2 for the same fact). The tower has the single base point `1`: eve
 in `C_0` is `1·h` with `h` in `Lambda = C_0 ⊆ Sigma_t`, so by Lemma 4.5(2) it contains an
 `h` with `htR = N` only if `1·tR = N`, that is ([W21-E] Theorem 4.1(d)), only if
 `nu_0(t) = 0`. So (a) is a calibration of (H-low): it supplies (H-low) only for a tower
-that cannot produce a source other than its base point.
+that contains a source exactly when its base point is a source.
 
 (b) *`Lambda = F_p[t]` has infinite fibres.* Let `p` be odd, `t = u_1 + 1` and
 `W_inf = sum_{i<=k} c_i F_p[t]` with `c_i` in `C_0` and `c_1 = 1`. Then (H-low) fails for
@@ -680,7 +678,7 @@ CLAIM AND SCOPE:
   P2.1, T2.2 (any ring with a finite central field, N finitely generated): (H-low) gives
     the upper bound D; (H-low)+(H-med)+(H-high) give density D, and C if D > 0.
   L3.1 (CRT), P3.2 (commutative endomorphism algebra: maximal annihilators, fibres over
-    closed points), P3.3 (finite fibres necessary), L3.4 + C3.5 (pencil blocks: local
+    closed points), P3.3 (finite-dimensional scalar fibres), L3.4 + C3.5 (pencil blocks: local
     factor prod_{i<l}(1 - Q^{i-c}), loss formula, strict loss for l >= 2 and c >= 1,
     first moment unchanged).
   L4.1 (two-stage criterion), R4.2 (averaging = first moment), C4.3 (annihilator

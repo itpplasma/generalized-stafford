@@ -17,7 +17,7 @@ reach them.
 
 The mechanism is a change of slice. The derivation x of T has a slice for every
 coordinate `u = (alpha z_1 + beta)/(gamma z_1 + delta)` with coefficients in
-`C_b` and unit determinant: after rescaling x to `x_u = x/epsilon(u)` and
+`C_b`, with unit determinant and `delta != 0`. After rescaling x to `x_u = epsilon(u)^(-1) x` and
 correcting `theta'` to `b_u`, T is again a two-sided localization of a Weyl
 algebra over a copy of the simple ring `S_1`, now with Weyl pair `(u, x_u)`. For
 `u = (z_1 - z_2)/(z_1 - z_4)` the two moving poles and the point `z_1 = infinity`
@@ -25,9 +25,8 @@ go to `u = 0`, `u = infinity` and `u = 1`, and the anchor becomes a unit multipl
 of the rational Fuchsian anchor `x_u + z_3/u - (z_3 + z_5)/(u - 1)`, which the
 regular-point window of [W9-T](lane-W9-T-regular-window.md) settles.
 
-11 November 2026. Task W24-E, mode DISCOVER. Written proofs, self-audited
-only: no independent proof-audit, no formalization, no novelty or priority
-claim. Checker: `python3 -I research/lane_W24_E_check.py`.
+11 November 2026. Task W24-E, mode DISCOVER. Independent proof audit W24-E-R passed the slice and two-pole results with the denominator condition of Lemma 2.
+Checker: `python3 -I research/lane_W24_E_check.py`.
 
 ## 1. Notation and inputs
 
@@ -368,21 +367,21 @@ and `1/(u - 1)` lie in `L_u`, and Theorem 4 applies. QED.
    (here a change of presentation of T), not a descent step. The forcing
    hypothesis of W23-G Corollary 3.5 is not used.
 4. Slices are abundant. The vector field x of T has a slice in every unimodular
-   Möbius coordinate over `C_b` (Lemmas 1-2), so the reopen condition of DI-41
+   Möbius coordinate over `C_b` with nonzero denominator at zero (Lemmas 1-2), so the reopen condition of DI-41
    ("a unit-ideal vector field lacking a slice in every sandwich subring") is
    not met by T for any anchor `x + gamma`; what distinguishes the open
    anchors of item 2 is a pole configuration with a nonconstant modulus.
 
 **First gap.** S at `x + gamma` when `omega_gamma` has at least four K-rational
-poles with nonconstant cross-ratio, equivalently a rational Fuchsian anchor of
-a Möbius frame plus one moving pole, for instance
+poles with nonconstant cross-ratio, for example a rational Fuchsian anchor of
+a Möbius frame plus one moving pole, such as
 `x + z_3/(z_1 - z_2) + z_5/(z_1 - z_4) + z_8/(z_1 - z_7)`; and anchors with
 colliding poles.
 
 ## 6. Checker
 
 `research/lane_W24_E_check.py` (exact sympy arithmetic in the normal form of
-T and in the module `T/dT`) checks the relations of Lemma 1 for
+T) checks the relations of Lemma 1 for
 `u = (z_1 - z_2)/(z_1 - z_4)`, the identities of Corollaries 5 and 6, the
 slice formula and instances of the unit criterion of Lemma 2 (including a
 control with rational `u_0`, where `u - u_0` is not a unit), that `eta(gamma)`

@@ -182,3 +182,9 @@ ok(not unit_C(uq - 2) and unit_C(uq - 3) and unit_C(uq - 1),
 # ---------- (5) closed shifts do not reach the anchor ----------
 anti = sp.integrate(sp.apart(eta(gam).as_expr(), sp.Symbol("z1")), sp.Symbol("z1"))
 ok(anti.has(sp.log), "control: eta(gamma) has only a logarithmic z1-antiderivative")
+
+# The right identity at a=z1, B=0, H=-1, U=z1, V=1 uses [d,z1]=1.
+ok(tadd(tmul(D, el(z1)), tmul(el(-z1), D)) == ONE,
+   "named anchor: d z1 - z1 d = 1")
+if not all(passed for _, passed in CHECKS):
+    sys.exit(1)

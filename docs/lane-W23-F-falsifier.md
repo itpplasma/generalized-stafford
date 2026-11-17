@@ -1,7 +1,6 @@
 # Lane W23-F: Frobenius elements in simple crossed products, and the covering model
 
-Lane W23-F (wave 23, Cell F), mode FALSIFY, 11 November 2026. Written proofs, not
-audited, not formalized, no novelty or priority claim. Exact spot checks of the
+Lane W23-F (wave 23, Cell F), mode FALSIFY, 11 November 2026. Theorem 2.1, Corollary 2.6 and Proposition 4.1 passed independent proof audit W23-F-R. Exact spot checks of the
 identities and instances used below: `python3 -I research/lane_W23_F_check.py`.
 
 Cited repository results: [P] = [PLAN](../PLAN.md) Sections 1, 3, 4 and 5 (G3, claim C,
@@ -440,9 +439,7 @@ the coefficient ideal `I(t)` is `A` for `t != 0`, so `U I(t) = U`. `[]`
 isomorphic to `N`, so `R` has Krull dimension at least 2. In `R` every element of `K ⊗ K'`
 is a sum of units `k ⊗ f`, so `R` is additively spanned by units, and the bottom rungs
 `Winf` and `T0` of ledger EQ-12 hold there (ledger SJ-17).
-Simplicity of `R` also forbids a finite orbit of closed points of `Spec(K ⊗ K')` under
-`<u, v>` (the intersection of such an orbit would generate a proper two-sided ideal, as in
-Theorem 2.1). For instance the `Kbar`-points of the torus `Spec K[y_1^±, y_2^±]` that are
+A finite orbit of nonzero maximal ideals of `K ⊗ K'` under `<u, v>` would have nonzero proper intersection in this domain and would generate a nonzero proper two-sided ideal of `R`. For instance the `Kbar`-points of the torus `Spec K[y_1^±, y_2^±]` that are
 periodic under the Frobenius point map have coordinates in `Fbar_p`; their ideals meet
 `S`, so they are inverted in `K ⊗ K'`.
 
@@ -547,7 +544,7 @@ over any commutative coefficient ring.
 **5.5 The remaining candidate.** The closest surviving relative of the covering model is
 a crossed product `R = L*G` over a commutative Noetherian domain `L` containing a perfect
 field `K`, with an element acting on `K` as a nonzero power of `Fr` and no finite orbit of
-closed points of `Spec L`; the tensor class of Proposition 4.1 with `K` not algebraic over
+nonzero maximal ideals of `L`; the tensor class of Proposition 4.1 with `K` not algebraic over
 `F_p` is the explicit instance (simple, Noetherian, centre `F_p`, Krull dimension at least
 2; for `K` algebraic over `F_p` it is a field crossed product, Section 4). A
 counterexample to G3 there would have to supply:
@@ -559,7 +556,7 @@ counterexample to G3 there would have to supply:
    `Rad N = 0` and infinitely many places ([W21-D] Lemma 2.2), and places on which no
    polynomial in `t` acts linearly ([W22-C] Lemma 6.1);
 3. a source of the covering other than Frobenius-fixed points of `Spec L`: points with a
-   finite orbit are excluded by simplicity (remark after Proposition 4.1), so the point
+   a nonzero maximal ideal and a finite orbit are excluded by simplicity (remark after Proposition 4.1), so the point
    evaluations `z^gamma -> a^gamma` that drive the covering model have no counterpart, and no
    other mechanism for a covering by infinitely many places is known.
 
