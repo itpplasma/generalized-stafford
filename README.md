@@ -38,15 +38,14 @@ for all nonzero d,a and arbitrary B. The actual symbol algebra is a commutative 
 
 **Prime-spectrum generation.** [Stratified generation](docs/stratified-generation.md) globalizes local torsion absorption over relevant prime factors. It is conditional on that local property. Unrestricted TA/C1 and transfinite intrinsic descent are NOT proved.
 
-**Prescribed generators in the finite-centre ring \(R_P\).** Write an operator
-as a Laurent polynomial in the shift \(w\), and each coefficient as a Laurent
-polynomial in \(z\) over \(A=K[u_1^{\pm1},u_2^{\pm1}]\). One end coefficient
-of the \(w\)-polynomial suffices if it has a single \(z\)-degree or if its
-highest or lowest \(z\)-coefficient is a unit of \(A\). This covers every
-\(w+s\) and operators with two nonunit ends such as \((1+u_1z)+w(1+u_2)\).
-[Field-chart theorem](docs/lane-W27-G-field-chart-source.md) ·
-[One-sided shifts](docs/lane-W26-L-one-sided-shifts.md) ·
-[Complementary denominators](docs/lane-W26-B-complementary-denominators.md)
+**All operators in the finite-centre ring \(R_P\).** This simple Noetherian
+domain has centre \(\mathbb F_p\) and contains the field
+\(K=\mathbb F_p(\mu_1,\mu_2)\). For every
+\(d,t\ne0\) and every \(f\), polynomials \(h_u\in K[u_1]\) and
+\(h_z\in K[z]\) give \(dR_P+(f+(h_u+h_z)t)R_P=R_P\). The degree bound for
+\(h_u\) depends only on \(d,t\). Every finitely generated Goldie-torsion
+right module is cyclic, and every right ideal has at most two generators.
+[Ring definition and proof](docs/lane-W27-R-mixed-ends.md)
 
 **All operators in the Nagata differential ring.** Let T be the simple
 Noetherian differential operator ring over the Nagata block localization,

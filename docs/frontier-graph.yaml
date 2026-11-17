@@ -486,3 +486,11 @@ nodes:
     location: Theorem 1 and Lemma 2
     depends_on: [one-sided-difference-shifts, complementary-coefficient-denominators]
     not_a_dependency_of: unrestricted-S
+  - id: all-operators-finite-centre-ring
+    kind: supported-scope
+    statement: Every nonzero d,t and every f in R_P admit dR_P + (f+(h_u+h_z)t)R_P = R_P with h_u in K[u_1] and h_z in K[z]. G3, G2 and G1 hold for this ring.
+    source: lane-W27-R-mixed-ends.md
+    location: Theorem and Consequences
+    depends_on: []
+    additional_inputs: [Finite diagonal mixing, paired field localizations, complementary right ideals, orbit specialization]
+    not_a_dependency_of: unrestricted-S

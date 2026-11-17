@@ -719,7 +719,7 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: Replace finite-T parameter descent for a quotient with unbounded coefficient-module support; keep both a finite field of definition and actual recovery, or prove a structural obstruction to that replacement.
@@ -728,6 +728,7 @@ tasks:
     accept: A new integral producer for non-finite-T anchors beyond the existing chart, window and horizontal producers, or a verified obstruction to the proposed replacement.
     reject: Assuming every R_P/dR_P is finite over T; clearing the source denominator; assuming generic unit membership from one successful point.
     budget: one distinct mechanism
+    outcome: PR-66 gives the first one-sided integral producer. PR-71 treats every nonzero anchor of R_P, with no finiteness over T required.
   - id: W15-T-invariant-ideals
     lane: W15-T
     rung: G3
@@ -1780,10 +1781,36 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
     packet: PLAN.md#4-frozen-frontier-packets
     packet_id: P-C1
     mechanism: Test a remaining operator with only mixed nonunit z-extremes at both w-ends. Seek an integral recovery that survives enlarging the parameter family in a second field chart.
     inputs: [lane-W26-B-complementary-denominators.md, lane-W3-A-two-charts.md, multiaffine-crossed-products-2026-10-31.md]
     allowed_files: [docs/lane-W27-R-*.md, research/lane_W27_R_*]
     accept: A quantified proof for the stated operator class with source order and chart denominators checked, or an exact obstruction to the proposed implication.
+    outcome: PR-71. The two source rectangles give an offset-independent degree bound in the first localization. All R_P anchors satisfy the affine identity.
+  - id: W27-R-R
+    lane: W27-R
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W27-R-mixed-ends.md
+    packet_id: P-C1
+    mechanism: Audit frozen proof 71fe10a, the two row counts, all coefficient extensions, right denominators, specialization and module consequences.
+    inputs: [multiaffine-crossed-products-2026-10-31.md, lane-W27-G-field-chart-source.md, lane-L4c-difference-generic-source.md]
+    allowed_files: []
+    accept: Verify the theorem and degree bound for all nonzero operators, or isolate the first unsupported bridge.
+    outcome: PASS at the stated ring and all primes. The audit also corrected a commutator sign in the cited ring description.
+  - id: W28-S-coefficient-windows
+    lane: W28-S
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Test a finite-dimensional right multiplier space in the original algebra. Extract left multiples from a generic right relation, and test whether both multiplier spaces can be fixed before the offset.
+    inputs: [lane-W27-R-mixed-ends.md, additive-rank-source-selection-2026-10-31.md, effective-construction.md]
+    allowed_files: [docs/lane-W28-S-*.md, research/lane_W28_S_*]
+    accept: A sufficient finite-dimensional criterion checked on an actual quotient, or a quantified obstruction to fixing both multiplier spaces in advance.

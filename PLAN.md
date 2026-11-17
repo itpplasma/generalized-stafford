@@ -39,6 +39,9 @@ The plan before the coefficient-shift results is preserved in the
 The plan before simultaneous field-chart selection is preserved in the
 [coefficient-denominator snapshot](PLAN.history-through-2026-11-17-field-chart.md).
 
+The plan before the all-operator theorem for the finite-centre ring is preserved in the
+[17 November snapshot](PLAN.history-through-2026-11-17-rp-operators.md).
+
 ## 1. Goal ladder
 
 All rings are nonzero, associative, unital, simple and right Noetherian unless
@@ -117,7 +120,7 @@ novelty or priority is claimed.
 | Generator bounds | Infinite centre: torsion modules of dim < omega·k are k-generated; Kdim R <= omega·k gives (k+1)-generated right ideals (UM-9); G2 => G1 in prime rings (UM-2); rank room (UM-4, UM-10) | [W3-D](docs/lane-W3-D-two-slot-absorption.md), [unmarked](docs/unmarked-cyclicity-2026-11-01.md) |
 | Transfinite (infinite centre) | One descent step at every ordinal; k slots below omega·k; bilateral merge, colon transversality, stratified reduction (DI-20..31); Kdim R = sup_c(Kdim R/cR + 1) (DI-35); testbed T outside finite-stage transfer (FA-15) with S at its omega-anchor via one-anchor localization transfer (PR-33) and noncentral Euler windows (PR-38) | [transfinite descent](docs/transfinite-descent-2026-11-01.md), [bilateral merge](docs/bilateral-merge-2026-11-01.md), [colon transversality](docs/colon-transversality-2026-11-01.md), [W4-C](docs/lane-W4-C-transfinite-testbed.md), [W5-T](docs/lane-W5-T-transfinite-testbed.md), [W6-T](docs/lane-W6-T-localization-transfer.md), [W8-T](docs/lane-W8-T-euler-window.md) |
 | Finite centre: interface | S at delta = 1 equals one step FS; reduction to 1-critical subquotients; base change and Galois descent equal S (CF-21..35) | [interface](docs/finite-centre-interface-2026-11-01.md), [L1b](docs/lane-L1b-fs-delta1.md), [W4-B](docs/lane-W4-B-galois-descent.md) |
-| Finite centre: testbed R_P | Class-N ring, centre F_p, Kdim <= 4, outside Theorem A and the field/division crossed-product producers, and outside the semilocal producer at the anchors checked (w+1; u+1 for p = 2) (FA-12). S proved at: chart-filtered anchors (PR-26), w-anchors (PR-27), non-horizontal segments (PR-28), all horizontal anchors (PR-30..32), class 𝒮 incl. 1+w+z (PR-34, PR-41), end-dominant unit-end anchors of any w-length (PR-36), unit-square anchors via isogeny (PR-37), one-unit-end dominance (PR-39, PR-40), every unit-end anchor of w-length one (PR-42), the former discriminating instance w^2 + w(u1-3-z) + 1 + z of w-length two, every p, whose chart module is uniserial of length two (PR-59), and the anchor w - 1 + (1 - u1) z of the class of CF-46, every p and every hyperbolic P, whose chart-C1 module is simple (PR-60) | lane notes `docs/lane-W3-A-*` .. `docs/lane-W9-R1-*`, [W21-C](docs/lane-W21-C-cf42-quotients.md) |
+| All operators in the finite-centre ring R_P | Every nonzero d,t and arbitrary f admit dR_P + (f + (h_u + h_z)t)R_P = R_P with h_u in K[u_1] and h_z in K[z]. The degree bound for h_u depends only on d and t. G3, G2 and G1 hold for R_P, including every mixed-end operator (PR-71). | [Two-rectangle proof](docs/lane-W27-R-mixed-ends.md) |
 | Finite centre: independent finite-T producer | Every R_P-module finitely generated over T has prescribed affine cyclicity; integral S at every regular anchor with finite-T quotient, all nonzero a and all B. Includes w-1 and unit extreme coefficients in T, e.g. w^2+(u1+u2+z)w+1 (PR-49). Exact delta(w-1)=1 is separate structural evidence (FA-16) | [difference source](docs/lane-L4c-difference-generic-source.md), [critical anchor](docs/lane-L4b-rp-critical-anchor.md); independent component and integration audits PASS |
 | Finite centre: group-algebra anchors | For every nonzero non-unit d in F_p[z^±,w^±], every p, S holds (reducible d by factorization and extension closure, [W20-G2](docs/lane-W20-G2-reducible.md)). For irreducible d of positive w-length: after inverting C every submodule of R/dR is b (x) Frac(C) for an ideal b of O = F_p[z^±,w^±]/(d); R/dR is 1-critical; S holds, by Theorem E with Lambda = O and independently by the window theorem (PR-57). Named anchor (1+z)(w^2+1)+w, with no other verified producer. The descent fails at horizontal anchors (CF-52) | [group-algebra anchors](docs/lane-W20-G-group-algebra-anchors.md); two independent proof-audits, repairs applied |
 | Crossed products | Centrally finite division crossed products D*G, any centre | [division mixing](docs/centrally-finite-division-mixing-2026-11-01.md) |
@@ -150,18 +153,11 @@ a regular element with R/I critical and every t != 0, some H has I + HtR = R
 every H. FORBIDDEN INFERENCES: [ledger Part D](docs/idea-ledger.md#part-d-forbidden-inferences).
 
 **P-C1 (finite centre).** General first gap: G on 1-critical cyclic subquotients of
-R/dR with zero socle and infinite heads (CF-26). In R_P, write a w-Laurent operator with coefficients in
-the original quantum torus T. Every anchor with at least one unit end in T
-is settled (PR-66), including every w+s and its resonant subclass U_res.
-PR-67 also settles anchors whose ends become units in two complementary
-localizations, including (1+u1 z)+w(1+u2). PR-70 settles any anchor where at least one w-end has a single z-degree
-or has a unit u-coefficient at either extreme z-degree. This includes
-all chart-unit cases R1 and R2a at every w-width, and the entire
-centralizer family with coefficients in K[z^±]. A remaining operator
-must be in R2b, with at least two z-degrees at each w-end and nonunits
-at both extreme z-degrees of each end, outside earlier producers.
-[Field-chart selection](docs/lane-W27-G-field-chart-source.md)
-Chart lengths may remain unknown at settled anchors.
+R/dR with zero socle and infinite heads (CF-26). The finite-centre test ring R_P satisfies the affine identity
+for every operator, tail and offset (PR-71). The proof chooses one polynomial
+in each of two commutative coefficient subrings, with a degree bound in the
+first independent of the second. All R_P anchors are controls.
+[All-operator theorem](docs/lane-W27-R-mixed-ends.md)
 Tails of Goldie rank at least two are settled in the one-dimensional
 finite-centre cell (UM-13). Equivalently, C(N, t) says that N is
 cyclic over the idealizer P_t of tR, over which N is always 2-generated and
@@ -193,8 +189,7 @@ the exact missing statement is a submodule fixed before the source (DI-52).
 
 **P-G2 (unmarked).** G2 iff R/dR ⊕ R/J cyclic for regular d, critical R/J; exact
 gaps (O1) finite centre with 2-critical K and (O2) infinite centre with
-dim K >= omega·2, the same crux as P-C1 and P-Dω. R_P-modules finite over T
-are covered independently by PR-49, without resolving universal G2. G2 and G1
+dim K >= omega·2, the same crux as P-C1 and P-Dω. Every finitely generated Goldie-torsion module over R_P is cyclic by PR-71. G2 and G1
 hold when the Goldie rank is at least Kdim R (finite, any centre) or at least k
 with Kdim R <= omega·k (infinite centre) (UM-13).
 
@@ -203,14 +198,13 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Lane | Mode | Target |
 | --- | --- | --- |
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
-| Mixed end coefficients | DISCOVER | In R2b test an operator whose two w-ends each have two or more z-degrees and nonunits at both z-extremes. The two field charts individually have sources. Integral recovery needs a common source beyond PR-70. |
 | Covering-model falsifier | FALSIFY | FA-19 is impossible over the algebraic closure of F_p (BD-21); it remains only for transcendental coefficients, where a candidate must not be finitely generated. Low priority unless a construction of a simple subring of K[u^±; Frobenius] containing u - 1 with no subfield beyond F_p appears |
 | Bottom rung | DISCOVER | Winf at a cyclic 1-critical module (EQ-12). A failure at m means no product of elements outside m kills a nonzero element of N, forces unbounded multiplicities of R/m in the tops of cyclic submodules, and makes every annihilator maximal among right ideals avoiding those products (SJ-19); bounded tops cannot give the contradiction (SJ-20). The one-sided prime ideal principle adds nothing (SJ-21); a simple non-division subring with a simple submodule in N gives the rung (SJ-22). Next: in prime characteristic with finite centre, decide whether every 1-critical Goldie-torsion R/I has a simple non-Artinian subring A with A/(I ∩ A) of finite length, or find a ring where it fails |
 | Lang descent at finite endomorphism rings | DISCOVER | Compute the window groups (CF-32) at a 1-critical module whose endomorphism ring is F_p (CF-16 testbed, or a 1-critical subquotient at the CF-42 instance, End = F_p by CF-51): an open orbit meeting the geometric generators gives the generator over F_q by Lang's theorem |
 | Window count without endomorphisms | FALSIFY | First moment (SJ-18) and Lang window descent (CF-32) on windows of a 1-critical module with End_Q = F_p (SJ-24): first on the rigid testbed FA-20, where C is known, then on the maximal submodules of R/dR at the CF-42 instance that meet right windows |
 | Idealizer class | DISCOVER | An invariant of P_t-modules, analogous to an ideal class, whose vanishing is the cyclicity of R/I over P_t (EQ-13); test it on the model of BD-20 (where it must be nonzero) and on FA-20 (where it must vanish) |
 | Twin-rigid modules | DISCOVER | C at cyclic 1-critical twin-rigid modules (CF-55 first gap), using an input that twin-rigidity supplies and the model of BD-20 lacks; calibrate at FA-20 |
-| Crossed-product falsifier | FALSIFY | By FA-21 and PR-68, the only polycyclic-by-finite field crossed products that can still hold a counterexample have infinite kernel and no Frobenius element (class N, e.g. R_P); search there, through the candidate filter |
+| Crossed-product falsifier | FALSIFY | By FA-21 and PR-68, the only polycyclic-by-finite field crossed products that can still hold a counterexample have infinite kernel and no Frobenius element (class N), outside R_P and the other proved cases |
 | Multiplicative input | DISCOVER | An argument at a scalar-place 1-critical module that uses an input BD-20 does not cover (a non-full difference of tails, or ACC on right ideals of the ring), for instance a multiplicative covering lemma for the products Ra (CF-54) |
 | Transfinite descent beyond T | DISCOVER | At a cyclic omega-critical module without a differential slice, construct a finite starting bound valid for every tail, offset and finite integer-level test list. Finite tests alone cannot force the bound (DI-48). PR-64 supplies it for T |
 | Trace construction | DISCOVER | A simple Noetherian trace ring with Kdim >= omega+1 (DI-46), tested against all existing producers |
@@ -224,9 +218,14 @@ Simple right Noetherian crossed products
 of a centrally finite division ring with finite kernel on the centre are
 controls as well.
 
-**Assessment (17 November 2026).** The coefficient-shift argument applies to a fixed finite submodule in each localized calculation. Combining two such calculations requires that their denominators generate the unit right ideal. Neither supply follows from simplicity and right Noetherianity in the unrestricted critical-source problem.
+**Unrestricted critical source.** The two-rectangle argument uses independent
+coefficient evaluations on a bounded number of rows at each shift degree,
+and a second localization with complementary right denominators. The remaining
+general problem is to find a generator in the image of multiplication by each
+nonzero tail on a critical cyclic quotient. In a ring without the two field
+presentations, the row bound and the passage back to the ring require new input.
 
- The Nagata test ring T satisfies the
+The Nagata test ring T satisfies the
 full identity despite its infinite-dimensional principal quotient. Its
 project-specific inputs are the differential slice, simultaneous choice
 of rational parameters over the blocks, and a dimension bound for modules

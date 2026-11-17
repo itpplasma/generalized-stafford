@@ -137,7 +137,7 @@ every g in supp x acts trivially on K, i.e. g in N = <u,v,z> (w^n acts on K by
 mu -> mu^(P^n), nontrivial for n != 0). For h in N, u_h x u_h^-1 - x has smaller
 support (N abelian modulo Lambda), forcing beta(h,g) = 1 for all h in N, g in supp x,
 where beta(u,v)=1, beta(z,u)=mu1, beta(z,v)=mu2. For g = u^i v^j z^l:
-beta(g,z) = mu1^-i mu2^-j and beta(g,u) = mu1^(-l)... so i=j=l=0. Hence x = 1 in I.
+beta(g,z) = mu1^-i mu2^-j and beta(g,u) = mu1^l, so i=j=l=0. Hence x = 1 in I.
 
 **(P3) Centre = F_p.** A central c = sum k_g g commutes with K, so supp c lies in N;
 commuting with u,v forces z-degree 0 (mu^l != 1); commuting with z forces x = 0; so
