@@ -5711,7 +5711,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: Krull dimension two proved (PR-147); automorphic normal forms ruled out (CF-59), so the route covers only monic d; rigidity proved at N = 1 for invariant linear parts (PR-148) and supported by computation at N = 2.
     packet: docs/lane-W64-X-vanishing-route.md#5-a-finite-centre-ring-outside-the-controls
     inputs: [lane-W64-X-vanishing-route.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-X2-*.md, research/lane_W64_X2_*.py]
@@ -5925,4 +5926,16 @@ tasks:
     allowed_files: [docs/lane-W64-F4-*.md, research/lane_W64_F4_*.py]
     mechanism: In R_P, with a 1-critical module other than R_P/(w-1)R_P and a cofinal Ore sequence where neither Rs+sR=R nor the commutation condition of PR-145 holds, compute c(ts^k) by the exact formula of EQ-19.
     accept: An unbounded sequence with all hypotheses proved, or a proof of boundedness by a mechanism other than PR-145.
+    budget: one wave
+  - id: W64-X3
+    lane: W64-X
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: docs/lane-W64-X2-two-copy-rigidity.md#4-rigidity
+    inputs: [lane-W64-X-vanishing-route.md, lane-W64-X2-two-copy-rigidity.md, idea-ledger.md]
+    allowed_files: [docs/lane-W64-X3-*.md, research/lane_W64_X3_*.py]
+    mechanism: Prove rigidity at N = 1 for every degree-one d in R^(2) by the reduced syzygy of [X_1,d] and its Y_1-multiple modulo d and Corollary 8, and find a non-automorphic reduction of general d to monic form.
+    accept: R = dR + X_1 dR for all degree-one d, or an explicit nonzero Q; a reduction of general d with proof, or an obstruction.
     budget: one wave
