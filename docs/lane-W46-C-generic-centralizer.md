@@ -108,8 +108,8 @@ a bounded number of summands. Formula (1) rules out (3) vanishing.
 The powers of \(d\) are independent over \(E_*\), since its stage
 degrees tend to infinity. This proves the translate assertion.
 
-For a simple right Noetherian subdomain containing the bad divisor,
-its fraction ring \(F\) cannot be commutative: a commutative simple
+For a simple right Noetherian subdomain of the stage-order ultraproduct
+containing the bad divisor, its fraction ring \(F\) cannot be commutative: a commutative simple
 domain is a field, whereas the divisor is a nonunit even in the
 ambient stage-order ultraproduct. Thus (3) applies to every
 noncommuting fraction, with no degree bound on its stage entries
