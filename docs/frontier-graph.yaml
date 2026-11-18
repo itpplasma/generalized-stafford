@@ -1128,3 +1128,27 @@ nodes:
     source: lane-W56-F-reducible-fibres.md
     location: Central fields and the Weyl division ring
     depends_on: []
+  - id: relative-ore-slice-generation
+    kind: proved-positive
+    statement: An integral twisted double slice at an Ore coordinate over a division subring gives simultaneous affine generation for all nonzero tails in a simple right Goldie ring.
+    source: lane-W57-R-relative-coefficients.md
+    location: Equations (1)–(10)
+    depends_on: []
+  - id: relative-ore-ideal-classification
+    kind: proved-positive
+    statement: Every nonsimple right Goldie ring with a twisted relative slice at an Ore coordinate is an intermediate principal ideal domain in the fraction ring of its coefficient Ore polynomial ring.
+    source: lane-W57-I-ore-overrings.md
+    location: Equations (1)–(7)
+    depends_on: []
+  - id: skew-field-double-derivation-obstruction
+    kind: proved-method-obstruction
+    statement: Every absolute double derivation of a commutative-coefficient Ore fraction field is inner over a central base field over which the coefficient field has transcendence degree at least two.
+    source: lane-W57-F-skew-field-derivations.md
+    location: Equations (1)–(3)
+    depends_on: []
+  - id: morita-relative-slice-obstruction
+    kind: proved-method-obstruction
+    statement: All division subrings in the indicated skew Laurent matrix corners are finite fields of degree dividing rank. No Morita equivalent ring of the four-unit example admits a relative slice.
+    source: lane-W57-M-division-subrings-in-corners.md
+    location: Theorem and equation (2)
+    depends_on: [skew-field-double-derivation-obstruction]

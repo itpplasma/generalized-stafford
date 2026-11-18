@@ -4157,3 +4157,111 @@ tasks:
     mechanism: Compare the two uses of the ascending chain condition with the fixed-coordinate and Weyl obstructions.
     accept: Run exact checks and the frontier checker and preserve the previous plan.
     outcome: The rational criterion closes this class. General rank-one integral recovery remains open.
+  - id: W57-R
+    lane: W57
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W57-R-relative-coefficients.md
+    inputs: [lane-W40-S-stafford-source.md, lane-W38-T-fixed-tail.md]
+    allowed_files: [docs/lane-W57-R-relative-coefficients.md, research/lane_W57_check.py]
+    mechanism: Recover a source in the residual quotient and preserve it by right polynomial annihilators and tensor rank separation.
+    accept: Preserve noncommuting coefficients, nonzero singular tails and finite lists.
+    outcome: PR-111 proves the simple right Goldie relative generation theorem.
+  - id: W57-R-R
+    lane: W57-R
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W57-R-relative-coefficients.md
+    inputs: []
+    allowed_files: []
+    mechanism: Check twisted balancing, the finite-length quotient, right ideal generation and order of the rank separation.
+    accept: Check a nontrivial automorphism, a singular tail and the right Goldie refinement.
+    outcome: PASS at a4e8afb, 19f8f01 and d245785.
+  - id: W57-I
+    lane: W57-I
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W57-I-ore-overrings.md
+    inputs: [lane-W57-R-relative-coefficients.md]
+    allowed_files: [docs/lane-W57-I-ore-overrings.md]
+    mechanism: Extract a polynomial from a proper ideal and compare the projected derivative at all its powers.
+    accept: Prove primeness, both implications of the overring result and the affine classification.
+    outcome: PR-112 gives the nonsimple classification.
+  - id: W57-I-R
+    lane: W57-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W57-I-ore-overrings.md
+    inputs: [lane-W57-R-relative-coefficients.md]
+    allowed_files: []
+    mechanism: Audit contraction at ideal powers, rank under projection and both fractions in the converse.
+    accept: Independent rank test and review of arbitrary division coefficients.
+    outcome: PASS at d245785.
+  - id: W57-F
+    lane: W57-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W57-F-skew-field-derivations.md
+    inputs: [lane-W35-U-central-units.md, lane-W45-F-fractional-inputs.md]
+    allowed_files: [docs/lane-W57-F-skew-field-derivations.md]
+    mechanism: Eliminate a double derivation of a skew field by two independent commuting coefficients and one Ore relation.
+    accept: Exhibit a positive pair of orders in one quotient field with opposite slice behavior.
+    outcome: All derivations are inner in the stated skew fields and only the larger order in the pair admits a relative slice.
+  - id: W57-F-R
+    lane: W57-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W57-F-skew-field-derivations.md
+    inputs: []
+    allowed_files: []
+    mechanism: Audit syzygy regularity, the coefficient construction and twisting on the Laurent inverse.
+    accept: Independent field and Laurent calculations.
+    outcome: PASS at 19f8f01.
+  - id: W57-M
+    lane: W57-M
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W57-M-division-subrings-in-corners.md
+    inputs: [lane-W57-F-skew-field-derivations.md]
+    allowed_files: [docs/lane-W57-M-division-subrings-in-corners.md]
+    mechanism: Specialize a generic skew Laurent resolvent and embed its integral lattice into a finite rank coefficient module.
+    accept: Control division subrings in every matrix corner and the whole Morita class.
+    outcome: DI-72 excludes relative slices throughout the four-unit Morita class.
+  - id: W57-M-R
+    lane: W57-M
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W57-M-division-subrings-in-corners.md
+    inputs: [lane-W57-F-skew-field-derivations.md]
+    allowed_files: []
+    mechanism: Audit the generic diagonalization, finite residue argument, division field degrees and matrix innerness.
+    accept: Check non-diagonal corners and Frobenius-twisted separability.
+    outcome: PASS at 0cdac21.
+  - id: W57-C
+    lane: W57-C
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W57-R-relative-coefficients.md, lane-W57-I-ore-overrings.md, lane-W57-F-skew-field-derivations.md, lane-W57-M-division-subrings-in-corners.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Compare retained generation at noncentral coefficients with the obstruction after passage to any Morita equivalent order.
+    accept: Check the exact calculations and frontier files and archive the plan.
+    outcome: The relative class is settled and the missing source in general simple right Noetherian rings is still open.
