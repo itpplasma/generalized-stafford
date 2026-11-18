@@ -30,7 +30,7 @@ The [asymptotic generator theorem, §§3.1–3.2](source-retaining-compression-2
 gives \(\mu(N^j)/j\to0\) since \(N\) is finitely generated and
 Goldie-torsion. In particular, for any fixed original affine input,
 all sufficiently large diagonal amplifications solve it. Clear the
-offset on the right as in [equation (7)](lane-W40-B-local-surjections.md),
+offset on the right as in [equations (4)–(5) and (12)](lane-W40-L-singular-selection.md),
 apply (1) to the resulting tail, and pad with zero columns up to \(j\).
 
 **The finite stages.** Use the two-sided Noetherian domains \(S_n\)
