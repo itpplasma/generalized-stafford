@@ -6139,3 +6139,67 @@ tasks:
     accept: A scoped integration verdict, with no repeat of unchanged mathematical audits and no class-coverage or terminal promotion beyond the reviewed statements.
     local_reviewed_commit: 846a27dd030c1212c8c665e4b74e05a1b0e283da
     outcome: "PASS for frozen composition and faithfulness, following a bounded delta check of the two applied repairs to b656afcd: README now states finitely generated Goldie-torsion right modules, and FA-39 requires nonzero anchors and tails. All ten proof/checker SHA256 values and reviewed commits match; the incoming PLAN archive has SHA256 46db548d240c474f7535eae3f3140b8cc907b6f5e417f02c29e463fdcd02a33c. Prior graph nodes and review boundaries are preserved. P is independent of X and scoped to the exact ring, C uses a genuine Ore family in an already positive ambient ring, L remains conditional, and E is a method obstruction. No new formalization marker or universal promotion. Subsequent completion and publication metadata are administrative."
+  - id: RC5-S
+    lane: RC5
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [lane-RC4-L-divisible-nilpotent-source.md, lane-RC4-E-source-preimage-boundary.md, lane-RC2-A-adaptive-recovery.md]
+    allowed_files: []
+    mechanism: Test whether retaining a single selected preimage repairs the universal source supplier defeated by DI-98.
+    accept: A new source construction or route-changing obstruction, without importing whole-source divisibility or fixed-fibre retention.
+    outcome: "Bounded probe produced no new universal result. At a proper maximal source cyclic submodule, supplying f outside gR and y in Mt with fb=0 and yb=g already implies strict enlargement and is equivalent to the missing critical-source conclusion. Goldie torsion supplies a regular s in ann(f), so nonzero t gives ts nonzero even for singular t; simplicity gives Rt ann(f)=R and a finite sum g=sum y_i b_i. Compressing that sum to the required single product remains unsupported. No duplicate gap note or new ledger row; universal G3 stays open."
+  - id: RC5-V
+    lane: RC5
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W64-K-k0-filter.md#2-a-bound-by-the-deviation-of-varphi-stable-submodules
+    inputs: [lane-W64-K-k0-filter.md, bilateral-merge-2026-11-01.md, lane-L2d-dynamic-merge.md, lane-RC4-L-divisible-nilpotent-source.md]
+    allowed_files: []
+    mechanism: Couple selected-vector recovery to an adaptive good second source in the stable-deviation closing lemma.
+    accept: A proved closing step or new obstruction that changes the source and its induced endomorphism together, without assuming uniform fibres.
+    outcome: "Bounded continuation of W64-V produced no new selector or counterexample. For g=Ht and Q=Q_inf(f,g), cancelling to g'=(H-fs)t in Q preserves goodness, but Q contained in Q_inf(f,g') is equivalent to Q_inf(f,g')=R. This is the existing DI-43 terminal-retention boundary. RC4-L supplies no retention of that whole ideal. No duplicate note; W64-V remains open and ready for a different mechanism."
+  - id: RC5-K
+    lane: RC5
+    rung: G1
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W64-K-k0-filter.md#1-necessary-conditions-on-k_0
+    inputs: [lane-W64-K-k0-filter.md, lane-RC3-K-projective-positive-multiples.md, compact-corollaries-2026-10-31.md, rank-consequences.md]
+    allowed_files: []
+    mechanism: Test a Nagata differential-extension construction for a projective-cone hole at 2[R]-[P], before taking large multiples.
+    accept: An eligible simple right Noetherian ring with the actual cone obstruction, or a new obstruction to the proposed construction.
+    outcome: "No eligible counterexample obtained. Extension of scalars preserves positivity but has not been proved to reflect it; even a rank-preserving K0 group isomorphism does not show that a coefficient-ring cone hole survives a differential Ore extension. Ordinary line-bundle generator bounds and additive rank congruences do not supply that implication. The concrete finding was UM-16's omitted Ore-domain hypotheses, repaired under RC5-I and independently checked by RC5-RK. UM-15 and the general RC3 positive-multiple theorem are unaffected. W64-K0 remains open."
+  - id: RC5-I
+    lane: RC5
+    rung: G3
+    mode: REPAIR
+    role: controller
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [idea-ledger.md, compact-corollaries-2026-10-31.md, rank-consequences.md]
+    allowed_files: [docs/idea-ledger.md, docs/frontier-tasks.yaml]
+    mechanism: Restore the exact domain, Ore-rank and sidedness hypotheses in UM-16 and record the bounded universal probes without promoting them.
+    accept: Independent frozen faithfulness verdict, unchanged proof packets, state and diff checks, and a checked nonforced main update.
+    local_reviewed_commit: 0d0fb5b6239f1d017d6e28227a93bb0c046a5017
+    outcome: "Applied the exact independently reviewed UM-16 qualifier and citation repair. Recorded only compact outcomes for three bounded probes, all explicitly inconclusive at universal scope. No new proof note, ledger claim, terminal refutation, external-input hard stop or formal/paper promotion."
+  - id: RC5-RK
+    lane: RC5
+    rung: G1
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/compact-corollaries-2026-10-31.md
+    inputs: [idea-ledger.md, compact-corollaries-2026-10-31.md, rank-consequences.md]
+    allowed_files: []
+    mechanism: Check UM-16's hypotheses and stable-range citation against the actual local source, then verify the exact bounded repair.
+    accept: A scoped faithfulness verdict; no extension to zero-divisor rings and no repeat of unchanged proof audits.
+    local_reviewed_commit: 0d0fb5b6239f1d017d6e28227a93bb0c046a5017
+    reviewed_sha256:
+      docs/idea-ledger.md: 5661cdf77030990dd38480924e89eda94a0ed1f819cc88df80b44d4a14cb2694
+    outcome: "PASS after the one-line repair. Nonzero two-sided Ore domain, right stable range, right modules and quotient-division-ring rank are explicit. The direct stable-range reference is rank-consequences Section 2; Corollaries 6 and 7 retain their source hypotheses. No general zero-divisor-ring conclusion or new proof audit is asserted."
