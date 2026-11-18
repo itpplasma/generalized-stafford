@@ -2868,3 +2868,182 @@ tasks:
     accept: Verify scopes, surviving ordered reconstruction and the unresolved terminal
       input; no equivalence may be promoted to a premise.
     outcome: Reviewed hard stop. Neither the rank condition nor the scalar obstruction constructs the universal rank-one source. Both method obstructions survive; G1-G3 remain open.
+  - id: W39-T
+    lane: W39-T
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W38-T-fixed-tail.md
+    packet_id: P-S
+    mechanism: Prescribe the same tail before choosing the finite family.
+    inputs: [lane-W34-S-simultaneous-inputs.md, lane-W32-R-rank-one-domain.md]
+    allowed_files: [docs/lane-W38-T-fixed-tail.md, research/lane_W39_check.py]
+    accept: Equivalence over all simple right Noetherian rings with right-cofinal anchors.
+    outcome: EQ-16. Integral common multiplier, finite-extension transfer and bad principal right ideals.
+  - id: W39-S
+    lane: W39-S
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W38-S-singular-constant-tails.md
+    packet_id: P-S
+    mechanism: Separate sparse rows after multiplying by a singular constant.
+    inputs: [lane-W38-T-fixed-tail.md, lane-W37-L-locally-finite-degrees.md]
+    allowed_files: [docs/lane-W38-S-singular-constant-tails.md, research/lane_W39_check.py]
+    accept: Give integral right cofactors throughout the stated rank range.
+    outcome: PR-86. The normalized coefficient algebra may have a radical and the scalar field is arbitrary.
+  - id: W39-C
+    lane: W39-C
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W39-C-circle-grading.md
+    packet_id: P-S
+    mechanism: Test all allowed choices of homogeneous constants in one fixed grading.
+    inputs: [lane-W38-S-singular-constant-tails.md]
+    allowed_files: [docs/lane-W39-C-circle-grading.md, research/lane_W39_check.py]
+    accept: Prove the actual Goldie rank, minimum constant rank and outcome for singular tails.
+    outcome: DI-60. The circle grading has no singular constant and admits an independent finite-length proof of G3.
+  - id: W39-T-R
+    lane: W39-T-R
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W38-T-fixed-tail.md
+    packet_id: P-S
+    mechanism: Audit the integral rank-r common image and cofinal finite extension at 1d3fa5c.
+    inputs: [lane-W38-T-fixed-tail.md]
+    allowed_files: []
+    accept: Check right fractions, left rows, offsets and finite division coefficients.
+    outcome: PASS. Exact skew-polynomial and matrix Weyl controls detect reversed products.
+  - id: W39-S-M
+    lane: W39-S-M
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W38-S-singular-constant-tails.md
+    packet_id: P-S
+    mechanism: Audit singular message dimensions and all-field separation at f483fe0 and c1e99a6.
+    inputs: [lane-W38-S-singular-constant-tails.md]
+    allowed_files: []
+    accept: Check row action, finite-field counts and extension of kernel inclusions.
+    outcome: PASS. The row-dimension bound includes nilpotent constants.
+  - id: W39-S-R
+    lane: W39-S-R
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W38-S-singular-constant-tails.md
+    packet_id: P-S
+    mechanism: Audit ordered integral reconstruction, common image and all right cofactors at f483fe0 and c1e99a6.
+    inputs: [lane-W38-S-singular-constant-tails.md]
+    allowed_files: []
+    accept: Check noncommuting cofactors, simultaneous singular inputs and the rank bounds.
+    outcome: PASS. The construction works with disjoint tail images.
+  - id: W39-J
+    lane: W39-J
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W38-S-singular-constant-tails.md
+    packet_id: P-S
+    mechanism: Audit radical layers and all simple modules at bb2d089.
+    inputs: [lane-W38-S-singular-constant-tails.md]
+    allowed_files: []
+    accept: Check faithfulness, right linearity and restriction to a finite stage.
+    outcome: PASS. The filtration handles arbitrary normalized finite-dimensional coefficient algebras.
+  - id: W39-C-R
+    lane: W39-C-R
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W39-C-circle-grading.md
+    packet_id: P-S
+    mechanism: Audit 658a300 for field descent, all permissible constants and the rank-one witness.
+    inputs: [lane-W39-C-circle-grading.md]
+    allowed_files: []
+    accept: Check the skew Laurent corner, finite-length descent and the integral zero divisors.
+    outcome: PASS. The constant-rank obstruction persists under every homogeneous rebasing for this grading.
+  - id: W39-N
+    lane: W39-N
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W38-T-fixed-tail.md
+    packet_id: P-S
+    mechanism: Audit the square-zero tail and every-offset domain corollaries at 34872c6.
+    inputs: [lane-W38-T-fixed-tail.md]
+    allowed_files: []
+    accept: Verify right denominator clearing and the quantifiers on bad anchors.
+    outcome: PASS. The right column lattice meets the kernel of the prescribed nonzero row.
+  - id: W39-I
+    lane: W39-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W38-S-singular-constant-tails.md
+    packet_id: P-S
+    mechanism: Audit the two transfers at a3e43c3 against the terminal quantifiers.
+    inputs: [lane-W38-S-singular-constant-tails.md, lane-W38-T-fixed-tail.md, lane-W39-C-circle-grading.md]
+    allowed_files: []
+    accept: Check composition, multiplication order and the first unproved universal inference.
+    outcome: PASS for the stated classes. The circle grading defeats automatic minimum rank one. The missing terminal input is an integral solution at a prescribed rank-one element on right-cofinal anchors in an arbitrary ring, or an eligible bad anchor.
+  - id: W39-E
+    lane: W39-E
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W39-E-finite-extensions.md
+    packet_id: P-S
+    mechanism: Transfer a prescribed source through a left ideal stable under right multiplication by the subring.
+    inputs: [lane-W38-T-fixed-tail.md, cyclic-critical-reduction-2026-10-31.md, unmarked-cyclicity-2026-11-01.md]
+    allowed_files: [docs/lane-W39-E-finite-extensions.md, research/lane_W39_check.py]
+    accept: Give the rank range and both integral right cofactors without an integral projector.
+    outcome: PR-87. Cyclicity of finite torsion modules ascends under right finiteness and regularity preservation. An invariant row space gives the stated affine rank bound.
+  - id: W39-E-R
+    lane: W39-E
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W39-E-finite-extensions.md
+    mechanism: Audit the finite-extension bridge at c4994ee.
+    inputs: [lane-W38-T-fixed-tail.md, cyclic-critical-reduction-2026-10-31.md, unmarked-cyclicity-2026-11-01.md]
+    allowed_files: []
+    accept: Verify sidedness of the row space, the integral left ideal, torsion by restriction, and the regular-tail weakening.
+    outcome: PASS. The lift belongs to the integral left ideal, and clearing the projector on the right preserves the resulting ordered identity.
+  - id: W39-E-I
+    lane: W39-E
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W39-E-finite-extensions.md
+    mechanism: Audit the explicit bound at 1e174a9.
+    inputs: [lane-W38-T-fixed-tail.md]
+    allowed_files: []
+    accept: Check the matrix-unit action on the row bimodule and applicability beyond finite extensions.
+    outcome: PASS. The diagonal matrix-unit spaces have equal left dimensions. The positive subring and required invariant space remain hypotheses.
+  - id: W39-G
+    lane: W39-G
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W38-T-fixed-tail.md
+    mechanism: Audit the simple right Goldie hypothesis at 4b38fe0.
+    inputs: [lane-W32-R-rank-one-domain.md, lane-W37-D-simple-ore-domain.md]
+    allowed_files: []
+    accept: Verify all imported lattice and denominator arguments without right Noetherianity and test the known simple Ore obstruction.
+    outcome: PASS. Simplicity and classical right fractions suffice for the equivalence. The simple Ore domain of FA-26 has bad anchors and an infinite ascending chain of right ideals.

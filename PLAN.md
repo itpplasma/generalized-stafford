@@ -58,6 +58,8 @@ The [plan before the simple Ore example](PLAN.history-through-2026-11-18-simple-
 
 The [plan before the source obstructions](PLAN.history-through-2026-11-18-source-obstructions.md) records the locally finite regular-tail theorem and the simple Ore example.
 
+The [plan before the fixed-tail theorem](PLAN.history-through-2026-11-18-singular-ranks.md) records the scalar-multiplier obstruction.
+
 ## 1. Goal ladder
 
 All rings are nonzero, associative, unital, simple and right Noetherian unless
@@ -135,6 +137,10 @@ novelty or priority is claimed.
 
 | Area | Result | Evidence |
 | --- | --- | --- |
+| Prescribed rank-one element | In every nonzero simple right Goldie ring, fix any rank-one \(z\in R\). Testing \(1=vU+XzvV\) on any set of regular anchors meeting every regular principal right ideal is equivalent to G3. Every finite list then admits a common multiplier and second cofactors of rank at most one. If the Goldie rank exceeds one, \(z\) can be square-zero (EQ-16). | [Fixed-tail transfer](docs/lane-W38-T-fixed-tail.md) |
+| Finite extensions | Let \(R\) be finite as a right module over a unital simple right Noetherian subring \(S\), with its regular elements regular in \(R\). Cyclicity of finite torsion modules ascends. If \(S\) satisfies G3 and has Goldie rank \(m\), an \(S\)-invariant left space of rows of dimension \(j>0\) gives G3 at all tails of rank at least \(j/m\). An invariant row line needs only the regular-tail identity in \(S\) (PR-87). | [Finite-extension theorem](docs/lane-W39-E-finite-extensions.md) |
+| Singular tails in crossed products | Allow twists in a normalized finite-dimensional coefficient algebra \(K\). Tails of rank at least the least nonzero rank in \(\bigoplus_g u_gK\) admit simultaneous certificates over any scalar field. In the matrix ring of DI-59 one can take \(K=M_2(k)\), which contains rank-one elements (PR-86). | [Constant separation](docs/lane-W38-S-singular-constant-tails.md) |
+| Rank threshold for a fixed grading | A non-Artinian simple right Noetherian circle crossed product has Goldie rank two. Every permitted algebra of homogeneous constants contains only zero and units. Finite length of every regular-anchor quotient gives G3 separately (DI-60). | [Circle grading](docs/lane-W39-C-circle-grading.md) |
 | Limits of geometric repairs | In a simple right Noetherian ring, every sufficiently late finite-stage representation sends a fixed regular element to normalized rank arbitrarily close to one. A cofinal rank/Chern obstruction with detecting degree at most C times its rank defect forces amplified width greater than (C+2)/(C+1) times the matrix size. A retained Chern obstruction from independent projector blocks of bounded size cannot yield the required counterexample (FA-27). | [Rank concentration and geometric obstruction](docs/lane-W38-F-rank-concentration.md) |
 | Singular tails and scalar multipliers | Inside the exact PR-85 class, a matrix ring over a simple differential PID has a singular tail for which every multiplier in the scalar twisted algebra fails. An explicit matrix multiplier succeeds. Extending the regular-tail proof requires a larger multiplier space (DI-59). | [Construction and certificate](docs/lane-W38-S-singular-multipliers.md) |
 | Locally finite group of degrees | In a scalar-twisted crossed product with coefficients finite over a preserved commutative domain, one multiplier works for a finite list of regular anchors and regular tails over any fixed scalar field. Thus G1 and G2 hold in that class, and G3 holds for domains over any scalar field (PR-85). | [Coefficient and matrix argument](docs/lane-W37-L-locally-finite-degrees.md) |
@@ -197,10 +203,14 @@ the quotient division ring of the coefficients. The open step is
 \]
 Simplicity gives \(AsA=A\) as a finite sum. The required two summands
 prescribe the first left factor and the same right ideal \(sA\).
-To refute G3 one may also find a finite list for which no common
-rank-at-most-one multiplier works. Equation (1) constructs from it
-one regular anchor and one nonzero rank-one tail with no zero-offset
-solution. [Finite-list reduction](docs/lane-W34-S-simultaneous-inputs.md)
+Alternatively fix any rank-one \(z\in R\), square-zero if the Goldie rank
+exceeds one. On any right-cofinal set of regular \(v\), the exact test is
+\[
+                             1=vU+XzvV .
+\]
+A bad anchor stays bad at every regular right multiple. In a domain one
+may take \(z=1\), and a bad anchor then fails for every original offset
+and every nonzero tail. [Fixed-tail theorem](docs/lane-W38-T-fixed-tail.md)
 An element of quotient-matrix rank \(r\) requiring more than
 \(\lfloor n/r\rfloor+1\) two-sided multiples to obtain \(1\) refutes G3,
 where \(n\) is the Goldie rank of \(R\).
@@ -321,7 +331,7 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
 | Two translates in a fixed domain | DISCOVER | For \(A=vRu\) and \(s\ne0\), construct \(h\in A\) with \(A=sA+hsA\). Equivalently, in the uniform Noetherian row module \(L=vR\) one needs \(L=sL+hsL\). Passing to \(Z(R)+A\) gives a right Ore domain that can fail to be right Noetherian. |
 | Coefficients with faithful torsion modules | DISCOVER | For a simple skew Laurent ring with unbounded coefficients the proof gives a regular coefficient and a monic operator in the corrected ideal. A proper such ideal yields a faithful finitely generated coefficient-torsion module stable under the positive shift. In the skew Weyl example this happens for one multiplier and an explicit different multiplier succeeds (DI-58). |
-| Singular tails in locally finite gradings | DISCOVER | Construct one multiplier with coefficient entries transverse to every singular fibre kernel. The original scalar twisted algebra is insufficient (DI-59); a scalar right multiple of a singular tail is impossible. A full-corner transfer must preserve the hypotheses in the original ring. |
+| Singular tails in locally finite gradings | DISCOVER | Construct a certificate at a prescribed rank-one element whose coefficients vary over the fibres when all allowed constant algebras have higher minimum rank. The circle grading proves this possibility is real. The constant separation theorem handles the matrix example of DI-59. |
 | Regular element requiring three terms | FALSIFY | Construct a unital simple right Noetherian subdomain containing \(d\) in the domain of FA-22, or exclude one using an additional property of such rings. A finite presentation over the prime field is excluded. Along prime sizes, every unit of the subdomain must be central. All nonzero scalar polynomials in the chosen element are full. The separate simple Ore construction FA-26 excludes every such subdomain by its amplified lower bound. For the independent-projector geometric route, FA-27 also excludes every bounded-block repair: detecting degree divided by rank defect must become unbounded. |
 | Common source on a critical quotient | DISCOVER | In a domain or at infinite total smaller multiplicity, construct one H such that I+HtR=R. In dimension one, a fixed nongenerator may have finite-length cokernel even though the two annihilator spaces needed for the next correction are infinite. A new mechanism must control the quotients on which the previous choice already succeeded. |
 | Counterexample outside the Frobenius model | FALSIFY | Supply a simple right Noetherian ring and a critical quotient whose nongenerators contain the entire image of a nonzero tail. The evaluations in the Frobenius covering model exclude every right Ore candidate containing its specified tail (BD-23). |

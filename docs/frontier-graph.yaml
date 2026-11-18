@@ -731,3 +731,35 @@ nodes:
     depends_on: []
     dependency_scope: The direct ring construction and certificate need no general G3 theorem. PR-85 is used only to name the multiplier restriction being tested.
     not_a_counterexample_to: unrestricted-S
+  - id: prescribed-tail-transfer
+    kind: written-equivalence
+    statement: In every simple right Goldie ring, a fixed element z of rank one and a right-cofinal set of regular anchors suffice to test the unrestricted identity. At rank r the same test is equivalent to simultaneous generation at all tails of rank at least r.
+    source: lane-W38-T-fixed-tail.md
+    location: Theorem, equations (1)–(5) and bad anchors
+    depends_on: [rank-one-domain-transfer, goldie-ore]
+    dependency_scope: Only the row and column lattices and right fractions are used.
+    equivalent_to: unrestricted-S
+  - id: locally-finite-singular-constants
+    kind: supported-scope
+    statement: In a locally finite crossed product with normalized finite-dimensional coefficients and twists in their units, every tail of rank at least the minimum nonzero rank of a constant has a certificate under the finite-module hypotheses on the degree-zero ring.
+    source: lane-W38-S-singular-constant-tails.md
+    location: Theorem and equations (1)–(5)
+    depends_on: [locally-finite-degree-generation, prescribed-tail-transfer]
+    dependency_scope: The earlier grading theorem supplies the zero-coordinate bound for regular coefficients.
+    not_a_dependency_of: unrestricted-S
+  - id: circle-grading-constant-rank
+    kind: proved-method-obstruction
+    statement: A non-Artinian simple right Noetherian ring of Goldie rank two has a grading in which every allowed algebra of constants consists of zero and units, while the full affine identity holds.
+    source: lane-W39-C-circle-grading.md
+    location: Equations (1)–(3) and all choices of constants
+    depends_on: [theorem-A]
+    dependency_scope: Theorem A supplies the affine identity after finite length is proved.
+    not_a_counterexample_to: unrestricted-S
+  - id: invariant-rows-finite-extension
+    kind: supported-scope
+    statement: Under a finite right extension preserving regular elements, torsion cyclicity ascends. Prescribed generation in the subring transfers through an invariant row space to tails of the indicated ambient ranks.
+    source: lane-W39-E-finite-extensions.md
+    location: Theorem and equations (1)–(3)
+    depends_on: [prescribed-tail-transfer]
+    additional_inputs: [Prescribed generation in cyclic-critical-reduction-2026-10-31.md, Proposition B2 in unmarked-cyclicity-2026-11-01.md]
+    not_a_dependency_of: unrestricted-S

@@ -46,13 +46,14 @@ nonunit anchor every multiplier from a division subring fails. Explicit
 certificates work in each nonzero degree.
 [Construction and formulas (6)–(7)](docs/lane-W35-U-central-units.md)
 
-**One test for a finite list.** In any simple right Noetherian ring,
-a finite list of regular anchors, offsets and nonzero tails reduces to
-one regular anchor with zero offset and a rank-one tail when the
-classical quotient division coefficients are infinite. Any solution
-gives one common multiplier and second right cofactors of rank at most
-one. In finite rings the regular anchors are units.
-[Construction and reconstruction formula](docs/lane-W34-S-simultaneous-inputs.md)
+**One prescribed rank-one element.** In every nonzero simple right Goldie ring,
+fix an element \(z\) of the ring having rank one in its classical quotient.
+The full conjecture is equivalent to solving \(1=vU+XzvV\) for every
+regular \(v\) in a set meeting every regular principal right ideal.
+A solution at a single suitable \(v\) handles an entire prescribed
+finite list, with one common multiplier and second cofactors of rank at
+most one. In a domain take \(z=1\).
+[Theorem and reconstruction](docs/lane-W38-T-fixed-tail.md)
 
 **A single-element test for the unrestricted identity.** Let \(R\) be any
 simple right Noetherian ring. In its classical quotient \(M_n(D)\), choose
@@ -68,7 +69,17 @@ express \(1\) as \(f_1sv_1+f_2sv_2\) for every regular \(s\), with all four
 coefficients free. A regular element requiring three terms would refute the
 unrestricted affine identity. [Module and right-ideal bounds](docs/lane-W32-G-ordinary-fullness.md)
 
-**Locally finite groups of degrees.** For a scalar-twisted crossed product domain over a locally finite group, assume the coefficient ring is finite as a module over a preserved commutative domain. Simplicity and right Noetherianity then give the full affine identity. With zero divisors the regular-tail theorem still gives cyclicity of finitely generated Goldie-torsion modules and two generators for right ideals over every scalar field. [Theorem and proof](docs/lane-W37-L-locally-finite-degrees.md)
+**Locally finite groups of degrees.** Consider a simple right Noetherian
+crossed product whose coefficients are finite over a preserved central
+domain. Suppose the group units normalize a finite-dimensional algebra
+over a central scalar field and their twists lie in its units. The
+affine identity holds at all tails of rank at least the least nonzero
+rank in the resulting algebra of homogeneous constants. A rank-one
+constant gives the full conjecture. There are rank-two rings in which
+every choice of constants for the given grading consists of zero and
+units. [Singular-tail theorem](docs/lane-W38-S-singular-constant-tails.md) ·
+[Rank-two example](docs/lane-W39-C-circle-grading.md) ·
+[Regular tails with scalar multipliers](docs/lane-W37-L-locally-finite-degrees.md)
 
 **A simple domain requiring three terms.** A countable simple two-sided Ore domain contains a nonzero element \(d\) for which \(1\) needs exactly three two-sided multiples of \(d\). Its right ideals contain an explicit infinite ascending chain. The amplified lower bound also excludes every unital simple right Noetherian subring containing \(d\). [Construction and bounds](docs/lane-W37-D-simple-ore-domain.md)
 
