@@ -218,17 +218,12 @@ denominators on each finite support, since the strong grading acts on
 the centre by automorphisms. Regularity follows also from finite
 projectivity of the components over the neutral ring, which is finite
 projective over \(C\) by the Morita equivalence. The generic neutral
-ring is a matrix ring over \(K\). Every invertible bimodule over that
-ring contains, as a homogeneous component in the generic grading, a
-unit: as a one-sided module its multiplicity of the unique simple
-module equals that of the regular module, since its endomorphism ring
-is again the same matrix ring. A right generator then acts bijectively
-from the neutral ring to that component; the inverse component and
-strong grading give its inverse. More explicitly, if \(P=wA_0\) is
-the generic component, \(A_0=P P^{-1}\) gives a right inverse for
-\(w\), and the faithful left action on \(P\) identifies \(A_0\) with
-its endomorphism ring, so \(A_0 w=wA_0\) and \(P^{-1}P=A_0\) gives
-a left inverse. Here \(A_0\) denotes the generic neutral ring.
-Consequently a regular homogeneous \(d\) is generically a homogeneous
-unit times a regular matrix. That matrix is invertible, so the
-localized quotient \(R/dR\) is zero.
+ring is a matrix ring over \(K\). Its regular right module and its
+invertible bimodule of degree \(-h\) have the same finite composition
+length: tensoring with this bimodule is an equivalence and preserves
+the unique simple right module up to isomorphism. If \(d\) is regular
+of degree \(h\), left multiplication by \(d\) embeds the latter module
+into the former; injectivity survives flat right coefficient
+localization. Equal length gives surjectivity, so one is a right
+multiple of \(d\) in the generic grading. Thus the localized quotient
+\(R/dR\) is zero.
