@@ -74,9 +74,39 @@ and absorbing the scalars in the cofactors gives
 \]
 Substitution from (5) gives (1) with \(U_i=r_i u_i-s_i v_i\),
 \(V_i=w_i v_i\). For an empty list any coordinate works.
-[Stafford38, monic normalization and normalized identity](https://github.com/itpplasma/stafford38-formal/blob/4c982e2e1d8dafa0269d0ad31879340c4239bb60/Stafford38/FixedSourceAssembly.lean#L59-L96)
+[Stafford38, monic normalization and normalized identity](https://github.com/itpplasma/stafford38-formal/blob/4c982e2e1d8dafa0269d0ad31879340c4239bb60/Stafford38/FixedSourceAssembly.lean#L59-L96) · [Support vanishing for every normalized input](https://github.com/itpplasma/stafford38-formal/blob/4c982e2e1d8dafa0269d0ad31879340c4239bb60/Stafford38/FoundationClosure.lean#L41-L73)
 
-**Lower bound.** Take \(d=t=x_1^D\) and \(f=0\). Commuting a linear
+**A finite choice of directions.** For lists of length at most \(s\ge1\)
+the coordinate in (1) can be taken from a set of at most
+\[
+                       1+sN(N+1)^{2n-2}                                 \tag{6}
+\]
+coordinates chosen before the inputs. Every such set that works for
+all lists must have at least \(s+1\) coordinates.
+
+To construct the set, use the phase-space directions
+\[
+      w(z)=(1,z,z^{N+1},\ldots,z^{(N+1)^{m-2}})
+       \quad\big(0\le z\le sN(N+1)^{m-2},\ z\in\mathbb Z\big).
+\]
+For a nonzero homogeneous polynomial of degree \(N\), setting its
+first variable to 1 keeps distinct monomials distinct. Substitution
+of the remaining entries of \(w(z)\) keeps their powers of \(z\)
+distinct by base-\(N+1\) expansion. The result has degree at most
+\(N(N+1)^{m-2}\). At most \(sN(N+1)^{m-2}\) integers are roots
+of at least one of the top symbols in (5). At a remaining direction,
+a symplectic change with that momentum axis makes all factors
+monic up to scalars. Fix one such basis completion for each
+direction before receiving any inputs and use the inverse image
+of the first position generator as the corresponding coordinate.
+
+Conversely, for any menu \(\ell_1,\ldots,\ell_j\), \(1\le j\le s\),
+use the \(j\) inputs \(d_i=t_i=\ell_i,\ f_i=0\).
+With \(H=\ell_i^N\) both summands at index \(i\) lie in the proper
+right ideal \(\ell_i A\). Thus the order of growth in list length
+in (6) is optimal at fixed \(n,D,N\).
+
+**Lower bound on the exponent.** Take \(d=t=x_1^D\) and \(f=0\). Commuting a linear
 coordinate past \(x_1^j\) gives a term divisible on the left by
 \(x_1^{j-1}\), since its commutator with \(x_1\) is scalar.
 Consequently \(\ell^r x_1^D\in x_1^{D-r}A\) for every \(0\le r<D\).
@@ -106,7 +136,13 @@ characteristic-zero filtered algebras of Symplectic Stafford, Target A
 supplies the premise by taking \(B=0,a=1\). There the filtration starts
 at \(k\), its pieces are finite dimensional, and its associated graded
 ring is a commutative affine domain of finite Krull dimension. These
-two applications give integral witnesses for fractional data in their
+two algebras are right Ore domains. For the differential operators
+the order graded ring is the symmetric algebra of the module of
+derivations over the coordinate ring, a commutative Noetherian
+domain by smoothness and integrality. In the filtered case the same
+Noetherian domain properties hold by hypothesis on the graded ring.
+They pass to the filtered rings and imply the right Ore condition.
+Both applications give integral witnesses for fractional data in their
 respective rings. The numerical exponent in (1) uses the Weyl
 normalization and the Weyl Hilbert function.
 [Global Stafford, descent §§4–6](https://github.com/itpplasma/global-stafford/blob/d559ad4/notes/source-changing-descent-2026-09-07.md) · [Global formal theorem](https://github.com/itpplasma/global-stafford-formal/blob/b9fe86341ddf72b90f520c2e0aa11e8213fc4110/Solution.lean#L17-L19) · [Symplectic Target A](https://github.com/itpplasma/symplectic-stafford-formal/blob/0e55a8059cc923ef39d6ddb66c5b6f6a2682b46b/SymplecticStafford/Paper/Induction.lean#L443-L447)
