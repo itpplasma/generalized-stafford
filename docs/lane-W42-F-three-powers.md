@@ -12,7 +12,10 @@ hold together at a scalar failure. The domain is an ultraproduct of
 two-sided Noetherian domains satisfying (1).
 The elements \(d,h\) generate a free algebra over \(\mathbb F_p\).
 Every nonzero element of that free algebra generates the unit ideal
-of \(S\) as a two-sided ideal.
+of \(S\) as a two-sided ideal. More precisely, for each such element
+\(a\) the minimum number of copies of \(a\) through which an identity
+of size \(j\) factors lies between \(j\) and \(j+C_a\), with \(C_a\)
+independent of \(j\).
 
 *Construction.* Fix \(K=\mathbb F_p((x))\) and an odd integer
 \(n=2k+1\) with \(k\ge2\). Take the degree-\(n\) central division algebra
@@ -43,9 +46,8 @@ These conditions admit a pair \(G,H_0\) for which every listed
 last column \(e_n\) is cyclic for \(H_0\). For each \(f\) choose a
 longest word of length \(a<n\). On a chain of \(a+1\) coordinates
 put a unit superdiagonal entry into the matrix for the corresponding
-letter at each position and zero elsewhere. The corner entry of the
-word evaluation is its nonzero coefficient in \(f\); constants are
-immediate. Thus \(f\) is not identically zero on matrix pairs.
+letter at each position and zero elsewhere. The upper corner entry of \(f\) evaluated on these two matrices
+is the coefficient of that word. Constants are immediate. Thus \(f\) is not identically zero on matrix pairs.
 Coordinates in a \(K\)-basis of the division algebra give Zariski
 dense pairs over \(F\) since \(K\) is infinite. At a division-algebra
 pair where \(f\ne0\) its value is invertible. Hence invertibility is
@@ -141,22 +143,28 @@ factorization passes to the ultraproduct, as does failure of any
 two-term scalar factorization. For every fixed \(j\), the bound
 \(n-2\ge2j\) holds eventually, giving the claimed uniform count.
 For every fixed nonzero \(f\in\mathbb F_p\langle X,Y\rangle\),
-(2a) implies that \(f(d_n,h_n)\) is nonzero eventually. It is full
-with a bound on the number of summands independent of the stage.
-Indeed put \(r=r(f)\). If \(r=0\), the fibre matrices are invertible
-and Nakayama gives a unit. Otherwise take \(n\ge2r\). Set \(q=r+2\).
-A generic \(n\)-dimensional space of \(n\)-by-\(q\) arrays avoids all
-nonzero arrays of rank at most \(r\), since their determinantal locus
-has codimension \((n-r)(q-r)\ge n\). As in the
+(2a) implies that \(f(d_n,h_n)\) is nonzero eventually. Write \(w_a(j)\)
+for the least \(q\) with \(I_j=L(aI_q)J\) and set \(r=r(f)\). If
+\(r=0\), the fibre matrices are invertible and Nakayama gives a unit.
+Otherwise fix \(j\) and take \(n\) large enough that
+\(n-r\ge rj\). Set \(q=j+r+1\). A generic \(nj\)-dimensional
+space of \(n\)-by-\(q\) arrays avoids all nonzero arrays of rank at
+most \(r\), since their determinantal locus has codimension
+\((n-r)(q-r)=(n-r)(j+1)\ge nj\). As in the
 [constant-column construction](lane-W33-P-polynomial-fullness.md),
-choose the embedding of this space as the stacked images of \(q\)
-constant division-algebra matrices by density. Composing each matrix
-on the left with \(f(d_n,h_n)\) gives an injective stack on every
-geometric fibre, since its kernel would furnish an array of rank at
-most \(r\). Surjectivity of the map on block rows gives a left inverse
-over the stage by Nakayama and scalar descent. The resulting
-\(q\)-term fullness identity passes to the ultraproduct.
-This proves the assertions about the free subalgebra.
+regard the embedding of this space as a \(q\)-by-\(j\) block matrix
+\(J\) with blocks of size \(n\). The avoidance condition is open by
+projective incidence, so density gives such a \(J\) over the constant
+division algebra. The stack \((f(d_n,h_n) I_q)J\) is injective on every
+geometric fibre: a nonzero kernel vector would give a nonzero array
+of rank at most \(r\). Surjectivity of the map on block rows gives a
+left inverse over the stage by Nakayama and scalar descent. The
+factorization passes to the ultraproduct. Its Ore division ring gives
+the lower bound by rank. In particular
+\[
+        j\le w_{f(d,h)}(j)\le j+r(f)+1\qquad(j\ge1).                   \tag{6}
+\]
+This proves the free-algebra assertions, including fullness at \(j=1\).
 
 The two Ore conditions and cancellation also pass. The reduced norms
 of \(d_n\) give nonzero central nonunits \(g_n\): the generic \(D\)
