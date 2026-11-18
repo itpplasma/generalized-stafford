@@ -9,25 +9,27 @@ bound. Write \(F\) for its right fraction division ring and
 \(L=C_F(d)=\{a\in F:ad=da\}\).
 [Construction and width](lane-W33-P-polynomial-fullness.md)
 
-**Theorem.** \(L\) is a field. For every \(y\in F\setminus L\), the
-conjugates
+**Theorem.** \(L\) is a field. Let \(s\) be any element of \(L\)
+outside the centre of \(F\). Then \(C_F(s)=L\). For every
+\(y\in F\setminus L\), the conjugates
 \[
-                    d^j y d^{-j}\qquad(j\in\mathbb Z)                   \tag{1}
+                      s^j y s^{-j}\qquad(j\in\mathbb Z)                 \tag{1}
 \]
 are linearly independent over \(L\), both on the left and on the
 right. Moreover
 \[
-                   [y,dyd^{-1}]\ne0,\qquad [a,b]=ab-ba.                \tag{2}
+                      [y,sys^{-1}]\ne0,\qquad [a,b]=ab-ba.             \tag{2}
 \]
-Consequently \(d\) cannot normalize a commutative subfield on which
-it acts nontrivially. Its own centralizer has no normalizer outside
-\(L^\times\). Both restrictions concern elements of \(F\), including
-elements outside the order \(T\).
+Thus no noncentral member of \(L\) normalizes a commutative subfield
+on which it acts nontrivially. Its own centralizer has no normalizer
+outside \(L^\times\). The distinguished element \(d\) is noncentral:
+a nonzero central element of the simple ring \(T\) would be a unit.
 
-Use two different substitutions for the same element \(d\).
-A ramified uniformizer has conjugation orbits of unbounded linear
-dimension. A constant with multiplicative order prime to \(n\)
-cannot act nontrivially on a commutative subfield of degree \(n\).
+Use two different substitutions for \(d\). In a ramified maximal
+subfield the conjugates of every generator have large orbits over
+the subfield. In an unramified maximal subfield a noncentral element
+cannot have central \(n\)-th power. These facts apply to the image
+of \(s\) under the respective embeddings of \(F\).
 
 **Two embeddings.** Let \(D_n=\mathbb F_{p^n}((u;\alpha))\) be the
 skew Laurent series division ring with \(\alpha(c)=c^p\) and
@@ -53,56 +55,83 @@ and hence extends to an embedding of \(F\), by right Ore.
 [Open-set specializations](lane-W33-P-polynomial-fullness.md#units-in-a-prospective-simple-subdomain)
 
 **The ramified substitution.** The centralizer of \(u\) in \(D_n\) is
-\(L_n=\mathbb F_p((u))\), as can also be seen coefficientwise.
-Thus \(L\) embeds in an ultraproduct of fields, and is commutative.
-Conjugation \(A_n(y)=uyu^{-1}\) is linear over \(L_n\) on either
-side, and \(A_n^n=1\). Its fixed space is \(L_n\). For \(y\notin L_n\)
-the minimal polynomial of the vector \(y\) under \(A_n\) divides
-\(X^n-1\) and has a factor other than \(X-1\), since \(X^n-1\) is
-square-free. Every such irreducible factor over \(L_n\) has degree
+\(L_n=\mathbb F_p((u))\), as seen coefficientwise. Thus \(L\) is
+commutative. In each of the two embeddings, a noncentral \(s\in L\)
+has noncentral components on a set in the ultrafilter: specialize
+a witness to \([s,h]\ne0\). Its components commute with those of
+\(d\), so they generate the same degree-\(n\) field over \(K\) and
+have the same centralizer. Pulling this equality back gives
+\(C_F(s)=L\).
+
+In the ramified embedding write \(s_n\in L_n\) for the image at
+such an index. The \(K\)-embeddings of \(L_n\) send \(u\) to
+\(\zeta u\) for the \(n\)-th roots of unity \(\zeta\). Write
+\(s_{n,\zeta}\) for the corresponding images of \(s_n\).
+These are all distinct since \(K(s_n)=L_n\).
+The primitive roots of unity first appear in
+\(\mathbb F_{p^{f_n}}\), where
 \[
-              f_n=\min\{m>0:p^m\equiv1\pmod n\}.                       \tag{3}
+           f_n=\min\{m>0:p^m\equiv1\pmod n\}\longrightarrow\infty .   \tag{3}
 \]
-Indeed the nontrivial roots are primitive \(n\)-th roots of unity.
-They lie in the constant extension \(\mathbb F_{p^{f_n}}\). A basis
-of this extension over \(\mathbb F_p\) remains linearly independent
-over \(\mathbb F_p((u))\) by comparing Laurent coefficients.
-For any bound \(M\), only finitely many primes divide
-\(\prod_{j=1}^M(p^j-1)\), so \(f_n\) tends to infinity.
+Indeed only finitely many primes divide \(\prod_{j=1}^M(p^j-1)\)
+for fixed \(M\). The constant extension
+\(\mathbb F_{p^{f_n}}((u))/L_n\) has degree \(f_n\) by coefficient
+comparison. Its Galois group permutes the embeddings by
+\(\zeta\mapsto\zeta^p\). Thus each \(s_{n,\zeta}\) for \(\zeta\ne1\)
+has orbit of length \(f_n\) over \(L_n\).
 
-If \(y\notin L\), its image fails to commute with \(u\) on a set of
-indices in the ultrafilter. A finite nonzero relation in (1) would
-there give an annihilating polynomial over \(L_n\) of bounded degree.
-Shift the indices to start at zero by applying a power of \(A_n\),
-which fixes the coefficients. This contradicts (3) on either side.
-If \(y\in F^\times\) normalizes \(L\), put \(c=ydy^{-1}\in L\).
-Then \(dyd^{-1}=dc^{-1}y\); (1) forces \(y\in L\).
+Conjugation \(A_n(y)=s_n y s_n^{-1}\) is linear over \(L_n\) on
+either side. On the left vector space it is killed by the separable
+polynomial with roots \(s_n/s_{n,\zeta}\). Indeed right multiplication
+by \(s_n^{-1}\) is killed by its minimal polynomial over \(K\),
+and left multiplication by \(s_n\) is scalar. On the right vector
+space the same argument gives roots \(s_{n,\zeta}/s_n\). In either
+case the root \(1\) has multiplicity one and every other root has
+orbit of size \(f_n\). A vector outside \(L_n\) is not fixed under
+\(A_n\), so its minimal annihilating polynomial has degree at least
+\(f_n\). A nonzero finite relation in (1) would impose a uniform
+degree bound on a set of indices in the ultrafilter. Shift the
+indices to start at zero by applying a power of \(A_n\), which fixes
+the coefficients. This proves (1). If \(y\in F^\times\) normalizes
+\(L\), then \(c=ysy^{-1}\in L\) and \(sys^{-1}=sc^{-1}y\).
+By (1), \(y\in L\).
 
-**The constant substitution.** Now \(d_n=\lambda_n\) has order
-dividing \(p^n-1\), prime to \(n\) since \(p^n-1\equiv p-1\pmod n\).
-Suppose \([y,dyd^{-1}]=0\) but \([y,d]\ne0\). On a set of indices
-in the ultrafilter, \(y_n\) is noncentral and
-\(\lambda_n y_n\lambda_n^{-1}\in K(y_n)\). Its field over \(K\)
-also has degree \(n\), hence is \(K(y_n)\). Thus \(\lambda_n\)
-normalizes this field. The order of the induced automorphism divides
-\(n\) by the fixed-field theorem for the finite cyclic group it
-generates, and divides \(p^n-1\). The automorphism is the identity,
-contradicting \([y_n,\lambda_n]\ne0\). This proves (2).
-A commutative subfield normalized nontrivially by \(d\) would contain
-a pair \(y,dyd^{-1}\) violating (2). \(\square\)
+**The unramified substitution.** The constant \(\lambda_n\) generates
+\(U_n=\mathbb F_{p^n}((x))\) over \(K\). This field has no nontrivial
+\(n\)-th root of unity. Its residue field has order \(p^n\) and
+\(p^n-1\equiv p-1\pmod n\). A root of order dividing \(n\) with
+residue \(1\) equals \(1\), since after factoring \(X^n-1\) at \(1\)
+the second factor has nonzero residue \(n\). If \(s_n\in U_n^\times\)
+has \(s_n^n\in K\), the ratios \(\gamma(s_n)/s_n\) for the
+constant-field Galois group are such roots. Hence \(s_n\in K\).
 
-**Homogeneous elements in a quotient field.** In particular, suppose
+Suppose \([y,sys^{-1}]=0\) but \([y,s]\ne0\). On a set in the
+ultrafilter, \(s_n\in U_n\setminus K\) and \(s_ny_ns_n^{-1}\)
+belongs to \(E_n=K(y_n)\). Its field over \(K\) still has degree
+\(n\), so \(s_n\) normalizes \(E_n\). The induced automorphism has
+order dividing \(n\) by the fixed-field theorem. Consequently
+\(s_n^n\in C_{D_n}(E_n)=E_n\). But \(E_n\) differs from \(U_n\)
+because \(y_n\) does not commute with \(s_n\). Their intersection
+is \(K\), by prime degree. Thus \(s_n^n\in K\), a contradiction.
+This proves (2). A commutative subfield normalized nontrivially by
+\(s\) would contain a pair \(y,sys^{-1}\) violating (2). \(\square\)
+
+**Homogeneous elements in a quotient field.** Suppose
 \(F=K'(z;\sigma)\) is the division ring of fractions of a skew
-Laurent ring over a commutative field \(K'\). The distinguished \(d\)
-cannot equal \(b z^m\) with \(b\in K'^\times\). It is noncentral
-in \(F\), since a nonzero central element of the simple ring \(T\)
-is a unit, contradicting its width. If \(\sigma^m\) acts nontrivially
-on \(K'\), \(d\) normalizes this field nontrivially, violating (2).
-If \(\sigma^m\) fixes \(K'\), then \(z^m\) is central in \(F\).
-Noncentrality forces \(\sigma(b)\ne b\). In that case \(z\) conjugates
-\(d\) to a different commuting element. To apply (1), note that
-\(d z d^{-1}=d(zdz^{-1})^{-1}z\), a left \(L\)-multiple of \(z\).
-The obstruction therefore applies even if \(T\) itself has no grading.
+Laurent ring over a commutative field \(K'\). Then \(L\) contains
+no noncentral element conjugate in \(F\) to \(b z^m\), \(b\in K'^\times\).
+This rules out every noncentral rational function of a homogeneous
+element as the distinguished \(d\), also after conjugation.
+
+Indeed the two tests transport under conjugation. For \(s=bz^m\),
+if \(\sigma^m\) acts nontrivially on \(K'\), then \(s\) normalizes
+this field nontrivially, violating (2). Otherwise \(z^m\) is central,
+so noncentrality forces \(\sigma(b)\ne b\). In that case
+\(c=zsz^{-1}\) commutes with \(s\) and differs from it. Thus
+\(szs^{-1}=sc^{-1}z\) violates (1) with \(y=z\). If \(d\) is a
+rational function over the centre of a homogeneous element, that
+element belongs to \(L\) and is noncentral. The argument uses only
+the fraction division ring and the distinguished element.
 
 **Infinite conjugation orbits at a nonunit.** In the four-unit domain
 of the construction below take \(e=z^{-1}\). Its right fraction
