@@ -5671,7 +5671,7 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: running
     packet: docs/lane-W64-F-fable-attack.md#5-open
     inputs: [lane-W64-F-fable-attack.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-F2-*.md, research/lane_W64_F2_*.py]
