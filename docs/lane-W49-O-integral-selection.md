@@ -3,7 +3,7 @@
 Let \(A\) be a nonzero simple right Noetherian ring with infinite centre
 \(k\) and classical right quotient ring \(Q\). A regular element is a
 non-zero-divisor on both sides. Let \(S_i\), for finitely many indices
-\(i\), be simple right Noetherian rings with \(A\subseteq S_i\subseteq Q\),
+\(i\), be right Noetherian rings with \(A\subseteq S_i\subseteq Q\),
 all with the same identity. Choose right ideals \(I_i\subseteq S_i\)
 containing units of \(Q\). Suppose the right Gabriel–Rentschler Krull
 dimension of each \(S_i/I_i\) is a finite integer or the module is zero.
@@ -21,6 +21,9 @@ restricting its additive choices to the original ring. The proof needs
 two common choices: a right denominator for the first sources and a
 central scalar for the final pencils.
 
+Each \(S_i\) is simple: a nonzero element of a two-sided ideal has
+a nonzero right multiple in \(A\) by denominator clearing, so its
+contraction to \(A\) is a nonzero two-sided ideal.
 Every regular element of \(S_i\) is invertible in \(Q\). Indeed a singular
 matrix in the simple Artinian ring \(Q\) kills a nonzero matrix on the
 right. Clearing its right denominator in \(A\) gives a nonzero vector
@@ -44,12 +47,15 @@ condition. Clearing its right denominator gives one in \(A\). If
 simplicity. But \(uvr\ne0\) as \(v,r\) are regular. This proves (2).
 
 We use the finite tests in [the fixed-ideal theorem, §§3–4](core-theorem.md).
-At an integer level \(e\), take the quotient of the torsion module
-category by modules of dimension below \(e\), on objects of dimension
-at most \(e\). Such an object has finite length there. A test requires
-that a specified vector generate such an object in this quotient. The
-precise test permits a fixed translation of the vector and a regular
-right factor. For the image of 1 in \(S/J\) of dimension at most \(e\),
+At an integer level \(e\) take the quotient of the torsion category
+by modules all of whose finitely generated submodules have dimension
+below \(e\). The image of a finitely generated torsion module of
+dimension at most \(e\) has finite length there. A germ is epic if
+its cyclic submodule generates the given object in this quotient
+category. A test specifies a finite-length object, an epic germ
+\(q\), an arbitrary germ \(z\) and a regular right factor \(c\);
+a source \(y\) passes when \(z+qyc\) is epic.
+For the image of 1 in \(S/J\) of dimension at most \(e\),
 testing a source \(y\) means \(\dim S/(J+yS)<e\).
 In the proof of core Lemmas 3.5–3.6 the only use of the multiplier range
 in a given simple component is the escape assertion of Lemma 3.4.
