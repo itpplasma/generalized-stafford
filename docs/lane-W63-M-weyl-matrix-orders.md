@@ -31,8 +31,17 @@ generator \(P_W\). Put \(D=Q(W)\). Then
 For the first equality a singular matrix in \(Q(A)\) kills a nonzero
 element of \(A\) by right clearing, and right fractions of \(A\)
 already exhaust \(Q(A)\). For the second, present \(P\) as an
-idempotent summand of a finite free module and apply the classical
-quotient formula for corners. [Corner formula](corner-transfer-torsion-absorption-2026-10-31.md)
+idempotent summand of a finite free module. For a prime right
+Noetherian ring \(V\) and nonzero idempotent \(a\), the corner
+has quotient \(aQ(V)a\). Indeed for \(z\) in that corner choose
+regular \(s\in V\) with \(zs\in V\). For any nonzero
+\(j\in aVa\), pick \(0\ne y\in jV\cap sV\) by essentiality,
+then \(r\) with \(yra\ne0\) by primality. This element belongs
+to \(j(aVa)\), and multiplying by \(z\) on the left leaves
+it in \(aVa\). The corner denominator ideal is therefore
+essential and contains a regular element. Every regular corner
+element is invertible in \(aQ(V)a\) by padding with \(1-a\).
+[Corner properties](corner-transfer-torsion-absorption-2026-10-31.md)
 A full corner \(eAe\) at any nonzero idempotent of \(A\) inherits
 (1) with \(eEe=\operatorname{End}_W(eP)\). Indeed \(eP\ne0\) is
 finitely generated projective and its trace is a nonzero two-sided
@@ -93,8 +102,8 @@ multiples of powers of a least positive-degree element then proves
 
 A generic homogeneous unit in \(eSe=\Delta*F\) realizes each
 coefficient action in \(D\) by conjugation. Thus every
-\(\sigma_g-1\) lowers Bernstein degree on \(C\). For any nonidentity
-action the difference argument of the scalar proof gives
+\(\sigma_g-1\) lowers Bernstein degree on \(C\). Fix one degree
+\(g\) acting nontrivially. The difference argument of the scalar proof gives
 \[
                   C=\mathbb Q[t],\qquad \sigma_g(t)=t+1.               \tag{4}
 \]
