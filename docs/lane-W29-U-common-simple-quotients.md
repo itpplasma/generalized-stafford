@@ -144,6 +144,12 @@ Weyl algebra. Yet \(S[I]=S[tA]\) for every simple \(S\). In each of the
 point modules at \((0,\lambda)\) above, this space contains all powers
 of \(\partial_2\), independent over its endomorphism ring \(\mathbb C\).
 Indeed an endomorphism sends \(1\) to a polynomial killed by both shifted
-coordinate operators, hence to a constant. Here \(H=\partial_1\) gives
+coordinate operators, hence to a constant. Even with \(H_0t\) used as
+the new tail, the two annihilator spaces at \((0,0)\) are
+\(\mathbb C[\partial_2]\) and \(\mathbb C[\partial_1]\).
+Right \(H_0t\) acts there by differentiating in \(\partial_2\) and then
+by the operator multiplying the coefficient of \(\partial_1^j\) by \(j+1\).
+The two spaces intersect in the constants and both have infinite dimension.
+Here \(H=\partial_1\) gives
 \(eHt=e\), whereas a square-zero element of a domain must vanish.
 [Submodule lattice and criticality, Example 1.6(a)](lane-W12-B-generic-Mt.md)
