@@ -10,8 +10,7 @@ identifies \(\operatorname{Hom}_R(R/L,S)\) with \(S[L]\).
 
 **Theorem.** Suppose \(R\) contains an idempotent different from \(0,1\),
 or is a left and right order in a matrix ring over a division ring of
-matrix size at least two. Let \(I,J\) be right ideals, with \(I\)
-containing a two-sided regular element \(d\) and \(J\ne0\). Suppose
+matrix size at least two. Let \(I,J\) be nonzero right ideals. Suppose
 \[
        \sum_{[S]}\min\{\dim_{E_S}S[I],\dim_{E_S}S[J]\}<\infty .       \tag{1}
 \]
@@ -35,26 +34,27 @@ Each \(S_i c\), for \(0\ne c\in R\), has infinite left dimension. If
 would make \(R\) simple Artinian. The equality \(RcR=R\) then rules
 out finite dimension of \(S_i c\). [Finite interpolation](lane-W28-F-fixed-multipliers.md)
 
-Let \(0\ne t\in J\). For each common type \(i\), mark the smaller of
+Choose \(0\ne d\in I\) and \(0\ne t\in J\). For each common type \(i\), mark the smaller of
 \(W_i=S_i[I]\) and \(V_i=S_i[J]\), choosing the \(W\)-side in a tie.
 Denote the marked space by \(U_i\). Condition (1)
 leaves only finitely many nonzero \(U_i\), each finite-dimensional. We
 construct \(a,b\in R\) with
 \[
-    ba=0,\qquad bt\ne0,\qquad
+    ba=0,\qquad bd\ne0,\qquad bt\ne0,\qquad
     v\longmapsto va\ \text{injective on every }U_i.                    \tag{3}
 \]
 If there are no common types, \(I+J=R\) and \(X=0\) suffices.
 
 First suppose \(p^2=p\ne0,1\) and write \(q=1-p\). Choose \(r\) by
 interpolation so that each \(U_i q\) maps under \(r\) injectively
-into \(S_i p\) with image disjoint from \(U_i p\). If \(pt\ne0\),
-include one additional input \(\xi\) in one \(S_i q\) outside \(U_i q\)
-and prescribe \((\xi r)pt\ne\xi t\). This is possible because \(S_i pt\)
-has infinite dimension. Set \(h=1+qrp,\ a=hph^{-1},\ b=1-a\).
+into \(S_i p\) with image disjoint from \(U_i p\). In one type \(i\),
+for each \(s\in\{d,t\}\) with \(ps\ne0\), add an input \(\xi_s\in S_iq\).
+Take the extra inputs independent modulo \(U_iq\) and prescribe
+\((\xi_s r)ps\ne\xi_s s\), using the infinite dimension of \(S_i ps\).
+Set \(h=1+qrp,\ a=hph^{-1},\ b=1-a\).
 For \(v\in U_i\), \(vhp=vp+(vq)rp\) vanishes only when \(v=0\).
-Also \(h^{-1}=1-qrp\) and \(b=q-qrp\). If \(pt=0\) then \(bt=t\).
-If \(pt\ne0\) then \(\xi bt=\xi t-(\xi r)pt\ne0\). This proves (3).
+Also \(h^{-1}=1-qrp\) and \(b=q-qrp\). If \(ps=0\) then \(bs=s\).
+Otherwise \(\xi_s bs=\xi_s s-(\xi_s r)ps\ne0\). This proves (3).
 
 For the second ring hypothesis let \(Q=M_l(D)\) be the common quotient
 ring, acting on columns over \(D\) on the left. Choose a rank-one
@@ -65,17 +65,20 @@ contains a regular element \(k\): it is an intersection of finitely
 many maximal right ideals, each essential since \(R_R\) has zero
 socle. An essential right ideal of a semiprime right Goldie ring
 contains a regular element. [Goldie input](core-theorem.md)
-Take \(a=(r_0+ky)c\), initially with \(y=0\).
-We need \(\operatorname{im} t\not\subseteq\operatorname{im} a\) in
-\(D^l\). If the inclusion holds initially, both images are the same
-line. Choose \(y\in R\) with \(\operatorname{im}(kyc)\) not contained
-in that line. Such a \(y\) exists
-since \(kRcRQ=Q\). The new image of \(a\) is a different line, and its
-action on the \(U_i\) is unchanged. Choose a matrix killing the image of
-\(a\) and nonzero on the image of \(t\). Clearing a left denominator
-gives the required \(b\in R\).
+Take \(a=r_0c\). Its image must avoid the rank-one images among \(d,t\).
+If it equals one such line \(L_1\), take \(L_2\) to be the other forbidden
+line when distinct, or any line different from \(L_1\) otherwise.
+Choose a rank-one \(C\in R\) with image \(k^{-1}L_2\) by clearing a
+right denominator. Simplicity gives \(Crc\ne0\) for some \(r\in R\).
+Both \(a\) and \(kCrc\) factor through the same line \(\operatorname{im}c\).
+On a basis vector of that line their two factors take nonzero values
+in \(L_1,L_2\), respectively. Their sum spans a third line.
+Replacing \(a\) by \(a+kCrc\) therefore avoids both forbidden lines
+and preserves its action on the \(U_i\). Choose a matrix with kernel
+exactly \(\operatorname{im}a\). It kills \(a\) and kills neither \(d\)
+nor \(t\). Clearing a left denominator gives \(b\in R\) as in (3).
 
-In either case \(bd\ne0\) by regularity. Put \(X=a z b\). At a marked \(W\)-side,
+Put \(X=a z b\). At a marked \(W\)-side,
 choose \(z\) to send a basis of \(U_i a\), after multiplication by \(bt\),
 to vectors independent modulo \(W_i t\). The infinite dimension of \(S_i bt\)
 allows this. At a marked \(V\)-side, impose the same requirement with \(bd\)
@@ -103,11 +106,12 @@ unit \(H=1+X\) gives \(I+(f+Ht)R=R\), since
 algebra in variables \(x_1,x_2\), with derivatives \(\partial_1,\partial_2\).
 There is a principal maximal right ideal \(sA\), where \(s\) has
 \(\partial_1\)-degree one and leading coefficient \(-1\).
-Indeed Coutinho's Theorem 2.2 and Example 4.2(1), with
-\(g_0=x_2^2+1,\ g_1=x_2^2\), give a principal maximal left ideal
-generated by \(\partial_1+(x_1g_1+g_0)\partial_2+f(x_1,x_2)\).
+With \(g_0=x_2^2+1,\ g_1=x_2^2\), Coutinho's Example 4.2(1)
+gives the simple derivation \(\partial_1+(x_1g_1+g_0)\partial_2\).
+The Main Theorem of Doering, Lequain and Ripoll gives \(f\in\mathbb C[x_1,x_2]\)
+such that this derivation plus \(f\) generates a maximal left ideal.
 Apply the anti-involution fixing both variables and negating both
-derivatives. [Coutinho, Theorem 2.2 and Example 4.2](https://doi.org/10.1017/S0017089507003370)
+derivatives. [Coutinho, Theorem 2.2 and Example 4.2(1)](https://doi.org/10.1017/S0017089507003370) · [Doering, Lequain and Ripoll, Main Theorem, pp. 269–270](https://doi.org/10.1017/S0017089506003053)
 
 In \(R=M_2(A)\) take \(d=\operatorname{diag}(x_1,s)\) and
 \(t=\operatorname{diag}(x_1-1,s)\). Both quotients have finite

@@ -23,8 +23,10 @@ Write \(F\) for the right division ring of fractions of \(R\). Then
 \[
  \rho_\alpha(F)\cap K\ \subseteq\ \mathbb F_{p^{hm}}.                 \tag{1}
 \]
-For every \(r\in R\setminus\mathbb F_q[t]\), at least two coefficients
-of \(\rho_\alpha(r)\) are transcendental over \(\mathbb F_p\). Every
+Let \(k\subset K\) be the algebraic closure of \(\mathbb F_p\) in \(K\).
+For every \(r\in R\setminus\mathbb F_q[t]\), the coefficients of
+\(\rho_\alpha(r)\) span a space of dimension at least two in \(K/k\)
+over \(k\). Every
 unit of \(R\) belongs to \(\mathbb F_q^\times\). For \(h=1,\alpha=1\)
 the scalar intersection in (1) is exactly \(\mathbb F_p\), and
 \(R^\times=\mathbb F_p^\times\).
@@ -93,36 +95,52 @@ Subtract \(\lambda t^d\) and induct on the largest exponent. Conversely
 For \(h=1\) this also gives a valuation proof of the
 [centralizer formula, Proposition 3.2](lane-W22-C-covering-subrings.md).
 
-If \(u^k c\in\rho_\alpha(F)\), \(c\in K^\times\), raise it to the
-\(hm\)-th power and multiply on the left by \(u^{-khm}\), available by
-(2). The resulting scalar is
+Write \(K(u;\phi)\) for the skew rational division ring. We claim that
+for \(A,B_0,C\in k(u;\phi)\) with \(A,B_0\ne0\) and \(c\in K\),
 \[
-               \prod_{j=0}^{hm-1}\phi^{jk}(c)\in\mathbb F_Q.          \tag{6}
+           A c B_0+C\in\rho_\alpha(F)\quad\Longrightarrow\quad c\in k. \tag{6}
 \]
-It is a strictly positive rational power of \(c\) with denominator a
-power of \(p\), including when \(k<0\). Thus \(c\) is algebraic over
-\(\mathbb F_p\).
+Take a positive multiple \(M\) of \(hm\) fixing the finitely many
+coefficients in rational presentations of \(A,B_0,C\) under
+\(\phi^M\). Conjugation \(\sigma(y)=u^{-M}y u^M\) fixes these three
+fractions and preserves \(\rho_\alpha(F)\) by (2). Put \(P_0=p^M\).
+If \(c\notin k\), then \(s=c^{P_0}-c\) is transcendental. For
+\(Y=A c B_0+C\) we have
+\[
+ \begin{aligned}
+ \Delta&=\sigma(Y)-Y=A s B_0\ne0,\\
+ Z&=\Delta^{-1}\sigma(\Delta)=B_0^{-1}s^{P_0-1}B_0,\\
+ \sigma(Z)&=Z^{P_0}.
+ \end{aligned}                                                         \tag{7}
+\]
+Both \(\Delta,Z\) belong to \(\rho_\alpha(F)\). The last equality lifts
+to (3) with \(T^{M/(hm)}\) in place of \(T\) and \(P_0\) in place of
+\(Q\). The same order and residue argument gives \(Z^{P_0}=Z\). Thus
+\(s^{P_0-1}\) is algebraic, a contradiction.
 
-Write \(\rho_\alpha(r)=\sum_k u^k c_k\). If all its coefficients are
-algebraic, choose a positive multiple \(M\) of \(hm\) such that all
-\(c_k^{p^M}=c_k\). Then \(r\) commutes with \(T^{M/(hm)}\) by
-injectivity, so \(r\in\mathbb F_q[t]\) by (5). If exactly one
-coefficient \(c_k\) is transcendental, choose \(M\) fixing the others.
-Since \(u^M\in\rho_\alpha(F)\),
-\[
- u^{-M}\rho_\alpha(r)u^M-\rho_\alpha(r)
-       =u^k(c_k^{p^M}-c_k)\in\rho_\alpha(F).                           \tag{7}
-\]
-Its coefficient is transcendental, contrary to (6). Finally the image of
-a unit of \(R\) is a unit of \(K[u^{\pm1};\phi]\). Width, the difference
-of the greatest and least exponents, adds under nonzero products, so
-this unit is a monomial. By (6) and (5) it belongs before evaluation
-to \(\mathbb F_q[t]\). Each nonconstant polynomial in \(t\) has positive
-width in \(B\) and cannot be a unit there. This proves the unit claim.
+If the coefficients of \(\rho_\alpha(r)\) are all in \(k\), a positive
+multiple \(M\) of \(hm\) fixes them under \(\phi^M\). Then \(r\)
+commutes with \(T^{M/(hm)}\) by injectivity, so \(r\in\mathbb F_q[t]\)
+by (5). If their span in \(K/k\) has dimension one, write them as
+\(a_i c+b_i\) with \(a_i,b_i\in k\) and \(c\notin k\).
+This gives (6) with \(A=\sum_i u^i a_i\ne0,\ B_0=1,\ C=\sum_i u^i b_i\),
+a contradiction. Finally the image of a unit of \(R\) is a unit of
+\(K[u^{\pm1};\phi]\). Width, the difference of greatest and least
+exponents, adds under nonzero products, so this image is a monomial.
+Its coefficients span a space of dimension at most one in \(K/k\), so
+its preimage lies in \(\mathbb F_q[t]\). Each nonconstant polynomial in
+\(t\) has nonzero constant coefficient \(g(-z)\) and positive width
+in \(B\), so cannot be a unit. This proves the unit claim.
 \(\square\)
 
-For \(h=1\) the test holds at every nonzero algebraic point. For \(h=2\)
-it holds, in particular, at every nonzero algebraic point of odd degree.
-An element of the larger simple domain would have to pass all these tests
-at once. The argument leaves open elements with two or more transcendental
-coefficients at each of those points.
+**Consequence for the proposed counterexample.** In the two covering
+cases \(q\ge3\). On \(O\), the right action of \(t\) is \(f\mapsto f^q-zf\).
+Starting with \(1\), the polynomials \(1\cdot t^i\) have distinct degrees,
+zero at \(i=0\) and \(q^{i-1}\) at \(i\ge1\). Thus
+\(\mathbb F_q[t]\cap(u-1)B=0\). For a nonzero witness
+\(d\in R\cap(u-1)B\) the coefficients of \(\rho_\alpha(d)\) sum to
+zero since \(\rho_\alpha(d)\in(u-1)K[u^{\pm1};\phi]\). Their classes
+in \(K/k\) span dimension at least two and sum to zero, so at least
+three are transcendental. For \(h=1\) this holds at every nonzero
+algebraic point. For \(h=2\) it holds at every nonzero algebraic point
+of odd degree. Existence of a subring meeting these tests remains open.
