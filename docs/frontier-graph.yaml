@@ -1242,3 +1242,21 @@ nodes:
     source: lane-W59-Z-strongly-graded-surfaces.md
     location: Equations (2) and (3) and the local generators
     depends_on: [two-shift-coefficient-surfaces, two-strong-gradings-curves]
+  - id: all-pair-contacts-threefold
+    kind: proved-method-obstruction
+    statement: Every nonzero translate of one prime coefficient in a three-dimensional simple order meets it at primes spanning cofinitely many stabilizer lines.
+    source: lane-W60-F-all-pair-contacts.md
+    location: The two translated curves
+    depends_on: [one-coefficient-all-stabilizers]
+  - id: opposite-transverse-returns
+    kind: proved-positive
+    statement: Two translates of a finite projected set and sublinear transverse widths suffice in all coefficient dimensions, including the explicit threefold.
+    source: lane-W60-P-three-coefficient-dimensions.md
+    location: Opposite crossings and the three residue blocks
+    depends_on: [all-pair-contacts-threefold, bounded-transverse-returns]
+  - id: linear-transverse-widths
+    kind: proved-positive
+    statement: The two-set criterion permits linear widths. For any prescribed width function there is a positive order exceeding it infinitely often at a fixed prime coefficient.
+    source: lane-W60-C-linear-and-arbitrary-widths.md
+    location: Congruence bounds and the diagonal example
+    depends_on: [opposite-transverse-returns]

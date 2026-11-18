@@ -4625,3 +4625,87 @@ tasks:
     mechanism: Integrate the coefficient surface theorem and both sharp failures of directional tests.
     accept: Verify exact calculations, independent frozen reviews, stated scopes and frontier files.
     outcome: Surface orders are settled even with unbounded transverse returns. Arbitrary simple right Noetherian rings remain open.
+  - id: W60-F
+    lane: W60-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W60-F-all-pair-contacts.md
+    inputs: [lane-W59-S-two-shifts-over-surfaces.md]
+    allowed_files: [docs/lane-W60-F-all-pair-contacts.md]
+    mechanism: The two translated curves.
+    accept: Check the stated quantifiers, prime stabilizers, characteristic and sidedness.
+    outcome: Every nonzero translate of one prime coefficient in a three-dimensional simple order meets it at primes spanning cofinitely many stabilizer lines.
+  - id: W60-F-R
+    lane: W60-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W60-F-all-pair-contacts.md
+    inputs: [lane-W59-S-two-shifts-over-surfaces.md]
+    allowed_files: []
+    mechanism: The two translated curves.
+    accept: Check the stated quantifiers, prime stabilizers, characteristic and sidedness.
+    outcome: PASS at 006a265.
+  - id: W60-P
+    lane: W60-P
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W60-P-three-coefficient-dimensions.md
+    inputs: [lane-W60-F-all-pair-contacts.md, lane-W59-T-all-surface-operators.md]
+    allowed_files: [docs/lane-W60-P-three-coefficient-dimensions.md, research/lane_W60_check.py]
+    mechanism: Opposite crossings and the three residue blocks.
+    accept: Check the stated quantifiers, prime stabilizers, characteristic and sidedness.
+    outcome: Two translates of a finite projected set and sublinear transverse widths suffice in all coefficient dimensions, including the explicit threefold.
+  - id: W60-P-R
+    lane: W60-P
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W60-P-three-coefficient-dimensions.md
+    inputs: [lane-W60-F-all-pair-contacts.md, lane-W59-T-all-surface-operators.md]
+    allowed_files: []
+    mechanism: Opposite crossings and the three residue blocks.
+    accept: Check the stated quantifiers, prime stabilizers, characteristic and sidedness.
+    outcome: PASS at 54f825f.
+  - id: W60-C
+    lane: W60-C
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W60-C-linear-and-arbitrary-widths.md
+    inputs: [lane-W60-P-three-coefficient-dimensions.md, lane-W60-F-all-pair-contacts.md, lane-W45-F-fractional-inputs.md]
+    allowed_files: [docs/lane-W60-C-linear-and-arbitrary-widths.md]
+    mechanism: Congruence bounds and the diagonal example.
+    accept: Check the stated quantifiers, prime stabilizers, characteristic and sidedness.
+    outcome: The two-set criterion permits linear widths. For any prescribed width function there is a positive order exceeding it infinitely often at a fixed prime coefficient.
+  - id: W60-C-R
+    lane: W60-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W60-C-linear-and-arbitrary-widths.md
+    inputs: [lane-W60-P-three-coefficient-dimensions.md, lane-W60-F-all-pair-contacts.md, lane-W45-F-fractional-inputs.md]
+    allowed_files: []
+    mechanism: Congruence bounds and the diagonal example.
+    accept: Check the stated quantifiers, prime stabilizers, characteristic and sidedness.
+    outcome: PASS at e1528d5.
+  - id: W60-I
+    lane: W60-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W60-F-all-pair-contacts.md, lane-W60-P-three-coefficient-dimensions.md, lane-W60-C-linear-and-arbitrary-widths.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Compare the dimension-three pair failure with opposite extrema and integral witnesses.
+    accept: Verify independent audits, scope, exact calculations and frontier files.
+    outcome: The threefold examples satisfy the identity. The unrestricted ring claim remains open.
