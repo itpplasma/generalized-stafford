@@ -5622,7 +5622,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: EQ-19, C at 1-critical modules is equivalent to bounded least colength along regular right multiples; a failure forces a strict jump. Controller-checked. No terminal change.
     packet: PLAN.md#5-next-work
     inputs: [core-theorem.md, lane-W63-C-unmarked-ore-domain-test.md, lane-W63-D-intrinsic-domain-criterion.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-F-fable-attack.md]
@@ -5664,4 +5665,16 @@ tasks:
     allowed_files: [docs/lane-W64-S-F-*.md]
     mechanism: Construct or exclude a simple right Noetherian domain of characteristic p with finite centre containing a noncentral locally ad-nilpotent nonunit; it must be a non-finitely-generated directed union (CF-57).
     accept: A construction with all properties proved, or a proof of exclusion, which retires PR-142 for E1.
+    budget: one wave
+  - id: W64-F2
+    lane: W64-F
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: docs/lane-W64-F-fable-attack.md#5-open
+    inputs: [lane-W64-F-fable-attack.md, idea-ledger.md]
+    allowed_files: [docs/lane-W64-F2-*.md, research/lane_W64_F2_*.py]
+    mechanism: Compute c(tb) on FA-20 and on R_P at w-1, where C holds, to see which b realize ann(g)+bR=R; then test whether that selection uses only ACC on right ideals, and whether ACC bounds c along right multiples.
+    accept: A proof that ACC bounds c(tb) at 1-critical modules in a named cell, or a ring where c is unbounded on tR.
     budget: one wave
