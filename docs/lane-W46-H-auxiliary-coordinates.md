@@ -2,7 +2,7 @@
 
 Consider either the [one-kernel stage](lane-W33-P-polynomial-fullness.md)
 or the [two-projector stage](lane-W42-F-three-powers.md) of matrix
-size \(n\ge5\). Let \(L\) be the field of constants, with the
+size \(n\ge5\), with \(n\) odd in the two-projector construction. Let \(L\) be the field of constants, with the
 independent coordinates of the companion adjoined as rational
 functions in the two-projector case. Let \(D\) be the constant
 central division algebra of degree \(n\) extended to \(L\).
@@ -29,8 +29,8 @@ identity
 \]
 has a coefficient whose reduced norm is transcendental over \(F\).
 This holds for arbitrary degrees of the coefficients in all the
-coordinates. It is invariant under separate rational conjugations
-of the individual coefficients.
+coordinates. The coefficient with transcendental reduced norm
+retains that norm under any conjugation in the fraction algebra.
 
 *Proof.* First observe that the open set in (1) meets the generic
 point of every hypersurface of \(\operatorname{Spec}P\).
@@ -74,8 +74,9 @@ valuation \(v\) of the stage fraction division algebra with
 \[
      v(\operatorname{Nrd}(w))=n v(w)\qquad(w\ne0).                       \tag{4}
 \]
-In each expression (2) at least one coefficient has reduced norm
-of value at most \(-n\), for every such choice of chart.
+For each choice of chart and each expression (2), some coefficient
+has reduced norm of value at most \(-n\). The coefficient may depend
+on the chart.
 
 Indeed substitute \(x_i=t z_i\) with \(z_i\) algebraically
 independent over \(L\) and the remaining free variables independent
