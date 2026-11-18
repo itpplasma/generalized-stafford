@@ -1,8 +1,8 @@
 # Fractional inputs and integral witnesses
 
 Let \(A\ne0\) be simple and right Noetherian. Its classical right quotient
-ring is \(Q=M_n(D)\), with \(D\) a division ring. All subrings here have the
-same identity. A regular element is a non-zero-divisor on both sides.
+ring is \(Q=M_n(D)\), with \(D\) a division ring. All ring inclusions preserve the
+identity. A regular element is a non-zero-divisor on both sides.
 Write \(G(A)\) for the assertion that for every regular \(d\in A\),
 nonzero \(a\in A\) and \(B\in A\) there are \(H,U,V\in A\) with
 \(1=dU+(B+Ha)dV\).
@@ -44,7 +44,7 @@ Then \(G(A)\) implies \(G(S)\). If \(\Omega=D\), the second
 inclusion is automatic. In particular, when \(A\) is a domain
 with quotient division ring \(D\), it suffices that \(S\subseteq
 M_m(D)\) contain \(pAq\) for one nonzero column \(p\) and one
-nonzero row \(q\). For square orders in the same quotient ring,
+nonzero row \(q\) over \(D\). For square orders in the same quotient ring,
 containment of \(pAq\) for invertible \(p,q\) suffices in one
 direction, and mutual such containments give equivalence.
 
