@@ -40,14 +40,14 @@ which gives the ascending chain condition on right ideals of \(R_L\).
 View \(V_0^3\) as an affine space over \(k\) and write \(G\) for its
 admissible \(k\)-points. Let \(Y\) be a reduced closed irreducible
 subvariety on which \(Y(k)\cap G\) is dense. Read the three universal
-inputs at its generic point, with \(L=k(Y)\). The generic value of \(a\) is nonzero,
-otherwise it would vanish on all of \(Y\). If \(d\) had a
+inputs at its generic point, with \(L=k(Y)\). The value of \(a\) is
+nonzero there because it is nonzero at an admissible point. If \(d\) had a
 nonzero left or right annihilator in \(R_L\), clear central
 denominators and write that annihilator in a finite \(k\)-basis of
 its coefficient span in \(R\). Some coefficient function is nonzero.
 Specializing at an admissible point where it stays nonzero would
-give a nonzero annihilator of the regular value on that side. Thus the generic triple
-is admissible.
+give a nonzero annihilator of the regular value on that side.
+Thus the generic triple is admissible.
 
 If it has a certificate in \(R_L\), expand the three witnesses in
 finite \(k\)-linearly independent coefficient sets of \(R\) and
@@ -82,8 +82,9 @@ fixed finite length with one common multiplier.
    commutative affine domain of finite Krull dimension.
 
 Indeed the preceding specialization and induction only require
-solubility at the function fields encountered. For any \(k\)-algebra \(C\) that is a domain, if \(Y(k)\) is dense, then
-\(C\otimes_k k(Y)\) is a domain. Otherwise specialize two nonzero
+solubility at the function fields encountered. When \(Y(k)\) is dense,
+every \(k\)-algebra \(C\) that is a domain remains one after tensoring
+with \(k(Y)\). Otherwise specialize two nonzero
 factors of a zero product at a common point where each has a
 nonvanishing coefficient, contradicting the domain property of \(C\).
 
