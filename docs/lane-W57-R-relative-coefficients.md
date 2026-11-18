@@ -1,15 +1,16 @@
 # Recovery of affine generators over a coefficient division ring
 
 Let \(A\) be a nonzero simple right Noetherian ring containing a unital
-division subring \(E\). Tensor products below balance the right action
-of \(E\) on the first factor with its left action on the second.
-A relative double derivation \(D:A\to A\otimes_E A\) is additive,
+division subring \(E\), and let \(\sigma\) be an automorphism of \(E\).
+For a right \(A\)-module \(M\), write \(M_\sigma\) for its right
+\(E\)-space with scalar action \(u\cdot e=u\sigma(e)\).
+A relative double derivation \(D:A\to A_\sigma\otimes_E A\) is additive,
 vanishes on \(E\), and satisfies \(D(ab)=aD(b)+(Da)b\) for the outer
-actions. A regular element has zero left and right annihilators.
+actions. Thus \(u\sigma(e)\otimes v=u\otimes ev\) in its target. A regular element has zero left and right annihilators.
 
 **Theorem.** Suppose \(x\in A\) satisfies
 \[
-                 Dx=1\otimes1,\qquad xe-ex\in E\quad(e\in E).           \tag{1}
+                 Dx=1\otimes1,\qquad xe-\sigma(e)x\in E\quad(e\in E).           \tag{1}
 \]
 Then every finite list of regular \(d_i\), arbitrary \(f_i\), and
 nonzero \(t_i\) has a common \(H\in A\) and \(U_i,V_i\in A\) with
@@ -25,15 +26,17 @@ which Stafford's argument chooses a generator. We make every subsequent
 correction vanish in that quotient. Tensor rank separates the corrections
 and forces them to generate together with the divisor.
 
-**Differential polynomials.** Put \(\delta(e)=xe-ex\), a derivation of
-\(E\). The differential polynomial ring \(P=E[X;\delta]\) has relation
-\(Xe=eX+\delta(e)\). Division by degree on either side is possible
-since the leading coefficients are invertible, so every one-sided ideal
+**Ore polynomials.** Put \(\delta(e)=xe-\sigma(e)x\), so
+\(\delta(ef)=\sigma(e)\delta(f)+\delta(e)f\).
+The Ore polynomial ring \(P=E[X;\sigma,\delta]\) has relation
+\(Xe=\sigma(e)X+\delta(e)\). Division by degree on either side is possible
+since the leading coefficients are invertible and \(\sigma\) is onto, so every one-sided ideal
 is principal. The map \(X\mapsto x\) embeds \(P\) into \(A\): a monic
 relation of least degree \(l\) would have derivative with coefficient
 \(1\) at \(x^{l-1}\) in the first tensor factor. Here powers of smaller
 degree are right independent over \(E\), since (1) converts right and
-left polynomial expressions without changing their leading coefficient.
+left polynomial expressions of degree \(j\) by applying
+\(\sigma^{j}\) or its inverse to the leading coefficient.
 
 Every nonzero element of \(P\) is regular in \(A\). It suffices by
 factorization by degree to take a monic irreducible \(q\) of degree \(l\).
@@ -46,16 +49,19 @@ modulo \(qA\). The coefficient at \(x^{l-1}\) of the surviving term
 powers of \(x\) are right independent in this quotient. For \(bq=0\)
 use left coefficients and reduce the second factor modulo \(Aq\).
 Thus \(K=\operatorname{Frac}(P)\subset Q\). The derivation extends to
-\(Q\to Q\otimes_E Q\) by inverting regular elements in the upper
+\(Q\to Q_\sigma\otimes_E Q\) by inverting regular elements in the upper
 triangular representation with equal diagonal entries and upper entry
 \(Da\).
 
 **A quotient of finite length.** Fix a regular \(d\in A\). For a right
 \(A\)-module \(M\) define
 \[
- \Theta(u\otimes v)=u\otimes xv-ux\otimes v\quad(u\in M,\ v\in Q).
+ \Theta:M_\sigma\otimes_E Q\longrightarrow M\otimes_E Q,\qquad
+ \Theta(u\otimes v)=u\otimes xv-ux\otimes v.
 \]
-This is balanced because \(xe-ex\in E\), and is right \(Q\)-linear.
+This is balanced: expanding \(\Theta(u\otimes ev)\) uses
+\(xe=\sigma(e)x+\delta(e)\) twice, and the two terms in \(\delta(e)\)
+cancel in the ordinary target. The map is right \(Q\)-linear.
 For \(M=A\) it is also left \(A\)-linear. Set
 \[
  S(a)=Da-(Dd)d^{-1}a,\qquad G(a)=a\otimes1+\Theta S(a),\qquad
@@ -72,7 +78,7 @@ functionals \(Q\to E\) on the second factor. In \(M=A/J\), with
 \(m=1+J\), we have \(mG(a)=0\). For \(v=ma\) the unique solution to
 \(\Theta Z(v)=v\otimes1\) is
 \[
- Z(v)=-mS(a)\in M\otimes_E K,\qquad Z(v)b-Z(vb)=vDb\in M\otimes_E A.   \tag{5}
+ Z(v)=-mS(a)\in M_\sigma\otimes_E K,\qquad Z(v)b-Z(vb)=vDb\in M_\sigma\otimes_E A.   \tag{5}
 \]
 To see uniqueness and support, choose a left \(K\)-basis of \(Q\)
 containing \(1\). On each coordinate \(\Theta\) is injective. Clear
@@ -92,7 +98,8 @@ is right independent over \(E\). Telescoping gives
                                                                             \tag{6}
 \]
 Extract the coefficient of \(vx^{l-1}\) using a right \(E\)-linear
-functional on \(M\). Equation (5) gives \(q^{-1}A\subseteq A+K\).
+functional on \(M_\sigma\). Right independence of the displayed powers
+is preserved by twisting since \(\sigma\) is an automorphism. Equation (5) gives \(q^{-1}A\subseteq A+K\).
 Consequently, with \(T=A\cap K\),
 \[
                          A/qA\cong T/qT                                 \tag{7}
@@ -174,7 +181,8 @@ rank-one \(z\in A\). The [prescribed-tail theorem, (1)–(5)](lane-W38-T-fixed-t
 then gives (2) with a common \(H\) of quotient-matrix rank at most one.
 
 **An example with a nonzero quotient to retain.** Let \(k\) have
-characteristic zero, \(E=k(y)\), and \(A=E[x;d/dy]\), so \(xy-yx=1\).
+characteristic zero, \(E=k(y)\), \(\sigma=1\), and \(A=E[x;d/dy]\),
+so \(xy-yx=1\).
 This simple principal ideal domain has the relative derivation (1):
 differentiate its polynomial normal form, giving \(x\) value \(1\otimes1\)
 and \(E\) value zero. Its defining relation is respected by balancing.
