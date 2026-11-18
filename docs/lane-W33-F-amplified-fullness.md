@@ -71,7 +71,7 @@ equivalence, is
 Indeed affine-bundle pullback identifies it with the Chow ring of
 projective space. Write \(c\) for the total Chern class. The splitting
 \(L\oplus H=V\) gives \(c(H)=(1-h)^{-1}\).
-[Totaro, Lemmas 2.2–2.3, p. 10](https://assets.cambridge.org/97811070/15777/excerpt/9781107015777_excerpt.pdf) · [Whitney formula, Lemma 42.40.3](https://stacks.math.columbia.edu/tag/02UI)
+[Totaro, Lemma 2.2, p. 10](https://assets.cambridge.org/97811070/15777/excerpt/9781107015777_excerpt.pdf) · [Projective bundle formula, Lemma 42.36.2](https://stacks.math.columbia.edu/tag/02TX) · [Whitney formula, Lemma 42.40.3](https://stacks.math.columbia.edu/tag/02UI)
 
 Specialize a factorization (1) at \(t=0\). It splits the trivial bundle
 of rank \(nj\) as a summand of \(H^{\oplus q}\), since \(E\) projects
