@@ -156,8 +156,9 @@ such that
  \sum_{j=0}^{m}h^j dR=R\quad\text{for some finite }m,
  \qquad dR+HdR\ne R\quad\text{for every }H\in R                         \tag{8}
 \]
-in each ring \(R\). Thus even allowing all multipliers in the ring
-does not in general extract the scalar identity from a full orbit.
+in each ring \(R\). In the simple domain, one can choose a common \(h\)
+and finite \(m\) giving the first equality of (8) simultaneously at
+any prescribed finite list of nonzero elements.
 
 Use the [simple Ore domain and its finite stages, equations (3)–(7)](lane-W37-D-simple-ore-domain.md).
 Its coefficient field is \(K=\mathbb Q(s_1,s_2,\ldots)\). In the
@@ -167,10 +168,14 @@ variables \(u,v,w\) at stage zero, set
 \[
    d=1+ui+vj+wij,\qquad c=d(1-ui-vj-wij)=1+u^2+v^2+w^2.               \tag{9}
 \]
-Choose the finite stage \(R_a\) at which the construction processes
-the nonzero coefficient \(c\). The finite group \(G_a\) acts on the
-commutative coefficient domain \(C_a\), and its translates of \(c\)
-generate the unit ideal of \(C_a\) by equation (4) of the construction.
+For a finite list of other nonzero elements, take a stage \(R_b\)
+containing them. Its localization at the nonzero central elements of
+\(C_b^{G_b}\) is a division ring. Clearing the inverse of each element
+on the right gives a nonzero coefficient in its principal right ideal.
+Choose a stage \(R_a\) containing the list and all the stages at which
+the construction processes these coefficients and \(c\). The translates
+of each chosen coefficient generate the unit ideal of \(C_a\) by
+equation (4) of the construction.
 
 The commuting units \(z_1,\ldots,z_a\in R_a\) implement the group
 generators and are algebraic over the central field \(K\). They
@@ -187,7 +192,9 @@ Since \(z_g\in K[h]\) and \(c\in dR_a\),
 \]
 The coefficients expressing \(1\) in the ideal of these translates
 belong to \(C_a\) and can be placed on the right. This gives the
-finite certificate in (8) in \(R_a\) and hence in the union.
+finite certificate in (8) in \(R_a\) and hence in the union. The same
+argument with each coefficient multiple from the list uses the same
+\(h\) and only powers of degree less than \([K[h]:K]\).
 
 The width-three bound (2) in the cited construction excludes
 \(1=dU+HdV\) even in the union. The stage is a finite left and right
