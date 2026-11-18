@@ -1,0 +1,129 @@
+# Three two-sided multiples in a Noetherian domain
+
+For a unital ring \(S\), \(d\in S\) and \(j\ge1\), let \(w_d(j)\) be
+the least \(q\) with \(I_j=C(dI_q)J\) for matrices over \(S\).
+
+**Theorem.** For each prime \(p\) there are two-sided Noetherian
+domains \(S_n\) of characteristic \(p\), with nonzero elements \(d_n\),
+such that
+\[
+         w_{d_n}(j)=1+\left\lceil\frac{n j}{n-1}\right\rceil
+                \qquad(n\ge2,\ j\ge1).                                 \tag{1}
+\]
+In particular \(1\) is a sum of three two-sided multiples of \(d_n\)
+and cannot be expressed with two. Their nonprincipal ultraproduct is
+a left and right Ore domain in which \(d=(d_n)\) has
+\(w_d(j)=j+2\) for every \(j\). Neither the stages nor the
+ultraproduct are simple.
+
+We use a division algebra before introducing a generic element.
+After a splitting field extension, the complement of a line supplies
+the obstruction. Constant matrices in the original division algebra
+give the matching integral certificates.
+
+*Proof.* Put \(K=\mathbb F_p((x))\). For each \(n\) let \(D_n\) be the
+division ring of skew Laurent series over \(\mathbb F_{p^n}\) in \(u\)
+with \(u a=a^p u\). Each nonzero series is a leading unit times a
+series with constant term \(1\), which can be inverted coefficient by
+coefficient. Commuting with the coefficient field forces the support
+of a central series into \(n\mathbb Z\). Commuting with \(u\) forces
+its coefficients into \(\mathbb F_p\). Thus the centre is \(K\) via
+\(u^n=x\), and grouping exponents modulo \(n\) gives
+\(\dim_K D_n=n^2\).
+
+Fix a \(K\)-basis \(e_1,\ldots,e_{n^2}\), central indeterminates
+\(z_1,\ldots,z_{n^2}\), and \(d_n=\sum_i e_i z_i\). In the reduced
+characteristic polynomial of \(d_n\), let \(g_n\) be its reduced norm
+and \(a_n\) its elementary symmetric coefficient of degree \(n-1\).
+These are central polynomials over \(K\), computed as the determinant
+and the sum of principal \((n-1)\)-minors after splitting \(D_n\).
+Set
+\[
+       B_n=K[z_1,\ldots,z_{n^2},a_n^{-1}],\qquad S_n=D_n\otimes_K B_n .
+                                                                         \tag{2}
+\]
+The polynomial ring over \(D_n\) in commuting central variables is a
+domain and is finite over its Noetherian centre. Central localization
+preserves these properties. Over an algebraic closure \(F\) of \(K\),
+the generic element becomes an arbitrary \(n\times n\) matrix. At a
+projector of rank \(n-1\), \(a_n=1\) and \(g_n=0\). At an invertible
+generic matrix \(g_n\ne0\). Thus \(g_n\) is a nonzero central nonunit
+in \(S_n\), so \(S_n\) is not simple.
+
+Over \(F\) specialize \(d_n\) to \(E=I_n-P\), where \(P\) is the
+universal rank-one projector. This defines a homomorphism on (2)
+because \(a_n(E)=1\). A factorization through \(q\) copies of \(d_n\)
+would split a trivial summand of rank \(nj\) from \(q\) copies of
+\(\operatorname{im}E\). The integral Chern class calculation gives
+\[
+                         nj\le(n-1)(q-1).                              \tag{3}
+\]
+[Projector variety and Chern classes, (6)–(7)](lane-W33-F-amplified-fullness.md)
+
+Conversely assume (3). Over \(F\), write columns of length \(nq\)
+as \(n\times q\) arrays. There is a nonempty Zariski-open set of
+\(nq\times nj\) matrices \(J\) for which \(Jv\) has array rank at
+least two for every \(v\ne0\). The bad set is the projection of the
+closed incidence \(\operatorname{rank}(Jv)\le1\) with
+\([v]\in\mathbb P^{nj-1}\), hence closed by properness. The polynomial
+multiplication construction gives a point of the open set by (3).
+[Construction, (8)](lane-W33-F-amplified-fullness.md)
+
+The block matrices \(M_{q,j}(D_n)\) form a \(K\)-vector space whose
+extension to \(F\) is the entire matrix space just used. The field
+\(K\) is infinite, so its rational points are Zariski dense after
+extension to \(F\). Choose \(J\in M_{q,j}(D_n)\) in the open set.
+At every geometric point of \(\operatorname{Spec}B_n\) the matrix
+of \(d_n\) has rank at least \(n-1\) because \(a_n\) is invertible.
+The map \((d_n I_q)J\) has full column rank there: every column of
+an array killed by \(d_n\) lies in a common space of dimension at
+most one. The incidence condition persists under field extension.
+
+Right multiplication by \((d_nI_q)J\) maps rows \(S_n^{1\times q}\)
+to \(S_n^{1\times j}\). Its cokernel is finite over \(B_n\) and
+vanishes at every geometric fibre by full column rank. Nakayama's
+lemma makes it zero. Lifting the rows of the identity gives \(C\)
+over \(S_n\) with \(C(d_nI_q)J=I_j\). This proves (1).
+
+Take a nonprincipal ultrafilter on \(n\ge2\) and let \(S\) be the
+corresponding ultraproduct. It is a domain. The left and right Ore
+conditions pass coordinatewise from the Noetherian domains \(S_n\).
+For fixed \(j\), (1) equals \(j+2\) at every \(n>j+1\), and the
+fixed-size matrix equations pass in both directions. The central
+element \(g=(g_n)\) is a nonzero nonunit. The principal right ideals
+generated by \((g_n^{\max(n-i,0)})_n\), \(i=1,2,\ldots\), increase
+strictly by cancellation of nonzero elements. Thus \(S\) is neither
+simple nor right Noetherian. \(\square\)
+
+**Simple quotients and subrings.** In every nonzero simple quotient
+of \(S\), if the image of \(d\) is regular then it is a unit.
+Indeed the reduced adjugate \(b_n\) of \(d_n\) satisfies
+\[
+            d_n b_n=b_n d_n=g_n,\qquad b_n=a_n+d_n r_n,\qquad
+                          d_n r_n=r_n d_n .                            \tag{4}
+\]
+Here \(r_n\) is a polynomial in \(d_n\) with central coefficients,
+by expansion of the reduced characteristic polynomial. In the
+ultraproduct \(a=(a_n)\) is a central unit. If \(g\) survives in the
+simple quotient it is a central unit and the first equality in (4)
+inverts \(d\). If \(g\) vanishes, regularity forces \(b=0\), and the
+second equality inverts \(d\).
+
+No unital simple right Ore subdomain of \(S\) containing \(d\) is
+finitely presented over \(\mathbb F_p\). Finite presentation would
+specialize all defining relations and an expression for \(d\) at one
+index \(n\). Evaluating there at a split rank-\((n-1)\) projector
+would give a unital representation in \(M_n(F)\) with singular image
+of \(d\). In any such representation of a simple right Ore domain
+\(T\), the torsion vectors of the right \(T\)-module \(F^{1\times n}\)
+form a left \(F\)-subspace. A finite basis has a common nonzero
+right annihilator by Ore. The annihilator of this torsion submodule
+is a two-sided ideal, so simplicity forces the submodule to vanish.
+Every nonzero element therefore acts injectively and has full matrix
+rank. This proves the exclusion.
+[Finite-matrix argument, §4](integral-marked-obstructions-2026-11-01.md)
+
+An arbitrary unital simple right Noetherian subdomain containing \(d\)
+would be a terminal counterexample. Constructing such a subdomain
+remains open. The Ore property of the ultraproduct alone cannot
+supply the missing two-term certificate.
