@@ -5639,3 +5639,16 @@ tasks:
     allowed_files: [docs/lane-W64-S-sibling-mechanisms.md]
     mechanism: Extract transferable selection, recovery, descent and counting mechanisms from the Stafford38, Global Stafford and Symplectic Stafford proofs and work out the most promising untried transfer.
     accept: Each mechanism mapped to E1, E2, EQ-14 or a falsifier with its missing hypothesis and ledger status; one transfer worked to an exact first gap.
+  - id: W64-X
+    lane: W64-X
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#5-next-work
+    inputs: [core-theorem.md, idea-ledger.md, lane-W42-H-one-multiplier.md, lane-W64-K-k0-filter.md]
+    allowed_files: [docs/lane-W64-X-*.md, research/lane_W64_X_*.py]
+    mechanism: Transfer the Stafford38 vanishing route, which needs no scalar pencil and no dimension induction, to simple rings with a finite centre. For a fixed multiplier x^N with x normal in the nonnegative part of a Z-grading, prove Q=R/(dR+x^N dR) satisfies Q=Qx through an Euler product identity, and find a rigidity statement replacing Gabber involutivity that forces Q=0.
+    accept: A proof of the affine identity (zero offset at least) in a named finite-centre class outside every PR producer, or an exact first gap with a ring where the rigidity statement fails.
+    reject: Routes that use a central scalar pencil (E1) or induction on Krull dimension (E2).
+    budget: one wave
