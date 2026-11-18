@@ -5647,7 +5647,7 @@ tasks:
     mode: DISCOVER
     role: creative
     status: done
-    outcome: Euler step and Laurent reduction transfer without a pencil (PR-143); rigidity closes in rank one (PR-144, control); X^N fails for weakly monic d (DI-95) and rigidity needs the Bernstein normal form (DI-96). Open: normal form at finite centre (CF-59) and rigidity in R^(2) (FA-39).
+    outcome: Euler step and Laurent reduction transfer without a pencil (PR-143); rigidity closes in rank one (PR-144, control); X^N fails for weakly monic d (DI-95) and rigidity needs the Bernstein normal form (DI-96). Still open, the normal form at finite centre (CF-59) and rigidity in R^(2) (FA-39).
     packet: PLAN.md#5-next-work
     inputs: [core-theorem.md, idea-ledger.md, lane-W42-H-one-multiplier.md, lane-W64-K-k0-filter.md]
     allowed_files: [docs/lane-W64-X-*.md, research/lane_W64_X_*.py]
