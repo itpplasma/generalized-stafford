@@ -5258,3 +5258,105 @@ tasks:
     mechanism: Combine the faithful flag, finite central reduction and ungraded positive control.
     accept: Validate the scope against the unrestricted packet and retain the first missing inference.
     outcome: The finitely generated abelian grading theorem and both transfer boundaries are proved. The universal critical-source and cofinal-anchor problems remain open.
+  - id: RC2-N
+    lane: RC2-N
+    rung: G1
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-RC2-N-maximal-idealizer.md
+    packet_id: P-S
+    inputs: [lane-RC1-N-projective-fullness.md, lane-W32-G-ordinary-fullness.md]
+    allowed_files: [docs/lane-RC2-N-maximal-idealizer.md]
+    mechanism: Test Noetherianity of the largest idealizer as a premise for projective generator selection.
+    accept: Verify ambient hypotheses, the exact idealizer quotient, sidedness and the ideal chain in original sources.
+    outcome: DI-84 disproves automatic transfer. A saturated-lattice repair still requires an unconstructed retaining two-generator update.
+  - id: RC2-N-R
+    lane: RC2-N
+    rung: G1
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC2-N-maximal-idealizer.md
+    inputs: [lane-RC1-N-projective-fullness.md]
+    allowed_files: []
+    mechanism: Independently audit Smith--Stafford Proposition 1.6, the BGG two-sided chain, right-idealizer conventions and the conclusion's scope.
+    accept: Check source locations in both originals and every implication in the frozen proposition.
+    outcome: Independent primary-source audit PASS; mathematical delimiters restored without changing the claims.
+    canonical_note_sha256: 7ad87aba5bf10238db8d127f6ad17695ae9775405b945a31f31db50c7f02dcd2
+    local_proof_freeze: 28010b0201beabc4bc2edf8f65b73f3b84ef06ef
+  - id: RC2-R
+    lane: RC2-R
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-RC1-R-critical-recovery.md, lane-RC1-M-finite-recovery-menus.md, lane-W61-G-separated-coefficient-modules.md]
+    allowed_files: []
+    mechanism: Adapt the annihilator b to bc while choosing a permitted correction after the spanning pair is known.
+    accept: Construct a source-preserving correction and recover the old generator.
+    outcome: Requires q ann_R(wb)=Q and a suitable regular lift, where Q=K/gR and q=yb+gR. Criticality and finite presentation do not supply the selector; no universal producer obtained.
+  - id: RC2-C
+    lane: RC2-C
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [integral-marked-obstructions-2026-11-01.md, lane-W61-E-critical-infinite-rank.md, lane-W61-T-coordinate-relations.md]
+    allowed_files: [docs/lane-RC2-C-one-sided-positive.md]
+    mechanism: Seek an eligible counterexample in asymmetric simple right Noetherian domains.
+    accept: Either an eligible terminal counterexample or a checked counterexample to the proposed necessary left-sided conditions.
+    outcome: DI-85 gives a simple right Euclidean domain satisfying G3 but failing left Ore and left Noetherianity. No eligible G3 counterexample obtained. The free-field localization and twisted derivation extension are checked in the canonical note.
+  - id: RC2-Q
+    lane: RC2-Q
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#1-goal-ladder
+    inputs: [lane-W61-S-strong-coefficient-divisors.md, lane-W61-G-separated-coefficient-modules.md, lane-W61-W-finite-weight-support.md, lane-W61-T-coordinate-relations.md, lane-RC1-N-projective-fullness.md, lane-RC1-R-critical-recovery.md, lane-RC1-M-finite-recovery-menus.md, cyclic-critical-reduction-2026-10-31.md]
+    allowed_files: []
+    mechanism: Independently search the newest main for an unrestricted proof rather than relying on dashboard labels.
+    accept: Trace positive theorem hypotheses and identify the first missing universal implication.
+    outcome: No unrestricted G1, G2 or G3 proof in the audited bundle. The critical filtration consumes C at E2; W61 retains material coefficient or separation hypotheses, and RC1-N does not prove scalar width two.
+  - id: RC2-I
+    lane: RC2-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-RC2-N-maximal-idealizer.md, lane-RC2-C-one-sided-positive.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Preserve newest main and record only the two checked counterexamples to auxiliary implications.
+    accept: Frozen independent review, state consistency and a non-forced expected-head update.
+    outcome: DI-84 and DI-85 recorded with primary sources. The universal theorem remains open; no Lean or manuscript changes.
+    source_baseline: 397aefe4918f27a647870b7a451162a7e385d4b3
+  - id: RC2-C-R
+    lane: RC2-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC2-C-one-sided-positive.md
+    inputs: [lane-RC2-C-one-sided-positive.md]
+    allowed_files: []
+    mechanism: Audit the free-field universal localization, twisted derivation extension, non-surjective shift, right division, simplicity and all left-sided calculations.
+    accept: No unsupported implication in the frozen example or its finite-length G3 proof.
+    outcome: PASS at immutable 28010b0; original Cohn locators, triangular extension, ordered identities and finite-length deduction independently checked.
+    canonical_note_sha256: cdb5616e4a0f92874f148e6ad5d6b08205276ec8682f90674dc280c5cdf6c721
+    local_proof_freeze: 28010b0201beabc4bc2edf8f65b73f3b84ef06ef
+  - id: RC2-Q2
+    lane: RC2-Q2
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W62-A-finite-central-neutral.md
+    inputs: [lane-W62-A-finite-central-neutral.md, lane-W62-F-lattice-flag.md, lane-W62-K-commutative-neutral.md]
+    allowed_files: []
+    mechanism: Recheck theorem scope after the concurrent W62 integration advances main.
+    accept: Identify all-divisor coverage, hypotheses removed and the remaining universal coverage obligation.
+    outcome: W62-A proves all divisors in finite-central strong finitely generated abelian gradings, with right Noetherianity automatic and no finite Krull-dimension or centre-size bound. W62-F additionally covers faithful lattice orders with arbitrary simple Artinian generic neutral coefficients. Neither supplies that structure for every simple right Noetherian ring.

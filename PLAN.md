@@ -1,7 +1,7 @@
 # Generalized Stafford: live plan
 
 Updated: 18 November 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
-Baseline: `0471c55cbd6ab8b9d806a7adf92eab0de162135f`. Private research; work on `main`.
+Baseline: `397aefe4918f27a647870b7a451162a7e385d4b3`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
 wired as described in [AGENTS.md](AGENTS.md).
@@ -107,6 +107,8 @@ The [plan before the arbitrary-rank coefficient theorem](PLAN.history-through-20
 The [plan before the critical recovery tests](PLAN.history-through-2026-11-18-recovery-tests.md) preserves the concurrent homogeneous-divisor and transverse-rank results.
 
 The [plan before the abelian grading theorem](PLAN.history-through-2026-11-18-coefficient-rank.md) records the critical recovery and projective fullness results.
+
+The [plan before the maximal-idealizer test](PLAN.history-through-2026-11-18-maximal-idealizer.md) preserves the concurrent all-divisor abelian-grading theorem.
 
 ## 1. Goal ladder
 
@@ -449,7 +451,7 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | --- | --- | --- |
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
 | Two translates in a fixed domain | DISCOVER | For A=vRu and nonzero s, construct h with A=sA+hsA. The finite-length row quotient is settled by PR-89. At a positive-dimensional critical quotient, supply the simultaneous spanning and annihilator-comaximality conditions in equation (7) of the Stafford source note. ACC alone does not provide recovery. |
-| Extraction from a projective trace ideal | DISCOVER | For A=dR over its left idealizer, use the simple right Noetherian endomorphism ring to force mu(A)<=2, or exhibit a counterexample satisfying that endomorphism-ring hypothesis. Projectivity and the asymptotic ratio one are already automatic and do not supply the scalar extraction. [Exact formulation](docs/lane-RC1-N-projective-fullness.md) |
+| Extraction from a projective trace ideal | DISCOVER | For A=dR over its left idealizer, use the simple right Noetherian endomorphism ring to force mu(A)<=2, or exhibit a counterexample satisfying that endomorphism-ring hypothesis. The idealizer need not be right Noetherian, even in A_3(C); a selector requiring that hypothesis needs a separate proof in the proposed class (DI-84). Projectivity and the asymptotic ratio one are already automatic and do not supply the scalar extraction. [Exact formulation](docs/lane-RC1-N-projective-fullness.md) |
 | Comparison with a known positive order | DISCOVER | At a non-Artinian target outside the known classes, construct one positive order and rectangular matrices satisfying both inclusions of [the order transfer theorem](docs/lane-W45-F-fractional-inputs.md). Fractional-input factorization detects only the division ring, even in the four-unit examples (DI-64). |
 | Integral recovery outside graded orders | DISCOVER | Find a right-cofinal family of regular anchors in a general simple right Noetherian ring for which one prescribed rank-one tail produces the unit. The graded construction uses a faithful action on integral coefficients. DI-82 excludes that presentation in a positive ungraded example, where a specific order supplies cofinality. DI-83 excludes all scalar transfers from finite-central graded domain sources to the rational first Weyl algebra. |
 | Singular tails in locally finite gradings | DISCOVER | PR-90 removes the finite invariant extension hypothesis. Beyond the inputwise finite principal maximal-support bound, produce a selector at a fixed rank-one tail that does not depend on either a low-rank constant (PR-86) or finite central support dimension (PR-88). The circle grading is now a control for both mechanisms. |
@@ -528,6 +530,12 @@ finite over the one-operator subring. The general transfinite problem
 (P-Dω) and the finite-centre problem (P-C1) remain open.
 
 **Recovery tests (RC1).** Independent proof-audits and the final composition audit passed on the three frozen notes. The failed unweighted merge has a successful cofactor correction in the same Weyl example. A fixed finite menu of such corrections cannot be a universal replacement: the finite-menu theorem preserves both the prescribed-source set and the exact spanning equation while making every menu member fail. An adaptive choice from an infinite family remains unconstructed. Source preservation requires `tq in Rt`, whereas preservation of `gb=0` requires `qb in bR`; using two left idealizers is false. Maximizing annihilators adds no ACC input, since nonzero-element annihilators in a critical module already form an antichain. The projective formulation supplies no bound `mu_T(A)<=2`. G1--G3 remain open.
+
+**Maximal idealizer test (RC2).** The largest idealizer of d=x_1^3+x_2^3+x_3^3 in A_3(C) is neither right nor left Noetherian. Smith--Stafford Proposition 1.6 identifies its quotient by dR with the differential-operator ring of the cubic cone; the original Bernstein--Gelfand--Gelfand proof gives an ascending chain of two-sided ideals there. The chain lifts to the idealizer. This refutes automatic transfer of Noetherianity from the ambient ring; the projective formulation and the Weyl positive theorem remain valid. [Proof and primary sources](docs/lane-RC2-N-maximal-idealizer.md)
+
+A separate explicit simple right Euclidean domain satisfies the full affine identity but is neither left Ore nor left Noetherian, over any base field. Its principal right quotients have finite dimension over the coefficient division ring, so the finite-length argument applies. Thus left Ore and left Noetherianity cannot be inferred from G3 to produce a counterexample (DI-85). [Construction and ordered proof](docs/lane-RC2-C-one-sided-positive.md)
+
+The concurrent W62 theorem supplies all divisors in the finite-central abelian-graded class, superseding the earlier homogeneous-divisor boundary there. It does not supply a grading or a suitable order transfer for every simple right Noetherian ring. Finite critical filtration still consumes the prescribed-source condition in equation (E2). The adaptive annihilator attempt still requires a permitted correction w with q ann_R(wb)=Q and a suitable regular lift, where Q=K/gR and q=yb+gR. No general construction is established. G1--G3 remain open; the tested routes do not supply a terminal proof or refutation.
 
 **Reviewed universal boundary.** The finite-central-stage theorem is proved under its
 stated hypotheses, and Stafford's finite-length recovery transfers to the

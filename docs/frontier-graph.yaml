@@ -1386,3 +1386,17 @@ nodes:
     source: lane-W62-W-weyl-suborders.md
     location: Bernstein degree argument and scalar conjugation corollary
     depends_on: [rectangular-order-transfer, prescribed-tail-transfer]
+  - id: nonnoetherian-maximal-idealizer
+    kind: proved-method-obstruction
+    statement: The maximal idealizer of the cubic divisor in A_3(C) is neither right nor left Noetherian, despite the ambient simple bilateral Noetherian domain and faithful projective trace ideal.
+    source: lane-RC2-N-maximal-idealizer.md
+    location: Proposition and primary-source proof
+    depends_on: []
+    not_a_counterexample_to: unrestricted-S
+  - id: asymmetric-positive-affine-control
+    kind: proved-method-obstruction
+    statement: In every characteristic there is a simple right Euclidean domain with full G3 which is neither left Ore nor left Noetherian.
+    source: lane-RC2-C-one-sided-positive.md
+    location: Right division, simplicity, finite-length generation and the left-ideal chain
+    depends_on: []
+    not_a_counterexample_to: unrestricted-S
