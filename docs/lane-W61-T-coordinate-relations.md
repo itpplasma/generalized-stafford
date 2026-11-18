@@ -55,3 +55,21 @@ embeds as a right coefficient space in \(S/dS\) and has a countably
 infinite basis over \(K\). The full ring has a countable basis as
 well. A nonzero homogeneous divisor becomes a unit over \(K\), giving
 the other case.
+
+The same quotient is free as a right module over \(T=K*L\), which
+may be noncommutative. Its rank is the
+positive \(\phi\)-width \(W\) of \(d\). Indeed choose \(g\) with
+\(\phi(g)=1\) and right-translate \(d\) by a generic basis unit so
+its lowest degree is zero. Both extreme terms are units, since
+\(\phi\) separates the support of \(d\). They eliminate any output
+degree outside \([0,W-1]\) by a right multiple of \(d\), giving spanning
+by \(u_{jg}\), \(0\le j<W\), over \(T\). A nonzero vector in that
+span has width at most \(W-1\), so it cannot lie in \(dS\). Thus
+\[
+                       (R/dR)\otimes_C K\simeq T^W
+                         \quad\text{as right }T\text{-modules}.          \tag{2}
+\]
+The integral generation argument for normal commutative coefficients
+would need a substitute for its height-one prime lattices to use this
+calculation with a noncommutative coefficient ring. Equation (2)
+already holds before taking the division ring of fractions of \(T\).
