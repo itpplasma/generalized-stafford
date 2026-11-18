@@ -61,8 +61,8 @@ word algebra.
 Choose tensor expressions for the nonzero homogeneous parts of \(g\).
 Let \(P\) span the prefixes ending just before each occurrence of \(X\).
 Then \(1\notin P\) by the initial factor, and \(g\notin L+P\)
-by its highest degree, or its noncentral-to-\(L\) constant term in degree
-zero. At a stage write \(H\) for the split generic companion matrix.
+by its highest degree, or because its degree-zero term then lies in
+\(\Delta_0\setminus\{0\}\). At a stage write \(H\) for the split generic companion matrix.
 It has distinct eigenvalues because its discriminant is nonzero on
 diagonal matrices with distinct entries. Choose \((e,G)\) separating
 the span of \(P,1,g,h,gh\). We may also take \(G\) and all the
@@ -121,13 +121,9 @@ powers of \(d\) are independent over this centre. Otherwise the
 nonzero \(d\) is algebraic over \(Z(T)\), hence a unit of \(T\),
 contrary to its scalar failure in \(S\). Any elements of a division
 ring \(F\) independent over its centre remain independent over its
-centralizer in an ambient division ring. Indeed a minimal dependence,
-with coefficients on the right, can be left-normalized to have first
-element \(1\) by multiplying by the inverse of that first element.
-Normalize the coefficient of the last element to \(1\) on the right
-as well. Equivalently take a shortest nonzero tensor in the kernel of
-\(F\otimes_{Z(F)} C(F)\to F C(F)\), where \(C(F)\) is the ambient
-centralizer and the target is the ambient division ring. Its second
+centralizer in an ambient division ring. Indeed take a shortest nonzero
+tensor in the kernel of multiplication from \(F\otimes_{Z(F)} C(F)\)
+to the ambient ring, with \(C(F)\) the centralizer. Its second
 factors are independent over \(Z(F)\). After making its first factor
 \(1\), commuting the tensor with each element of \(F\) gives a shorter
 kernel tensor, hence zero. All first factors are therefore central,
@@ -137,3 +133,46 @@ independent of those powers over \(Z(F)\), its polynomial expression
 would violate independence over the centralizer. Otherwise its expression
 over \(Z(F)\) is unique over the centralizer, so every coefficient
 is in \(L\cap Z(T)\). The reverse inclusion in (1) is immediate.
+
+**Units.** In fact every unit of \(S\) belongs to \(\Delta\). Consequently
+every unit of \(T\) is central, \(Z(T)\subseteq L\), and (1) reads
+\[
+                              F\cap A=Z(T)[d].                            \tag{5}
+\]
+
+To prove the stage assertion, keep the companion generic and work
+over \(L_n\), with \(C=L_n[\mathbf x]\) the polynomial ring of the
+divisor coordinates. The open conditions of the stage omit no
+hypersurface in this affine space. For the two conditions (2) of the
+three-power construction it suffices to check the determinant divisor
+after splitting over an algebraic closure. Its generic matrix has
+corank one, and its left kernel is a general line, hence is not an
+eigenline of the generic companion. Thus even the first two blocks
+there span. For (2a), fix an irreducible hypersurface over the
+splitting field. Its defining polynomial depends on some split
+matrix entry. Keep all other entries independently transcendental
+and choose that entry to be a root of the polynomial over their
+field. This gives the generic point of the hypersurface. Replacing
+the chosen entry by an independent variable gives a generic matrix
+\(G\) differing by rank at most one. Each listed \(f(G,H)\) is
+invertible. Telescoping at the occurrences of the divisor shows that
+the corank at the hypersurface is at most the total number of these
+occurrences, which is at most the allowance in (2a). This also covers
+words in the companion alone.
+
+On passing to \(\operatorname{Frac}(C)\), the chart equation makes
+the stage ring a central polynomial ring in the free auxiliary
+coordinates over a division algebra. Its units are constant in
+those coordinates, by total degree. A stage unit and its inverse
+therefore have coordinates in \(\operatorname{Frac}(C)\) in a fixed
+basis of \(\Delta_n\) over \(L_n\). On each nonempty chart those
+coordinates are regular in the localization of \(C\) at the chart
+polynomial, since the chart ring is a polynomial extension of that
+localization. Their denominators can have no irreducible factor:
+such a divisor would be omitted by every chart. Both elements thus
+lie in \(\Delta_n[\mathbf x]\), whose units are in \(\Delta_n\) by
+total degree again. This proves the assertion for stage units and
+hence for their ultraproduct. Apply (1) to each unit of \(T\) and
+use the degree decomposition to intersect its right side with
+\(\Delta\). All nonzero elements of \(Z(T)\) are units by simplicity,
+giving (5).
