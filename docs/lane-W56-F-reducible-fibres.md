@@ -78,8 +78,8 @@ balancing. If \(s\notin k(z)\), a right \(k(z)\)-linear functional on
 the first factor sending \(1\) to zero and \(s\) to one contradicts the
 resulting equality \(1\otimes s=s\otimes1\).
 
-In (3) every rational function \(z=f(x)\in A\) with
+In (3) every nonconstant rational function \(z=f(x)\in A\) with
 \(k(f(x))\subsetneq k(x)\) has \(I_z=0\), since \(x\) commutes with \(z\).
-Here \(f\) is nonconstant, so all nonzero polynomials in \(z\) are regular.
+All nonzero polynomials in \(z\) are regular.
 In particular the same simple Noetherian domain has \(I_{x^m}=0\) for
 every \(m\ge2\) in every characteristic.
