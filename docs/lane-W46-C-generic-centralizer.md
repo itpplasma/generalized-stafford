@@ -3,8 +3,8 @@
 Let \(D_0\) be a central division algebra of degree \(n\ge3\) over a
 field \(k\), so \(\dim_kD_0=n^2\). For a basis \(u_i\) and independent
 central variables \(x_i\), write \(d=\sum_i u_i x_i\). Let \(E\) be a
-purely transcendental extension of \(k(\mathbf x)\), allowing no
-additional variables, and set \(D=D_0\otimes_k E\). It is a division
+purely transcendental extension of \(k(\mathbf x)\), with a possibly
+empty set of additional independent variables, and set \(D=D_0\otimes_k E\). It is a division
 algebra by polynomial degree, clearing central denominators and finite
 dimensionality. Write \(K=C_D(d)=\{x\in D:xd=dx\}\).
 
@@ -25,7 +25,9 @@ have ordinary matrix rank \(n\) or zero.
 
 After extending the constants to an algebraic closure of \(k\), the
 coordinates \(x_i\) give a generic matrix \(G\) by an invertible linear
-change. Its characteristic polynomial has Galois group \(S_n\). Indeed,
+change. Its characteristic polynomial is the reduced characteristic
+polynomial of \(d\) over \(E\) after scalar extension. Its Galois group
+is \(S_n\). Indeed,
 on the dense open where the first standard column \(v\) is cyclic,
 \(P=[v,Gv,\ldots,G^{n-1}v]\) is invertible. Given the other columns
 of \(P\) and the monic characteristic polynomial \(f\), one recovers
