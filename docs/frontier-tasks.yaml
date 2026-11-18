@@ -5633,7 +5633,8 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
+    outcome: The symplectic engine is the parent of G0. Of 21 sibling mechanisms only Global Stafford's chart patching was new; it gives the conditional PR-142, whose charts cannot exist in finitely generated finite-centre domains (CF-57) and give no dimension gain (DI-93). UM-16 records the K_0 consequences already proved under two-sided S1.
     packet: PLAN.md#5-next-work
     inputs: [core-theorem.md, lane-W63-C-unmarked-ore-domain-test.md, lane-W64-K-k0-filter.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-S-sibling-mechanisms.md]
@@ -5651,4 +5652,16 @@ tasks:
     mechanism: Transfer the Stafford38 vanishing route, which needs no scalar pencil and no dimension induction, to simple rings with a finite centre. For a fixed multiplier x^N with x normal in the nonnegative part of a Z-grading, prove Q=R/(dR+x^N dR) satisfies Q=Qx through an Euler product identity, and find a rigidity statement replacing Gabber involutivity that forces Q=0.
     accept: A proof of the affine identity (zero offset at least) in a named finite-centre class outside every PR producer, or an exact first gap with a ring where the rigidity statement fails.
     reject: Routes that use a central scalar pencil (E1) or induction on Krull dimension (E2).
+    budget: one wave
+  - id: W64-S-F
+    lane: W64-S
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: ready
+    packet: docs/lane-W64-S-sibling-mechanisms.md#5-open-points
+    inputs: [lane-W64-S-sibling-mechanisms.md, idea-ledger.md]
+    allowed_files: [docs/lane-W64-S-F-*.md]
+    mechanism: Construct or exclude a simple right Noetherian domain of characteristic p with finite centre containing a noncentral locally ad-nilpotent nonunit; it must be a non-finitely-generated directed union (CF-57).
+    accept: A construction with all properties proved, or a proof of exclusion, which retires PR-142 for E1.
     budget: one wave
