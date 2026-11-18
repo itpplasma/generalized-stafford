@@ -4,8 +4,8 @@ Let \(R\) be a nonzero simple right Noetherian ring. Suppose there is
 an integer \(h\ge0\) such that every finite subset of \(R\) lies in a
 unital subring \(A\) finite as a module over a commutative subring
 \(C\subseteq Z(A)\) whose spectrum is topologically Noetherian of
-Krull dimension at most \(h\). All
-identities agree. The subrings \(A,C\) may depend on the finite subset.
+Krull dimension at most \(h\). All identities agree.
+The subrings \(A,C\) may depend on the finite subset.
 
 **Theorem.** For every regular \(d\in R\), nonzero \(a\in R\) and
 \(B\in R\), there are \(H,U,V\in R\) with
@@ -106,7 +106,7 @@ fibre of this stage, the same identities give
                (h+1)e<s/l\le b .                                      \tag{6}
 \]
 They are rank inequalities for right vector spaces over the division
-ring of that block. Equations (3)–(4) prove (4) in \(R\).
+ring of that block. The local criterion therefore gives (4) in \(A\subseteq R\).
 
 For an offset \(B\), clear a right denominator of \(d^{-1}Bd\) in
 the classical right quotient ring. Thus \(Bd w=dE\) for a regular
@@ -129,7 +129,7 @@ suffices for (1) at every nonzero tail, with arbitrary unit twists.
    \(k\subseteq C_0\cap Z(R)\).
 
 The second hypothesis implies the first.
-in any finite chain of primes of a domain over \(k\), take elements
+In any finite chain of primes of a domain over \(k\), take elements
 witnessing all strict inclusions. Their finitely generated
 \(k\)-subalgebra retains the chain by contraction and its dimension
 is at most \(\operatorname{trdeg}_k C_0\). The first hypothesis allows the bounds to depend on \(c\) even at

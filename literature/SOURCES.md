@@ -1554,3 +1554,15 @@ line is such a bundle. The projective bundle formula gives its integral
 Chow ring, and the Whitney formula computes the Chern classes of the
 complementary hyperplane and its direct sums.
 [Totaro, Lemma 2.2](https://assets.cambridge.org/97811070/15777/excerpt/9781107015777_excerpt.pdf#page=10) · [Stacks, Lemma 42.36.2](https://stacks.math.columbia.edu/tag/02TX) · [Stacks, Lemma 42.40.3](https://stacks.math.columbia.edu/tag/02UI) · [Application to factorizations](../docs/lane-W33-F-amplified-fullness.md)
+
+## Surjectivity in a prescribed family of maps
+
+Robin Baidya, *Surjective and splitting capacities*, arXiv:1710.06010v2.
+The conventions on p. 4 allow right modules over a module-finite algebra
+over a commutative ring. Definition 1.1 takes local capacity using maps
+in the given global family. Theorem 1.13(1), p. 7, chooses a map in the
+same family that is surjective on a finite-dimensional basic set when
+the pointwise capacity dominates one plus the dimension of each point's
+closure. Taking the support of the target as the basic set gives global
+surjectivity. [Primary text, pp. 4–7](https://arxiv.org/pdf/1710.06010v2#page=7) ·
+[Application to prescribed tails](../docs/lane-W40-B-local-surjections.md)
