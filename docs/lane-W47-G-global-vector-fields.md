@@ -15,7 +15,9 @@ Zariski open subset of \(W\) consists of fields \(v\) satisfying
                     c_iR+v^N c_i R=R\qquad\text{for every }i.           \tag{1}
 \]
 If \(X\) is symplectic, \(W\) may consist entirely of Hamiltonian fields.
-The power and the parameter space are independent of the length of the list.
+One may take \(N=nM\), where \(M\ge1\) bounds the order of vanishing of
+members of \(E\) at geometric points after scalar extension. The power
+and the parameter space are independent of the length of the list.
 The open subset contains a \(k\)-rational field since \(k\) is infinite.
 
 *Proof.* Bound the contact of an integral curve of a variable vector
@@ -33,25 +35,36 @@ function stays nonzero in the completed regular local ring of every
 closed point, by integrality and the Krull intersection theorem.
 Noetherianity gives the bound. For \(E=0\) the assertion is vacuous.
 
-**Contact at one point.** Define \(a_1=1\),
-\(a_{i+1}=Ma_i+1\) for \(1\le i<n\), and \(N=Ma_n\).
-Fix \(0\ne c\in E\) and a geometric point \(P\) with \(c(P)=0\).
-In formal parameters at \(P\) the lowest term of \(c\) is a nonzero
-homogeneous polynomial \(f_m\) of degree \(1\le m\le M\).
-An arc of order \(N\) at \(P\) has coordinates
-\(u(t)=\sum_{b=1}^N u_b t^b\) modulo \(t^{N+1}\), with
-\(u_b\in\bar k^n\). The locus of arcs with \(c(u(t))=0\) modulo
-\(t^{N+1}\) has codimension at least \(n\) in this affine space.
-Indeed, in block \(a_i\le b\le Ma_i\) impose the equation
+**Contact at one point.** Take \(N=nM\) and fix \(0\ne c\in E\)
+and a geometric point \(P\) of its zero set.
+In formal parameters at \(P\), the lowest term of \(c\) is a nonzero
+homogeneous polynomial of degree \(1\le m\le M\). Choose the last
+coordinate axis where this polynomial is nonzero. An arc of order
+\(N\) at \(P\) has coordinates
+\(u(t)=\sum_{b=1}^N u_b t^b\) modulo \(t^{N+1}\),
+with \(u_b\in\bar k^n\). Fix the first \(n-1\) coordinate series.
+Substituting them in the Taylor polynomial of \(c\) through degree
+\(N\) leaves a polynomial \(F(t,Z)\) in the last coordinate. The
+coefficient of \(Z^m\) in \(F(0,Z)\) is nonzero.
+
+Put \(q=\lfloor N/m\rfloor\). Among series \(z(t)\in t\bar k[t]\)
+of degree at most \(N\) with \(F(t,z(t))\equiv0\pmod{t^{N+1}}\),
+there are at most \(m\) choices for the first \(q\) coefficients.
+Indeed, suppose \(m+1\) solutions \(z_0,\ldots,z_m\) have distinct
+truncations through \(q\). Divide \(F(t,Z)\) by the monic polynomial
+\(\prod_{j=0}^m(Z-z_j)\) in \(\bar k[t][Z]\). Reduction modulo \(t\)
+shows its remainder has nonzero coefficient of \(Z^m\) modulo \(t\).
+Interpolation over \(\bar k(t)\) gives that coefficient as
 \[
-                         [t^{ma_i}]c(u(t))=0.                            \tag{2}
+                   \sum_{i=0}^m
+                    \frac{F(t,z_i)}{\prod_{j\ne i}(z_i-z_j)}.           \tag{2}
 \]
-After fixing the preceding blocks this is a nonzero polynomial in the
-current block. Its homogeneous part of degree \(m\) in \(u_{a_i}\)
-is exactly \(f_m(u_{a_i})\): those \(m\) factors already use all
-\(ma_i\) powers of \(t\). Later blocks do not occur.
-Thus the dimension of every nonempty fibre drops at least one per block,
-giving the codimension by induction.
+Every difference in a denominator has order at most \(q\), so every
+term has order at least \(N+1-mq\ge1\), a contradiction.
+The fibre over the first \(n-1\) series therefore has dimension at
+most \(N-q\). The contact locus has codimension at least \(q\ge n\)
+in the full arc space at \(P\). For \(c=Z^m\) the bound \(q\) is
+attained, since precisely the first \(q\) coefficients must vanish.
 
 **Vector fields realizing the arcs.** Choose algebra generators for
 \(C\) and a finite generating set of its module of derivations.
