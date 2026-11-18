@@ -21,8 +21,9 @@ irreducible closed subsets. For every \(t\ne0\) and \(f\in R\) there are
 \[
                          1=dU+(f+Ht)V.                                 \tag{2}
 \]
-Such a nonzero coefficient divisor always exists by the
+Every regular \(d\) has a nonzero right multiple \(c=dp\) in \(C\) by the
 [coefficient argument, equation (15)](lane-W40-L-singular-selection.md).
+Condition (1) is the additional hypothesis at this anchor.
 If (1) holds for every nonzero nonunit of \(C\), substituting
 \(f=B_1d\) and \(t=ad\) proves the full affine identity at every anchor
 and every nonzero \(a\), including zero divisors. Regular means a
