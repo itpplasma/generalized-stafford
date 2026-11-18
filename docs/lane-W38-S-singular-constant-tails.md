@@ -26,27 +26,18 @@ identity in \(R\), including every singular nonzero tail. The rank-one
 element can be nilpotent. Take \(t=ad,\ f=B_0d\) for the prescribed
 inputs \(0\ne a\in R,\ B_0\in R\).
 
-Over \(Q\) the tail can be multiplied on both sides to give a fixed
-\(z\in T\) of rank \(\rho\). After clearing denominators, we use a sum
-of left multiples of \(z\) to separate the few coordinates at which a regular
-coefficient vanishes.
+We test one constant of minimum rank on a right-cofinal set of
+coefficient anchors. Its left multiples separate the few coordinates
+at which an anchor vanishes.
 
-**Integral reduction.** Right Ore gives regular \(b_i\) and elements
-\(e_i\) with \(f_i b_i=d_i e_i\). Fix a rank-\(\rho\) element \(z\in T\).
-If \(D\) is finite, \(R\) is finite and the regular anchors are units.
-Otherwise choose \(\rho\) rows over \(D\) whose restrictions to each
-column image of \(t_i b_i\) are independent. At each choice the
-forbidden rows form a finite union of proper left subspaces: restriction
-to each image is onto its dual, and the previously chosen rows span
-a space of dimension below \(\rho\). Each proper subspace has infinite
-additive index, so this union cannot cover the row space.
-[Finite coset avoidance, Lemma 3](ideal-exchange-2026-10-31.md)
-
-These rows define a surjection to \(D^\rho\) on every image. Compose
-with an isomorphism \(D^\rho\to\operatorname{im}z\) to obtain a single
-matrix \(P_0\) of rank \(\rho\). Each \(P_0 t_i b_i\) has image
-\(\operatorname{im}z\). Compose a linear section on this image with
-\(z\) to get a rank-\(\rho\) matrix \(Q_i\) with \(P_0 t_i b_i Q_i=z\).
+**Coefficient anchors.** Fix a rank-\(\rho\) element \(z\in T\).
+It suffices to prove
+\[
+                   1=cU'+H'zcV'\qquad(0\ne c\in C).                   \tag{3}
+\]
+Indeed the nonzero coefficients are regular and right cofinal by
+the following argument. The [fixed-tail theorem, (3)–(5)](lane-W38-T-fixed-tail.md)
+then gives (2) with the asserted rank bounds.
 
 Every finite subset of \(Q\) lies in a central localization of a stage
 \(R_A=\bigoplus_{g\in A}u_g B\) for some finite subgroup \(A\).
@@ -59,17 +50,6 @@ invertible on the finite right \(C\)-module \(R_A\) after passing to
 The product of its \(A\)-translates is central in \(R_A\) and is still
 a right multiple. The units act genuinely on \(C\) because the twists
 lie in \(B^\times\). [Coefficient reduction](lane-W37-L-locally-finite-degrees.md)
-
-Take one stage for all the inputs and matrices. Choose \(0\ne v\in C^A\)
-clearing \(vP_0,Q_i v\), and a common \(0\ne c_0\in C^A\) with
-\(d_i w_i=c_0\), by multiplication of central right multiples. Set
-\[
-   p=vP_0,\quad q_i=Q_i v c_0,\quad c=v^2c_0=d_i w_i v^2,
-                      \qquad p t_i b_i q_i=zc .                        \tag{3}
-\]
-An identity \(1=cU'+H'zcV'\) now gives (2) with
-\(H=H'p,\ V_i=b_i q_iV',\ U_i=w_i v^2U'-e_i q_iV'\). These products
-retain the asserted rank bounds.
 
 **Dimensions of the simple modules.** For a finite subgroup \(F\) put
 \(N=|F|\) and \(T_F=\bigoplus_{g\in F}u_g K\). Every simple right or left
@@ -98,7 +78,7 @@ there are at most \(s\) pairs of right \(Q\)-linear maps \(P_j,Q_j\) on
 \(\operatorname{End}_Q(Y)\cong M_s(D)\).
 They preserve \(Y_E\) for some finite \(E\supseteq F\): place their
 values on bases over \(k\) of the finitely many \(J^i/J^{i+1}\), viewed
-in the corresponding layers, in \(Y_E\). Those images of bases
+in the corresponding layers, in \(Y_E\). The original classes
 generate the layers as right \(S_E\)-modules, including the layer at
 \(i=0\). Hence the restricted maps are right \(L\)-linear and
 \(s\operatorname{rank}_L(a|Y_E)\ge n|E|\).
@@ -140,7 +120,7 @@ module \((wz)T_F\) contains a simple submodule. Consequently
 **Simultaneous separation.** Fix \(1=\sum_{i=1}^{l}r_i z s_i\) in
 \(R\) by simplicity, and let \(h\) be the maximum support size of the
 \(r_i\). We use \(F\) containing all these supports, those of the
-\(s_i\), and \(A\). Write \(M(x)\) for the scalar matrix of left
+\(s_i\), and the support of \(z\). Write \(M(x)\) for the scalar matrix of left
 multiplication by \(x\in T_F\) in the group units times a fixed basis of \(K\).
 For sufficiently small \(\epsilon>0\) depending only on \(l,h,s,m\)
 and the scalar field, there exist \(X_i\in T_F\) such that
@@ -211,4 +191,4 @@ Thus every \(vP_i Z\) vanishes on the surjection, so it is zero.
 The identity \(\sum_i P_i Z Q_i=1\) forces \(v=0\).
 It follows that \((x,y)\mapsto cx+H'zc y\) is surjective on
 every fibre. Its cokernel is a finite \(C\)-module and vanishes by
-Nakayama's lemma. Lift \(1\) in \(R_F\) and apply (3).
+Nakayama's lemma. Lifting \(1\) in \(R_F\) gives (3).

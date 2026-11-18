@@ -63,8 +63,8 @@ The matrix
 has rank \(r\), and every \(p t_i b_i\) has image equal to the image
 of \(z\). Indeed its factorization has the independent columns
 \(z p_j\) on the left and \(r\) independent rows on the right.
-Compose \(z\) with a section of \(p t_i b_i\) on this image to get
-a rank-\(r\) matrix \(A_i\in Q\) with \(p t_i b_i A_i=z\).
+For a section \(\sigma_i\) of \(p t_i b_i\) on this image, the
+matrix \(A_i=\sigma_i\circ z\) has rank \(r\) and \(p t_i b_i A_i=z\).
 
 The right Ore condition gives a common regular right denominator for
 all \(A_i,d_i^{-1}\). Choose a right multiple \(v\in\mathcal V\) of
@@ -82,6 +82,15 @@ including both rank bounds. Conversely take the one input
 \((d,f,t)=(v,0,zv)\) in (2). For the final assertion specialize (2)
 at \(t=ad,\ f=Bd\), and specialize the unrestricted identity at
 \(d=v,\ a=z,\ B=0\). \(\square\)
+
+**Bad anchors.** If (1) fails at \(v\), it fails at every regular
+\(w=vb\), since a solution at \(w\) would give
+\(1=v(bU)+Xzv(bV)\). If the unrestricted identity fails, any finite
+list of prescribed rank-one elements therefore has a common regular
+anchor at which they all fail: take a common regular right multiple
+of their individual bad anchors. In a domain take \(z=1\). A bad
+anchor for (1) then fails at every nonzero tail at zero offset, since
+\(Ha\) is an allowed left multiplier of \(v\).
 
 **Transfer along a finite extension.** Let \(S\subseteq R\) be a
 unital semiprime right Goldie subring, with classical quotient
