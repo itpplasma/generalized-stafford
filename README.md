@@ -151,6 +151,8 @@ subdomain whose distinguished element commutes with a noncentral
 conjugate of a homogeneous element in a commutative skew Laurent
 fraction presentation. [Fraction tests](docs/lane-W36-Q-division-specializations.md) · [Quaternion example](docs/lane-W33-D-domain-fullness.md#a-polynomial-example-over-the-rational-quaternions) · [Positive-characteristic construction](docs/lane-W33-P-polynomial-fullness.md)
 
+In the fraction field of a prospective simple right Ore subdomain of either construction at prime matrix sizes, no nonconstant prime-field rational function of the divisor is the sum of a coefficient and one element inducing a nontrivial shift on its commutative coefficient field. A simple Noetherian domain with four units passes the earlier tests in every commutative skew Laurent presentation and fails this one. [Obstruction](docs/lane-W55-F-centralizer-translates.md) · [Comparison](docs/lane-W55-C-mixed-shift-centralizer.md)
+
 Every simple right Noetherian quotient of a nonprincipal ultraproduct
 indexed by the positive integers is simple Artinian. In such a quotient
 every regular element is invertible. [Quotient theorem](docs/lane-W33-Q-simple-quotients.md)

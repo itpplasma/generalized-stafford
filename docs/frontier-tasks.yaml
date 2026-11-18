@@ -3989,3 +3989,87 @@ tasks:
     mechanism: Record the right Goldie theorem and its ordinary-derivation limitation against the same affine equation.
     accept: Staged-tree state and exact checks with the relevant earlier controls.
     outcome: The double slice settles all ranks. A different input is needed in the remaining simple right Noetherian rings.
+  - id: W55-F
+    lane: W55-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W55-F-centralizer-translates.md
+    inputs: [lane-W36-Q-division-specializations.md, lane-W42-F-three-powers.md, lane-W46-C-generic-centralizer.md]
+    allowed_files: [docs/lane-W55-F-centralizer-translates.md, research/lane_W55_check.py]
+    mechanism: Force a central coefficient by a cyclic determinant after a ramified specialization, then exclude the remaining normalizer at an unramified point.
+    accept: Handle the two candidate families and every prime-field rational function.
+    outcome: FA-36 excludes a noncentral coefficient plus one shift even at inseparable rational functions.
+  - id: W55-F-R
+    lane: W55-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W55-F-centralizer-translates.md
+    inputs: [lane-W36-Q-division-specializations.md]
+    allowed_files: []
+    mechanism: Audit simultaneous word specializations, Newton lifting, prime-degree fields and cyclic determinants.
+    accept: Independent exact determinant and path test with all signs.
+    outcome: PASS at ce66ace and at 41b9211 after reader edits.
+  - id: W55-C
+    lane: W55-C
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W55-C-mixed-shift-centralizer.md
+    inputs: [lane-W35-U-central-units.md, lane-W45-F-fractional-inputs.md, lane-W55-V-skew-field-valuations.md]
+    allowed_files: [docs/lane-W55-C-mixed-shift-centralizer.md]
+    mechanism: Compare the first nonscalar skew Laurent coefficients and the commutator at degree zero.
+    accept: Test all centralizer hypotheses at the same regular nonunit in a simple right Noetherian ring.
+    outcome: FA-37 gives a positive affine example passing the earlier tests in every commutative Laurent presentation.
+  - id: W55-C-R
+    lane: W55-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W55-C-mixed-shift-centralizer.md
+    inputs: [lane-W55-V-skew-field-valuations.md]
+    allowed_files: []
+    mechanism: Check sidedness, signed powers, characteristic two, and the coefficient-ratio quantifier across presentations.
+    accept: Independent proofs and exact skew-field arithmetic.
+    outcome: PASS for the centralizer theorem at a9f7d71 and the all-presentations argument at 41b9211 using the audited valuation corollary.
+  - id: W55-V
+    lane: W55-V
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W55-V-skew-field-valuations.md
+    inputs: []
+    allowed_files: [docs/lane-W55-V-skew-field-valuations.md]
+    mechanism: Carry a bounded codimension in a polynomial window to a finite-dimensional space of leading coefficients.
+    accept: Recover every coefficient presentation from one valuation and identify the transcendence threshold.
+    outcome: The coefficient difference field is intrinsic up to inverting its automorphism under the stated hypotheses.
+  - id: W55-V-R
+    lane: W55-V
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W55-V-skew-field-valuations.md
+    inputs: []
+    allowed_files: []
+    mechanism: Check residue codimensions, fractional order, the finite base argument and the one-variable boundary.
+    accept: Independent valuation proof and signed multiplication checks.
+    outcome: PASS at 989821c and at 5742309 for the sharpening and its sharpness example.
+  - id: W55-I
+    lane: W55-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W55-F-centralizer-translates.md, lane-W55-C-mixed-shift-centralizer.md, lane-W55-V-skew-field-valuations.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Distinguish the new two-stage exclusion from the older tests using one common positive example.
+    accept: Run the state and exact algebra checks and archive the plan.
+    outcome: Mixed divisors with a single shift cannot realize either three-term candidate. General subdomains remain open.
