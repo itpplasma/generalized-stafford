@@ -570,3 +570,43 @@ nodes:
     depends_on: []
     additional_inputs: [Affine identity for faithful field crossed products]
     not_a_counterexample_to: unrestricted-S
+  - id: division-coefficient-central-selection
+    kind: supported-scope
+    statement: For an amenable crossed product of any division ring with faithful centre action, one central coefficient H simultaneously generates the stated right ideals for a finite list of left regular anchors and nonzero tails.
+    source: lane-W31-D-division-coefficients.md
+    location: Theorem 1 and Lemmas 2–3
+    depends_on: []
+    additional_inputs: [Finite support construction for an amenable group]
+    not_a_dependency_of: unrestricted-S
+  - id: division-coefficient-outer-selection
+    kind: supported-scope
+    statement: For an amenable crossed product with faithful outer action over an infinite coefficient centre, one division-ring coefficient H works for every finite list, including repeated restrictions of row automorphisms to the centre.
+    source: lane-W31-O-outer-automorphisms.md
+    location: Theorem 1 and Lemmas 2–3
+    depends_on: [division-coefficient-central-selection]
+    dependency_scope: Field embedding lemma and finite support construction
+    not_a_dependency_of: unrestricted-S
+  - id: valued-division-coefficient-selection
+    kind: supported-scope
+    statement: A nontrivial real valuation on the coefficient division ring in positive characteristic gives a simultaneous H for an amenable group with faithful outer action, including when the coefficient centre is finite.
+    source: lane-W31-V-valued-division-rings.md
+    location: Theorem 1 and Lemmas 2–3
+    depends_on: [division-coefficient-central-selection, division-coefficient-outer-selection]
+    dependency_scope: Finite support construction and independence of outer automorphisms over the original division ring
+    not_a_dependency_of: unrestricted-S
+  - id: locally-finite-kernel-corner
+    kind: supported-scope
+    statement: A simple right Noetherian D*G satisfies G3 when the kernel on the coefficient centre is locally finite, or the coefficient centre is infinite and the outer kernel is locally finite.
+    source: lane-W31-K-locally-finite-kernels.md
+    location: Theorem
+    depends_on: [finite-kernel-corner, division-coefficient-central-selection, division-coefficient-outer-selection]
+    dependency_scope: Homogeneous corner units and full-corner ascent use semisimple Artinianity of the kernel algebra
+    not_a_dependency_of: unrestricted-S
+  - id: unbounded-right-factor-at-fixed-inputs
+    kind: proved-method-obstruction
+    statement: At zero offset in each simple right Noetherian ring satisfying G3, every finite-dimensional right-factor space misses some successful multiplier at every nonzero critical quotient and tail. In the Nagata quotient at x with d=t=x and H=z₁^m the minimum right-factor order is m−1.
+    source: lane-W31-I-right-factor-windows.md
+    location: Propositions 1–3
+    depends_on: []
+    additional_inputs: [Additive rank selection, module form of G3 for Proposition 2, Nagata quotient for Proposition 3]
+    not_a_counterexample_to: unrestricted-S

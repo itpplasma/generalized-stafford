@@ -51,8 +51,8 @@ outer-trivial degree can be corrected to commute with \(\Delta\).
 Extending it by the matrix units of the simple block gives a nonzero
 element of the same coset degree commuting with \(D\). Each nonzero
 homogeneous coefficient must then implement an inner action, hence
-its degree lies in \(J\). The corner outer action is faithful and its
-centre contains the infinite field \(Ke\). These arguments use only
+its degree lies in \(J\). The corner outer action is faithful, and
+\(Z(\Delta)\) contains the infinite field \(Ke\). These arguments use only
 the finite matrix size of a simple Artinian block. Each element of
 \(D*G\) has finite support even for an infinite \(J\).
 [Matrix-unit calculation (7)](lane-W31-O-outer-automorphisms.md)

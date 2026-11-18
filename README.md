@@ -72,6 +72,19 @@ at \(1\). Every nonzero \(d,t\) and arbitrary \(f\) admit
 torsion modules and two-generated right ideals.
 [Construction](docs/lane-W30-T-shifted-blocks.md) · [Finite-centre proof](docs/lane-W30-F-trace-operators.md)
 
+**One coefficient for several right ideals.** In an amenable crossed
+product of a division ring \(D\) by a group acting faithfully on its
+centre, a single central coefficient \(H\) gives \(dR+(f+Ht)R=R\)
+for any finite list of left regular \(d\), nonzero \(t\) and arbitrary
+\(f\). For an action faithful modulo inner automorphisms, \(H\in D\)
+suffices if the centre of \(D\) is infinite or if \(D\) has positive
+characteristic and a nontrivial real valuation. A simple Noetherian
+example with finite centre has a \(1\)-critical quotient at which
+every central \(H\) fails and one noncentral coefficient succeeds.
+In the simple right Noetherian case, locally finite kernels on the
+coefficient centre also give the affine identity by passing to a corner.
+[Central selection](docs/lane-W31-D-division-coefficients.md) · [Outer actions](docs/lane-W31-O-outer-automorphisms.md) · [Valued example](docs/lane-W31-V-valued-division-rings.md) · [Locally finite kernels](docs/lane-W31-K-locally-finite-kernels.md)
+
 **Exclusion of the Frobenius counterexample.** For each \(h\ge1\), the
 covering domain over an algebraically closed field of characteristic
 \(p\) contains no simple right Ore subring containing \(u^h-z\).

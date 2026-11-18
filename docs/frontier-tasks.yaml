@@ -2088,3 +2088,133 @@ tasks:
     allowed_files: []
     accept: Check the obstruction to the kernel hypothesis and the exact scope of the existing positive theorem on the same ring.
     outcome: PASS. The finite-level normalized traces agree and the right actions are inverse Frobenius on the respective towers. The quotient is 1-critical and its simple image has infinite kernel over F₅. DI-55 concerns the proof method.
+  - id: W31-D-central-coefficients
+    lane: W31-D
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Bound a polynomial kernel vector over a division ring to preserve ranks after substituting distinct Frobenius powers for row variables.
+    inputs: [centrally-finite-division-mixing-2026-11-01.md, multiaffine-crossed-products-2026-10-31.md, lane-W24-D-finite-kernel.md]
+    allowed_files: [docs/lane-W31-D-division-coefficients.md, research/lane_W31_D_check.py]
+    accept: Produce one integral H for every finite list, with no bound on the central degree of D.
+    outcome: PR-78. One H in Z(D) works for faithful centre action, and corner ascent gives G3 at finite kernel.
+  - id: W31-D-R
+    lane: W31-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W31-D-division-coefficients.md
+    packet_id: P-S
+    mechanism: Reconstruct the embedding, row and specialization arguments at 5e415f2.
+    inputs: [lane-W31-D-division-coefficients.md, lane-W24-D-finite-kernel.md]
+    allowed_files: []
+    accept: Check the right polynomial relation, augmented rank upper bound, simultaneous choice, amenability source and reconstruction.
+    outcome: PASS. Exact quaternion and positive-characteristic checks retained the predicted ranks, right kernel degrees and signed derivative. The finite-kernel ascent gives individual ring-valued witnesses.
+  - id: W31-O-outer-actions
+    lane: W31-O
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Perturb finite coefficient lists in noncentral directions and use independence modulo inner automorphisms on kernel relations.
+    inputs: [lane-W31-D-division-coefficients.md, lane-W24-D-finite-kernel.md]
+    allowed_files: [docs/lane-W31-O-outer-automorphisms.md, research/lane_W31_D_check.py]
+    accept: Include automorphisms inducing the same centre map, simultaneous triples, and the corner outer kernel.
+    outcome: PR-79. An infinite coefficient centre and faithful outer action suffice. Finite outer kernels give G3 in simple right Noetherian rings. A noncentral coefficient is necessary in the shift example.
+  - id: W31-O-R
+    lane: W31-O
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W31-O-outer-automorphisms.md
+    packet_id: P-S
+    mechanism: Audit all weight levels, restriction ranks, kernel lifts and the homogeneous matrix-unit construction at c91e06d.
+    inputs: [lane-W31-O-outer-automorphisms.md, lane-W31-D-division-coefficients.md]
+    allowed_files: []
+    accept: Verify outside factors are fixed before varying the direction and the specialized choice remains integral in every system.
+    outcome: PASS. Exact matrix-unit and characteristic-five right certificates check. The scope after ascent is one affine identity per triple.
+  - id: W31-V-valued-actions
+    lane: W31-V
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: At an actual rank maximizer extract a first-order term whose valuation would have to grow at twice its rate.
+    inputs: [lane-W31-O-outer-automorphisms.md, lane-W31-D-division-coefficients.md]
+    allowed_files: [docs/lane-W31-V-valued-division-rings.md, research/lane_W31_D_check.py]
+    accept: Treat finite centre, non-invariant valuations, finite lists and a critical quotient in an explicit ring.
+    outcome: PR-80. A nontrivial real valuation suffices in positive characteristic with faithful outer action. The example has finite coefficient centre, a moved valuation and a 1-critical quotient.
+  - id: W31-V-R
+    lane: W31-V
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W31-V-valued-division-rings.md
+    packet_id: P-S
+    mechanism: Audit the common positive parameter, perturbation order and coefficient independence at f66ab33.
+    inputs: [lane-W31-V-valued-division-rings.md, lane-W31-O-outer-automorphisms.md]
+    allowed_files: []
+    accept: Verify every restricted pivot comparison and the signed critical example without assuming completeness or invariant valuation.
+    outcome: PASS. Exact skew polynomials exhibit the quadratic error with the prescribed factor order. The three valuation branches, finite maximum and critical quotient check.
+  - id: W31-I-right-factors
+    lane: W31-I
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Test specialization of a bounded right certificate as H varies in an arbitrary critical quotient including the ungraded Nagata example.
+    inputs: [lane-W28-S-coefficient-windows.md, lane-W25-T-differential-jets.md, additive-rank-source-selection-2026-10-31.md]
+    allowed_files: [docs/lane-W31-I-right-factor-windows.md, research/lane_W31_D_check.py]
+    accept: Identify the exact fixed-window obstruction on successful multipliers at fixed inputs or prove the general transfer.
+    outcome: DI-56. An affine line with fixed quotient image can lose all certificates in a fixed space. Where G3 holds the exception to avoiding that space on a successful multiplier is exact. The Nagata right factors have sharp order m−1.
+  - id: W31-I-R
+    lane: W31-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W31-I-right-factor-windows.md
+    packet_id: P-S
+    mechanism: Check the singular-tail criterion, prescribed semisimple lifts, orders and ring coverage at 8dfbbe8.
+    inputs: [lane-W31-I-right-factor-windows.md, lane-W31-D-division-coefficients.md, lane-W31-O-outer-automorphisms.md, lane-W31-V-valued-division-rings.md]
+    allowed_files: []
+    accept: Verify the exact obstruction at fixed inputs and identify the earliest missing inference to P-S.
+    outcome: PASS. Normal ordering verifies the signs and sharp orders. The Nagata domain is not additively spanned by units. The unrestricted lifting argument still requires a generator of the joint kernel.
+  - id: W31-K-locally-finite
+    lane: W31-K
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Contract ascending chains to the kernel algebra and invert its regular elements inside finite support subgroups.
+    inputs: [lane-W31-D-division-coefficients.md, lane-W31-O-outer-automorphisms.md, lane-W24-D-finite-kernel.md]
+    allowed_files: [docs/lane-W31-K-locally-finite-kernels.md, research/lane_W31_D_check.py]
+    accept: Prove semisimple Artinianity, both corner actions and an infinite kernel with matrix coefficient algebra.
+    outcome: PR-81. Locally finite kernels replace finite kernels on the centre, or on the outer action for infinite coefficient centre.
+  - id: W31-K-R
+    lane: W31-K
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W31-K-locally-finite-kernels.md
+    packet_id: P-S
+    mechanism: Reconstruct the semisimple kernel algebra and the outer stabilizer at 3945a2d, including the infinite grading example.
+    inputs: [lane-W31-K-locally-finite-kernels.md, lane-W31-O-outer-automorphisms.md, lane-W24-D-finite-kernel.md]
+    allowed_files: []
+    accept: Verify radical extension, right Goldie hypotheses, homogeneous coefficient order and the precise coefficient centre in the corner.
+    outcome: REPAIR applied. Ke lies in the centre of the corner coefficient division ring. The grading group can move it. Both locally finite kernel implications and the infinite matrix example pass.
