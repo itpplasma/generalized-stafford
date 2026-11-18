@@ -2,8 +2,8 @@ schema_version: 1
 title: Generalized Stafford ladder and unrestricted frontier
 date: '2026-11-18'
 status_authority: ../PLAN.md
-baseline: 9bb4808b6806ab256455f1aa6658b2a857d8edf7
-previous_baseline: 4ff26d69f3a905b0524aabf18900a124a72031b4
+baseline: e26c480a4e11dbfbbc224c6f83a1c1578bc1e3ec
+previous_baseline: 9bb4808b6806ab256455f1aa6658b2a857d8edf7
 task_record: frontier-tasks.yaml
 idea_ledger: idea-ledger.md
 terminal_claim: unrestricted-S
@@ -896,4 +896,29 @@ nodes:
     location: Equations (1)–(5) and Units
     depends_on: [generic-divisor-coefficient-recovery, ore-fraction-intersection]
     dependency_scope: Uses the row-separation theorem and the rank-two first variation. Simplicity supplies a uniform positive lower rank fraction for each denominator.
+    not_a_counterexample_to: unrestricted-S
+  - id: generalized-weyl-generation
+    kind: supported-scope
+    statement: Simple right Noetherian rank-one generalized Weyl algebras satisfy the full affine identity for finite lists, with rank-at-most-one common multiplier and second cofactors, when every essential right ideal of the coefficient ring contains a nonzero two-sided ideal.
+    source: lane-W45-G-generalized-weyl.md
+    location: Theorem and equations (1)–(7)
+    depends_on: [strongly-graded-generation, finite-list-rank-one-test]
+    dependency_scope: Laurent degree control is used in both directions. The height calculation in the original ring retains the first power after the second correction.
+    not_a_dependency_of: unrestricted-S
+  - id: rectangular-order-transfer
+    kind: proved-conditional
+    statement: G3 of a simple right Noetherian order A gives integral witnesses for fractional data and transfers to a simple right Noetherian S containing a nonzero rectangular product set pAq when the reverse products qSp belong to the quotient ring of A.
+    source: lane-W45-F-fractional-inputs.md
+    location: Fractional data and Transfer through rectangular matrices
+    depends_on: [finite-list-rank-one-test, goldie-ore]
+    additional_inputs: [Morita invariance of G3 in part 4 of the corner transfer theorem]
+    dependency_scope: The construction produces an intermediate order Morita equivalent to S. Existence of a positive comparison order for each target is open.
+    not_a_dependency_of: unrestricted-S
+  - id: fraction-detection-threshold
+    kind: proved-method-obstruction
+    statement: For a simple right Noetherian subdomain in a division ring, factorization of some identity of size j through fewer than 2j copies of an element with coefficients in the subdomain detects precisely the nonzero fractions.
+    source: lane-W45-F-fractional-inputs.md
+    location: Detection of the fraction division ring and Nested domains with four units
+    depends_on: [generic-divisor-coefficient-recovery, amplified-fullness-obstruction]
+    dependency_scope: The formula uses only coefficient extraction and amplified fullness. The generalized Weyl theorem gives affine generation in the nested example.
     not_a_counterexample_to: unrestricted-S

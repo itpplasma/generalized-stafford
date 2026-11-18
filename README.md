@@ -47,6 +47,10 @@ The object matters: Stafford (1978) proved **at most two generators for Weyl rig
 
 ## Main theorem packages
 
+**Simple rank-one generalized Weyl algebras.** The full affine identity holds for all such algebras over a commutative coefficient ring, and also for noncommutative coefficients when every essential right ideal contains a nonzero two-sided ideal. The algebra is assumed right Noetherian. One multiplier works for any prescribed finite list, including nonzero tails that are zero divisors. Every finitely generated Goldie-torsion right module is cyclic and every right ideal has at most two generators. [Theorem and proof](docs/lane-W45-G-generalized-weyl.md)
+
+**Transfer between orders.** If a simple right Noetherian ring satisfies the identity, all finite lists in its classical quotient ring admit integral witnesses, provided the anchors are invertible and the tails nonzero. This transfers the identity to overorders and, by a pair of rectangular matrices, to simple right Noetherian rings of different matrix sizes. [Transfer theorem and four-unit example](docs/lane-W45-F-fractional-inputs.md)
+
 **Generation from finite central stages.** Let \(R\) be a nonzero simple
 right Noetherian ring. At every regular nonunit
 \(d\in R\), suppose there is a cofinal family of unital subrings \(A\subseteq R\)

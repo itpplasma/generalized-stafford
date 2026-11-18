@@ -3437,3 +3437,63 @@ tasks:
     mechanism: Reconcile the witness construction, divisor-coordinate estimates and right fraction exclusions at their respective scopes.
     accept: Two scoped proof audits, independent arithmetic controls and consistent frontier records.
     outcome: The resulting restrictions apply to any candidate in the three-power stage orders. Candidate existence and unrestricted G3 remain open.
+  - id: W45-G
+    lane: W45-G
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W45-G-generalized-weyl.md
+    inputs: [lane-W35-Z-strong-grading.md, lane-W34-S-simultaneous-inputs.md]
+    allowed_files: [docs/lane-W45-G-generalized-weyl.md, research/lane_W45_check.py]
+    mechanism: Clear right cofactors in two opposite Laurent rings and preserve the first power by its height in the final quotient.
+    accept: An integral identity for all inputs in simple rank-one generalized Weyl algebras under explicit coefficient hypotheses.
+    outcome: PR-94 gives G3, cyclic Goldie-torsion modules and two-generated right ideals.
+  - id: W45-G-R
+    lane: W45-G
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W45-G-generalized-weyl.md
+    inputs: [lane-W35-Z-strong-grading.md, lane-W34-S-simultaneous-inputs.md]
+    allowed_files: []
+    mechanism: Audit both Laurent embeddings, twisted right string modules, the exact height increase, degree inequalities and singular tails.
+    accept: Frozen proof and reader audit with independent controls on the signs and multiplication order.
+    outcome: PASS at c831b61. A noncommutative three-position string and a simultaneous matrix Weyl identity checked the endpoints and singular tails.
+  - id: W45-F
+    lane: W45-F
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W45-F-fractional-inputs.md
+    inputs: [lane-W44-C-generic-anchor-witnesses.md, lane-W33-F-amplified-fullness.md, lane-W45-G-generalized-weyl.md, lane-W35-U-central-units.md, corner-transfer-torsion-absorption-2026-10-31.md, lane-W34-S-simultaneous-inputs.md]
+    allowed_files: [docs/lane-W45-F-fractional-inputs.md, research/lane_W45_check.py]
+    mechanism: Compare fractional inputs with integral witnesses, then use both products of a rectangular pair to construct a Morita equivalence.
+    accept: A transfer theorem and an exact test distinguishing fractional recovery from integral membership.
+    outcome: PR-95 and DI-64. A single rectangular pair transfers G3, and strictly nested affine-positive domains with four units pass identical fraction-membership tests.
+  - id: W45-F-R
+    lane: W45-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W45-F-fractional-inputs.md
+    inputs: [lane-W45-G-generalized-weyl.md, lane-W44-C-generic-anchor-witnesses.md, corner-transfer-torsion-absorption-2026-10-31.md]
+    allowed_files: []
+    mechanism: Check the conditional on the source, both matrix sizes, sided denominators, the projective generator, fraction threshold, and simplicity and units of the example.
+    accept: Exact controls for the rectangular identity decompositions and a scope verdict at a frozen proof.
+    outcome: PASS at 9576f25 after clarifying the two matrix identities and the domain specialization. Rank-one quaternion matrices with both direct products zero gave both identity decompositions.
+  - id: W45-I
+    lane: W45-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W45-G-generalized-weyl.md, lane-W45-F-fractional-inputs.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Integrate the direct generalized Weyl theorem and the independent order transfer at their proved scopes.
+    accept: Scoped proof and reader audits, exact controls and consistent research records.
+    outcome: The unrestricted case still requires a generator at arbitrary critical quotients or coverage by independently positive orders admitting the two rectangular inclusions.
