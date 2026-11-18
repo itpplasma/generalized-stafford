@@ -4992,3 +4992,269 @@ tasks:
     accept: Frozen proof-audits, exact identity checks, state consistency and a non-forced expected-head update.
     outcome: PR-134, DI-80 and DI-81 recorded; stale BD-7 status reconciled with the existing FA-26 counterexample. G1--G3 remain open.
     source_baseline: 7d424f210c6827ac3f986869024ce9bfbed9a9ff
+  - id: W62-P
+    lane: W62-P
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W62-P-one-simple-direction.md
+    inputs:
+    - lane-W59-A-uniform-directions.md
+    allowed_files:
+    - docs/lane-W62-P-one-simple-direction.md
+    mechanism: Compact leading ideals and leading relations at infinity
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: One simple direction in a faithful commutative lattice crossed product gives an integral common multiplier at all divisors.
+  - id: W62-P-R
+    lane: W62-P
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W62-P-one-simple-direction.md
+    inputs:
+    - lane-W59-A-uniform-directions.md
+    allowed_files: []
+    mechanism: Compact leading ideals and leading relations at infinity
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: PASS at fa7b373.
+  - id: W62-M
+    lane: W62-M
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W62-M-matrix-coefficient-selection.md
+    inputs:
+    - lane-W31-D-division-coefficients.md
+    allowed_files:
+    - docs/lane-W62-M-matrix-coefficient-selection.md
+    mechanism: Independent degree blocks and Frobenius specialization
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: A single integral coefficient matrix gives simultaneous generation at all nonzero tails in faithful generic lattice matrix rings over division coefficients.
+  - id: W62-M-R
+    lane: W62-M
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W62-M-matrix-coefficient-selection.md
+    inputs:
+    - lane-W31-D-division-coefficients.md
+    allowed_files: []
+    mechanism: Independent degree blocks and Frobenius specialization
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: PASS at 1caf1de.
+  - id: W62-S
+    lane: W62-S
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W62-S-strong-lattice-orders.md
+    inputs:
+    - lane-W62-P-one-simple-direction.md
+    - lane-W62-M-matrix-coefficient-selection.md
+    - lane-W38-T-fixed-tail.md
+    allowed_files:
+    - docs/lane-W62-S-strong-lattice-orders.md
+    mechanism: Generic homogeneous units and integral rank-one tail
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: With one simple coefficient direction the integral strong grading gives simultaneous generation even for singular tails and nonsplit generic division coefficients.
+  - id: W62-S-R
+    lane: W62-S
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W62-S-strong-lattice-orders.md
+    inputs:
+    - lane-W62-P-one-simple-direction.md
+    - lane-W62-M-matrix-coefficient-selection.md
+    - lane-W38-T-fixed-tail.md
+    allowed_files: []
+    mechanism: Generic homogeneous units and integral rank-one tail
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: PASS at 54a9ad6.
+  - id: W62-F
+    lane: W62-F
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W62-F-lattice-flag.md
+    inputs:
+    - lane-W62-S-strong-lattice-orders.md
+    - lane-W62-M-matrix-coefficient-selection.md
+    - lane-W62-P-one-simple-direction.md
+    allowed_files:
+    - docs/lane-W62-F-lattice-flag.md
+    - research/lane_W62_check.py
+    mechanism: Relative induction and dense prime orbits
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: For any faithful finite-rank lattice grading under the stated generic simple Artinian hypotheses the corrected right ideals contain nonzero two-sided ideals simultaneously. In a simple ring they equal the ring.
+  - id: W62-F-R
+    lane: W62-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W62-F-lattice-flag.md
+    inputs:
+    - lane-W62-S-strong-lattice-orders.md
+    - lane-W62-M-matrix-coefficient-selection.md
+    - lane-W62-P-one-simple-direction.md
+    allowed_files: []
+    mechanism: Relative induction and dense prime orbits
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: PASS at f565d0e.
+  - id: W62-K
+    lane: W62-K
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W62-K-commutative-neutral.md
+    inputs:
+    - lane-W62-F-lattice-flag.md
+    - lane-W38-T-fixed-tail.md
+    allowed_files:
+    - docs/lane-W62-K-commutative-neutral.md
+    mechanism: Maximal isotropic enlargement and finite-index right cofinality
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: Every simple strong lattice grading over a commutative Noetherian neutral ring or its Morita equivalent satisfies the full finite-list affine identity.
+  - id: W62-K-R
+    lane: W62-K
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W62-K-commutative-neutral.md
+    inputs:
+    - lane-W62-F-lattice-flag.md
+    - lane-W38-T-fixed-tail.md
+    allowed_files: []
+    mechanism: Maximal isotropic enlargement and finite-index right cofinality
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: PASS at 300f80f.
+  - id: W62-A
+    lane: W62-A
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W62-A-finite-central-neutral.md
+    inputs:
+    - lane-W62-F-lattice-flag.md
+    - lane-W62-K-commutative-neutral.md
+    allowed_files:
+    - docs/lane-W62-A-finite-central-neutral.md
+    mechanism: Centralizer lines and trace dual basis
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: All simple strongly graded rings over finitely generated abelian groups satisfy the full finite-list identity when degree zero is module-finite over its Noetherian centre.
+  - id: W62-A-R
+    lane: W62-A
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W62-A-finite-central-neutral.md
+    inputs:
+    - lane-W62-F-lattice-flag.md
+    - lane-W62-K-commutative-neutral.md
+    allowed_files: []
+    mechanism: Centralizer lines and trace dual basis
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: PASS at 9d9405b.
+  - id: W62-O
+    lane: W62-O
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W62-O-division-subring-obstruction.md
+    inputs:
+    - lane-W62-K-commutative-neutral.md
+    - lane-W38-T-fixed-tail.md
+    allowed_files:
+    - docs/lane-W62-O-division-subring-obstruction.md
+    mechanism: Diagonal nonunit and generation by two fields
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: A simple Noetherian localization of a quantum torus has G3 and excludes every nontrivial lattice grading and every nonnegative filtration with commutative associated graded domain.
+  - id: W62-O-R
+    lane: W62-O
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W62-O-division-subring-obstruction.md
+    inputs:
+    - lane-W62-K-commutative-neutral.md
+    - lane-W38-T-fixed-tail.md
+    allowed_files: []
+    mechanism: Diagonal nonunit and generation by two fields
+    accept: Check the hypotheses, right multiplication order, integral witnesses and boundary.
+    outcome: PASS at 0a30a78.
+  - id: W62-W
+    lane: W62-W
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W62-W-weyl-suborders.md
+    inputs: [lane-W62-A-finite-central-neutral.md, lane-W45-F-fractional-inputs.md]
+    allowed_files: [docs/lane-W62-W-weyl-suborders.md, research/lane_W62_check.py]
+    mechanism: Restrict degree growth in a scalar sandwich and coefficient translations in the Weyl division ring.
+    accept: Prove that every eligible simple source in every common division overring is scalar.
+    outcome: The scalar domain order route fails at the rational first Weyl algebra, where the target theorem holds.
+  - id: W62-W-R
+    lane: W62-W
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W62-W-weyl-suborders.md
+    inputs: [lane-W45-F-fractional-inputs.md, lane-W38-T-fixed-tail.md]
+    allowed_files: []
+    mechanism: Check Bernstein fraction symbols, discrete degrees, orbit differences, freeness and the scalar transfer corollary.
+    accept: Verify all hypotheses and right product orders at the frozen revision.
+    outcome: PASS at 307b17b, including the Euler grading and its simple Laurent localization.
+  - id: W62-U
+    lane: W62-U
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs:
+    - lane-W62-A-finite-central-neutral.md
+    - lane-W62-K-commutative-neutral.md
+    - lane-W62-F-lattice-flag.md
+    - lane-W62-O-division-subring-obstruction.md
+    allowed_files: []
+    mechanism: Test direct coverage and order transfer at a ring outside all nontrivial lattice gradings.
+    accept: Validate the scope against the unrestricted packet and retain the first missing inference.
+    outcome: Direct coverage fails in a positive nondivision domain. The universal prescribed rank-one cofinal test remains open.
+  - id: W62-I
+    lane: W62-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs:
+    - lane-W62-A-finite-central-neutral.md
+    - lane-W62-K-commutative-neutral.md
+    - lane-W62-F-lattice-flag.md
+    - lane-W62-O-division-subring-obstruction.md
+    - lane-W62-W-weyl-suborders.md
+    allowed_files:
+    - PLAN.md
+    - README.md
+    - docs/idea-ledger.md
+    - docs/frontier-graph.yaml
+    - docs/frontier-tasks.yaml
+    mechanism: Combine the faithful flag, finite central reduction and ungraded positive control.
+    accept: Validate the scope against the unrestricted packet and retain the first missing inference.
+    outcome: The finitely generated abelian grading theorem and both transfer boundaries are proved. The universal critical-source and cofinal-anchor problems remain open.

@@ -1323,3 +1323,66 @@ nodes:
     location: Sections 1 to 3
     depends_on: []
     not_a_counterexample_to: unrestricted-S
+  - id: one-simple-lattice-direction
+    kind: proved-positive
+    statement: One simple direction in a faithful commutative lattice crossed product gives an integral common multiplier at all divisors.
+    source: lane-W62-P-one-simple-direction.md
+    location: Compact leading ideals and leading relations at infinity
+    depends_on:
+    - uniform-laurent-arcs
+  - id: matrix-parameters-at-singular-tails
+    kind: proved-positive
+    statement: A single integral coefficient matrix gives simultaneous generation at all nonzero tails in faithful generic lattice matrix rings over division coefficients.
+    source: lane-W62-M-matrix-coefficient-selection.md
+    location: Independent degree blocks and Frobenius specialization
+    depends_on: []
+  - id: generic-matrix-lattice-order
+    kind: proved-positive
+    statement: With one simple coefficient direction the integral strong grading gives simultaneous generation even for singular tails and nonsplit generic division coefficients.
+    source: lane-W62-S-strong-lattice-orders.md
+    location: Generic homogeneous units and integral rank-one tail
+    depends_on:
+    - one-simple-lattice-direction
+    - matrix-parameters-at-singular-tails
+    - prescribed-tail-transfer
+  - id: faithful-lattice-flag
+    kind: proved-positive
+    statement: For any faithful finite-rank lattice grading under the stated generic simple Artinian hypotheses the corrected right ideals contain nonzero two-sided ideals simultaneously. In a simple ring they equal the ring.
+    source: lane-W62-F-lattice-flag.md
+    location: Relative induction and dense prime orbits
+    depends_on:
+    - one-simple-lattice-direction
+    - generic-matrix-lattice-order
+    - matrix-parameters-at-singular-tails
+    - prescribed-tail-transfer
+  - id: isotropic-coefficient-enlargement
+    kind: proved-positive
+    statement: Every simple strong lattice grading over a commutative Noetherian neutral ring or its Morita equivalent satisfies the full finite-list affine identity.
+    source: lane-W62-K-commutative-neutral.md
+    location: Maximal isotropic enlargement and finite-index right cofinality
+    depends_on:
+    - faithful-lattice-flag
+    - prescribed-tail-transfer
+  - id: finite-central-abelian-grading
+    kind: proved-positive
+    statement: All simple strongly graded rings over finitely generated abelian groups satisfy the full finite-list identity when degree zero is module-finite over its Noetherian centre.
+    source: lane-W62-A-finite-central-neutral.md
+    location: Centralizer lines and trace dual basis
+    depends_on:
+    - faithful-lattice-flag
+    - isotropic-coefficient-enlargement
+    - prescribed-tail-transfer
+  - id: division-subrings-exclude-direct-gradings
+    kind: proved-method-obstruction
+    statement: A simple Noetherian localization of a quantum torus has G3 and excludes every nontrivial lattice grading and every nonnegative filtration with commutative associated graded domain.
+    source: lane-W62-O-division-subring-obstruction.md
+    location: Diagonal nonunit and generation by two fields
+    depends_on:
+    - isotropic-coefficient-enlargement
+    - prescribed-tail-transfer
+  - id: weyl-excludes-graded-domain-orders
+    kind: proved-method-obstruction
+    statement: A nonzero scalar sandwich from a finite-central strongly graded simple domain into the rational first Weyl algebra forces the source to be rational scalars.
+    source: lane-W62-W-weyl-suborders.md
+    location: Bernstein degree argument and scalar conjugation corollary
+    depends_on: [rectangular-order-transfer, prescribed-tail-transfer]
