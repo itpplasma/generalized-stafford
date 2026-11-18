@@ -117,12 +117,12 @@ suffices for (1) at every nonzero tail, with arbitrary unit twists.
 2. The domain \(C_0\) has finite transcendence degree over a field
    \(k\subseteq C_0\cap Z(R)\).
 
-In fact (2) implies (1) as a dimension bound on these zero sets:
+The second hypothesis implies the first.
 in any finite chain of primes of a domain over \(k\), take elements
 witnessing all strict inclusions. Their finitely generated
 \(k\)-subalgebra retains the chain by contraction and its dimension
-is at most \(\operatorname{trdeg}_k C_0\). The first hypothesis also
-covers mixed characteristic and allows the bounds to depend on \(c\).
+is at most \(\operatorname{trdeg}_k C_0\). The first hypothesis allows the bounds to depend on \(c\) even at
+infinite transcendence degree.
 
 The degree-zero ring \(B_0\) is right Noetherian: extending a right
 ideal to \(R\) and taking its degree-zero part recovers it. The spectrum
