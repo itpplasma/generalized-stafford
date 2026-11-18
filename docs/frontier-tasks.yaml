@@ -5920,22 +5920,222 @@ tasks:
     rung: G3
     mode: FALSIFY
     role: falsifier
-    status: ready
+    status: done
     packet: docs/lane-W64-F3-colength-sequence.md#6-open
     inputs: [lane-W64-F2-bounded-colength.md, lane-W64-F3-colength-sequence.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-F4-*.md, research/lane_W64_F4_*.py]
     mechanism: In R_P, with a 1-critical module other than R_P/(w-1)R_P and a cofinal Ore sequence where neither Rs+sR=R nor the commutation condition of PR-145 holds, compute c(ts^k) by the exact formula of EQ-19.
     accept: An unbounded sequence with all hypotheses proved, or a proof of boundedness by a mechanism other than PR-145.
     budget: one wave
+    outcome: "Resolved by RC4-C: a distinct one-critical R_P module has explicit zero colength for every nonzero tail, including a genuine cofinal Ore family where both PR-145 conditions fail. Fixed powers are not falsely declared Ore. The conclusion follows from component separation and ordered interpolation, independently of PR-145."
   - id: W64-X3
     lane: W64-X
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
     packet: docs/lane-W64-X2-two-copy-rigidity.md#4-rigidity
     inputs: [lane-W64-X-vanishing-route.md, lane-W64-X2-two-copy-rigidity.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-X3-*.md, research/lane_W64_X3_*.py]
     mechanism: Prove rigidity at N = 1 for every degree-one d in R^(2) by the reduced syzygy of [X_1,d] and its Y_1-multiple modulo d and Corollary 8, and find a non-automorphic reduction of general d to monic form.
     accept: R = dR + X_1 dR for all degree-one d, or an explicit nonzero Q; a reduction of general d with proof, or an obstruction.
     budget: one wave
+    outcome: "RC4-X proves rigidity at every monic degree with arbitrary coefficients, and proves that nonzero products cannot normalize X_1X_2+1 to a monic anchor. RC4-P separately supplies the full all-input theorem by orthant selection and four-chart patching, bypassing the normal-form obstruction. Both scoped audits passed."
+  - id: RC4-C
+    lane: RC4-C
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W64-F3-colength-sequence.md#6-open
+    inputs: [lane-W64-F2-bounded-colength.md, lane-W64-F3-colength-sequence.md, idea-ledger.md]
+    allowed_files: [docs/lane-RC4-C-colength-bound.md, research/lane_RC4_C_colength.py]
+    mechanism: Construct a bounded colength sequence in the R_P testbed at a one-critical module where neither constant-sequence hypothesis holds, and isolate a bound that can transfer to arbitrary critical sources.
+    accept: An actual new bound with a proof or a new obstruction with all ring and module hypotheses checked; another restatement of boundedness is not a result.
+    local_reviewed_commit: 7dab6b272145516adfa8f1446b2bcf0176f824ff
+    reviewed_sha256:
+      docs/lane-RC4-C-colength-bound.md: 6f347f3e4fb000d3f699e9c1ae50b2affab44660b20da74de0533a411542db9d
+      research/lane_RC4_C_colength.py: bfca3781eec275ca79d2feb28556e2128fda65936a9e59c9774b8f95f1f852a0
+    outcome: "Explicit affine source and recovery at the distinct one-critical coefficient-torsion R_P module; c(a)=0 for all nonzero a. The cofinal Ore family fails both PR-145 conditions; powers of a fixed member are not asserted Ore. Independent RC4-RC PASS after the nonzero-qualifier repair."
+  - id: RC4-X
+    lane: RC4-X
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W64-X2-two-copy-rigidity.md#4-rigidity
+    inputs: [lane-W64-X-vanishing-route.md, lane-W64-X2-two-copy-rigidity.md, idea-ledger.md]
+    allowed_files: [docs/lane-RC4-X-monic-reduction.md, research/lane_RC4_X_rigidity.py]
+    mechanism: Complete degree-one rigidity in the finite-centre two-copy ring and seek a proved non-automorphic reduction for general divisors that retains the marked affine target.
+    accept: A complete new rigidity or reduction theorem, or an exact counterexample to the proposed mechanism; finite computations alone do not prove the all-divisor claim.
+    local_reviewed_commit: 7dab6b272145516adfa8f1446b2bcf0176f824ff
+    reviewed_sha256:
+      docs/lane-RC4-X-monic-reduction.md: 850860aba0977529da3be9463b7db0bf8cad6aa8f7cb1699ebb9f67b564eba58
+      research/lane_RC4_X_rigidity.py: 3f1c32b83aab80c8041b5fb3d75618ff9f9804f17b2011bd0b95ffb8394edec0
+    outcome: "Proved finite-B module vanishing and rigidity for every monic degree without a transverse degree bound, using finite-data specialization with nonzero quotient preserved. Proved the nonmonic product obstruction. Independent RC4-RX PASS; all-input generation for this ring is supplied separately by RC4-P."
+  - id: RC4-L
+    lane: RC4-L
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W64-F3-colength-sequence.md
+    inputs: [lane-W64-F2-bounded-colength.md, source-retaining-compression-2026-11-01.md, idea-ledger.md]
+    allowed_files: [docs/lane-RC4-L-divisible-nilpotent-source.md, research/lane_RC4_L_source.py]
+    mechanism: Replace minimum-colength descent by direct generator compression in modules locally killed by powers of s when Rs+sR=R; determine whether prescribed tails can also be retained without a critical-dimension bound.
+    accept: A new direct compression theorem or a proved marked-source extraction, with any missing hypothesis explicit; no inference that an arbitrary regular annihilator is locally ad-nilpotent.
+    local_reviewed_commit: 8b6c20bb3439530a1fabc5a3f64ac0f44b650c26
+    reviewed_sha256:
+      docs/lane-RC4-L-divisible-nilpotent-source.md: 79b3e526ad6ba4c0baaa48d6fe56f7220c1f32c0fb5ac8047244befb739983f8
+      research/lane_RC4_L_source.py: fd113006de64b1ee27707a9090387a9cb1ddc8c090222ca19b548198c97adb93
+    outcome: "Proved the additive-source strict-ascent theorem and all-offset intertwining corollary at arbitrary critical dimension, needing only Ms=M for the chosen module. Full additive equality supplies ordinary compression even without Noetherianity. Independent RC4-RL PASS; DI-98 excludes universal supply of the whole-source hypothesis."
+  - id: RC4-V
+    lane: RC4-V
+    rung: G3
+    mode: DISCOVER
+    role: controller
+    status: done
+    packet: docs/lane-W64-K-k0-filter.md#2-a-bound-by-the-deviation-of-varphi-stable-submodules
+    inputs: [bilateral-merge-2026-11-01.md, lane-W64-K-k0-filter.md, idea-ledger.md]
+    allowed_files: [docs/lane-RC4-V-stable-deviation.md]
+    mechanism: Test the stable-deviation closing lemma directly by comparing the central-endomorphism submodule lattice with the underlying module lattice, then seek a source choice that gives a strict residual decrease.
+    accept: A proved closing lemma at the first infinite level or a route-changing obstruction; no unproved extraction of one fibre family and no cancellation from eventual projective positivity.
+    outcome: "No new selector or route-changing obstruction was obtained. Comparing stable and ordinary deviation does not supply a good second source with the required bound, and no monotone bilateral-closure update was proved. No duplicate gap note persisted; W64-V and the universal critical-source goal remain open."
+  - id: RC4-RC
+    lane: RC4-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC4-C-colength-bound.md
+    inputs: [lane-L4b-rp-critical-anchor.md, lane-W64-F3-colength-sequence.md]
+    allowed_files: []
+    mechanism: Independently audit the frozen quotient model, full submodule lattice, criticality, ordered affine recovery and the cofinal Ore family, including both failed constant-sequence hypotheses.
+    accept: Scoped proof-audit and reader verdicts at the immutable candidate, with the first unsupported inference and minimal repair if required.
+    local_reviewed_commit: 7dab6b272145516adfa8f1446b2bcf0176f824ff
+    reviewed_sha256:
+      docs/lane-RC4-C-colength-bound.md: 6f347f3e4fb000d3f699e9c1ae50b2affab44660b20da74de0533a411542db9d
+      research/lane_RC4_C_colength.py: bfca3781eec275ca79d2feb28556e2128fda65936a9e59c9774b8f95f1f852a0
+    outcome: "PASS at the final freeze after a full audit at 8b6c20b and bounded recheck of the nonzero-qualifier and support-wording repairs. Checked quotient and lattice, criticality, nonfinite-T property, ordered Vandermonde/fullness recovery, genuine Ore cofinality and both failed PR-145 conditions. Frozen checker passed 108 checks over each of F_2 and F_3 rational-function fields with reversed-order controls. No new ring class or universal selector inferred."
+  - id: RC4-RL
+    lane: RC4-L
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC4-L-divisible-nilpotent-source.md
+    inputs: [lane-W64-F3-colength-sequence.md, coordinate-compression-boundaries.md]
+    allowed_files: []
+    mechanism: Independently audit the frozen additive-source maximality theorem and strict ascent, intertwining powers, full additive equality, characteristic-p local torsion and the original ordered principal-quotient identity.
+    accept: Scoped proof-audit and separate reader verdicts, including zero cases, all-sidedness checks and the matrix-unit negative control; no universal local-torsion hypothesis is inferred.
+    local_reviewed_commit: 8b6c20bb3439530a1fabc5a3f64ac0f44b650c26
+    reviewed_sha256:
+      docs/lane-RC4-L-divisible-nilpotent-source.md: 79b3e526ad6ba4c0baaa48d6fe56f7220c1f32c0fb5ac8047244befb739983f8
+      research/lane_RC4_L_source.py: fd113006de64b1ee27707a9090387a9cb1ddc8c090222ca19b548198c97adb93
+    outcome: "PASS for Lemma 1 through Corollary 6 and separate reader pass. Full additive equality, strict source ascent, arbitrary offsets, cofinal intertwining with r not necessarily one and k-prime zero, all zero/unit cases, characteristic-p local torsion and original G3 ordering including singular tails checked. Frozen checker and independent recovery calculation passed. No criticality or colength is required; preimages and local torsion remain actual hypotheses."
+  - id: RC4-RX
+    lane: RC4-X
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC4-X-monic-reduction.md
+    inputs: [lane-W64-X-vanishing-route.md, lane-W64-X2-two-copy-rigidity.md]
+    allowed_files: []
+    mechanism: Independently audit the frozen finite-data specialization, reduced-basis invariance, finite coefficient-module vanishing, localization, finite-length window, all-monic rigidity and nonmonic multiplier obstruction.
+    accept: Exact scoped verdict with the first unsupported inference, all sidedness and shift checks, primary-source applicability and a separate reader pass; no global field specialization or general-anchor reduction is presumed.
+    local_reviewed_commit: 7dab6b272145516adfa8f1446b2bcf0176f824ff
+    reviewed_sha256:
+      docs/lane-RC4-X-monic-reduction.md: 850860aba0977529da3be9463b7db0bf8cad6aa8f7cb1699ebb9f67b564eba58
+      research/lane_RC4_X_rigidity.py: 3f1c32b83aab80c8041b5fb3d75618ff9f9804f17b2011bd0b95ffb8394edec0
+    outcome: "PASS for Lemmas 1 to 6, Theorems A and B and Proposition 7 at d6ae5cc, with delimiter-only reader repair verified at the final freeze. Checked reduced-basis invariance, finite-data right-Groebner specialization preserving nonzero modules, rational Ore clearing, periodic central finiteness, finite-length window and ordered Euler reduction. Fajardo Theorems 4.2 and 5.4 and Corollary 5.6 checked in the primary PDF; bijective PBW and coefficient-field hypotheses hold. Exact p=2,3,5 controls passed. Monic anchors are not right cofinal; no all-input conclusion is inferred from this note alone."
+  - id: RC4-P
+    lane: RC4-P
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W62-F-lattice-flag.md
+    inputs: [lane-W45-G-generalized-weyl.md, lane-W62-F-lattice-flag.md, lane-W64-X2-two-copy-rigidity.md]
+    allowed_files: [docs/lane-RC4-P-orthant-patching.md, research/lane_RC4_P_patching.py]
+    mechanism: Strengthen the faithful-lattice relative induction to simultaneous coordinate bounds, then combine opposite generalized Weyl charts by exact height preservation to handle nonmonic anchors in the two-copy ring.
+    accept: A complete ordered affine theorem at every divisor with a justified orthant supplier, or its exact first obstruction; one half-space support bound is not an orthant bound.
+    local_reviewed_commit: 502dec17a97a4c030a3f03e7962a1795c346bb04
+    reviewed_sha256:
+      docs/lane-RC4-P-orthant-patching.md: 767e48a26d0ecf69ca293a8c6cdd4e96691d0ed9b52b336af014b3193856aa99
+      research/lane_RC4_P_patching.py: dc3e4001f9b33af7726ad2471968105f90bd1d30c6f61b39965ba4f9128d110a
+    outcome: "Proved the orthant support theorem and full common-multiplier affine identity for every finite list in R^(2), over every prime field, by two ordered height patches. Independent RC4-RP PASS after reader clarifications. The proof does not use RC4-X or a monic normal form; no universal chart coverage is inferred."
+  - id: RC4-E
+    lane: RC4-E
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-RC4-L-divisible-nilpotent-source.md#2-preimages-inside-an-additive-source
+    inputs: [coordinate-compression-boundaries.md, lane-RC4-L-divisible-nilpotent-source.md]
+    allowed_files: [docs/lane-RC4-E-source-preimage-boundary.md, research/lane_RC4_E_index.py]
+    mechanism: Test whether an arbitrary annihilating source-preimage family can cover the Euler quotient even without local nilpotence, using the exact Fredholm index of finite-band polynomial-coefficient actions.
+    accept: A proved obstruction to universal application of the new source theorem, or an actual preimage family; do not restate the existing coordinate-parent obstruction.
+    local_reviewed_commit: 53214cac9026e16faab2023a90c3713364b2b831
+    reviewed_sha256:
+      docs/lane-RC4-E-source-preimage-boundary.md: 12ed0e35fb8fa447d847d3c5e4ae6da378b582bfac95f47affe35748b958753b
+      research/lane_RC4_E_index.py: 659566b6141d5a77ce1394efd8f14c23cbe0369579067dbfab83e2c05331d7c3
+    outcome: "Proved the finite-band division-ring index and source-codimension formulas, then excluded all annihilating whole-source preimage suppliers at the cyclic one-critical Euler quotient of A_2(Q), for every nonzero tail. Independent RC4-RE PASS; actual affine generation in the example remains positive by G0."
+  - id: RC4-RP
+    lane: RC4-P
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC4-P-orthant-patching.md
+    inputs: [lane-W62-F-lattice-flag.md, lane-W45-G-generalized-weyl.md, lane-W64-X2-two-copy-rigidity.md]
+    allowed_files: []
+    mechanism: Independently audit the frozen simultaneous coordinate-bound induction and both levels of opposite-chart height patching, including integral multipliers, localizations and all affine input quantifiers.
+    accept: Complete scoped proof and reader verdicts, exact first unsupported implication and minimal repair if needed, plus precise upstream dependency applicability; no universal classification inference.
+    local_reviewed_commit: 502dec17a97a4c030a3f03e7962a1795c346bb04
+    reviewed_sha256:
+      docs/lane-RC4-P-orthant-patching.md: 767e48a26d0ecf69ca293a8c6cdd4e96691d0ed9b52b336af014b3193856aa99
+      research/lane_RC4_P_patching.py: dc3e4001f9b33af7726ad2471968105f90bd1d30c6f61b39965ba4f9128d110a
+    outcome: "PASS for the full mathematical packet at 0738616 and bounded reader-fix recheck at the final freeze. Verified all-coordinate bounds in all three construction stages of the relative induction, translated-box applicability, right clearing, auxiliary support retention, inverse-shift height formula and strict margin, four chart hypotheses and original finite-list G3 quantifiers. Frozen checker and 36 independent PBW height identities passed. No universal presentation by these charts is supplied."
+  - id: RC4-RE
+    lane: RC4-E
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC4-E-source-preimage-boundary.md
+    inputs: [coordinate-compression-boundaries.md, lane-RC4-L-divisible-nilpotent-source.md]
+    allowed_files: []
+    mechanism: Independently audit the frozen division-ring finite-band index and source-codimension formula, Euler coefficient action, left-vector-space passage and one-criticality of the actual Weyl quotient.
+    accept: Exact scoped proof and reader verdicts with left and right orders, all extreme-index and zero cases, exact checker controls and the distinction between a method obstruction and G3.
+    local_reviewed_commit: 53214cac9026e16faab2023a90c3713364b2b831
+    reviewed_sha256:
+      docs/lane-RC4-E-source-preimage-boundary.md: 12ed0e35fb8fa447d847d3c5e4ae6da378b582bfac95f47affe35748b958753b
+      research/lane_RC4_E_index.py: 659566b6141d5a77ce1394efd8f14c23cbe0369579067dbfab83e2c05331d7c3
+    outcome: "PASS for the exact division-ring finite-window index, source-codimension formula, Euler action and left coefficient-span passage, all zero and extreme-index cases, direct one-criticality proof and the distinction between the defeated whole-source supplier and actual G3. Frozen exact controls passed. Selected-vector preimages and the conditional RC4-L theorem are not refuted."
+  - id: RC4-I
+    lane: RC4
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [lane-RC4-L-divisible-nilpotent-source.md, lane-RC4-C-colength-bound.md, lane-RC4-X-monic-reduction.md, lane-RC4-P-orthant-patching.md, lane-RC4-E-source-preimage-boundary.md]
+    allowed_files: [PLAN.md, PLAN.history-through-2026-11-18-rc4-sources-and-charts.md, README.md, docs/frontier-tasks.yaml, docs/frontier-graph.yaml, docs/idea-ledger.md]
+    mechanism: Integrate only the reviewed source, colength, monic, chart and Euler results; preserve the real main baseline and distinguish the new all-input ring theorem from universal G3.
+    accept: Frozen composition review, exact prior PLAN archive, proof hashes unchanged, state and diff checks, and an expected-head nonforced update of actual GitHub main.
+    local_reviewed_commit: 846a27dd030c1212c8c665e4b74e05a1b0e283da
+    outcome: "Integrated five independently audited proof packets, their exact checkers and scoped ledger consequences. RC4-RI passed after two summary qualifiers were restored. The incoming main PLAN is archived byte-for-byte; all ten reviewed proof/checker blobs and unrelated incoming work are preserved. Full affine generation is proved for the exact two-copy ring, not universally. The abstract source theorem retains its preimage hypothesis, and the Euler example defeats only its whole-source universal supplier. State and diff checks pass. Universal G1--G3 and the distinct ready research tasks remain open; this is neither a terminal proof nor an external-input hard stop."
+  - id: RC4-RI
+    lane: RC4
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [frontier-tasks.yaml, frontier-graph.yaml, idea-ledger.md, lane-RC4-L-divisible-nilpotent-source.md, lane-RC4-C-colength-bound.md, lane-RC4-X-monic-reduction.md, lane-RC4-P-orthant-patching.md, lane-RC4-E-source-preimage-boundary.md]
+    allowed_files: []
+    mechanism: Independently check faithful composition and scope of the frozen RC4 integration, its reviewed source hashes, exact incoming PLAN archive and preservation of prior main work.
+    accept: A scoped integration verdict, with no repeat of unchanged mathematical audits and no class-coverage or terminal promotion beyond the reviewed statements.
+    local_reviewed_commit: 846a27dd030c1212c8c665e4b74e05a1b0e283da
+    outcome: "PASS for frozen composition and faithfulness, following a bounded delta check of the two applied repairs to b656afcd: README now states finitely generated Goldie-torsion right modules, and FA-39 requires nonzero anchors and tails. All ten proof/checker SHA256 values and reviewed commits match; the incoming PLAN archive has SHA256 46db548d240c474f7535eae3f3140b8cc907b6f5e417f02c29e463fdcd02a33c. Prior graph nodes and review boundaries are preserved. P is independent of X and scoped to the exact ring, C uses a genuine Ore family in an already positive ambient ring, L remains conditional, and E is a method obstruction. No new formalization marker or universal promotion. Subsequent completion and publication metadata are administrative."

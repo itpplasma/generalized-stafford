@@ -1,9 +1,9 @@
 schema_version: 1
 title: Generalized Stafford ladder and unrestricted frontier
-date: '2026-11-18'
+date: '2026-11-19'
 status_authority: ../PLAN.md
-baseline: 6b5cd97cac5b13f5c9f3171430bfe0c423186a02
-previous_baseline: e26c480a4e11dbfbbc224c6f83a1c1578bc1e3ec
+baseline: e0190db97a0461eacf6693745e52cbf24dd6d609
+previous_baseline: 6b5cd97cac5b13f5c9f3171430bfe0c423186a02
 task_record: frontier-tasks.yaml
 idea_ledger: idea-ledger.md
 terminal_claim: unrestricted-S
@@ -1447,3 +1447,61 @@ nodes:
     dependency_scope: Apply asymptotic generation to projectives over R and their Morita-equivalent endomorphism rings; no finite dimension, infinite centre or left Noetherianity is used.
     review: Independent proof audit PASS, RC3-RK at 7bf4d94920ed9ac22a6447cfbb121b9cd49f9a34.
     not_a_proof_of: unrestricted-S
+
+  - id: annihilator-preimage-source
+    kind: supported-scope
+    statement: For Noetherian M and additive A, a family killing every vector and admitting preimages in A for all of A gives (c+a)R=cR+AR for each c. Local torsion, divisibility and cofinal intertwining powers supply this hypothesis.
+    source: lane-RC4-L-divisible-nilpotent-source.md
+    location: Theorem 3 and Corollaries 4 to 6
+    depends_on: []
+    review: Independent proof and reader audit PASS, RC4-RL at 8b6c20bb3439530a1fabc5a3f64ac0f44b650c26.
+    not_a_proof_of: unrestricted-S
+  - id: rp-induced-explicit-recovery
+    kind: supported-scope
+    statement: In the induced one-critical coefficient-torsion R_P module, every nonzero tail and arbitrary offset have an explicit affine generator and recovery; a genuine cofinal Ore family has zero colength outside both PR-145 conditions.
+    source: lane-RC4-C-colength-bound.md
+    location: Theorem 1 and Sections 2 to 4
+    depends_on: []
+    review: Independent audit PASS after the nonzero-qualifier repair, RC4-RC at 7dab6b272145516adfa8f1446b2bcf0176f824ff.
+    not_a_proof_of: unrestricted-S
+  - id: two-copy-monic-vanishing
+    kind: supported-scope
+    statement: In the exact two-copy ring, a module finite over S[X_1;sigma_1] and satisfying M=MX_1 is zero, so every monic d of degree N satisfies R=dR+X_1^N dR without a transverse degree bound.
+    source: lane-RC4-X-monic-reduction.md
+    location: Theorems A and B
+    depends_on: []
+    additional_inputs: [Finite right Groebner certificates checked in Fajardo Theorems 4.2 and 5.4 and Corollary 5.6]
+    review: Independent proof audit and applied reader repair PASS, RC4-RX at 7dab6b272145516adfa8f1446b2bcf0176f824ff.
+    not_a_dependency_of: two-copy-all-input-affine
+  - id: faithful-lattice-orthants
+    kind: supported-scope
+    statement: Under the faithful lattice theorem hypotheses the direct common multiplier can satisfy simultaneous upper or lower bounds in every coordinate of the chosen lattice basis.
+    source: lane-RC4-P-orthant-patching.md
+    location: Theorem 1
+    depends_on: [faithful-lattice-flag]
+    review: Independent proof and reader audit PASS, RC4-RP at 502dec17a97a4c030a3f03e7962a1795c346bb04.
+  - id: two-copy-all-input-affine
+    kind: supported-scope
+    statement: In R^(2) over every prime field, every finite list of nonzero anchors and tails and arbitrary offsets has one common integral affine multiplier. G3, cyclic finitely generated Goldie-torsion modules and two-generated right ideals hold for this exact ring.
+    source: lane-RC4-P-orthant-patching.md
+    location: Lemmas 2 to 4 and Theorem 5
+    depends_on: [faithful-lattice-orthants, generalized-weyl-generation]
+    dependency_scope: Uses the exact height calculation from the generalized Weyl proof and verifies four faithful Laurent charts; no coefficient-ideal hypothesis on the intermediate noncommutative ring and no monic reduction.
+    review: Independent proof and reader audit PASS, RC4-RP at 502dec17a97a4c030a3f03e7962a1795c346bb04.
+    not_a_proof_of: unrestricted-S
+  - id: nonmonic-product-obstruction
+    kind: proved-method-obstruction
+    statement: No nonzero product f(X_1X_2+1)g in R^(2) is monic in any of the four Ore variables; the full affine theorem for this ring bypasses such products.
+    source: lane-RC4-X-monic-reduction.md
+    location: Proposition 7
+    depends_on: []
+    review: Independent audit PASS, RC4-RX at 7dab6b272145516adfa8f1446b2bcf0176f824ff.
+    not_a_counterexample_to: unrestricted-S
+  - id: euler-whole-source-preimage-obstruction
+    kind: proved-method-obstruction
+    statement: In the one-critical Euler quotient of A_2(Q), for every nonzero tail t and nonzero f in Mt, fb=0 implies Mt is not contained in (Mt)b. Thus whole-source preimages are not universally supplied, even with an annihilator chosen separately for f.
+    source: lane-RC4-E-source-preimage-boundary.md
+    location: Theorem 1 and Lemma 2
+    depends_on: []
+    review: Independent proof and reader audit PASS, RC4-RE at 53214cac9026e16faab2023a90c3713364b2b831.
+    not_a_counterexample_to: unrestricted-S

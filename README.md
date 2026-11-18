@@ -14,6 +14,12 @@ the next lanes are in the [task record](docs/frontier-tasks.yaml). The research
 workflow is math-frontier, wired in [AGENTS.md](AGENTS.md). The previous plans
 and dated audits are preserved verbatim as evidence.
 
+**19 November reviewed research.** The full affine identity is now proved for every input in the finite-centre two-copy ring R^(2), over every prime field. The proof strengthens the faithful lattice selector to retain simultaneous bounds in all coordinates, then patches four Laurent charts in two stages. One common multiplier works for every finite list of nonzero anchors and tails and arbitrary offsets. This closes FA-39 and gives cyclicity of every finitely generated Goldie-torsion right module and two-generated right ideals in this exact ring. Independent proof and reader audits passed. [Full proof](docs/lane-RC4-P-orthant-patching.md)
+
+A separate abstract theorem retains an additive source during a strict ascending chain of cyclic submodules. It proves prescribed affine generation from actual annihilator preimages, and removes critical-dimension and colength restrictions from the divisibility mechanism. Explicit interpolation also gives a new zero-colength construction in R_P outside both PR-145 conditions. The separate monic theorem in R^(2) retains the fixed multiplier X_1^N at every degree. [Source theorem](docs/lane-RC4-L-divisible-nilpotent-source.md) · [Explicit recovery](docs/lane-RC4-C-colength-bound.md) · [Monic rigidity](docs/lane-RC4-X-monic-reduction.md)
+
+The preimage hypothesis is not universal: a cyclic 1-critical Euler quotient of A_2(Q) defeats whole-source preimages for every nonzero tail, although affine generation holds there. Its exact finite-band index proof prevents that sufficient condition from being promoted to a universal premise. All five RC4 packets received independent scoped audits; universal G1--G3 remain open. [Boundary proof](docs/lane-RC4-E-source-preimage-boundary.md)
+
 **18 November research update.** A new written proof gives the full affine
 identity, including singular nonzero tails, for simple right Noetherian
 rings with cofinal finite central stages and uniformly bounded Noetherian
