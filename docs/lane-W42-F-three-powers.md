@@ -1,6 +1,6 @@
 # Three powers and bounded column counts with scalar failure
 
-There is a two-sided Ore domain \(S\) with nonzero elements \(d,h\)
+There is a two-sided Ore domain \(S\) with a nonzero \(d\) and a unit \(h\)
 satisfying
 \[
      S=dS+hdS+h^2dS,\qquad dS+HdS\ne S\quad(H\in S).                  \tag{1}
@@ -165,6 +165,7 @@ the lower bound by rank. In particular
         j\le w_{f(d,h)}(j)\le j+r(f)+1\qquad(j\ge1).                   \tag{6}
 \]
 This proves the free-algebra assertions, including fullness at \(j=1\).
+Taking \(f=Y\) gives the asserted unit \(h\).
 
 The two Ore conditions and cancellation also pass. The reduced norms
 of \(d_n\) give nonzero central nonunits \(g_n\): the generic \(D\)
@@ -174,3 +175,14 @@ classes of \(g_n^{\max(k-i,0)}\) form a strictly increasing chain
 as \(i\) increases, since each \(S_n\) is a domain and \(g_n\) is a
 nonunit. Thus the ultraproduct lacks both simplicity and right
 Noetherianity.
+
+A unital simple subring containing \(d\) cannot be finitely presented
+over \(\mathbb F_p\). Indeed, a finite presentation and a word naming
+\(d\) would specialize to one stage. Evaluating (3) at a closed point
+gives a representation with singular image of \(d\). Specializing the
+finitely generated \(\mathbb F_p\)-algebra of matrix entries of the
+generators at a maximal ideal preserves singularity and gives a unital
+representation over a finite field. Simplicity forces injectivity,
+making the source a finite domain, where \(d\ne0\) is invertible.
+This is the [finite-presentation test](lane-W33-P-polynomial-fullness.md)
+applied to the present family.
