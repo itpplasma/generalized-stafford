@@ -5714,6 +5714,6 @@ tasks:
     packet: docs/lane-W64-X-vanishing-route.md#5-a-finite-centre-ring-outside-the-controls
     inputs: [lane-W64-X-vanishing-route.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-X2-*.md, research/lane_W64_X2_*.py]
-    mechanism: In R^(2), prove Krull dimension two and decide the rigidity step at N = 2 (a_1 of degree <= 1, a_0 of degree <= 2): right comaximality of g and sigma^N(g) in the skew Laurent ring, or a DI-96-type witness module over a localization of S.
+    mechanism: In R^(2), prove Krull dimension two and decide the rigidity step at N = 2 (a_1 of degree <= 1, a_0 of degree <= 2), namely right comaximality of g and sigma^N(g) in the skew Laurent ring, or a DI-96-type witness module over a localization of S.
     accept: R = dR + X^2 dR for that class with all hypotheses proved, or an explicit nonzero Q.
     budget: one wave
