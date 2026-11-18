@@ -33,9 +33,9 @@ and \(Q_I\) the corresponding rows, in the same order. The other
 Some coordinate \(u\) of \(Q_I v\) is nonzero since \(Qv\ne0\).
 If \(w\) is the same coordinate of \(P_I^{-1}v\), then
 \(z=w u^{-1}\). Both factors are computed over \(K_0\).
-Equivalently, any two such \(z\) agree since their difference, if
-nonzero, would take the image of \(Q\) of dimension \(r\) into the
-kernel of \(P\) of dimension \(q-r\).
+If two solutions differed, their nonzero difference acting diagonally
+would take the image of \(Q\) of dimension \(r\) into the kernel of
+\(P\) of dimension \(q-r\). Thus the solution is unique.
 
 **Theorem 1.** Suppose \(P\in M_{r,q}(D_E)\), \(Q\in M_{q,r}(D_E)\)
 and \(P(d I_q)Q=I_r\), where \(r\ge1\) and \(q<2r\).

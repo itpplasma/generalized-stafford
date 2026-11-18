@@ -3377,3 +3377,63 @@ tasks:
     mechanism: Compare rational exactness, right Ore exclusion and the distinguished element without its companion.
     accept: Three scoped audits and consistent current records on private main.
     outcome: All three statements passed written proof audit. The existence of an eligible subdomain containing d remains open.
+  - id: W44-C
+    lane: W44-C
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W44-C-generic-anchor-witnesses.md
+    inputs: [lane-W42-F-three-powers.md, lane-W33-F-amplified-fullness.md]
+    allowed_files: [docs/lane-W44-C-generic-anchor-witnesses.md, research/lane_W44_check.py]
+    mechanism: Solve for a generic divisor using right rank, then separate words over arbitrarily large divisor-independent division algebras.
+    accept: A restriction on the witnesses that simplicity alone forces and a sharper bound under right Noetherianity.
+    outcome: FA-31. The coefficient field recovers every divisor coordinate above the half-rank threshold. Bounded word expressions cannot witness ordinary fullness.
+  - id: W44-C-R
+    lane: W44-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W44-C-generic-anchor-witnesses.md
+    inputs: [lane-W42-F-three-powers.md]
+    allowed_files: []
+    mechanism: Check division ranks, left-right action, row incidence, sharpness and all fields in the stage statement.
+    accept: An independent audit of the final statement with rank and word controls.
+    outcome: The stage-order scope and sharp quaternion example passed at 20e24b8. The ordered division-ring extraction passed at c795717.
+  - id: W44-O
+    lane: W44-O
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W44-O-divisor-independent-fractions.md
+    inputs: [lane-W43-O-ore-denominators.md, lane-W44-C-generic-anchor-witnesses.md]
+    allowed_files: [docs/lane-W44-O-divisor-independent-fractions.md, research/lane_W44_check.py]
+    mechanism: Peel scalar initial factors using one right fraction of the whole element and inspect the divisors over a generic companion.
+    accept: Identify the fraction intersection over arbitrary rational companion-coordinate coefficients and the possible units.
+    outcome: FA-32. In a prospective simple right Ore subdomain only polynomials in d with coefficients in the centre survive and all units are central.
+  - id: W44-O-R
+    lane: W44-O
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W44-O-divisor-independent-fractions.md
+    inputs: [lane-W43-O-ore-denominators.md, lane-W44-C-generic-anchor-witnesses.md]
+    allowed_files: []
+    mechanism: Check sidedness, stagewise independence after splitting, coefficient denominators, units on the charts and centre descent.
+    accept: Frozen proof and reader audit including a positive peeling exponent.
+    outcome: PASS at 0dbda9e with an exact positive-exponent denominator check.
+  - id: W44-I
+    lane: W44-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W44-C-generic-anchor-witnesses.md, lane-W44-O-divisor-independent-fractions.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Reconcile the witness construction, divisor-coordinate estimates and right fraction exclusions at their respective scopes.
+    accept: Two scoped proof audits, independent arithmetic controls and consistent frontier records.
+    outcome: The resulting restrictions apply to any candidate in the three-power stage orders. Candidate existence and unrestricted G3 remain open.
