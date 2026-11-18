@@ -180,6 +180,8 @@ theorem there supplies \(H\) and a right Bézout identity, which also
 holds in \(R\). In particular \(f=Bd,\ t=ad\) gives
 \(1=dU+(B+Ha)dV\) for every \(d,a\ne0\) and \(B\in R\).
 For finite centre, (3) gives the same conclusion at \(d=z-1\).
-Extending the proof of (3) to other principal quotients would require a
-way to recover the individual summands of a prospective generator there.
 [Fixed-ideal theorem, Theorem A′](core-theorem.md)
+
+In finite characteristic the arbitrary-operator theorem follows by
+bounding kernels on simple modules supported on point orbits.
+[Finite-centre proof](lane-W30-F-trace-operators.md)

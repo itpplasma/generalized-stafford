@@ -64,6 +64,21 @@ unit \(H=1+X\), with \(X^2=0\), gives \(I+HJ=R\). Both modules can have
 semisimple quotients of arbitrarily large length.
 [Proof, affine consequence and example](docs/lane-W29-U-common-simple-quotients.md)
 
+**All operators in two trace domains of infinite Krull dimension.** In
+the shifted-block domains of centres \(\mathbb Q\) and \(\mathbb F_p\),
+the quotient by \((z-1)R\) is \(\omega\)-critical and a trace is nonzero
+at \(1\). Every nonzero \(d,t\) and arbitrary \(f\) admit
+\(dR+(f+Ht)R=R\). Both domains therefore have cyclic finitely generated
+torsion modules and two-generated right ideals.
+[Construction](docs/lane-W30-T-shifted-blocks.md) · [Finite-centre proof](docs/lane-W30-F-trace-operators.md)
+
+**Exclusion of the Frobenius counterexample.** For each \(h\ge1\), the
+covering domain over an algebraically closed field of characteristic
+\(p\) contains no simple right Ore subring containing \(u^h-z\).
+This rules out both proposed counterexamples obtained by restriction
+to a simple right Noetherian subring.
+[Subring theorem](docs/lane-W30-C-frobenius-division-subrings.md)
+
 **Transverse coefficients in differential operator rings.** For a simple
 right Noetherian differential Ore extension \(R=C[y;\partial]\) in
 characteristic zero, let \(d\) be central in \(C\). If \(C/dC\) is left

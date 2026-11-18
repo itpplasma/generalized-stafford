@@ -538,3 +538,35 @@ nodes:
     location: Theorem and consequence for the proposed counterexample
     depends_on: [full-tail-covering-model]
     not_a_counterexample_to: unrestricted-S
+  - id: frobenius-covering-subring-excluded
+    kind: proved-method-obstruction
+    statement: Every unital right Ore subdomain containing t=u^h−z with injective evaluation at z=1 in the Frobenius covering model lies in F_(p^h)[t]. No simple right Noetherian subring contains t.
+    source: lane-W30-C-frobenius-division-subrings.md
+    location: Theorem 1 and Lemmas 2–3
+    depends_on: []
+    additional_inputs: [Generic series valuation and polynomial centralizer from the covering fraction theorem]
+    not_a_counterexample_to: unrestricted-S
+  - id: transfinite-trace-domains
+    kind: supported-scope
+    statement: The shifted-block domains of centres Q and F_p have a trace nonzero at 1, an omega-critical quotient by (z−1)R, and prescribed generation at that quotient. The rational domain satisfies the identity for all operators by finite-stage transfer.
+    source: lane-W30-T-shifted-blocks.md
+    location: Theorem
+    depends_on: [supported-fixed-ideal]
+    additional_inputs: [Skew Laurent dimension bound of Goodearl and Lenagan]
+    not_a_dependency_of: unrestricted-S
+  - id: finite-centre-trace-all-operators
+    kind: supported-scope
+    statement: In the finite-centre shifted-block trace domain every nonzero d,t and every f admit dR+(f+Ht)R=R. G3, G2 and G1 hold in this domain.
+    source: lane-W30-F-trace-operators.md
+    location: Theorem and equations (3)–(10)
+    depends_on: []
+    additional_inputs: [Block localization and simplicity, finite-dimensional difference descent, critical-source merge for the generator corollaries]
+    not_a_dependency_of: unrestricted-S
+  - id: infinite-kernel-finite-centre-critical-quotient
+    kind: proved-method-obstruction
+    statement: At a 1-critical principal quotient in a simple Noetherian trace domain of centre F₅, an operator kernel on a simple image is infinite dimensional over its endomorphism field. All division subrings of the domain are algebraic over F₅.
+    source: lane-W30-I-infinite-kernel.md
+    location: Proposition
+    depends_on: []
+    additional_inputs: [Affine identity for faithful field crossed products]
+    not_a_counterexample_to: unrestricted-S
