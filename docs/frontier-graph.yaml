@@ -2,8 +2,8 @@ schema_version: 1
 title: Generalized Stafford ladder and unrestricted frontier
 date: '2026-11-18'
 status_authority: ../PLAN.md
-baseline: 2afb8fa1db874386d34ca21e6f864f001b480580
-previous_baseline: 404301e3fcb7afe518106e10f12a3b4e1b1eb2e6
+baseline: 806230ef9bb245bc617b1e282519d3514569c2b7
+previous_baseline: 2afb8fa1db874386d34ca21e6f864f001b480580
 task_record: frontier-tasks.yaml
 idea_ledger: idea-ledger.md
 terminal_claim: unrestricted-S
@@ -834,4 +834,27 @@ nodes:
     location: Equations (3)–(5) and ultraproduct
     depends_on: []
     dependency_scope: Uses the exact finite-stage ordinary widths of the polynomial fullness example.
+    not_a_counterexample_to: unrestricted-S
+  - id: orbit-generation-over-ideal
+    kind: supported-scope
+    statement: In a non-Artinian simple ring, finite left generation over the algebra of a nonzero right ideal and one multiplier over the centre is equivalent to fullness of that multiplier's orbit. At kernel dimension at most one in every simple module it gives the two-term identity.
+    source: lane-W42-H-one-multiplier.md
+    location: Equations (1)–(3)
+    depends_on: []
+    not_a_dependency_of: unrestricted-S
+  - id: single-orbit-extraction-obstructions
+    kind: proved-method-obstruction
+    statement: Powers may reach the unit ideal in a simple Noetherian matrix ring although every polynomial in that multiplier fails. In the simple Ore width-three domain, any finite list of anchors has a common full-orbit multiplier.
+    source: lane-W42-H-one-multiplier.md
+    location: Equations (4)–(10)
+    depends_on: [orbit-generation-over-ideal]
+    dependency_scope: The corank-one subring restriction uses the polynomial-fullness example. The simple Ore obstruction uses its finite-stage central localization, group action, and scalar width-three bound.
+    not_a_counterexample_to: unrestricted-S
+  - id: three-power-bounded-count-obstruction
+    kind: proved-method-obstruction
+    statement: A two-sided Ore domain of scalar width three has a full orbit at the second power and uniformly bounded prescribed counts, with asymptotic width ratio one at every nonzero polynomial in its free anchor and companion.
+    source: lane-W42-F-three-powers.md
+    location: Equations (1)–(6)
+    depends_on: []
+    dependency_scope: Uses the degree-n division coefficients, two independent projector varieties, integral Chern classes and the constant-column argument.
     not_a_counterexample_to: unrestricted-S

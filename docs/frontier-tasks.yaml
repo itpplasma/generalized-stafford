@@ -3233,3 +3233,63 @@ tasks:
     mechanism: Audit finite subring construction, right-ideal inclusions, maximal-locus dimension, exact prescribed counts and Weyl signs at the frozen revision.
     accept: Independent proof and reader audit with each extra hypothesis and excluded ring explicit.
     outcome: PASS at a01204a following the right-multiple wording repair. The dimension bound matches the maximal-locus form of the earlier theorem. Exact marked widths were independently audited at 621b700.
+  - id: W42-H
+    lane: W42-H
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W42-H-one-multiplier.md
+    inputs: [lane-W38-T-fixed-tail.md, lane-W33-P-polynomial-fullness.md, lane-W37-D-simple-ore-domain.md]
+    allowed_files: [docs/lane-W42-H-one-multiplier.md, research/lane_W42_check.py]
+    mechanism: Replace a scalar certificate by a single multiplier acting repeatedly on a right ideal and identify where one step suffices.
+    accept: Exact finite-generation criterion and discriminating examples in the required module conventions.
+    outcome: PR-92 and DI-63. Simple-module multiplicity bounds the required orbit length when the generation criterion holds. Polynomial extraction fails in eligible matrix rings. One multiplier suffices for every finite list of full orbits in the simple Ore countermodel.
+  - id: W42-H-R
+    lane: W42-H
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W42-H-one-multiplier.md
+    inputs: [lane-W33-P-polynomial-fullness.md, lane-W37-D-simple-ore-domain.md]
+    allowed_files: []
+    mechanism: Check left finite generation, simple-module dimension, matrix row action, separate fibre obstructions and primitive-element encoding.
+    accept: Frozen-note proof audits including sidedness, order, explicit indices and the actual stage and union properties.
+    outcome: PASS at 228b957 after specifying the right Ore hypothesis in the fixed-tail corollary. The additional finite-list statement passed at 9949751 with a separate 16-block quaternion check.
+  - id: W42-F
+    lane: W42-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W42-F-three-powers.md
+    inputs: [lane-W33-P-polynomial-fullness.md, lane-W41-M-prescribed-copies.md]
+    allowed_files: [docs/lane-W42-F-three-powers.md, research/lane_W42_check.py]
+    mechanism: Preserve two independent projector defects and an invertible coordinate to give three-step spanning without a scalar solution.
+    accept: A checked simultaneous obstruction to orbit and amplified descent with ring properties explicit.
+    outcome: FA-28. The free two-variable algebra also has asymptotic width ratio one at each nonzero element. A proper norm ideal and a strict ascending chain exclude the ambient Ore domain from the target class.
+  - id: W42-I
+    lane: W42-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W42-H-one-multiplier.md, lane-W42-F-three-powers.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-tasks.yaml, docs/frontier-graph.yaml]
+    mechanism: Isolate generation by powers, scalar extraction and noncommutative rank constraints at the original hypotheses.
+    accept: Independently audited wave, exact controls and integration on current main.
+    outcome: The general domain step requires an actual multiplier for the original right ideal. None of the new examples refutes G3 in a simple right Noetherian ring.
+  - id: W42-F-R
+    lane: W42-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W42-F-three-powers.md
+    inputs: [lane-W33-P-polynomial-fullness.md, lane-W41-M-prescribed-copies.md]
+    allowed_files: []
+    mechanism: Audit the compatible open conditions, invariant-line exclusion, integral Chow coefficient, column incidence, polynomial rank perturbation and scalar descent.
+    accept: Check division-ring spreading, both matrix factor orders, finite-stage and ultraproduct quantifiers, and exclusion of simplicity and right Noetherianity.
+    outcome: PASS at e8847e8, including the unit companion and the finite-presentation obstruction. Equations (1)–(6) passed at 1859230. The independent checks covered 900 projector pairs, word isolation, rank perturbation and concrete block embeddings over F5.
