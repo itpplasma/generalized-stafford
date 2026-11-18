@@ -114,8 +114,8 @@ At any such index consider, for each \(i\), the map of polynomials
                 =\sum_{a=0}^{W(t)} g_{ia}(w)\phi^{(a)}(w).              \tag{6}
 \]
 Here the subscript denotes the transverse coordinate. All \(g_{ia}\)
-are polynomials of uniformly bounded degree, independent of \(e,j,l\)
-and of the field \(\kappa\). Indeed write \(t\) in Weyl normal
+are polynomials. Their degree bound is independent of \(e,j,l\) and
+of the field \(\kappa\). Indeed write \(t\) in Weyl normal
 monomials over \(B\). Its coefficients probe \(e r_i\) only at
 indices at least \(j-K-b(t)\), since the tail part raises transverse
 degree by at most \(b(t)\). Use (5) there with \(K+b(t)\) in
@@ -194,7 +194,7 @@ Fix the single divisor
 \[
  d=P-F,\qquad F=z b^2+(2wz-1)b+2zv-2w .                              \tag{9}
 \]
-Here \(m=2,n=1,p=1\); only the condition \(f_1\in zD[w]\) from (1)
+Here \(m=2,n=1,p=1\) and the leading unit in (1) is 1. Only the condition \(f_1\in zD[w]\) from (1)
 fails. For each integer \(N\ge1\), take the simple right module
 \(k[w,y]\) where \(w,b\) multiply by \(w,y\), \(P=-\partial_w\),
 \(z=\partial_y\), and \(v\) sends \(h(w,y)\) to \(N h(w,y+1)\).
@@ -217,7 +217,8 @@ for \(0\le r<N\). Then
                    \deg_w [y^1]e_N=N .                                 \tag{11}
 \]
 Equation (10) gives the first annihilation and two \(y\)-derivatives
-give the second. The \(z\)-slice is the same untwisted Weyl module
+give the second. In fact \(e_Nz=h_N\) and \((e_Nz)P^N=(-1)^NN!\), while one further
+right multiplication by \(P\) kills it. The \(z\)-slice is the same untwisted Weyl module
 \(k[w]\) for all \(N\), whose Weyl automorphisms are nonzero scalars.
 Thus even the highest coefficient at the *fixed* transverse degree
 one has unbounded polynomial degree in this family. The ambient ring
