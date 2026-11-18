@@ -3293,3 +3293,87 @@ tasks:
     mechanism: Audit the compatible open conditions, invariant-line exclusion, integral Chow coefficient, column incidence, polynomial rank perturbation and scalar descent.
     accept: Check division-ring spreading, both matrix factor orders, finite-stage and ultraproduct quantifiers, and exclusion of simplicity and right Noetherianity.
     outcome: PASS at e8847e8, including the unit companion and the finite-presentation obstruction. Equations (1)–(6) passed at 1859230. The independent checks covered 900 projector pairs, word isolation, rank perturbation and concrete block embeddings over F5.
+  - id: W43-O
+    lane: W43-O
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W43-O-ore-denominators.md
+    inputs: [lane-W42-F-three-powers.md]
+    allowed_files: [docs/lane-W43-O-ore-denominators.md, research/lane_W43_check.py]
+    mechanism: Vary one row at a common zero of the leading terms of a right Ore equation.
+    accept: An exact fraction-ring intersection for prospective simple right Ore subdomains.
+    outcome: FA-29. A single matrix evaluation kills all possible denominators for each forbidden mixed word.
+  - id: W43-G
+    lane: W43-G
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W43-G-projector-intersections.md
+    inputs: [lane-W42-F-three-powers.md, lane-W33-F-amplified-fullness.md]
+    allowed_files: [docs/lane-W43-G-projector-intersections.md, research/lane_W43_check.py]
+    mechanism: Differentiate the intersection conditions for both projector families.
+    accept: A uniform pointwise rank loss for common multiples and a finite-witness contradiction.
+    outcome: FA-30. A fixed cyclic last column forces rank at most k+1 in size 2k+1. A variable multiplier must satisfy the tangent bound (8).
+  - id: W43-E
+    lane: W43-E
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W43-E-kernel-lifting.md
+    inputs: [lane-W33-F-amplified-fullness.md, lane-W43-O-ore-denominators.md]
+    allowed_files: [docs/lane-W43-E-kernel-lifting.md, research/lane_W43_check.py]
+    mechanism: Complete a complex to full rank over the classical quotient and clear right denominators.
+    accept: Uniform normalized homology and a comparison of one-variable and mixed systems.
+    outcome: PR-93. The homology estimate holds for all simple right Noetherian rings and all indicated coefficient lifts.
+  - id: W43-O-R
+    lane: W43-O
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W43-O-ore-denominators.md
+    inputs: [lane-W42-F-three-powers.md]
+    allowed_files: []
+    mechanism: Audit free-product separation, prefix-preserving lifts and right fraction clearing.
+    accept: Check sidedness, row indices and specialization of common denominators.
+    outcome: PASS at e35bd3e with reader clarifications at 6ecdbd5.
+  - id: W43-G-R
+    lane: W43-G
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W43-G-projector-intersections.md
+    inputs: [lane-W42-F-three-powers.md]
+    allowed_files: []
+    mechanism: Audit the Chern obstruction, first derivatives, cyclicity and the common-point quantifier.
+    accept: Verify both the uniform finite-witness contradiction and the correction for variable multipliers.
+    outcome: PASS at c3d812b with the finite-witness and tangent quantifiers clarified at a36c0d9.
+  - id: W43-E-R
+    lane: W43-E
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W43-E-kernel-lifting.md
+    inputs: [lane-W43-O-ore-denominators.md]
+    allowed_files: []
+    mechanism: Audit right quotient clearing, nonskew-field quotients, uniformity, and all coefficient lifts.
+    accept: Verify the finite-stage and ultraproduct quantifiers and the one-variable control.
+    outcome: PASS at 0179ae4 after the finite-stage repair.
+  - id: W43-I
+    lane: W43-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W43-O-ore-denominators.md, lane-W43-G-projector-intersections.md, lane-W43-E-kernel-lifting.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Compare rational exactness, right Ore exclusion and the distinguished element without its companion.
+    accept: Three scoped audits and consistent current records on private main.
+    outcome: All three statements passed written proof audit. The existence of an eligible subdomain containing d remains open.
