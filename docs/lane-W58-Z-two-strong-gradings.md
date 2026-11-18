@@ -2,7 +2,7 @@
 
 Let \(A=\bigoplus_{g\in\mathbb Z^2} A_g\) be a nonzero simple unital
 ring. The grading is strong if \(A_g A_h=A_{g+h}\), with products
-denoting finite sums. Assume \(C=A_0\) is commutative Noetherian of
+denoting finite sums. Assume the grading is strong and \(C=A_0\) is commutative Noetherian of
 Krull dimension at most one. A regular element is a non-zero-divisor
 on both sides.
 
