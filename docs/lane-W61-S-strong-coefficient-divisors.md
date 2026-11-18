@@ -187,3 +187,48 @@ offset in the first entry of \(P\) and the tail in the first diagonal
 entry of \(S\), setting the other entries to zero. The resulting
 generator is supported in the first entry. Its orbit under the first
 matrix corner generates \(M\) in the prescribed class.
+
+**One multiplier for several divisors.** In the same Morita setting,
+take a finite nonempty list of regular elements \(d_i\) for which
+\(R/d_iR\) has zero generic coefficient rank, or finite such rank
+when \(C\) is normal. For arbitrary \(f_i\) and nonzero \(t_i\) there
+are a common \(H\) and separate \(U_i,V_i\) satisfying
+\[
+                       1=d_iU_i+(f_i+Ht_i)V_i\quad\text{for all }i.     \tag{5}
+\]
+The multiplier \(H\) and the \(V_i\) can have matrix rank at most one
+in the classical quotient ring of \(R\). In particular every regular
+homogeneous divisor qualifies, in all these gradings.
+
+Put \(I=\bigcap_i d_iR\). The injection of \(R/I\) into
+\(\bigoplus_i R/d_iR\) preserves the generic rank bound by flatness of
+coefficient localization. If the quotient division ring in the Goldie
+matrix representation is finite, then \(R\) is finite and its regular
+elements are units. Otherwise the
+[finite-list reduction, equation (1)](lane-W34-S-simultaneous-inputs.md)
+gives rank-one \(c,a_*,w_i\) and \(e_i\) with
+\(f_iw_i=d_ie_i\) and \(ct_iw_i=a_*\) for every \(i\).
+Apply the module theorem to \(R/I\) at offset zero and tail \(a_*\)
+to get \(1-Xa_*V\in I\). Writing the latter as \(d_i r_i\) gives
+(5) with \(H=Xc,\ V_i=w_iV,\ U_i=r_i-e_iV\).
+
+To check the homogeneous assertion, invert the nonzero elements of
+the coefficient centre \(C\). They are regular and admit common
+denominators on each finite support, since the strong grading acts on
+the centre by automorphisms. Regularity follows also from finite
+projectivity of the components over the neutral ring, which is finite
+projective over \(C\) by the Morita equivalence. The generic neutral
+ring is a matrix ring over \(K\). Every invertible bimodule over that
+ring contains, as a homogeneous component in the generic grading, a
+unit: as a one-sided module its multiplicity of the unique simple
+module equals that of the regular module, since its endomorphism ring
+is again the same matrix ring. A right generator then acts bijectively
+from the neutral ring to that component; the inverse component and
+strong grading give its inverse. More explicitly, if \(P=wA_0\) is
+the generic component, \(A_0=P P^{-1}\) gives a right inverse for
+\(w\), and the faithful left action on \(P\) identifies \(A_0\) with
+its endomorphism ring, so \(A_0 w=wA_0\) and \(P^{-1}P=A_0\) gives
+a left inverse. Here \(A_0\) denotes the generic neutral ring.
+Consequently a regular homogeneous \(d\) is generically a homogeneous
+unit times a regular matrix. That matrix is invertible, so the
+localized quotient \(R/dR\) is zero.
