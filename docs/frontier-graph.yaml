@@ -691,3 +691,11 @@ nodes:
     depends_on: [strongly-graded-generation]
     dependency_scope: Only the full affine identity uses the graded theorem. The centre, units, integral coefficients and failure at degree zero follow from the construction.
     not_a_counterexample_to: unrestricted-S
+  - id: ramified-unramified-subdomain-tests
+    kind: supported-scope
+    statement: The fraction division ring of a unital simple right Ore subdomain containing the prime-degree width-three element has a commutative centralizer at that element, with the two conjugation restrictions (1) and (2) at every noncentral member. Each commutative skew Laurent fraction presentation has a common exponent with noncentral coefficient ratio.
+    source: lane-W36-Q-division-specializations.md
+    location: Theorem and equations (1)–(4), with controls (5)–(6)
+    depends_on: []
+    additional_inputs: [Prime-degree specializations in lane-W33-P-polynomial-fullness.md, Frobenius skew series division algebras in lane-W33-D-domain-fullness.md]
+    not_a_counterexample_to: unrestricted-S

@@ -52,6 +52,8 @@ The [plan before the Laurent theorem](PLAN.history-through-2026-11-18-laurent-ge
 
 The [plan before the strong grading theorem](PLAN.history-through-2026-11-18-strong-grading.md) records the skew Laurent result and the reduction of finite lists.
 
+The [plan before the division-ring tests](PLAN.history-through-2026-11-18-division-specializations.md) records the strong grading theorem and the domain with four units.
+
 ## 1. Goal ladder
 
 All rings are nonzero, associative, unital, simple and right Noetherian unless
@@ -129,6 +131,7 @@ novelty or priority is claimed.
 
 | Area | Result | Evidence |
 | --- | --- | --- |
+| Fraction ring of a prospective width-three subdomain | Two faithful specializations restrict every noncentral \(s\) in the centralizer of the distinguished element \(d\). Conjugates of each noncommuting \(y\) by the powers of \(s\) are independent on both sides over this centralizer, and \(y\) cannot commute with \(sys^{-1}\). In a commutative skew Laurent fraction presentation, every expression \(d=AB^{-1}\) has a common exponent with noncentral coefficient ratio (FA-25). | [Two specializations and mixed fractions](docs/lane-W36-Q-division-specializations.md) |
 | Strong integer gradings | Let \(R=\bigoplus R_i\) be simple right Noetherian, with \(R_iR_j=R_{i+j}\). G3, G2 and G1 hold if every essential right ideal of \(R_0\) contains a nonzero two-sided ideal, in particular if \(R_0\) is commutative. No homogeneous unit is required in \(R\). The finite-list rank and degree bounds hold (PR-84). | [Strong grading theorem](docs/lane-W35-Z-strong-grading.md) |
 | Finite centre and only scalar units | A simple right Noetherian domain has centre \(\mathbb F_5\), has only the four scalar units, and is not finitely generated over \(\mathbb F_5\). It satisfies G3. At one regular anchor every multiplier in the degree zero ring fails, while the note gives integral cofactors in every nonzero degree (FA-24). | [Construction and certificate (7)](docs/lane-W35-U-central-units.md) |
 | Simple skew Laurent rings | G3, G2 and G1 hold for \(C[z^{\pm1};\sigma]\) when \(C\) is semiprime right Noetherian and every essential right ideal of \(C\) contains a nonzero two-sided ideal. This includes every commutative Noetherian domain. For any finite list the common multiplier can have rank at most one and all its exponents beyond a prescribed bound on either chosen side (PR-83). | [Laurent theorem and faithful torsion example](docs/lane-W34-L-skew-laurent.md) |
@@ -211,6 +214,14 @@ domain where G3 holds. In this example every unit is a prime-field
 scalar, and the successful multipliers at \(d=s_0^2,\ a=1,\ B=0\)
 must leave even the commutative degree zero ring.
 [Example and certificates](docs/lane-W35-U-central-units.md)
+
+If a simple right Noetherian subdomain contains the width-three
+element \(d\), every noncentral member of its fraction-ring
+centralizer passes both conjugation tests. In a commutative skew
+Laurent fraction field this excludes even a noncentral conjugate of
+a homogeneous element anywhere in that centralizer. A mixed Laurent
+polynomial candidate must have a nonzero noncentral constant coefficient.
+[Division-ring tests (1)–(4)](docs/lane-W36-Q-division-specializations.md)
 
 Taking a simple right Noetherian quotient of this ultraproduct cannot
 give the counterexample. Every right Noetherian quotient of a

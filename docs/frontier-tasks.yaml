@@ -2569,3 +2569,81 @@ tasks:
     allowed_files: []
     accept: Verify the order of the right cofactor, its integral ideal membership, first-round invariance and both endpoint cases.
     outcome: PASS. The right cofactor has coefficient in the inverse-shifted ideal and gives equation (7). Reversing the shift failed the independent symbolic checks.
+  - id: W36-Q-division-specializations
+    lane: W36-Q
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Force two independent embeddings of the same prospective fraction division ring, using ramified and unramified substitutions for the width-three element.
+    inputs: [lane-W33-P-polynomial-fullness.md, lane-W33-D-domain-fullness.md, lane-W35-U-central-units.md]
+    allowed_files: [docs/lane-W36-Q-division-specializations.md, research/lane_W36_Q_check.py]
+    accept: Identify a restriction on the fraction ring without assuming that the order is graded. Test the two conditions in an eligible positive control.
+    outcome: FA-25. All noncentral members of the distinguished centralizer obey both tests, and all mixed Laurent fraction presentations satisfy the new coefficient condition.
+  - id: W36-Q-R
+    lane: W36-Q
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W36-Q-division-specializations.md
+    packet_id: P-S
+    mechanism: Audit the two fraction embeddings and the two conjugation tests at 3b365bc.
+    inputs: [lane-W36-Q-division-specializations.md, lane-W33-P-polynomial-fullness.md]
+    allowed_files: []
+    accept: Verify the chart hypotheses, separability, linear algebra on both sides and the finite normalizer order.
+    outcome: PASS. The cyclotomic degree is attained at p=2, n=5. The unramified substitution produced all 124 specified nonzero monomial commutators.
+  - id: W36-Q-C
+    lane: W36-Q
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W36-Q-division-specializations.md
+    packet_id: P-S
+    mechanism: Check the skew series calculation and the nonunit control at 7fdad60.
+    inputs: [lane-W36-Q-division-specializations.md, lane-W35-U-central-units.md]
+    allowed_files: []
+    accept: Separate left and right coefficient translates and verify the exact ordered two-term certificate.
+    outcome: PASS. The first nonscalar coefficient cannot satisfy a finite recurrence. At e the other test fails and the explicit certificate has width two.
+  - id: W36-Q-S
+    lane: W36-Q
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W36-Q-division-specializations.md
+    packet_id: P-S
+    mechanism: Check (1) and (2) for every noncentral member of the centralizer at a2d6784 and audit the remaining unrestricted implication.
+    inputs: [lane-W36-Q-division-specializations.md, lane-W34-S-simultaneous-inputs.md, lane-W35-Z-strong-grading.md]
+    allowed_files: []
+    accept: Check both orbit polynomials, the absence of nth roots of unity in the unramified field and the distinction between necessary and sufficient conditions.
+    outcome: PASS. A nonmonomial series in each specialization gave the predicted conjugation restrictions. The general rank-one equation still lacks an integral solution, and the width-three example still lacks a simple right Noetherian subdomain.
+  - id: W36-Q-V
+    lane: W36-Q
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W36-Q-division-specializations.md
+    packet_id: P-S
+    mechanism: Audit (4), including the valuation group of the normalized coefficient field, at 93eb3bb.
+    inputs: [lane-W36-Q-division-specializations.md]
+    allowed_files: []
+    accept: Check the minimum in each fixed support, the right quotient of the leading terms and arbitrary inner conjugations.
+    outcome: PASS. At prime degree five a conjugated coefficient field realizes the necessary residue equality with a nonzero higher coefficient. Reversing the quotient changes its residue.
+  - id: W36-Q-M
+    lane: W36-Q
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W36-Q-division-specializations.md
+    packet_id: P-S
+    mechanism: Audit the mixed nonunit and the exact scope of every conjugate and fraction presentation at 62c817b.
+    inputs: [lane-W36-Q-division-specializations.md, lane-W35-U-central-units.md]
+    allowed_files: []
+    accept: Check both endpoint coefficients and distinguish the necessary fraction condition from a counterexample.
+    outcome: PASS. The highest coefficient of the conjugate is the inverse shift of the aperiodic coefficient, and the lowest degree is minus one. A general integral source or an eligible width-three subdomain is still missing.

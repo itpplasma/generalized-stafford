@@ -185,10 +185,8 @@ quotient is the residue of \(a_{i,n}/b_{i,n}\) and equals
 \(\lambda_n\notin\mathbb F_p\), since the matching powers of \(w\)
 cancel on the right. If all the ratios at common exponents were
 central in \(F\), their images would lie in \(K\) on a set of indices
-in the ultrafilter. Indeed they commute with \(c_n,w\), which
-generate \(D_n\) over \(K\): their algebra is a division subalgebra
-by finite dimension, of dimension divisible by \(n\) and dividing
-\(n^2\), and strictly contains \(E\). Every value-zero element of
+in the ultrafilter. Indeed their images belong to \(E\) and commute with \(w\), so they
+lie in \(E^\gamma=K\). Every value-zero element of
 \(K\) has residue in \(\mathbb F_p\), giving the contradiction.
 
 **Infinite conjugation orbits at a nonunit.** In the four-unit domain

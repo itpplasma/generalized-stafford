@@ -67,7 +67,10 @@ ring has a proper central ideal. In a positive-characteristic Ore domain
 the same obstruction persists even though every nonzero scalar polynomial
 in the chosen element generates the unit ideal. A simple right Noetherian
 subdomain containing that element would settle the unrestricted identity
-negatively. [Quaternion example](docs/lane-W33-D-domain-fullness.md#a-polynomial-example-over-the-rational-quaternions) · [Positive-characteristic construction](docs/lane-W33-P-polynomial-fullness.md)
+negatively. Two division-ring specializations exclude a prospective
+subdomain whose distinguished element commutes with a noncentral
+conjugate of a homogeneous element in a commutative skew Laurent
+fraction presentation. [Fraction tests](docs/lane-W36-Q-division-specializations.md) · [Quaternion example](docs/lane-W33-D-domain-fullness.md#a-polynomial-example-over-the-rational-quaternions) · [Positive-characteristic construction](docs/lane-W33-P-polynomial-fullness.md)
 
 Every simple right Noetherian quotient of a nonprincipal ultraproduct
 indexed by the positive integers is simple Artinian. In such a quotient
