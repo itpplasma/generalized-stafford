@@ -168,18 +168,22 @@ Write \(H=h z^n\) and choose
        h=1\quad(n<0), \qquad
        h=\prod_{j=0}^{n-1}s_jt_j\quad(n>0).                            \tag{6}
 \]
-For \(n<0\), \(I_n\) contains \(C\) and has order zero at
-\(\mathfrak p_0\). For \(n>0\), \(s_jt_j\in\mathfrak p_j\) has order
-one at \(\mathfrak p_j\), measured at \(s_jB\). All other displayed
-factors have order zero there. Thus \(h\in I_n\), and the integral
-ideal \(h I_n^{-1}\) has order zero at \(\mathfrak p_0\) in both
-cases. The only prime of \(C\) containing \(d\) is \(\mathfrak p_0\),
-where \(\sigma^n(d)=s_n^2\) is a unit locally. Consequently
+For \(n<0\) put \(r=\prod_{j=n}^{-1}s_j^2\), and for \(n>0\) put
+\(r=\prod_{j=0}^{n-1}(t_j/s_j)\). Then \(h\in I_n\) and
+\(r\in I_n^{-1}\). In the positive case, \(\mathfrak p_j B=s_jB\)
+implies \((t_j/s_j)\mathfrak p_j\subset B\cap K=C\). In the
+negative case \(s_j^2\in\mathfrak p_j\). The polynomial
+\(b=h s_n^2 r\) is invariant and coprime to \(d=s_0^2\) in \(B_0\):
+for \(n>0\) it is \(s_n^2\prod_{j=0}^{n-1}t_j^2\), and for \(n<0\)
+it uses only negative indices. Thus the variables \(X_{d,b},Y_{d,b}\)
+from (2) belong to \(C\). Take
 \[
-            dC+(Hd)R_{-n}=dC+h\sigma^n(d)I_n^{-1}=C.                   \tag{7}
+            U=X_{d,b},\qquad V=\sigma^{-n}(rY_{d,b})z^{-n}\in R_{-n}.
 \]
-This gives a first cofactor of degree zero and a second of degree
-\(-n\).
+Right multiplication now gives the actual certificate
+\[
+                 dU+(Hd)V=dX_{d,b}+h s_n^2 rY_{d,b}=1.                \tag{7}
+\]
 
 Both restrictions on a possible simple subdomain in the prime-degree
 width-three construction hold in this example: its units are central
