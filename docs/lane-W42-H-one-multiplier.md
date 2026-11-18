@@ -26,7 +26,8 @@ If \(m>0\), there exist a simple right module \(S\) and a vector
 In particular, if \(\dim_E S[I]\le1\) for every simple \(S\), (2)
 gives \(R=I+hI\). For \(I=dR\) this constructs the same-divisor
 identity \(1=dU+hdV\) with the specified multiplier \(h\).
-For a domain, solving that identity on regular right multiples meeting
+For a simple right Ore domain, including every simple right Noetherian
+domain, solving that identity on a set of nonzero elements meeting
 every nonzero principal right ideal suffices for the full affine
 identity, by the [fixed-tail theorem](lane-W38-T-fixed-tail.md).
 
@@ -82,7 +83,14 @@ relation. On constant rows in \(\mathbb Q[y]^{1\times n}\), right
 multiplication by \(d\) keeps only the last coordinate. For a constant
 row \(v\), the tests \(vh^j d=0\), \(0\le j\le n-2\), impose
 \(n-1\) coordinate conditions. A nonzero solution kills \(J_{n-2}\).
-The minimum in (3) is thus \(m=n-1\).
+Thus \(m=n-1\). The bound in (3) is sharp over all simple quotients.
+Indeed \(W/xW\cong\mathbb Q[y]\) by the Weyl monomial basis, and any
+nonzero polynomial generates this right module by differentiation and
+multiplication by \(y\). The matrix units then make its row module
+\(S_0=\mathbb Q[y]^{1\times n}\) simple. Taking the rows modulo \(dR\)
+gives \(R/I\cong S_0^{n-1}\). For any simple \(S\), evaluation at
+\(1+I\) identifies \(S[I]\) with \(\operatorname{Hom}_R(R/I,S)\),
+which has left \(E\)-dimension \(n-1\) if \(S\cong S_0\) and zero otherwise.
 
 In fact, for every \(H\in M_n(\mathbb Q[x])\),
 \[
