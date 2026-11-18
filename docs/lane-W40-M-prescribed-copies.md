@@ -15,8 +15,8 @@ when the standard basis vectors lift by (1).
 **Theorem.** For a nonzero simple right Noetherian ring, regular
 \(d\) and nonzero \(t\), one has \(k_{d,t}(j)/j\to0\).
 There is a two-sided Ore domain with a nonzero \(d\) such that
-\(k_{d,d}(j)=2\) for **every** \(j\ge1\). Its scalar equation at
-\(z=1\) fails although every diagonal amplification of size at least
+\(k_{d,d}(j)=2\) for **every** \(j\ge1\). Its scalar equation
+\(1=dU+HdV\) fails although every diagonal amplification of size at least
 two has a certificate using just two prescribed columns.
 
 *Proof of the limit.* Choose \(1=\sum_{i=1}^l u_i t v_i\). Any generator

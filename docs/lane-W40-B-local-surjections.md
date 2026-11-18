@@ -63,8 +63,8 @@ the lifts in \(A\) without affecting local surjectivity. Nakayama's
 lemma first for the radical of the finite-dimensional fibre algebra,
 then for the finite cokernel over \(C_{\mathfrak p}\), proves (3).
 
-If \(X=\operatorname{Supp}_C N\) has dimension at most \(h\) and (3)
-holds with \(j=h+1\) at every prime of \(X\), then
+If \(X=\operatorname{Supp}_C N\) has dimension at most \(h\) and
+\(b\ge(h+1)e\) in every block above every prime of \(X\), then
 one \(f_H\in F\) is surjective. In Baidya's Theorem 1.13(1), take
 both source modules equal to \(A_A\), target \(N\), both families
 equal to \(F\), one desired map, and basic set
@@ -79,6 +79,17 @@ Lifting \(1+dA\) gives
 \]
 If \(N=0\), take \(H=0\).
 [Baidya, Definition 1.1, Definition 1.5 and Theorem 1.13(1), pp. 4–7](https://arxiv.org/pdf/1710.06010v2#page=7)
+
+Conversely, if \(X\) has finite dimension and (4) fails, some prime
+\(\mathfrak p\in X\) and some block there satisfy
+\[
+      e>0,\qquad
+      \left\lfloor b/e\right\rfloor\le\dim_X(\mathfrak p).             \tag{4a}
+\]
+Here \(\dim_X(\mathfrak p)\) is the dimension of the closure of that
+point in \(X\). Indeed otherwise (3) gives the pointwise hypothesis
+of Baidya's theorem at every prime. This locates a defect at a prime
+of large closure dimension when the ranks in (6) are available.
 
 **Uniform local capacities.** Fix any regular \(d\in R\) and nonzero
 \(t\in R\). Simplicity gives \(1=\sum_{i=1}^{l}u_i t v_i\). The
@@ -182,4 +193,5 @@ in \(\mathbb Q[x]\). If it contains a nonconstant polynomial, all
 of \(A\) lies in \(\mathbb Q[x]\), where \(x\) is not full. Otherwise
 it lies in \(\mathbb Q\), and a finite module over it cannot contain
 the \(\mathbb Q\)-linearly independent powers of \(x\). Thus even the
-finite-subring step tailored to this one anchor requires extra structure.
+finite-subring step tailored to this one anchor requires extra structure. The same anchor has the integral
+certificate \(1=x(-\partial)+\partial x\) in the Weyl algebra.
