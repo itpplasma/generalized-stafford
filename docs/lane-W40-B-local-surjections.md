@@ -168,3 +168,18 @@ in \(V_C(n(c))\) to this union. Its dimension is at most \(h\).
 Thus \(\dim\operatorname{Supp}_C(A/cA)\le h\), and (3)–(6) give (4).
 In particular this argument covers the [rank-two circle grading](lane-W39-C-circle-grading.md),
 whose homogeneous constants contain no rank-one element.
+
+**An anchor with no such finite subring.** In the first rational Weyl
+algebra \(R=\mathbb Q\langle x,\partial\mid\partial x-x\partial=1\rangle\),
+no module-finite algebra over a central subring inside \(R\) contains
+both \(x\) and a fullness identity \(1=\sum_i u_i x v_i\).
+Indeed any element commuting with a nonconstant polynomial \(p(x)\)
+lies in \(\mathbb Q[x]\). In the normal form \(\sum_j f_j(x)\partial^j\),
+a term of highest derivative order \(j>0\) contributes
+\(j f_j p'\partial^{j-1}\) to the commutator, which cannot vanish.
+If a subring \(A\) contains \(x\), its central coefficient ring lies
+in \(\mathbb Q[x]\). If it contains a nonconstant polynomial, all
+of \(A\) lies in \(\mathbb Q[x]\), where \(x\) is not full. Otherwise
+it lies in \(\mathbb Q\), and a finite module over it cannot contain
+the \(\mathbb Q\)-linearly independent powers of \(x\). Thus even the
+finite-subring step tailored to this one anchor requires extra structure.
