@@ -25,14 +25,16 @@ unrestricted identity, even testing only the domains and square
 projective presentations in the
 [ordinary cyclicity criterion, assertion 3](lane-W63-C-unmarked-ore-domain-test.md).
 
-**Unconditional limit.** Suppose \(T/J\) is a field or the zero ring.
-For the direct sum \(M^m\) one then has
+**Unconditional limit.** Write \(\gamma_A(B)=\lim_{m\to\infty}
+\mu_A(B^m)/m\) for direct sums of a finitely generated module.
+This limit exists by subadditivity. Without assuming the affine
+identity or right Noetherianity of \(T\),
 \[
-             \lim_{m\to\infty}\frac{\mu_T(M^m)}{m}=\max(r,q).           \tag{3}
+            \gamma_T(M)=\max\{r,\gamma_{T/J}(M/MJ)\}.                    \tag{3}
 \]
-If \(q>r\), then \(\mu_T(M^m)=mq\) at every sufficiently large
-\(m\). This statement uses only the hypotheses before (1), even
-when \(T\) is not right Noetherian.
+Use zero for the second term when \(J=T\). If \(T/J\) is a field,
+that term equals \(q\); when \(q>r\) in this case, \(\mu_T(M^m)=mq\)
+at every sufficiently large \(m\).
 
 *Proof.* Use the first generators to span after division and the
 remaining ones to generate the quotient by the trace ideal. A map
@@ -107,6 +109,38 @@ the corrections \((y a_j)(u)\) are themselves evaluations. We obtain
 The [asymptotic generator theorem, Section 3](source-retaining-compression-2026-11-01.md)
 gives \(\mu_R(N^m)=o(m)\) because \(N\) is finitely generated and
 Goldie-torsion over the simple right Noetherian ring \(R\).
-The lower bounds for the power are \(mr\) and \(mq\), the latter by
-the field hypothesis (or \(q=0\)). Equation (6) proves (3) and
-eventual equality when \(h=q-r>0\).
+The lower bounds for the power are \(mr\) and
+\(\mu_{T/J}((M/MJ)^m)\). By (6) we have
+\(\gamma_T(M)\le\max(r,q)\). Apply this last inequality to
+\(M^k\) for each positive integer \(k\) and divide by \(k\):
+the left side becomes \(\gamma_T(M)\) by the subsequence of
+multiples of \(k\). Letting \(k\) tend to infinity proves (3).
+When the quotient is a field its lower bound is \(mq\).
+If \(q>r\), the spare \(m(q-r)\) slots in (6) therefore give the
+claimed eventual equality.
+
+**The boundary at equal ranks.** For \(W=A_1(\mathbb Q)\) with
+\(\partial x-x\partial=1\), take \(T=\mathbb Q+xW\), \(P=W_T\),
+and \(Y=(W/xW)_T\). Then \(R=W\), \(J=xW\), and \(Y\ne0\) is
+torsion with \(YJ=Y\), by the
+[canonical construction](lane-W63-C-unmarked-ore-domain-test.md).
+The module \(M=T\oplus Y\) has \(r=q=1\). Its powers have nonzero
+torsion and cannot be free. The Weyl identity and (2) give
+\(\mu_T(M^m)=m+1\) for every \(m\).
+
+For a nonfield quotient, take \(d=x^2\), \(T=\{a\in W:adW\subseteq
+dW\}\), and \(P=W_T\). This is a right Ore domain with quotient
+\(Q(W)\): clear common multiples through \(dW\) on the right as
+in the Ore-domain criterion. A fullness identity \(1=\sum p_i d r_i\)
+gives a dual basis on \(P\). Its endomorphism ring is \(W\), and
+its trace is \(J=dW\): a functional into \(T\) takes values in \(J\)
+since \(PJ=P\), and left multiplication by \(d\) realizes \(J\).
+The quotient \(T/J=\operatorname{End}_W(W/x^2W)\) is \(M_2(\mathbb Q)\).
+Indeed \(x\) and \(1-x\partial\) modulo \(x^2W\) give a
+\(\mathbb Q[\partial]\)-basis, and right multiplication by \(x\)
+kills both. Each basis vector generates the simple polynomial
+representation by differentiation and multiplication, whose only
+endomorphisms are rational scalars. For the simple row over
+\(T/J\), inflated to a module \(M\), one has \(r=0, q=1\) and
+\(\mu_T(M^m)=\lceil m/2\rceil\). Thus (3) needs the asymptotic
+quotient count at a general trace ideal.
