@@ -106,15 +106,14 @@ quotient ring after localization. Its right regular module has length
 strictly increasing the localized sum until it is full. Their sum in
 \(R\) contains a regular \(x=\sum_{j=1}^s a_j b v_j\), by clearing
 right denominators in a representation of \(1\) in the localized sum.
-For any \(\delta>0\) choose witnesses \(I_l=A(x I_m)D\) with
-\(l/m>1-\delta\). Enlarge \(F\) to a finite subgroup \(E\) containing
-all the supports. In a fibre of \(R_E\) as above, the rank of \(x\)
-divided by the fibre dimension is at least \(l/m\). It is at most
-\(s\) times the corresponding fraction for \(b\). That fraction equals
-\(\operatorname{rank}_k M_F(b)/N\): the scalar matrix acts identically
-on each coefficient coordinate, and \(T_E\) as a left \(T_F\)-module
-is the direct sum of copies \(T_F u_h\) on the right cosets of \(F\).
-Letting \(\delta\) decrease proves the bound.
+Put the supports in one finite subgroup \(E\supseteq F\). On the finite
+vector space \(R_E\otimes_C\operatorname{Frac} C\), left multiplication
+by \(x\) is invertible. Rank subadditivity gives
+\(1\le s\cdot\operatorname{rank}(b)/\dim(R_E\otimes_C\operatorname{Frac} C)\).
+This rank fraction equals \(\operatorname{rank}_k M_F(b)/N\):
+the scalar matrix acts identically on each coefficient coordinate, and
+\(T_E\) as a left \(T_F\)-module is the direct sum of copies \(T_F u_h\)
+on the right cosets of \(F\).
 
 Let \(\lambda:T_F\to k\) take the identity coefficient. Every row on
 \(T_F\) is uniquely \(v(x)=\lambda(bx)\). The pairing is nondegenerate
