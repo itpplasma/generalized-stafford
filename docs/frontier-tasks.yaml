@@ -5598,9 +5598,9 @@ tasks:
     role: falsifier
     status: ready
     packet: docs/lane-W64-K-k0-filter.md
-    inputs: [lane-W64-K-k0-filter.md, idea-ledger.md]
+    inputs: [lane-W64-K-k0-filter.md, lane-RC3-K-projective-positive-multiples.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-K0-*.md, research/lane_W64_K0_*.py]
-    mechanism: In cell E1 or E2, construct a simple right Noetherian ring with a projective right ideal P such that 2[R]-[P] is not projective, using an invariant on K_0 that is nonnegative on projectives and not a function of rank.
+    mechanism: In cell E1 or E2, construct a simple right Noetherian ring with a projective right ideal P such that 2[R]-[P] is not a projective class. The obstruction must survive at the original class although all sufficiently large multiples are projective; nonnegative real additive invariants are only multiples of rank, by RC3-K.
     accept: Simplicity, right Noetherianity and the K_0 obstruction proved; the ring is outside every PR producer.
     reject: A ring that is finite-dimensional block by block (PR-101) or covered by PR-139.
     budget: one wave
@@ -5613,7 +5613,7 @@ tasks:
     packet: docs/lane-W64-K-k0-filter.md#2-a-bound-by-the-deviation-of-varphi-stable-submodules
     inputs: [lane-W64-K-k0-filter.md, bilateral-merge-2026-11-01.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-V-*.md, research/lane_W64_V_*.py]
-    mechanism: Prove or refute the closing lemma DI-92 at an omega-critical quotient, using simplicity to exclude one-parameter families of e-dimensional fibres.
+    mechanism: Prove or refute the closing lemma DI-92 at an omega-critical quotient. The residual bound is ordinal-safe, but extracting a single parameter family with uniform e-dimensional fibres from failure of that lemma is itself unproved and must not be assumed.
     accept: A proof at a named ordinal level, or a simple right Noetherian ring where every good second source has dev_phi(X_g^{>e}) > e.
     reject: Arguments that fix g before varying phi_g (DI-12).
     budget: one wave
@@ -5717,3 +5717,199 @@ tasks:
     mechanism: In R^(2), prove Krull dimension two and decide the rigidity step at N = 2 (a_1 of degree <= 1, a_0 of degree <= 2), namely right comaximality of g and sigma^N(g) in the skew Laurent ring, or a DI-96-type witness module over a localization of S.
     accept: R = dR + X^2 dR for that class with all hypotheses proved, or an explicit nonzero Q.
     budget: one wave
+  - id: RC3-J
+    lane: RC3-J
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    inputs: [lane-RC2-A-adaptive-recovery.md, lane-RC1-R-critical-recovery.md, lane-RC1-M-finite-recovery-menus.md, lane-W40-S-stafford-source.md]
+    allowed_files: [docs/lane-RC3-J-joint-selection.md]
+    mechanism: Jointly select the initial source and its annihilator, starting with a one-critical quotient and minimizing a genuine finite-colength defect.
+    accept: A new source construction with a strict descent or a new route-changing obstruction; neither a fixed-fibre counterexample nor the open annihilator-comaximality condition restated.
+    budget: one research wave
+    outcome: No new selector. The exact recovery residual is gR divided by cbR intersect gR plus g(1+a)R; permitted source changes also change that intersection. No strict residual decrease was proved, and no repeated-boundary note or ledger row was created.
+  - id: RC3-S
+    lane: RC3-S
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    inputs: [lane-W63-C-unmarked-ore-domain-test.md, lane-W63-D-intrinsic-domain-criterion.md, lane-W63-F-two-generator-ranks.md, lane-W63-G-ideal-generator-bound.md]
+    allowed_files: [docs/lane-RC3-S-saturated-selection.md]
+    mechanism: Use ACC on trace-saturated right ideals of the auxiliary Ore domain to extract a scalar generator of a square projective torsion quotient.
+    accept: An actual de-amplification theorem or a reusable lemma that removes a specific obstruction, without assuming Noetherianity of the auxiliary domain.
+    budget: one research wave
+    outcome: No de-amplification theorem. Schanuel and Tor control the relation module, but extraction still needs a single liftable epimorphism from the uniform Noetherian row module. A Weyl control defeats automatic lifting of quotient idempotents; no note or new ledger row was created from these diagnostic observations.
+  - id: RC3-T
+    lane: RC3-T
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-Dω
+    inputs: [core-theorem.md, cyclic-critical-reduction-2026-10-31.md, ordinal-source-minima-2026-11-01.md, transfinite-descent-2026-11-01.md]
+    allowed_files: [docs/lane-RC3-T-transfinite-selection.md]
+    mechanism: Replace the uniform finite residual bound by a well-founded invariant of the two-call descent while retaining the prescribed source.
+    accept: A proved strictly decreasing invariant at every nonterminal step or a substantive new obstruction; an equivalent missing selector is not a result.
+    budget: one research wave
+    outcome: No removal of E2. Ordinal residual length gives termination after actual cyclic-source enlargement, but the quotient calculation recovers only g(1+a), with no inclusion of the old source. Paired residuals and source trees did not supply that inclusion; no new boundary note or ledger row was created.
+  - id: RC3-RCD
+    lane: RC3-RCD
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W63-C-unmarked-ore-domain-test.md
+    inputs: [lane-W63-C-unmarked-ore-domain-test.md, lane-W63-D-intrinsic-domain-criterion.md]
+    allowed_files: []
+    mechanism: Independently audit both Ore-domain equivalences at the immutable e3e7b59 snapshot, including sides, trace, regular annihilators, saturated ideal ACC and square quotients.
+    accept: Exact proof-audit verdict with the first unsupported inference and a minimal repair if needed.
+    local_reviewed_commit: e3e7b59feec74e32793e339a1309bb9902fbc4d9
+    reviewed_sha256:
+      docs/lane-W63-C-unmarked-ore-domain-test.md: 2b3134bb6b6db9f492d7e05a515ca19dfdcfed6715c203cbba2d7bffb4a45015
+      docs/lane-W63-D-intrinsic-domain-criterion.md: 512c3b1f3bdd63cf9124f37c1d5296acadba60a61704e1e3d7777e04ffeb0c6d
+    outcome: PASS for the complete W63-C/D equivalences and stated boundary applications. Sidedness, independent integral bases, regular annihilators, zero maps, singular tails, square quotients and the saturated-ideal ACC transfer checked. Relevant boundary imports checked without repeating the geometric Chern-class proof. Exact noncommutative order controls passed. No universal G3 supplier is claimed.
+  - id: RC3-RFG
+    lane: RC3-RFG
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W63-F-two-generator-ranks.md
+    inputs: [lane-W63-F-two-generator-ranks.md, lane-W63-G-ideal-generator-bound.md]
+    allowed_files: []
+    mechanism: Independently audit the exact conditional counts, unconditional asymptotic formula, ideal bounds and prescribed-pair converse at e3e7b59, including the Weyl signs and all zero cases.
+    accept: Exact scoped proof-audit verdict, separating the pending C and D dependencies from the checked deductions.
+    local_reviewed_commit: e3e7b59feec74e32793e339a1309bb9902fbc4d9
+    reviewed_sha256:
+      docs/lane-W63-F-two-generator-ranks.md: 649766f1d258fbe8a0c37694fc00b90dad2a51bc2b15fbc97b2a2efea952ab67
+      docs/lane-W63-G-ideal-generator-bound.md: b5ec162d87cb227e51d97cd7055e2e72441dbc48c87e25911918d5b495d530c5
+    outcome: PASS for the complete W63-F/G scopes. Exact finite counts and ideal bounds remain conditional on G3; the asymptotic formula is unconditional under the stated auxiliary-domain hypotheses. Zero and free cases, infinite residue cardinalities, finite Hom sources, one-sided Ore, the prescribed-pair converse and all Weyl examples checked. C is separately discharged by RC3-RCD. Exact PBW and noncommutative order controls passed.
+  - id: RC3-K
+    lane: RC3-K
+    rung: G1
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W64-K-k0-filter.md
+    inputs: [source-retaining-compression-2026-11-01.md, lane-W64-K-k0-filter.md]
+    allowed_files: [docs/lane-RC3-K-projective-positive-multiples.md]
+    mechanism: Apply asymptotic generation through a Morita equivalence to positive-rank virtual projective classes, and determine which numerical invariants can detect the proposed two-generator obstruction.
+    accept: A complete proof of eventual positivity or a precise first gap, without promoting numerical positivity or equality of classes to an actual two-generator splitting.
+    local_reviewed_commit: 7bf4d94920ed9ac22a6447cfbb121b9cd49f9a34
+    reviewed_sha256:
+      docs/lane-RC3-K-projective-positive-multiples.md: 2ffe4ab0b19415b5c1233d7cfed6088bb59fef3a21d6106094e8075b510d6c54
+    outcome: Proved eventual positivity for every positive-rank K_0 class and the rank-only description of nonnegative real additive invariants. The actual large-power splitting follows by Morita equivalence and SJ-5; no cancellation at power one is inferred. Independent audit RC3-RK passed at the final freeze.
+  - id: RC3-RK
+    lane: RC3-K
+    rung: G1
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC3-K-projective-positive-multiples.md
+    inputs: [source-retaining-compression-2026-11-01.md, lane-W64-K-k0-filter.md]
+    allowed_files: []
+    mechanism: Audit the projective-multiple and real additive invariant proofs, and separately W64 Section 1 and the stable-deviation lemma, at immutable freezes.
+    accept: Scoped proof and reader verdicts, exact first bad bridge and applied repair checked where needed.
+    local_reviewed_commit: 7bf4d94920ed9ac22a6447cfbb121b9cd49f9a34
+    reviewed_sha256:
+      docs/lane-RC3-K-projective-positive-multiples.md: 2ffe4ab0b19415b5c1233d7cfed6088bb59fef3a21d6106094e8075b510d6c54
+      docs/lane-W64-K-k0-filter.md: 56e66267df4c222030957a8413fb0699e3f2e5d94c23fcfa70a2fca20a06bca8
+      docs/source-retaining-compression-2026-11-01.md: b125f9d5b446e11dad892e54ef104c1b3cda020ee1ce1bc29ebd0d000fa8dfdd
+    outcome: PASS for both new propositions and their UM-15 application, including one-sided Morita localization, normalized rank, zero cases and all sufficiently large powers; separate reader pass also passed. W64 Section 1 and the applied ordinal-successor repair to Lemma 3 pass. The formerly asserted uniform fibre extraction is now explicitly unproved. Historical W64 discards and prospective constructions were not audited. SJ-5 and its primary ordinal input were checked; exact matrix order controls passed.
+  - id: RC3-I
+    lane: RC3
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [lane-RC3-K-projective-positive-multiples.md, lane-W63-C-unmarked-ore-domain-test.md, lane-W63-D-intrinsic-domain-criterion.md, lane-W63-F-two-generator-ranks.md, lane-W63-G-ideal-generator-bound.md, lane-W64-K-k0-filter.md]
+    allowed_files: [PLAN.md, PLAN.history-through-2026-11-18-projective-multiples-audit.md, PLAN.history-through-2026-11-18-chart-concurrency.md, PLAN.history-through-2026-11-18-colength-concurrency.md, PLAN.history-through-2026-11-18-vanishing-concurrency.md, README.md, docs/frontier-tasks.yaml, docs/frontier-graph.yaml, docs/idea-ledger.md]
+    mechanism: Integrate the independently audited positive-multiple theorem, four Ore-domain proof audits and applied W64 repairs while preserving concurrent main work.
+    accept: Composition and preservation audit, state and diff checks, byte-exact incoming PLAN archive, and expected-head nonforced update; no promotion of G1--G3.
+    outcome: Integrated the audited K0 theorem, complete C/D and F/G proof verdicts, and applied W64 Section 1 and deviation repairs. RI composition, RA/RA2 applicability and RM/RM2/RM3 concurrency-preservation reviews passed; immutable proof hashes are unchanged, four incoming PLAN snapshots are archived exactly, and all concurrent work is preserved. State and diff checks pass. No terminal theorem, counterexample, cancellation or external-input hard stop is asserted; universal G1--G3 remain OPEN.
+  - id: RC3-RI
+    lane: RC3
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [frontier-tasks.yaml, frontier-graph.yaml, idea-ledger.md, lane-RC3-K-projective-positive-multiples.md, lane-W64-K-k0-filter.md]
+    allowed_files: []
+    mechanism: At an immutable integration freeze, check scoped verdicts and theorem dependencies, unchanged reviewed hashes, exact preservation of concurrent W64 work, and the incoming PLAN archive.
+    accept: Read-only composition and preservation verdict, with no terminal promotion or inference from eventual positivity to cancellation.
+    local_reviewed_commit: d4b65c1234b4c1af7595580418e9c54f7db0ea3f
+    outcome: PASS for composition and preservation. Scoped C/D, F/G and K0 verdicts compose correctly; exact finite counts retain G3 and eventual positivity is not promoted to positivity or cancellation. All 568 files of incoming remote 4eff2c50 were compared by blob and mode; only the declared RC3 changes occur. Reviewed hashes, exact PLAN archive and W64-S bytes match. All prior task records and active statuses survive; K0 and V mechanisms alone are refined. State and diff checks pass. This is neither a terminal proof nor a hard-stop determination.
+  - id: RC3-RA
+    lane: RC3
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [lane-W64-F-fable-attack.md, lane-W64-S-F-adnilpotent-charts.md]
+    allowed_files: []
+    mechanism: Determine whether the concurrent minimal-colength criterion or finite-centre charts supply a universal critical-source selector or supersede the constructive RC3 conclusions.
+    accept: Applicability and terminal-quantifier verdict only; no blanket proof audit of the incoming notes.
+    local_reviewed_commit: 848db651eb0b659a9ceab1756d3de9fdf275080c
+    outcome: Applicability checked only. W64-F gives a conditional 1-critical criterion, but the bound on minimum colength over regular right tail multiples is equivalent to the corresponding open source family and remains unproved. W64-S-F makes finite-centre charts non-void inside PR-9 and PR-139; it supplies no chart producer outside known positive classes. Neither note closes the universal selector or supersedes the RC3-J/S/T outcomes. No blanket mathematical re-audit or external-input hard stop is claimed.
+  - id: RC3-RM
+    lane: RC3
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [frontier-tasks.yaml, frontier-graph.yaml, idea-ledger.md, lane-W64-F-fable-attack.md, lane-W64-S-F-adnilpotent-charts.md]
+    allowed_files: []
+    mechanism: Verify the latest concurrent c290c3a snapshot is preserved exactly outside the reviewed RC3 scope and that incoming tasks, ledger claims and PLAN archive survive integration.
+    accept: Read-only bounded preservation audit against exact incoming tree fe92f18810e4626028278e71ee888fac51d26e03 and the earlier reviewed composition.
+    local_reviewed_commit: c270d9aa4dabef1e6a18c5076d44b363abaf2f0f
+    outcome: PASS for preservation at the frozen reconciled tree. Immutable incoming c290c3a and local 848db651 share tree fe92f18810e4626028278e71ee888fac51d26e03. Exactly nine declared RC3 paths differ; both new W64 notes and the sibling note are byte-identical, both PLAN archive blobs match, all incoming task records survive except the approved K0/V refinements, and F2 running plus S-T ready are preserved. New ledger rows are byte-identical, all seven reviewed proof hashes match, and state and diff checks pass with 428 ledger rows.
+  - id: RC3-RM2
+    lane: RC3
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [frontier-tasks.yaml, frontier-graph.yaml, idea-ledger.md, lane-W64-F2-bounded-colength.md]
+    allowed_files: []
+    mechanism: Bounded preservation recheck of the c4ea513 race update, and applicability of its colength refinement to the still-open universal selector.
+    accept: Exact incoming note and PLAN archive, all remote task and ledger changes preserved, all reviewed proof hashes unchanged; no promotion of the new conditional criterion.
+    local_reviewed_commit: 550a381bdd5c71c53c5c71c8f5f8d5c0e276fdf8
+    outcome: PASS for preservation only. Immutable remote c4ea513 and incoming local f26a488 share tree 904d93ac5218280d9089b1f911c45b14cc0569a6. The ten declared integration paths are the only differences; the F2 note and latest PLAN archive have exact incoming blobs, earlier archives and reviewed proof hashes remain unchanged, and all incoming task blocks survive apart from approved K0/V refinements. F2 done and F3 running are preserved. SJ-27 and EQ-19 are byte-identical to incoming; EQ-19 was not changed by this concurrent commit. State and diff checks pass with 429 rows. Applicability is separately recorded in RC3-RA2.
+  - id: RC3-RA2
+    lane: RC3
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W64-F2-bounded-colength.md
+    inputs: [lane-W64-F-fable-attack.md, idea-ledger.md]
+    allowed_files: []
+    mechanism: Determine whether the exact colength formula and cofinal-family refinement independently supply the bound required for a universal critical-source selector.
+    accept: Applicability verdict only, retaining the one-critical scope and all family or power-Ore hypotheses.
+    local_reviewed_commit: f26a488ee051cae85815d971bdc30f3e64ea8bcc
+    outcome: No terminal change. The exact minimum formula is unbounded by any proved estimate; boundedness on a qualifying family remains equivalent to the open prescribed-generation family. The one-tail-power subcase additionally needs a regular annihilator whose powers are right Ore, which Goldie torsion alone does not supply. At the intended annihilator steps R/bR has infinite length, so the finite-length estimate does not apply. No blanket proof audit, universal selector or external-input hard stop is claimed.
+  - id: RC3-RM3
+    lane: RC3
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [frontier-tasks.yaml, frontier-graph.yaml, idea-ledger.md, lane-W64-X-vanishing-route.md]
+    allowed_files: []
+    mechanism: Bounded preservation check of the concurrent 3f77b32 vanishing-route update, retaining all monic-input and class hypotheses and its current audit status.
+    accept: Exact incoming note and PLAN archive, task and ledger additions preserved, reviewed proof hashes unchanged, and no promotion to a universal selector.
+    local_reviewed_commit: 51d6104e01821fe14db3fce09a55c5784ad0dd96
+    outcome: PASS for preservation only. Remote 3f77b32 and incoming local 66093a3 share tree 14a9692b282edc39d924b38d9355d87b83c66b73. All eleven declared integration paths are accounted for; the vanishing-route note and new PLAN archive have exact incoming blobs, X done and X2 running task blocks survive, and all six new ledger rows are byte-identical. Previous archives, README, graph and seven reviewed proof hashes are unchanged. State and diff checks pass with 435 rows. No proof audit of the new note or change to G1--G3 is claimed.

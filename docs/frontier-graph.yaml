@@ -1428,6 +1428,7 @@ nodes:
     location: Theorem and proof
     depends_on: []
     not_a_proof_of: unrestricted-S
+    review: Independent proof audit PASS, RC3-RCD at e3e7b59feec74e32793e339a1309bb9902fbc4d9; complete C and D equivalences.
   - id: k0-two-generator-filter
     kind: universal-necessary-condition
     statement: G1 forces P (+) Q = R^2 for every projective right ideal P; a simple right Noetherian ring with 2[R]-[P] not projective refutes G1--G3.
@@ -1435,3 +1436,14 @@ nodes:
     location: Lemma 1 and Corollary 2
     depends_on: []
     dependency_scope: Uses only splitting of surjections onto projectives and UM-7.
+    review: Independent proof audit PASS for W64 Section 1, RC3-RK at 7bf4d94920ed9ac22a6447cfbb121b9cd49f9a34.
+    obstruction_scope: The positive-multiple theorem forces any proposed positive-rank cone hole to disappear after all sufficiently large multiples; no nonnegative real additive invariant beyond rank can detect it.
+  - id: positive-projective-multiples
+    kind: supported-scope
+    statement: Over every nonzero simple right Noetherian ring, each positive-rank K_0 class has all sufficiently large positive multiples in the projective cone, and every real-valued additive invariant nonnegative on projectives is a nonnegative multiple of normalized Goldie rank.
+    source: lane-RC3-K-projective-positive-multiples.md
+    location: Propositions 1 and 2
+    depends_on: [asymptotic-rank]
+    dependency_scope: Apply asymptotic generation to projectives over R and their Morita-equivalent endomorphism rings; no finite dimension, infinite centre or left Noetherianity is used.
+    review: Independent proof audit PASS, RC3-RK at 7bf4d94920ed9ac22a6447cfbb121b9cd49f9a34.
+    not_a_proof_of: unrestricted-S

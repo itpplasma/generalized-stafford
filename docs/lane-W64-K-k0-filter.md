@@ -40,9 +40,15 @@ Noetherian rings are positive classes (PR-139) and are controls.
 an infinite-dimensional regular coefficient ring with \(K_0\ne\mathbb Z\),
 for example a Nagata-type localization of \(\bigotimes_m\mathcal O(X_m)\)
 with \(X_m\) smooth affine of dimension \(m\) carrying a line bundle that
-needs \(m+1\) generators. The first hard step is an invariant on
-\(K_0(R)\) that is nonnegative on projective classes and not a function of
-\(\rho\). A candidate that is finite-dimensional block by block probably
+needs \(m+1\) generators. The first hard step is a proof that
+\(2[R]-[P]\) is not a projective class. The
+[positive-multiple theorem](lane-RC3-K-projective-positive-multiples.md)
+shows that all sufficiently large positive multiples of this class are
+projective. Moreover every real-valued additive invariant nonnegative on
+projectives is a nonnegative multiple of \(\rho\), so such an invariant
+cannot detect this failure. A proof must retain the positivity obstruction
+before taking large multiples, or use a nonadditive invariant. A candidate
+that is finite-dimensional block by block probably
 falls under PR-101, so the candidate must have unbounded dimension along a
 single direction.
 
@@ -56,12 +62,15 @@ acting as \(\varphi\), and let \(\operatorname{dev}_\varphi(X)\) be the
 Krull dimension of \(X\) over \(R[y]\), the deviation of the lattice of
 \(\varphi\)-stable submodules.
 
-**Lemma 3 (self-audit only).** If \(\lambda\ne0\) and \(1+\lambda\varphi\)
-is injective, then
+**Lemma 3.** If \(\lambda\ne0\) and \(1+\lambda\varphi\)
+is injective, its cokernel is either zero or satisfies
 \[
-  \operatorname{Kdim}_R\operatorname{coker}(1+\lambda\varphi)
-     \le\operatorname{dev}_\varphi(X)-1 .                               \tag{1}
+  \operatorname{Kdim}_R\operatorname{coker}(1+\lambda\varphi)+1
+     \le\operatorname{dev}_\varphi(X).                                 \tag{1}
 \]
+Here \(+1\) is ordinal successor; no predecessor of a limit ordinal is
+used. In particular, a finite bound \(\operatorname{dev}_\varphi(X)\le e\)
+forces the cokernel to have dimension strictly less than \(e\).
 
 *Proof.* Put \(c=-\lambda^{-1}\) and \(Y=X/(y-c)X\).
 1. \(y\) acts on \(Y\) as the scalar \(c\), so \(R\)- and
@@ -75,20 +84,21 @@ is injective, then
 3. \(\operatorname{coker}(1+\lambda\varphi)=Y\). ∎
 
 The \(\varphi\)-stable submodules form a sublattice of the \(R\)-submodules,
-so \(\operatorname{dev}_\varphi(X)\le\operatorname{Kdim}_RX\). Bound (1)
-lies between the two sufficient conditions of DI-27 (\(X^{>e}=0\), or
-\(\varphi\) algebraic). The model pass reports that (1) is sharp in the
-\(A_2(\mathbb Q)\) obstruction DI-29; this is not checked.
+so \(\operatorname{dev}_\varphi(X)\le\operatorname{Kdim}_RX\). A bound on
+this smaller lattice can therefore supply a sufficient condition for the
+residual decrease in DI-27. No comparison with the algebraic-endomorphism
+condition, or sharpness assertion for DI-29, is needed for the lemma.
 
 **Open closing lemma for E2.** At an \(\omega\)-critical \(R/I\) in a simple
 right Noetherian ring with infinite centre, every source \(f\) of residual
 \(e\ge0\) admits a good second source \(g\) with
 \(\operatorname{dev}_{\varphi_g}(X_g^{>e})\le e\).
 
-A minimal failure has, for every good \(g\), a \(\varphi_g\)-stable
-subquotient \(Y\), finitely generated over \(R\) and torsion-free over
-\(k[y]\), whose fibres \(Y/(y-c)Y\) all have dimension exactly \(e\). The
-expected difficulty is that changing \(g\) changes \(X_g\) and
+A failure of this proposed closing lemma would say that every good
+\(g\) has \(\operatorname{dev}_{\varphi_g}(X_g^{>e})>e\).
+Extracting from such a failure a single torsion-free \(k[y]\)-family with
+fibres of dimension exactly \(e\) requires a separate argument; it is not
+a consequence of Lemma 3. Changing \(g\) changes \(X_g\) and
 \(\varphi_g\) together, as in DI-12.
 
 ## 3. Routes for E1 discarded at a first check
@@ -106,7 +116,7 @@ expected difficulty is that changing \(g\) changes \(X_g\) and
 TASK / MODE / RESULT: W64-K / DISCOVER / two new tools, no terminal change
 CLAIM AND SCOPE: Lemma 1 and Corollary 2 for every simple right Noetherian ring; Lemma 3 in the DI-26 setting; the filter applies only in cells E1 and E2
 EVIDENCE: proofs above; Lemma 1 controller-checked, Lemma 3 self-audit only
-FIRST GAP: an invariant on K_0 positive on projectives and not a function of rank (Section 1); the closing lemma for E2 (Section 2)
+FIRST GAP: a positive-rank class 2[R]-[P] outside the projective cone despite eventual positivity of its multiples (Section 1); the closing lemma for E2 (Section 2)
 SURVIVING CONDITIONAL SUFFIX: Corollary 2 refutes G1 from any ring with the K_0 property
 NON-CLAIMS: no counterexample, no new positive class; Section 3 records first-check discards, not proofs
 LEDGER: UM-15, DI-91, DI-92, CF-56
