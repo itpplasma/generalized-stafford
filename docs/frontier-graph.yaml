@@ -1386,3 +1386,38 @@ nodes:
     source: lane-W62-W-weyl-suborders.md
     location: Bernstein degree argument and scalar conjugation corollary
     depends_on: [rectangular-order-transfer, prescribed-tail-transfer]
+  - id: nonnoetherian-maximal-idealizer
+    kind: proved-method-obstruction
+    statement: The maximal idealizer of the cubic divisor in A_3(C) is neither right nor left Noetherian, despite the ambient simple bilateral Noetherian domain and faithful projective trace ideal.
+    source: lane-RC2-N-maximal-idealizer.md
+    location: Proposition and primary-source proof
+    depends_on: []
+    not_a_counterexample_to: unrestricted-S
+  - id: asymmetric-positive-affine-control
+    kind: proved-method-obstruction
+    statement: In every characteristic there is a simple right Euclidean domain with full G3 which is neither left Ore nor left Noetherian.
+    source: lane-RC2-C-one-sided-positive.md
+    location: Right division, simplicity, finite-length generation and the left-ideal chain
+    depends_on: []
+    not_a_counterexample_to: unrestricted-S
+  - id: whole-recovery-fibre-obstruction
+    kind: proved-method-obstruction
+    statement: In an eligible centre-F_p simple Noetherian domain every nonzero tail admits a critical spanning pair whose entire fibre zb=yb consists of nongenerators; any two distinct fibre members jointly generate, and any finite annihilator list fixed before y can fail simultaneously.
+    source: lane-RC2-A-adaptive-recovery.md
+    location: Theorem 1, finite-operator kernel lemma and Sections 5 to 6
+    depends_on: [finite-recovery-menu-obstruction]
+    not_a_counterexample_to: unrestricted-S
+  - id: full-idealizer-noetherianity-obstruction
+    kind: proved-method-obstruction
+    statement: A principal full idealizer in A_3(C) is non-Noetherian on both sides although its projective trace ideal has simple Noetherian endomorphism ring and exactly two generators; finitely generated submodules over one fixed saturation core require arbitrarily many generators.
+    source: lane-RC2-P-projective-extraction.md
+    location: Proposition 1 and Theorem 2
+    depends_on: [projective-fullness-generator-numbers]
+    not_a_counterexample_to: regular-two-term-fullness
+  - id: idealizer-ore-preservation-obstruction
+    kind: proved-method-obstruction
+    statement: The stated Ore extensions of an idealizer of a regular-containing proper right ideal, including arbitrary finite differential towers, retain a proper ideal. Simple integral intermediate rings collapse to the ambient ring; eligible fractional enlargements of a positive order inherit its affine identity.
+    source: lane-RC2-F-one-sided-orders.md
+    location: Theorem 1, Corollaries 2 to 3, Proposition 4 and Corollary 5
+    depends_on: []
+    not_a_counterexample_to: unrestricted-S

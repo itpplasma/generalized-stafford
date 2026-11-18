@@ -4,9 +4,9 @@ status_authority: ../PLAN.md
 idea_ledger: idea-ledger.md
 claim_graph: frontier-graph.yaml
 workflow:
-  skill: https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md
-  review_skill: https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md
-  pinned_revision: b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b
+  skill: https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/math-frontier/SKILL.md
+  review_skill: https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/proof-audit/SKILL.md
+  pinned_revision: e85297df6ffcb6e1051a136a4f8dcee27a6629a3
 # Vocabulary (checked by research/check_frontier_state.py):
 #   mode:   DISCOVER | FALSIFY | REPAIR | REVIEW | INTEGRATE
 #   status: ready | running | blocked | done | retired
@@ -5258,3 +5258,324 @@ tasks:
     mechanism: Combine the faithful flag, finite central reduction and ungraded positive control.
     accept: Validate the scope against the unrestricted packet and retain the first missing inference.
     outcome: The finitely generated abelian grading theorem and both transfer boundaries are proved. The universal critical-source and cofinal-anchor problems remain open.
+  - id: RC2-N
+    lane: RC2-N
+    rung: G1
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-RC2-N-maximal-idealizer.md
+    packet_id: P-S
+    inputs: [lane-RC1-N-projective-fullness.md, lane-W32-G-ordinary-fullness.md]
+    allowed_files: [docs/lane-RC2-N-maximal-idealizer.md]
+    mechanism: Test Noetherianity of the largest idealizer as a premise for projective generator selection.
+    accept: Verify ambient hypotheses, the exact idealizer quotient, sidedness and the ideal chain in original sources.
+    outcome: DI-84 disproves automatic transfer. A saturated-lattice repair still requires an unconstructed retaining two-generator update.
+  - id: RC2-N-R
+    lane: RC2-N
+    rung: G1
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC2-N-maximal-idealizer.md
+    inputs: [lane-RC1-N-projective-fullness.md]
+    allowed_files: []
+    mechanism: Independently audit Smith--Stafford Proposition 1.6, the BGG two-sided chain, right-idealizer conventions and the conclusion's scope.
+    accept: Check source locations in both originals and every implication in the frozen proposition.
+    outcome: Independent primary-source audit PASS; mathematical delimiters restored without changing the claims.
+    canonical_note_sha256: 7ad87aba5bf10238db8d127f6ad17695ae9775405b945a31f31db50c7f02dcd2
+    local_proof_freeze: 28010b0201beabc4bc2edf8f65b73f3b84ef06ef
+  - id: RC2-R
+    lane: RC2-R
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-RC1-R-critical-recovery.md, lane-RC1-M-finite-recovery-menus.md, lane-W61-G-separated-coefficient-modules.md]
+    allowed_files: []
+    mechanism: Adapt the annihilator b to bc while choosing a permitted correction after the spanning pair is known.
+    accept: Construct a source-preserving correction and recover the old generator.
+    outcome: Requires q ann_R(wb)=Q and a suitable regular lift, where Q=K/gR and q=yb+gR. Criticality and finite presentation do not supply the selector; no universal producer obtained.
+  - id: RC2-C
+    lane: RC2-C
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [integral-marked-obstructions-2026-11-01.md, lane-W61-E-critical-infinite-rank.md, lane-W61-T-coordinate-relations.md]
+    allowed_files: [docs/lane-RC2-C-one-sided-positive.md]
+    mechanism: Seek an eligible counterexample in asymmetric simple right Noetherian domains.
+    accept: Either an eligible terminal counterexample or a checked counterexample to the proposed necessary left-sided conditions.
+    outcome: DI-85 gives a simple right Euclidean domain satisfying G3 but failing left Ore and left Noetherianity. No eligible G3 counterexample obtained. The free-field localization and twisted derivation extension are checked in the canonical note.
+  - id: RC2-Q
+    lane: RC2-Q
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#1-goal-ladder
+    inputs: [lane-W61-S-strong-coefficient-divisors.md, lane-W61-G-separated-coefficient-modules.md, lane-W61-W-finite-weight-support.md, lane-W61-T-coordinate-relations.md, lane-RC1-N-projective-fullness.md, lane-RC1-R-critical-recovery.md, lane-RC1-M-finite-recovery-menus.md, cyclic-critical-reduction-2026-10-31.md]
+    allowed_files: []
+    mechanism: Independently search the newest main for an unrestricted proof rather than relying on dashboard labels.
+    accept: Trace positive theorem hypotheses and identify the first missing universal implication.
+    outcome: No unrestricted G1, G2 or G3 proof in the audited bundle. The critical filtration consumes C at E2; W61 retains material coefficient or separation hypotheses, and RC1-N does not prove scalar width two.
+  - id: RC2-I
+    lane: RC2-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-RC2-N-maximal-idealizer.md, lane-RC2-C-one-sided-positive.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Preserve newest main and record only the two checked counterexamples to auxiliary implications.
+    accept: Frozen independent review, state consistency and a non-forced expected-head update.
+    outcome: DI-84 and DI-85 recorded with primary sources. The universal theorem remains open; no Lean or manuscript changes.
+    source_baseline: 397aefe4918f27a647870b7a451162a7e385d4b3
+  - id: RC2-C-R
+    lane: RC2-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC2-C-one-sided-positive.md
+    inputs: [lane-RC2-C-one-sided-positive.md]
+    allowed_files: []
+    mechanism: Audit the free-field universal localization, twisted derivation extension, non-surjective shift, right division, simplicity and all left-sided calculations.
+    accept: No unsupported implication in the frozen example or its finite-length G3 proof.
+    outcome: PASS at immutable 28010b0; original Cohn locators, triangular extension, ordered identities and finite-length deduction independently checked.
+    canonical_note_sha256: cdb5616e4a0f92874f148e6ad5d6b08205276ec8682f90674dc280c5cdf6c721
+    local_proof_freeze: 28010b0201beabc4bc2edf8f65b73f3b84ef06ef
+  - id: RC2-Q2
+    lane: RC2-Q2
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W62-A-finite-central-neutral.md
+    inputs: [lane-W62-A-finite-central-neutral.md, lane-W62-F-lattice-flag.md, lane-W62-K-commutative-neutral.md]
+    allowed_files: []
+    mechanism: Recheck theorem scope after the concurrent W62 integration advances main.
+    accept: Identify all-divisor coverage, hypotheses removed and the remaining universal coverage obligation.
+    outcome: W62-A proves all divisors in finite-central strong finitely generated abelian gradings, with right Noetherianity automatic and no finite Krull-dimension or centre-size bound. W62-F additionally covers faithful lattice orders with arbitrary simple Artinian generic neutral coefficients. Neither supplies that structure for every simple right Noetherian ring.
+  - id: RC2-A
+    lane: RC2-A
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    inputs:
+    - lane-W40-S-stafford-source.md
+    - lane-RC1-R-critical-recovery.md
+    - lane-RC1-M-finite-recovery-menus.md
+    - lane-W23-C-function-field-dichotomy.md
+    allowed_files:
+    - docs/lane-RC2-A-adaptive-recovery.md
+    mechanism: Seek an adaptive correction retaining the chosen recovery equation; test whether its full fibre can
+      lack generators in a qualifying critical module.
+    accept: A complete construction or an all-corrections obstruction with simple right Noetherian ring hypotheses
+      and an independent frozen proof-audit.
+    outcome: The entire retained fibre can lack generators in an eligible critical module; every operator kernel is finite and any fixed finite annihilator schedule can fail. The local zero-quotient repair was independently checked.
+    canonical_note_sha256: 6fa05228f227d95f04604176162a541809f5066d4fb8897f31da3e7b2396d258
+  - id: RC2-P
+    lane: RC2-P
+    rung: G1
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    inputs:
+    - lane-RC1-N-projective-fullness.md
+    - lane-W32-G-ordinary-fullness.md
+    - lane-W33-F-amplified-fullness.md
+    allowed_files:
+    - docs/lane-RC2-P-projective-extraction.md
+    mechanism: Test whether Noetherianity of the simple endomorphism ring bounds generators of its faithful projective
+      trace ideal, distinguishing arbitrary submodules from those generated by the trace ideal.
+    accept: A scalar extraction theorem or a precise obstruction showing which Noetherian input is lost.
+    outcome: The full idealizer can be non-Noetherian on both sides despite all projective endomorphism hypotheses and scalar width two; one fixed saturation fibre contains submodules with unbounded finite generator number.
+    canonical_note_sha256: 6d82cb2b83486f4e1b4093161ba4a98c683b0562bb282deb1c6cef33f6f2da99
+  - id: RC2-F
+    lane: RC2-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    inputs:
+    - lane-RC1-N-projective-fullness.md
+    - lane-W38-T-fixed-tail.md
+    allowed_files:
+    - docs/lane-RC2-F-one-sided-orders.md
+    mechanism: Test one-sided Noetherian idealizers and their Ore extensions as possible simple counterexample rings.
+    accept: Either a qualifying all-multiplier counterexample or a proved structural obstruction to the precise construction.
+    outcome: The tested Ore extensions and finite differential towers retain a proper idempotent ideal; integral intermediate simple rings collapse and the eligible fractional enlargements inherit the positive order's G3 theorem.
+    canonical_note_sha256: 6493dcbd67e614d5145dfb6e6f08abc8621980445997fd573f5bb76e958063d2
+  - id: RC2-RA
+    lane: RC2-A
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC2-A-adaptive-recovery.md
+    inputs: [lane-RC1-M-finite-recovery-menus.md, lane-W23-C-function-field-dichotomy.md, lane-L4b-rp-critical-anchor.md]
+    allowed_files: []
+    mechanism: Audit the whole-fibre theorem, fixed fraction division ring, operator kernels, cofactor sidedness and finite schedule quantifiers.
+    accept: Full proof-audit of the frozen candidate and a precise repair for any first unsupported bridge.
+    local_reviewed_commit: bd24e713941eefc475d99302682a89d5b00b952a
+    outcome: Main theorem and kernel bounds PASS. REPAIR in Section 6 because W could be zero; the applied Goldie-torsion argument chooses a nonzero annihilator in that case. The pairwise-generation addendum also passed. RC2-RAF checks the repaired freeze.
+  - id: RC2-RF
+    lane: RC2-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC2-F-one-sided-orders.md
+    inputs: [lane-W45-F-fractional-inputs.md]
+    allowed_files: []
+    mechanism: Audit nonunital simplicity, idempotence, all stated endomorphism and skew-derivation cases, right-module Weyl signs, conductor and fractional transfer.
+    accept: Exact primary-source applicability, sidedness and preservation hypotheses without a universal counterexample claim.
+    local_reviewed_commit: edb2cd6309317e3465d26b45362dd88b59834713
+    outcome: PASS for the intended characteristic-zero field example. The field hypothesis is now explicit; Resco Theorem 2 p.593 was checked. No extension to unrestricted later automorphisms is claimed. RC2-RAF checks the final clarification.
+  - id: RC2-RAF
+    lane: RC2-A-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC2-A-adaptive-recovery.md
+    inputs: [lane-RC2-F-one-sided-orders.md]
+    allowed_files: []
+    mechanism: Independently verify the applied zero-quotient repair, nonzero annihilator, pairwise-generation consequence and characteristic-zero field clarification.
+    accept: Limited proof-audit at the immutable repaired commit; no re-audit claim for unchanged dependencies.
+    local_reviewed_commit: 6d26a6e3b024f00c03df582471c1801bd3f80bf7
+    outcome: PASS. The cases W=0, cb=0 and p=2 are covered; ordered annihilator changes retain spanning but do not select a generator. Both final A and F hashes match the reviewed blobs.
+  - id: RC2-RP-M
+    lane: RC2-P
+    rung: G1
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC2-P-projective-extraction.md
+    inputs: [lane-RC1-N-projective-fullness.md, lane-W47-J-coefficient-jets.md, lane-W33-F-amplified-fullness.md, lane-W32-G-ordinary-fullness.md]
+    allowed_files: []
+    mechanism: Audit saturation, Hom and End action conventions, Noetherian equivalences, projective transfer, exact scalar generator number and quantitative lift.
+    accept: Independent proof-audit of the module-theoretic scope, keeping the BGG geometry as a separate named audit.
+    local_reviewed_commit: 6d26a6e3b024f00c03df582471c1801bd3f80bf7
+    reviewed_note_sha256: 561380098b116e53c3f14710b722a877fab703ff8c4bb21a84659693d50f04bf
+    outcome: PASS in the assigned scope. Right precomposition needs no opposite ring; the fixed core and q-to-q+2 lift hold. Reynolds Propositions 1.7 and 2.13 were checked. Suggested notation and stability clarifications are applied and assigned a bounded recheck.
+  - id: RC2-RP-G
+    lane: RC2-P
+    rung: G1
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC2-P-projective-extraction.md
+    inputs: [lane-RC1-N-projective-fullness.md, lane-W47-J-coefficient-jets.md]
+    allowed_files: []
+    mechanism: Audit BGG's cubic-cone inputs, order filtration, localization, Euler character, arbitrary generating lists and strictness of the lifted chain.
+    accept: Independent proof-audit with direct primary-source verification and exact sign checks.
+    local_reviewed_commit: 6d26a6e3b024f00c03df582471c1801bd3f80bf7
+    reviewed_note_sha256: 561380098b116e53c3f14710b722a877fab703ff8c4bb21a84659693d50f04bf
+    outcome: PASS. BGG Proposition 1 and the two-sided chain on p.170 were visually checked; Smith--Stafford Proposition 1.6 p.234 confirms the idealizer quotient and orientation. The Euler character is -1 and all quantitative bounds survive. Geometric sections are unchanged by the reader edits.
+  - id: RC2-RP-MA
+    lane: RC2-P
+    rung: G1
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC2-P-projective-extraction.md
+    inputs: [../research/lane_RC2_check.py]
+    allowed_files: []
+    mechanism: Recheck only the applied notation and saturation clarifications, plus the added exact cubic and Euler identity checker.
+    accept: Bounded independent audit of the changed scope at the final canonical note hash.
+    local_reviewed_commit: 0ef5668d68e2afecdcdc936c9a90d9ccf09ef026
+    canonical_note_sha256: 6d82cb2b83486f4e1b4093161ba4a98c683b0562bb282deb1c6cef33f6f2da99
+    outcome: PASS for the bounded changes and final canonical hash. An independent differential-operator Leibniz calculation reproduced the exact cubic identity and rejected the reversed product; the saturation stability proof retains the correct multiplication order.
+  - id: RC2-RI
+    lane: RC2-APF-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-RC2-A-adaptive-recovery.md, lane-RC2-P-projective-extraction.md, lane-RC2-F-one-sided-orders.md]
+    allowed_files: []
+    mechanism: Audit the integrated claims against the independent scoped verdicts and identify the exact missing terminal input without promoting method obstructions to a theorem or counterexample.
+    accept: Frozen composition audit, preserved terminal quantifiers and an explicit account of any supplied proof step that remains unchecked.
+    local_reviewed_commit: 3b9c1d3cb9008865d1f3fa782f5522e735010e24
+    applied_repair_commit: b9d64f424805b6ca3499e8aa00e7072ebbc8ef50
+    outcome: REPAIR applied and independently rechecked PASS. Fixed-fibre obstructions do not exclude a joint initial choice, and the projective obstruction does not exclude direct selection on XA. The archive matches the baseline byte for byte; earlier positive scopes and all OPEN terminal statuses are preserved. No supplied universal construction is overlooked, and absence of one is not a terminal hard stop.
+  - id: RC2-RI-A
+    lane: RC2-APF-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [idea-ledger.md, frontier-tasks.yaml]
+    allowed_files: []
+    mechanism: Recheck only the composition audit's qualifications of the remaining research routes and the completed bounded P review.
+    accept: Applied scope repairs at an immutable commit without modifying the reviewed mathematical notes.
+    local_reviewed_commit: b9d64f424805b6ca3499e8aa00e7072ebbc8ef50
+    outcome: PASS. Joint initial source-annihilator selection and direct selection on XA remain open. No theorem, proof, checker, graph node or archive changed; the reviewed result is a research wave, not a terminal proof, counterexample or justified terminal hard stop.
+  - id: RC2-APF-I
+    lane: RC2-APF-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-RC2-A-adaptive-recovery.md, lane-RC2-P-projective-extraction.md, lane-RC2-F-one-sided-orders.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Integrate the reviewed whole-fibre, full-idealizer and Ore-preservation obstructions, preserving the open universal goals and all earlier positive scopes.
+    accept: Applied independent audits, exact identity checks, state consistency, archived prior plan and a non-forced expected-head remote update.
+    source_baseline: 0471c55cbd6ab8b9d806a7adf92eab0de162135f
+    outcome: DI-86 through DI-88 integrated with applied independent repairs and canonical note hashes. The exact cubic identity and ordered recovery checks pass, and state consistency covers 411 ledger rows. Universal G1--G3 remain open; the missing selector and scalar extraction bound are mathematical research inputs, not omitted verification steps.
+    integration_baseline: 5c1d30ec104b86469e62e396beffeb399625f518
+    previous_local_task_id: RC2-I
+  - id: RC2-RM
+    lane: RC2-APF-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [frontier-tasks.yaml, frontier-graph.yaml, idea-ledger.md]
+    allowed_files: []
+    mechanism: Verify exact preservation of concurrent W62 artifacts, nodes and tasks, unchanged RC2 mathematical notes, noncolliding ledger IDs and the incoming PLAN archive.
+    accept: Read-only preservation audit of the frozen reconciled tree against both immutable inputs.
+    local_reviewed_commit: e8d82af6d31d90eab03f96311da758f14aa1b737
+    outcome: PASS for the first concurrency merge. All incoming W62 artifacts, 182 graph nodes and 400 task entries were preserved, all RC2 mathematical artifacts were unchanged, and the incoming PLAN was archived exactly. The later concurrent RC2-C/N additions require a second preservation check.
+  - id: RC2-RW
+    lane: RC2-APF-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W62-A-finite-central-neutral.md, lane-W62-F-lattice-flag.md, lane-W62-O-division-subring-obstruction.md, lane-W62-W-weyl-suborders.md]
+    allowed_files: []
+    mechanism: Determine whether the newly supplied concurrent class theorem provides the missing universal selector or matrix-order construction.
+    accept: Exact applicability and terminal-quantifier assessment without re-auditing unchanged W62 dependencies.
+    local_reviewed_commit: 829192e66341f8ec63c5bfd72e396a0b017242da
+    outcome: PASS for applicability only. W62 supplies all-input generation within its stated graded class, but no universal grading or matrix-order construction. The RC2-A test ring is itself in the positive class. No terminal status changes and no full W62 dependency re-audit is claimed.
+  - id: RC2-RM2
+    lane: RC2-APF-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [frontier-tasks.yaml, frontier-graph.yaml, idea-ledger.md]
+    allowed_files: []
+    mechanism: Verify the second concurrent merge preserves RC2-C/N, W62 and all reviewed mathematical artifacts while avoiding task and ledger identifier collisions.
+    accept: Exact preservation of the newest incoming notes, task and graph entries; justified refinement of the shared projective next-work row; byte-identical latest PLAN archive.
+    local_reviewed_commit: b100c89c061e4cd3e7cc454f3c4a0c8c96dd3af4
+    outcome: PASS. All 550 incoming non-state files, 184 graph nodes and 408 task entries are unchanged; the three reviewed notes and checker are byte-identical. Incoming RC2-I and DI-84/85 are retained, local IDs are distinct, and the latest incoming PLAN is archived exactly. The shared projective row preserves both routes and G1--G3 remain OPEN.
