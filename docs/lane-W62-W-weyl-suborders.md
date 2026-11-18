@@ -122,3 +122,16 @@ sandwich from a finite-central strongly graded simple domain to
 [order transfer](lane-W45-F-fractional-inputs.md) to the non-Artinian
 ring \(W\), since its only intermediate ring in its fraction field
 is the field itself.
+
+Both restrictions can be seen at the Euler operator \(t=x\partial\).
+In the usual grading by the exponent of \(x\) minus that of
+\(\partial\), the neutral ring is \(\mathbb Q[t]\) and the opposite
+products in degrees \(1,-1\) give the ideals \((t)\) and \((t+1)\),
+respectively. Indeed \(x\partial=t\), \(\partial x=t+1\), and
+\(x^k\partial^k=t(t-1)\cdots(t-k+1)\). Thus this grading fails
+strength. Inverting \(x\) gives the strongly graded subring
+\(\mathbb Q[t][x^{\pm1};\,t\mapsto t-1]\subset D\). It is simple:
+a least-support ideal element, shifted to have nonzero neutral term,
+commutes with \(t\) by minimality and hence is neutral. Its translates
+then generate the unit ideal by polynomial differences. Here
+\(\deg x^{-n}=-n\) prevents (1).
