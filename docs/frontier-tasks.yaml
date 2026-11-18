@@ -1893,3 +1893,68 @@ tasks:
     allowed_files: []
     accept: Prove the simultaneous step or exhibit the first unsupported inference with the exact input needed to reopen it.
     outcome: At 506c7d3 the finite-test corollary passes. The five arguments leave open a single H working on all maximal quotients at unbounded lengths for each nonzero t, even with zero offset. Reopen with a uniform residual bound, compatible coefficient spaces, a submodule-preserving separation, or a different direct construction for those critical modules.
+  - id: W29-U-common-types
+    lane: W29-U
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Use inverse units to impose a finite interpolation condition on the smaller side at every shared simple type.
+    inputs: [lane-W28-F-fixed-multipliers.md, core-theorem.md]
+    allowed_files: [docs/lane-W29-U-common-simple-quotients.md, research/lane_W29_U_check.py]
+    accept: Give an integral H and an example with unbounded semisimple quotient lengths on both sides.
+    outcome: PR-75. A square-zero correction suffices for arbitrary nonzero I,J under either ring hypothesis and finite total smaller multiplicity. A Weyl matrix example has precisely one common type.
+  - id: W29-U-R
+    lane: W29-U
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W29-U-common-simple-quotients.md
+    packet_id: P-S
+    mechanism: Audit both ring constructions, right actions, inverse, arbitrary offset, and the two primary Weyl references at 15b094f and the arbitrary-ideal strengthening at a5dcd4a.
+    inputs: [lane-W29-U-common-simple-quotients.md, core-theorem.md]
+    allowed_files: []
+    accept: Validate the simultaneous choice for distinct and equal common types, including in characteristic two.
+    outcome: PASS at a5dcd4a. Both constructions achieve bd and bt nonzero. The matrix-order construction can require a third image line, which exists over the two-element field.
+  - id: W29-C-fractions
+    lane: W29-C
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-C1
+    mechanism: Compare the valuation of right fractions before specialization with Frobenius conjugation at an algebraic point.
+    inputs: [lane-W21-D-independence.md, lane-W22-C-covering-subrings.md]
+    allowed_files: [docs/lane-W29-C-frobenius-fractions.md, research/lane_W29_C_check.py]
+    accept: Exclude transcendental right Ore candidates for an additional structural reason, or construct a candidate meeting the covering criterion.
+    outcome: BD-22. A witness requires at least three transcendental coefficients at every admissible point whose classes span at least two dimensions. A scalar multiplied on both sides by algebraic skew fractions and translated by another such fraction also satisfies the obstruction.
+  - id: W29-C-R
+    lane: W29-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W29-C-frobenius-fractions.md
+    packet_id: P-C1
+    mechanism: Audit both Ore embeddings, the generic valuation and residue, the orbit determinant, the centralizer, and both covering tails at 150489b and a5dcd4a.
+    inputs: [lane-W29-C-frobenius-fractions.md, lane-W21-D-independence.md]
+    allowed_files: []
+    accept: Check the exact allowed algebraic points, scalar restriction, two-sided rational factors and candidate witness.
+    outcome: PASS at a5dcd4a. The generic embedding supplies the valuation and the evaluated embedding supplies conjugation. The witness has coefficient sum zero. Existence remains open.
+  - id: W29-I-critical-transfer
+    lane: W29-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Test transfer to every critical quotient using shared multiplicities, the restricted counterexample, and Morita invariance.
+    inputs: [lane-W29-U-common-simple-quotients.md, lane-W29-C-frobenius-fractions.md, lane-W28-F-fixed-multipliers.md, corner-transfer-torsion-absorption-2026-10-31.md, lane-W12-B-generic-Mt.md]
+    allowed_files: []
+    accept: Supply the simultaneous source or the missing input, and check a critical example for the fixed-source inference at b929542.
+    outcome: A simple cokernel controls intersections only. In a 1-critical Weyl quotient both annihilator spaces at a shared type can be infinite while their intersection has dimension one. Matrix padding either introduces a second source coefficient or restores the bounded-head requirement. A general construction at infinite common multiplicity or in a domain remains open, as does existence of the covering subring.

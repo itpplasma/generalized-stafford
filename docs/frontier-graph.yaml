@@ -523,3 +523,18 @@ nodes:
     location: Theorem, finite tests at zero offset, and two applications
     depends_on: []
     not_a_dependency_of: unrestricted-S
+  - id: separation-on-common-simple-types
+    kind: supported-scope
+    statement: For nonzero right ideals I,J in a simple non-Artinian ring with a nontrivial idempotent or in a simple non-Artinian two-sided matrix order of size at least two, finite total smaller multiplicity over the common simple types gives I+(1+X)J=R with X²=0.
+    source: lane-W29-U-common-simple-quotients.md
+    location: Theorem and affine consequence
+    depends_on: []
+    additional_inputs: [Finite Jacobson density, regular elements in essential right ideals in the matrix order case]
+    not_a_dependency_of: unrestricted-S
+  - id: covering-fraction-obstruction
+    kind: proved-method-obstruction
+    statement: At each admissible algebraic point a nonzero witness from a candidate simple right Noetherian subring of the Frobenius covering domain has at least three transcendental coefficients of dimension at least two modulo algebraic constants.
+    source: lane-W29-C-frobenius-fractions.md
+    location: Theorem and consequence for the proposed counterexample
+    depends_on: [full-tail-covering-model]
+    not_a_counterexample_to: unrestricted-S

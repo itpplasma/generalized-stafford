@@ -43,6 +43,7 @@ The plan before the all-operator theorem for the finite-centre ring is preserved
 [17 November snapshot](PLAN.history-through-2026-11-17-rp-operators.md).
 
 The [plan before the multiplier bounds](PLAN.history-through-2026-11-18-coefficient-windows.md) contains the two all-operator theorems.
+The [plan before separation of common simple quotients](PLAN.history-through-2026-11-18-common-quotients.md) contains the sharp finite multiplier bound.
 
 ## 1. Goal ladder
 
@@ -125,6 +126,8 @@ novelty or priority is claimed.
 | All operators in the finite-centre ring R_P | Every nonzero d,t and arbitrary f admit dR_P + (f + (h_u + h_z)t)R_P = R_P with h_u in K[u_1] and h_z in K[z]. The degree bound for h_u depends only on d and t. G3, G2 and G1 hold for R_P, including every mixed-end operator (PR-71). | [Two-rectangle proof](docs/lane-W27-R-mixed-ends.md) |
 | Multipliers chosen before the offset | Fix a regular nonunit d and a nonzero a in a simple ring. Let s be the supremum of the lengths of the finite semisimple quotients of R/dR. The least number of H covering every B is s+1 if s is finite. If s is infinite, every finite list fails at some B even when U,V are unrestricted (PR-74). Fixing finite-dimensional spaces over the centre for both H and V always fails at some B (DI-54). | [Exact number of multipliers](docs/lane-W28-F-fixed-multipliers.md), [two fixed spaces](docs/lane-W28-S-coefficient-windows.md) |
 | Transverse differential coefficients | In a characteristic-zero differential Ore extension, suppose d is central in the coefficient ring C, its derivative is invertible modulo dC, C/dC is left Noetherian and R/dR is right Noetherian as a module. Then every tail generating R as a two-sided ideal gives prescribed generation at d, in every quotient dimension. Regular polynomials in a central x with derivative one qualify when C is left Noetherian and R is simple right Noetherian (PR-73). | [Transverse coefficients](docs/lane-W28-D-transverse-coefficients.md) |
+| Shared simple quotients | For nonzero right ideals I,J in a simple non-Artinian ring with a nontrivial idempotent, or in a simple non-Artinian two-sided matrix order of size at least two, a unit 1+X with X²=0 gives I+(1+X)J=R if the sum of the smaller multiplicities over common simple quotient types is finite (PR-75). Both quotients can have unbounded semisimple quotient lengths. | [Separation theorem and affine consequence](docs/lane-W29-U-common-simple-quotients.md) |
+| Covering-model right fractions | At each admissible algebraic point, a nonzero witness in the intersection with (u−1)B of a candidate simple right Noetherian subring has at least three transcendental coefficients. Their classes modulo algebraic constants span at least two dimensions over those constants (BD-22). Both covering tails qualify, including characteristic two. | [Fraction theorem and witness restriction](docs/lane-W29-C-frobenius-fractions.md) |
 | Finite centre: independent finite-T producer | Every R_P-module finitely generated over T has prescribed affine cyclicity; integral S at every regular anchor with finite-T quotient, all nonzero a and all B. Includes w-1 and unit extreme coefficients in T, e.g. w^2+(u1+u2+z)w+1 (PR-49). Exact delta(w-1)=1 is separate structural evidence (FA-16) | [difference source](docs/lane-L4c-difference-generic-source.md), [critical anchor](docs/lane-L4b-rp-critical-anchor.md); independent component and integration audits PASS |
 | Finite centre: group-algebra anchors | For every nonzero non-unit d in F_p[z^±,w^±], every p, S holds (reducible d by factorization and extension closure, [W20-G2](docs/lane-W20-G2-reducible.md)). For irreducible d of positive w-length: after inverting C every submodule of R/dR is b (x) Frac(C) for an ideal b of O = F_p[z^±,w^±]/(d); R/dR is 1-critical; S holds, by Theorem E with Lambda = O and independently by the window theorem (PR-57). Named anchor (1+z)(w^2+1)+w, with no other verified producer. The descent fails at horizontal anchors (CF-52) | [group-algebra anchors](docs/lane-W20-G-group-algebra-anchors.md); two independent proof-audits, repairs applied |
 | Crossed products | Centrally finite division crossed products D*G, any centre | [division mixing](docs/centrally-finite-division-mixing-2026-11-01.md) |
@@ -155,6 +158,11 @@ theorem and zero divisors, is merged in the formal repository.
 a regular element with R/I critical and every t != 0, some H has I + HtR = R
 (equivalent to G3, not a premise). FALSIFIER: R, I, t with I + HtR proper for
 every H. FORBIDDEN INFERENCES: [ledger Part D](docs/idea-ledger.md#part-d-forbidden-inferences).
+For rings with a nontrivial idempotent and for two-sided matrix orders
+of size at least two, each failure requires the common simple types of
+R/I and R/tR to have infinite total smaller multiplicity (PR-75).
+This may come from infinitely many distinct types or a type of infinite
+multiplicity on both sides.
 
 **P-C1 (finite centre).** General first gap: G on 1-critical cyclic subquotients of
 R/dR with zero socle and infinite heads (CF-26). The finite-centre test ring R_P satisfies the affine identity
@@ -202,8 +210,8 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Lane | Mode | Target |
 | --- | --- | --- |
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
-| Common source at unbounded semisimple quotient lengths | DISCOVER | At a cyclic critical R/I and nonzero t, find an element of (R/I)t that avoids every maximal submodule at once, or construct a ring where all such elements fail. Any finite family admits a common source and also misses a nongenerator in (R/I)t (PR-74). A transfer needs an input relating the remaining simple quotients to the chosen source. |
-| Covering-model falsifier | FALSIFY | FA-19 is impossible over the algebraic closure of F_p (BD-21); it remains only for transcendental coefficients, where a candidate must not be finitely generated. Low priority unless a construction of a simple subring of K[u^±; Frobenius] containing u - 1 with no subfield beyond F_p appears |
+| Common source on a critical quotient | DISCOVER | In a domain or at infinite total smaller multiplicity, construct one H such that I+HtR=R. In dimension one, a fixed nongenerator may have finite-length cokernel even though the two annihilator spaces needed for the next correction are infinite. A new mechanism must control the quotients on which the previous choice already succeeded. |
+| Covering-model falsifier | FALSIFY | An admissible subring must supply a nonzero witness in (u−1)B with coefficient classes of dimension at least two and at least three transcendental coefficients at every algebraic point tested by BD-22. For h=1 these are all nonzero algebraic points. For h=2 they include all nonzero odd-degree points. Construct or exclude a simple right Noetherian subring with such a witness. |
 | Bottom rung | DISCOVER | Winf at a cyclic 1-critical module (EQ-12). A failure at m means no product of elements outside m kills a nonzero element of N, forces unbounded multiplicities of R/m in the tops of cyclic submodules, and makes every annihilator maximal among right ideals avoiding those products (SJ-19); bounded tops cannot give the contradiction (SJ-20). The one-sided prime ideal principle adds nothing (SJ-21); a simple non-division subring with a simple submodule in N gives the rung (SJ-22). Next: in prime characteristic with finite centre, decide whether every 1-critical Goldie-torsion R/I has a simple non-Artinian subring A with A/(I ∩ A) of finite length, or find a ring where it fails |
 | Lang descent at finite endomorphism rings | DISCOVER | Compute the window groups (CF-32) at a 1-critical module whose endomorphism ring is F_p (CF-16 testbed, or a 1-critical subquotient at the CF-42 instance, End = F_p by CF-51): an open orbit meeting the geometric generators gives the generator over F_q by Lang's theorem |
 | Window count without endomorphisms | FALSIFY | First moment (SJ-18) and Lang window descent (CF-32) on windows of a 1-critical module with End_Q = F_p (SJ-24): first on the rigid testbed FA-20, where C is known, then on the maximal submodules of R/dR at the CF-42 instance that meet right windows |
@@ -239,6 +247,18 @@ away from any prescribed finite set of degrees still generate (PR-73).
 [Multiplier bounds](docs/lane-W28-F-fixed-multipliers.md) ·
 [Coefficient spaces](docs/lane-W28-S-coefficient-windows.md) ·
 [Degree projections](docs/lane-W28-D-transverse-coefficients.md)
+
+For nonzero right ideals \(I,J\), a unit \(1+X\) as in PR-75 suffices
+even when both semisimple quotient lengths are unbounded. Its inverse
+\(1-X\) lets one impose the interpolation conditions on the side of
+smaller multiplicity for each shared simple type. In a domain the only
+square-zero element is zero. In a matrix ring over a domain, padding the
+tail by zero preserves the single coefficient after projection, but
+introduces a whole simple module in the tail annihilator. The finite
+multiplicity condition then requires bounded semisimple quotients of
+\(R/I\) again. Padding with a second copy of the tail allows two
+coefficients after projection. [Separation proof](docs/lane-W29-U-common-simple-quotients.md) ·
+[Corner transfer, §§1, 4](docs/corner-transfer-torsion-absorption-2026-10-31.md)
 
 The Nagata test ring T satisfies the
 full identity despite its infinite-dimensional principal quotient. Its

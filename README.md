@@ -55,6 +55,15 @@ If \(s\) is infinite, every finite list fails at some offset, even with
 unrestricted \(U,V\). The latter case occurs at \(w-1\) in \(R_P\).
 [Proof and examples](docs/lane-W28-F-fixed-multipliers.md)
 
+**Simple quotients shared by two ideals.** Let \(I,J\) be nonzero right
+ideals in a simple non-Artinian ring with a nontrivial idempotent, or in
+a simple non-Artinian two-sided matrix order of size at least two.
+For each simple quotient type shared by \(R/I\) and \(R/J\), take its
+smaller multiplicity in the two modules. If their sum is finite, one
+unit \(H=1+X\), with \(X^2=0\), gives \(I+HJ=R\). Both modules can have
+semisimple quotients of arbitrarily large length.
+[Proof, affine consequence and example](docs/lane-W29-U-common-simple-quotients.md)
+
 **Transverse coefficients in differential operator rings.** For a simple
 right Noetherian differential Ore extension \(R=C[y;\partial]\) in
 characteristic zero, let \(d\) be central in \(C\). If \(C/dC\) is left
