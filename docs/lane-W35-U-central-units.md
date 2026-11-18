@@ -158,6 +158,29 @@ have coefficients in the rational function field on those orbits,
 so they miss some \(X_{s_0^2,t_0^{2m}}\in C\). This proves the
 finite-generation assertion.
 
+**A multiplier in every nonzero degree.** Take \(d=s_0^2\), \(a=1\)
+and \(B=0\) in the affine identity. Every \(H\in C\) fails since it
+commutes with \(d\) and \(dR\) is proper. In particular every element
+of every division subring of \(R\) fails: all its nonzero elements
+are units of \(R\). For each \(n\ne0\) a homogeneous multiplier works.
+Write \(H=h z^n\) and choose
+\[
+       h=1\quad(n<0), \qquad
+       h=\prod_{j=0}^{n-1}s_jt_j\quad(n>0).                            \tag{6}
+\]
+For \(n<0\), \(I_n\) contains \(C\) and has order zero at
+\(\mathfrak p_0\). For \(n>0\), \(s_jt_j\in\mathfrak p_j\) has order
+one at \(\mathfrak p_j\), measured at \(s_jB\). All other displayed
+factors have order zero there. Thus \(h\in I_n\), and the integral
+ideal \(h I_n^{-1}\) has order zero at \(\mathfrak p_0\) in both
+cases. The only prime of \(C\) containing \(d\) is \(\mathfrak p_0\),
+where \(\sigma^n(d)=s_n^2\) is a unit locally. Consequently
+\[
+            dC+(Hd)R_{-n}=dC+h\sigma^n(d)I_n^{-1}=C.                   \tag{7}
+\]
+This gives a first cofactor of degree zero and a second of degree
+\(-n\).
+
 Both restrictions on a possible simple subdomain in the prime-degree
 width-three construction hold in this example: its units are central
 and it has no finite presentation over the prime field. Its affine
