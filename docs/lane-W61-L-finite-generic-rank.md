@@ -20,8 +20,8 @@ The remaining exceptional orbits have a stabilizer of corank one.
 One leading-term relation per such orbit will remove all residual
 support above it.
 
-**Division into prime orbits.** On a finite-dimensional right module
-\(V\) over \(K*G\), choose a \(K\)-basis, and for each height-one
+**Division into prime orbits.** On a right \(K*G\)-module
+\(V\) of finite dimension over \(K\), choose a \(K\)-basis, and for each height-one
 prime \(p\subset C\) let \(L_p\) be the standard lattice on this
 basis over the discrete valuation ring \(C_p\). Right multiplication
 by \(u_g\) transports \(C_p\)-lattices to lattices over

@@ -10,13 +10,13 @@ of right Gabriel–Rentschler dimension \(s\) and
 \]
 Here \(u\) is one basis unit. Critical means that every quotient by a
 nonzero submodule has smaller dimension. The entire ring satisfies the
-simultaneous affine Stafford identity. Thus even dimension-one critical
+[simultaneous affine Stafford identity](lane-W58-G-prime-stabilizers.md). Thus even dimension-one critical
 quotients with a two-term defining relation can fall outside the
 [finite generic rank theorem](lane-W61-L-finite-generic-rank.md).
 
-*Proof.* A unit twist distinguishes the Laurent degrees: a submodule
-splits by degree because any coefficient that mixes two degrees would
-have incompatible orders at a prime. In degree zero the submodule is
+*Proof.* A unit twist distinguishes the Laurent degrees. In a normalized
+pivot row, a coefficient mixing two degrees would have incompatible
+orders at a prime. This forces submodules to split by degree. In degree zero the submodule is
 an ideal of a polynomial ring over the fixed field.
 
 **The coefficient ring.** Let \(k=\mathbb F_5\). Take algebraically

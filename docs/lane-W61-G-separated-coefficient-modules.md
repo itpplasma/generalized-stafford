@@ -40,7 +40,21 @@ Choose \(g\) such that \(Sgh\cap T=\varnothing\) for every \(h\in F\).
 For fixed \(s\in S, h\in F, t'\in T\), the prohibited set
 \(\{g:sg=t'h^{-1}\}\) is empty or a coset of the stabilizer of \(s\).
 These stabilizers have infinite index, so their finitely many cosets
-cannot cover \(G\). [Finite coset lemma](ideal-exchange-2026-10-31.md)
+cannot cover \(G\), by the following group argument.
+
+For a finite family of subgroups order them by the preorder
+\(H\preceq K\) if \(H\cap K\) has finite index in \(H\). It is transitive
+by intersection of finite-index subgroups. Take a maximal member \(H\).
+Every subgroup equivalent to it is contained in finitely many right
+cosets of \(H\). If all subgroups have infinite index, choose a right
+coset \(Hx\) missing the finitely many cosets needed to cover all
+prohibited translates of those equivalent subgroups. Intersect the
+remaining right cosets with \(Hx\) and multiply on the right by
+\(x^{-1}\). Each nonempty intersection is a right coset in \(H\) of
+\(H\cap K\), of infinite index in \(H\) by maximality. Induction on
+the number of subgroups rules out a cover, starting with the empty
+family. This proves the required avoidance also for nonabelian groups.
+
 Strong grading makes each multiplication map
 \(R_g\otimes_A R_h\to R_{gh}\) an isomorphism: for
 \(1=\sum_j p_jq_j\), \(p_j\in R_g,q_j\in R_{g^{-1}}\), its inverse is
