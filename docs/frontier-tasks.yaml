@@ -4265,3 +4265,159 @@ tasks:
     mechanism: Compare retained generation at noncentral coefficients with the obstruction after passage to any Morita equivalent order.
     accept: Check the exact calculations and frontier files and archive the plan.
     outcome: The relative class is settled and the missing source in general simple right Noetherian rings is still open.
+  - id: W58-C
+    lane: W58-C
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W58-C-coefficient-generators.md
+    inputs: [lane-W34-L-skew-laurent.md, additive-rank-source-selection-2026-10-31.md]
+    allowed_files: [docs/lane-W58-C-coefficient-generators.md, research/lane_W58_check.py]
+    mechanism: Reduce integral tail selection to a finite coefficient head with one evaluation parameter.
+    accept: Prove the stated scope and identify the first obstruction beyond it.
+    outcome: PR-113 gives the simultaneous theorem and its finite simple-dimension boundary.
+  - id: W58-C-R
+    lane: W58-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W58-C-coefficient-generators.md
+    inputs: [lane-W34-L-skew-laurent.md, additive-rank-source-selection-2026-10-31.md]
+    allowed_files: []
+    mechanism: Reduce integral tail selection to a finite coefficient head with one evaluation parameter.
+    accept: Check the source quantifiers, right actions, assumptions and failure examples.
+    outcome: PASS at 752117c and 86a7720.
+  - id: W58-S
+    lane: W58-S
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W58-S-spectral-generators.md
+    inputs: [lane-W58-C-coefficient-generators.md]
+    allowed_files: [docs/lane-W58-S-spectral-generators.md]
+    mechanism: Separate successive corrections by their polynomial annihilators over the original ground field.
+    accept: Prove the stated scope and identify the first obstruction beyond it.
+    outcome: PR-114 gives the spectral theorem and the exact finite-spectrum obstruction.
+  - id: W58-S-R
+    lane: W58-S
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W58-S-spectral-generators.md
+    inputs: [lane-W58-C-coefficient-generators.md]
+    allowed_files: []
+    mechanism: Separate successive corrections by their polynomial annihilators over the original ground field.
+    accept: Check the source quantifiers, right actions, assumptions and failure examples.
+    outcome: PASS at 5160e72 after repair.
+  - id: W58-P
+    lane: W58-P
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W58-P-periodic-modules.md
+    inputs: [lane-W34-L-skew-laurent.md, lane-W58-C-coefficient-generators.md]
+    allowed_files: [docs/lane-W58-P-periodic-modules.md]
+    mechanism: Identify the periodic-module obstruction and test it with the division-ring determinant.
+    accept: Prove the stated scope and identify the first obstruction beyond it.
+    outcome: PR-115 gives an all-divisor theorem and a pair of finite-centre orders.
+  - id: W58-P-R
+    lane: W58-P
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W58-P-periodic-modules.md
+    inputs: [lane-W34-L-skew-laurent.md, lane-W58-C-coefficient-generators.md]
+    allowed_files: []
+    mechanism: Identify the periodic-module obstruction and test it with the division-ring determinant.
+    accept: Check the source quantifiers, right actions, assumptions and failure examples.
+    outcome: PASS at dde56fa and 86a7720.
+  - id: W58-G
+    lane: W58-G
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W58-G-prime-stabilizers.md
+    inputs: [lane-W58-P-periodic-modules.md, multiaffine-crossed-products-2026-10-31.md]
+    allowed_files: [docs/lane-W58-G-prime-stabilizers.md]
+    mechanism: Construct simultaneous monics and read their surviving term at a maximum on a prime orbit.
+    accept: Prove the stated scope and identify the first obstruction beyond it.
+    outcome: PR-116 settles both members of the pair.
+  - id: W58-G-R
+    lane: W58-G
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W58-G-prime-stabilizers.md
+    inputs: [lane-W58-P-periodic-modules.md, multiaffine-crossed-products-2026-10-31.md]
+    allowed_files: []
+    mechanism: Construct simultaneous monics and read their surviving term at a maximum on a prime orbit.
+    accept: Check the source quantifiers, right actions, assumptions and failure examples.
+    outcome: PASS at 9611ca5.
+  - id: W58-D
+    lane: W58-D
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W58-D-two-shifts.md
+    inputs: [lane-W58-G-prime-stabilizers.md, lane-W35-U-central-units.md]
+    allowed_files: [docs/lane-W58-D-two-shifts.md]
+    mechanism: Read exceptional stabilizer directions from the divisor and realize every line in one coefficient domain.
+    accept: Prove the stated scope and identify the first obstruction beyond it.
+    outcome: PR-117 settles two shifts over curves and DI-73 characterizes the fixed-direction obstruction.
+  - id: W58-D-R
+    lane: W58-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W58-D-two-shifts.md
+    inputs: [lane-W58-G-prime-stabilizers.md, lane-W35-U-central-units.md]
+    allowed_files: []
+    mechanism: Read exceptional stabilizer directions from the divisor and realize every line in one coefficient domain.
+    accept: Check the source quantifiers, right actions, assumptions and failure examples.
+    outcome: PASS at 58d39e9.
+  - id: W58-Z
+    lane: W58-Z
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W58-Z-two-strong-gradings.md
+    inputs: [lane-W58-D-two-shifts.md, lane-W35-Z-strong-grading.md]
+    allowed_files: [docs/lane-W58-Z-two-strong-gradings.md]
+    mechanism: Replace units in two directions by invertible homogeneous components and reduce coefficient components by a full corner.
+    accept: Prove the stated scope and identify the first obstruction beyond it.
+    outcome: PR-118 gives the strong grading theorem, with a four-unit example.
+  - id: W58-Z-R
+    lane: W58-Z
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W58-Z-two-strong-gradings.md
+    inputs: [lane-W58-D-two-shifts.md, lane-W35-Z-strong-grading.md]
+    allowed_files: []
+    mechanism: Replace units in two directions by invertible homogeneous components and reduce coefficient components by a full corner.
+    accept: Check the source quantifiers, right actions, assumptions and failure examples.
+    outcome: PASS at 5bbbf1c after the strong grading hypothesis was made explicit.
+  - id: W58-I
+    lane: W58-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W58-C-coefficient-generators.md, lane-W58-S-spectral-generators.md, lane-W58-P-periodic-modules.md, lane-W58-G-prime-stabilizers.md, lane-W58-D-two-shifts.md, lane-W58-Z-two-strong-gradings.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Compare divisor-dependent positive results with a single ring defeating all fixed directional tests.
+    accept: Verify exact calculations, frozen reviews, scope and frontier files.
+    outcome: The two-direction case over coefficient curves is settled. The general simple right Noetherian case remains open.

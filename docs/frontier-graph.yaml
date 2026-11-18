@@ -1152,3 +1152,45 @@ nodes:
     source: lane-W57-M-division-subrings-in-corners.md
     location: Theorem and equation (2)
     depends_on: [skew-field-double-derivation-obstruction]
+  - id: integral-coefficient-affine-head
+    kind: proved-positive
+    statement: Finite coefficient heads and the stated simple endomorphism dimensions give a common affine multiplier for integral tail bimodules.
+    source: lane-W58-C-coefficient-generators.md
+    location: Equations (1)–(4) and the finite-list corollary
+    depends_on: []
+  - id: spectral-affine-selection
+    kind: proved-positive
+    statement: Infinite locally algebraic adjoint spectrum gives common prescribed generators at polynomial divisors.
+    source: lane-W58-S-spectral-generators.md
+    location: Equations (1)–(5)
+    depends_on: []
+  - id: periodic-laurent-module
+    kind: proved-positive
+    statement: Failure of monic and regular coefficient descent is equivalent to an injective semilinear action on a finitely generated torsion module. A nonzero finite-dimensional division-coefficient representation imposes a torsion commutation class in two directions.
+    source: lane-W58-P-periodic-modules.md
+    location: Proposition and equations (1)–(4)
+    depends_on: []
+  - id: prime-orbit-affine-selection
+    kind: proved-positive
+    statement: Finitely many characters killing the coefficient prime stabilizers give simultaneous affine generation in a simple faithful lattice crossed product.
+    source: lane-W58-G-prime-stabilizers.md
+    location: Equations (1)–(4)
+    depends_on: []
+  - id: two-shift-coefficient-curves
+    kind: proved-positive
+    statement: Divisor-dependent directions give the simultaneous identity for all simple rank-two crossed products over commutative Noetherian domains of dimension at most one.
+    source: lane-W58-D-two-shifts.md
+    location: Theorem and equation (2)
+    depends_on: [prime-orbit-affine-selection]
+  - id: fixed-laurent-direction-obstruction
+    kind: proved-method-obstruction
+    statement: A missed stabilizer yields a single proper ideal containing a nonzero coefficient and a monic in every predetermined direction.
+    source: lane-W58-D-two-shifts.md
+    location: Boundary for a predetermined list
+    depends_on: [prime-orbit-affine-selection]
+  - id: two-strong-gradings-curves
+    kind: proved-positive
+    statement: Simple strongly rank-two graded rings over Morita equivalents of commutative Noetherian coefficient rings of dimension at most one satisfy the finite-list affine identity.
+    source: lane-W58-Z-two-strong-gradings.md
+    location: Theorem and the three integral choices
+    depends_on: [two-shift-coefficient-curves]
