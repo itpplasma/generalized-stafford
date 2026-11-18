@@ -54,7 +54,8 @@ second projector fixed. At this lift both
 \((s\alpha_\epsilon+t\beta)H Y_\epsilon\) and
 \((s'\alpha_\epsilon+t'\beta)Y_\epsilon\) are zero.
 The image conditions are bundle identities, hence also hold after
-this substitution. Subtracting and applying (2) cancels the
+this substitution. Pointwise inclusion also gives these identities,
+since the projector variety is smooth and reduced. Subtracting and applying (2) cancels the
 coefficient involving the variation of \(Y\). This gives
 \[
                     \eta(sH-s'I_n)Y(p)=0\quad(\eta\in E_1^*).           \tag{3}
@@ -69,8 +70,8 @@ In both cases (3) gives
 
 **Consequence for right Noetherian domains.** Let \(R\) be a
 nonzero simple right Noetherian domain with nonzero \(a,b\).
-Suppose that for every finite subset of \(R\) and arbitrarily
-large \(k\) there is a unital subring containing that subset and
+Suppose that for every finite subset of \(R\) there are some \(k\ge2\)
+and a unital subring containing that subset and
 \(a,b\), with a unital matrix representation over \(F[X]\) as above
 in which \(a\) has image in \(W\) and \(b\) has image in \(HW\).
 These hypotheses are inconsistent.
@@ -102,9 +103,12 @@ image dimension \(b_0\), respectively, the sum has rank at least
 \[
                 \operatorname{rank}(H(p)Y(p))\le n-k+m+b_0.             \tag{7}
 \]
-Thus in any cofinal family as in (5) with variable multipliers,
-where the common multiple is represented as \(HY\) with
-\(Y,HY\) in \(W\), a nonzero regular common multiple requires
-\(m+b_0\ge k-o(n)\) along the representations containing the
-successive amplification witnesses. Merely retaining the scalar
-two-term obstruction does not provide such multipliers.
+If the common multiple in (5) is represented by \(HY\) with
+\(Y,HY\) in \(W\), (7) therefore requires
+\[
+             m+b_0\ge k-n(1-r/q).                                      \tag{8}
+\]
+This bound applies at every indicated relation point in a
+representation containing the witnesses for that particular
+\(r/q\). Along such choices with \(r/q\to1\) and \(n\to\infty\),
+it gives \(m+b_0\ge k-o(n)\).
