@@ -187,10 +187,11 @@ domain into a finite matrix division ring cannot repair this example
 while leaving the proposed regular anchor rank deficient. It does not
 make the matrix inverse an element of the original ring.
 
-The [source ledger](../literature/SOURCES.md#actual-quotient-and-integral-obstruction-wave--1-november-2026)
-records the scoped n-simple literature check. No regular high-fullness
-counterexample was verified. Cohn's 2005 paper was not available in full;
-the search must not be described as exhaustive.
+For \(R\) of Goldie rank \(n\), a rank-\(r\) element \(a\) with
+\(\ell_R(a)>\lfloor n/r\rfloor+1\) also refutes S. At \(r=n\) this
+recovers (4)'s obstruction. In the first Weyl algebra every nonzero
+nonunit has length two, answering Cohn's remark about this example.
+[Rank bound and Weyl proof](lane-W32-F-fullness-rank.md) · [Cohn, §2, p. 303](https://link.springer.com/content/pdf/10.1007/s00012-005-1908-2.pdf#page=3)
 
 ## 5. Evidence and the next falsifier requirement
 

@@ -83,8 +83,9 @@ for some \(t\in R\). The choice \(h_i=(1-t)f_i\) gives
 The right side of (6) therefore contains \(x,y,z\). Conversely, set
 \(x=y=0,\ z=1,\ d_1=d_2=s\) in (6). \(\square\)
 
-For Weyl algebras Stafford states (6) for arbitrary nonzero tails
-and all \(z\) in Theorem 3.1, p. 434. Corollary 3.2(b), p. 435,
+For Weyl algebras over a characteristic-zero field Stafford states (6)
+for arbitrary nonzero tails and all \(z\) in Theorem 3.1, p. 434.
+Corollary 3.2(b), p. 435,
 gives (1) by taking the two tails equal. He notes the converse
 deduction on p. 436. Equations (7)–(9) implement it for regular
 tails in a right order, including rings with zero divisors.

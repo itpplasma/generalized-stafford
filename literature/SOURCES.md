@@ -1120,11 +1120,35 @@ of Bovdi--Zabavsky, [Reduction of matrices over simple Ore domains](https://arxi
 especially Theorems 2 and 4 and Corollary 1. Conditional theorems about
 n-simple domains are not constructions of a strictly higher-fullness
 Noetherian domain. No admissible counterexample was established by this
-check. Cohn's [On n-simple rings](https://doi.org/10.1007/s00012-005-1908-2),
-Algebra Universalis 53 (2005), 301--305, was accessible only as publisher
-metadata with subscription-restricted text and no substantive abstract.
-Its mathematical content remains uninspected; no absence-of-example claim
-is inferred about that paper or the literature as a whole.
+check.
+
+P. M. Cohn, *On n-simple rings*, Algebra Universalis 53 (2005), 301–305.
+Section 2, p. 301 defines \(n\)-simplicity by a uniform bound on the number
+of two-sided multiples needed to obtain \(1\). Theorem 1 gives the exact
+bound for simple Artinian rings. The diagonal direct limit of matrix rings
+on pp. 302–303 has no finite bound. On p. 303 Cohn suggests the same for
+the first Weyl algebra in characteristic zero. The explicitly named conjecture
+on that page concerns embeddings of \(n\)-firs. Section 3, pp. 304–305
+constructs a 2-simple domain without invariant basis number. Stafford's
+Corollary 3.2(b), p. 435 (1978), already gives the bound two in every
+Weyl algebra by taking its two prescribed tails equal. The direct
+finite-length proof for the first Weyl algebra fixes the first left
+coefficient to \(1\).
+[Cohn, §§2–3](https://link.springer.com/content/pdf/10.1007/s00012-005-1908-2.pdf) · [Stafford, Corollary 3.2(b)](https://doi.org/10.1112/jlms/s2-18.3.429) · [Weyl proof](../docs/lane-W32-F-fullness-rank.md#the-first-weyl-algebra)
+
+J. Olszewski, *On ideals of products of rings*, Demonstratio Mathematica
+27 (1994), Proposition 2, pp. 4–5, gives the elementwise analogue for
+matrices over a field. A matrix of rank \(q\) is a sum of \(m\) two-sided
+multiples of a rank-\(r\) matrix exactly when \(q\le mr\).
+[Olszewski, Proposition 2](https://www.degruyterbrill.com/document/doi/10.1515/dema-1994-0101/pdf#page=4)
+
+O. V. Domsha and B. V. Zabavs'kyi, *2-simple Ore domains of stable
+rank 1*, Ukrainian Mathematical Journal 62, Proposition 2, pp. 1667–1668,
+deduce \(1=a\alpha+w b\beta\) with \(w\) a unit for any two nonzero
+elements of a 2-simple domain of stable rank one. Their argument reduces
+a unimodular pair using stable rank one on each side. The proposition
+requires a uniform two-term bound as a hypothesis.
+[Domsha and Zabavs'kyi, Proposition 2](https://link.springer.com/content/pdf/10.1007/s11253-011-0458-3.pdf#page=2)
 
 ## Prior-art pass for Theorem A (1 November 2026, wave 1, task L0-prior-art)
 

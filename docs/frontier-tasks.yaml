@@ -2218,3 +2218,94 @@ tasks:
     allowed_files: []
     accept: Verify radical extension, right Goldie hypotheses, homogeneous coefficient order and the precise coefficient centre in the corner.
     outcome: REPAIR applied. Ke lies in the centre of the corner coefficient division ring. The grading group can move it. Both locally finite kernel implications and the infinite matrix example pass.
+  - id: W32-R-rank-one-domain
+    lane: W32-R
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Transfer prescribed generation between one uniform row and one column module using a fixed rank-one element.
+    inputs: [cyclic-critical-reduction-2026-10-31.md, integral-marked-obstructions-2026-11-01.md]
+    allowed_files: [docs/lane-W32-R-rank-one-domain.md, research/lane_W32_R_check.py]
+    accept: Recover the original identity for singular tails and arbitrary offsets. Identify exactly which scalar data in the domain suffice.
+    outcome: EQ-14. In the local algebra A=vRu the single-input equality A=sA+hsA is necessary and sufficient. The reverse construction gives H of rank at most one.
+  - id: W32-R-transfer-review
+    lane: W32-R
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W32-R-rank-one-domain.md
+    packet_id: P-S
+    mechanism: Reconstruct both transfers at c3902fc and the one-element equivalence at d29a2a9.
+    inputs: [lane-W32-R-rank-one-domain.md, cyclic-critical-reduction-2026-10-31.md]
+    allowed_files: []
+    accept: Audit common right denominators, the idempotent ideal in the merge and the reconstructed integral factors.
+    outcome: PASS at both pins. A nilpotent matrix unit times a Weyl coordinate tests the conversion with singular tail, nonzero offset and noncommuting factors.
+  - id: W32-R-ideal-review
+    lane: W32-R
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W32-R-rank-one-domain.md
+    packet_id: P-S
+    mechanism: Check the least ideal, the Noetherianity criterion and the cyclic quotient example at c3902fc.
+    inputs: [lane-W32-R-rank-one-domain.md, integral-marked-obstructions-2026-11-01.md]
+    allowed_files: []
+    accept: Verify the right-ideal intervals and the coincidence of fullness length with the generator count in a domain.
+    outcome: PASS. The second Weyl algebra gives an infinite kernel and a non-Noetherian unitization. Right Noetherianity of the unitization is unnecessary for the transfers.
+  - id: W32-F-fullness-length
+    lane: W32-F
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Group r right-denominator pairings to compress n+1 scalar columns to two-sided multiples of a rank-r element.
+    inputs: [lane-W32-R-rank-one-domain.md, integral-marked-obstructions-2026-11-01.md, affine-projective-comparison.md]
+    allowed_files: [docs/lane-W32-F-fullness-rank.md, research/lane_W32_R_check.py]
+    accept: Find a rank-dependent falsifier and determine the fullness length of the Weyl elements in Cohn's example.
+    outcome: PR-82 and FA-5. G3 gives the upper bound floor(n/r)+1, with unconditional equality classification at the lower integer endpoint. Every nonzero nonunit in the first characteristic-zero Weyl algebra has length two.
+  - id: W32-F-R
+    lane: W32-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W32-F-fullness-rank.md
+    packet_id: P-S
+    mechanism: Compare all bounds and the Weyl corollary at ade4619 with the original paper and the rank-one construction.
+    inputs: [lane-W32-F-fullness-rank.md, lane-W32-R-rank-one-domain.md]
+    allowed_files: []
+    accept: Check block grouping and reverse products, attainment in every non-Artinian ring under G3, and the original scope of Cohn's remark.
+    outcome: PASS. Quaternion matrices check both product orders and a noncentral pivot. Weyl normal ordering gives a two-term certificate at x squared. The rank upper bound still depends on G3.
+  - id: W32-G-ordinary-fullness
+    lane: W32-G
+    rung: G1
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Use both free left factors in an ordinary two-term certificate to eliminate one generator after clearing common right denominators.
+    inputs: [lane-W32-F-fullness-rank.md, unmarked-cyclicity-2026-11-01.md]
+    allowed_files: [docs/lane-W32-G-ordinary-fullness.md, research/lane_W32_R_check.py]
+    accept: Reach two-generated right ideals under the regular ordinary length bound and identify the exact remaining condition for torsion cyclicity.
+    outcome: UM-14. The bound implies G1, with every finite torsion module a quotient of a stably free projective P satisfying P plus R isomorphic to R squared.
+  - id: W32-G-R
+    lane: W32-G
+    rung: G1
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W32-G-ordinary-fullness.md
+    packet_id: P-S
+    mechanism: Audit the two module bounds, the singular third generator, and the attribution at 554deb6.
+    inputs: [lane-W32-G-ordinary-fullness.md]
+    allowed_files: []
+    accept: Check common denominators, generating tuple lifts, the projective splitting and the distinction between G1, G2 and G3.
+    outcome: PASS. A two-by-two Weyl matrix certificate checks both right-cofactor orders at a singular third generator. Stafford’s Corollary 3.2(b) is the Weyl instance with both left coefficients free.

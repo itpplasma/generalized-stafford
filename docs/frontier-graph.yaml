@@ -75,6 +75,38 @@ nodes:
     source: ../PLAN.md
     location: Section 1 rung G3 and Section 4 packet P-S
     depends_on: [critical-equivalence, critical-source]
+  - id: rank-one-domain-transfer
+    kind: written-equivalence
+    statement: For any rank-one uv in R with column u and row v, G3 for R is equivalent to two prescribed translates generating A=vRu at every nonzero element. The construction back in R gives a multiplier of rank at most one.
+    source: lane-W32-R-rank-one-domain.md
+    location: Theorem 1 and one-element criterion (9)
+    depends_on: [goldie-ore, critical-equivalence]
+    alternative_to: critical-equivalence
+  - id: rank-one-domain-source
+    kind: open
+    statement: For every nonzero s in the fixed local algebra A=vRu, there exists h in A with A=sA+hsA.
+    source: lane-W32-R-rank-one-domain.md
+    location: Equation (9)
+    equivalent_to: unrestricted-S
+    depends_on: []
+  - id: rank-dependent-fullness
+    kind: written-conditional-lemma
+    statement: Under G3, a rank-r element in a ring of Goldie rank n needs at most floor(n/r)+1 two-sided multiples to obtain one. An element exceeding the bound refutes G3.
+    source: lane-W32-F-fullness-rank.md
+    location: Theorem 1
+    depends_on: [unrestricted-S, goldie-ore]
+  - id: regular-two-term-fullness
+    kind: open
+    statement: For every regular s, the identity is the sum of two ordinary two-sided multiples of s, with both left coefficients free.
+    source: lane-W32-G-ordinary-fullness.md
+    location: Equation (1)
+    depends_on: []
+  - id: ordinary-fullness-to-ideals
+    kind: written-conditional-lemma
+    statement: The regular two-term condition implies at most two generators for every right ideal. Every finitely generated torsion module is a quotient of a projective P with P plus R isomorphic to R squared.
+    source: lane-W32-G-ordinary-fullness.md
+    location: Theorem 1
+    depends_on: [regular-two-term-fullness, goldie-ore]
   - id: supported-direct-quotient
     formalize: required
     kind: supported-scope

@@ -46,6 +46,7 @@ The [plan before the multiplier bounds](PLAN.history-through-2026-11-18-coeffici
 The [plan before separation of common simple quotients](PLAN.history-through-2026-11-18-common-quotients.md) contains the sharp finite multiplier bound.
 The [plan before the trace-domain theorems](PLAN.history-through-2026-11-18-trace-domains.md) records the earlier Frobenius coefficient obstruction.
 The [plan before division-ring coefficient selection](PLAN.history-through-2026-11-18-division-coefficients.md) records the critical-quotient kernel obstruction.
+The [plan before the rank-one reduction](PLAN.history-through-2026-11-18-rank-one-domain.md) records the sharp order bound for right factors.
 
 ## 1. Goal ladder
 
@@ -62,6 +63,10 @@ delta = Kdim(R/dR). Every product keeps its displayed order.
 | **G3. Terminal claim S** | G0's identity with no centre or dimension hypothesis | OPEN |
 
 G3 implies G2 (finite-generator merge, [proof ledger](docs/proof-ledger-generators-2026-11-01.md)).
+There is a second route to G1. If each regular \(s\) admits
+\(1=f_1sv_1+f_2sv_2\), then every right ideal has two generators,
+with no other hypothesis on the centre or dimension.
+[Two-term reduction](docs/lane-W32-G-ordinary-fullness.md)
 G2 implies G1 in every simple right Noetherian ring (complement device,
 [unmarked cyclicity](docs/unmarked-cyclicity-2026-11-01.md), audited, likely folklore).
 G2 already holds in 'rank room' cells such as M_n(S) with n >= Kdim S, any
@@ -120,6 +125,9 @@ novelty or priority is claimed.
 
 | Area | Result | Evidence |
 | --- | --- | --- |
+| Rank-one reduction | For every ring in G3 choose one rank-one factorization \(uv\in R\) in the classical quotient ring. G3 for \(R\) is equivalent to \(A=sA+hsA\) for every nonzero \(s\) in the fixed domain \(A=vRu\) and some \(h\in A\). The reverse construction gives a multiplier of rank at most one for arbitrary offsets and singular tails (EQ-14). | [Domain construction, Theorem 1 and (9)](docs/lane-W32-R-rank-one-domain.md) |
+| Ordinary two-term condition | If every regular \(s\) admits \(1=f_1sv_1+f_2sv_2\), every right ideal has at most two generators. Every finitely generated torsion module is a quotient of a projective module \(P\) with \(P\oplus R\cong R^2\). A module whose localization needs \(m>0\) generators needs at most \(m+1\) over \(R\) (UM-14). | [Two-generator theorem and three-to-two reduction](docs/lane-W32-G-ordinary-fullness.md) |
+| Two-sided multiples | Write \(n\) for the Goldie rank of \(R\) and \(r\) for the rank of \(a\ne0\). Under G3 the identity is a sum of at most \(\lfloor n/r\rfloor+1\) two-sided multiples of \(a\). The lower bound is \(\lceil n/r\rceil\), with an exact equality criterion when \(r\) divides \(n\). Stafford’s Corollary 3.2(b) gives the ordinary bound two in every characteristic-zero Weyl algebra. A finite-length proof fixes the first left factor in the first Weyl algebra (PR-82). | [Bounds and Weyl proof](docs/lane-W32-F-fullness-rank.md) |
 | **G0 core (Lean)** | Theorem A', Theorem A, Corollary B (Kdim R <= omega), C.1, C.2 for simple right Noetherian rings with regular anchors, zero divisors allowed, plus Goldie's theorem; Palomar-ready formal repository at `f0eb5a8` (verified Lean sources `2feca23`): Mathlib-only challenge for A', A, B, C.1-C.3 (14 theorems) proved, statement audit PASS ([audit](docs/lane-palomar-statement-audit.md)), local Palomar comparator replay PASS; Goldie theory and Goldie rank in AlgebraicAnalysis (dd37590); old development on branch `archive/pre-palomar-2026-11-02` | [core theorem](docs/core-theorem.md); formal repo |
 | G0 written | Canonical core note (all scopes PASS); two-generated right ideals without domain hypothesis; applications table (Weyl, D(X), quantizations, U(g) quotients, S_lambda) | [core theorem](docs/core-theorem.md) |
 | Generator bounds | Infinite centre: torsion modules of dim < omega·k are k-generated; Kdim R <= omega·k gives (k+1)-generated right ideals (UM-9); G2 => G1 in prime rings (UM-2); rank room (UM-4, UM-10) | [W3-D](docs/lane-W3-D-two-slot-absorption.md), [unmarked](docs/unmarked-cyclicity-2026-11-01.md) |
@@ -161,6 +169,18 @@ theorem and zero divisors, is merged in the formal repository.
 a regular element with R/I critical and every t != 0, some H has I + HtR = R
 (equivalent to G3, not a premise). FALSIFIER: R, I, t with I + HtR proper for
 every H. FORBIDDEN INFERENCES: [ledger Part D](docs/idea-ledger.md#part-d-forbidden-inferences).
+Equivalently, choose one rank-one element \(uv\in R\) and put \(A=vRu\) in
+the quotient division ring of the coefficients. The open step is
+\[
+             \forall\,0\ne s\in A\quad \exists\,h\in A
+                        \qquad A=sA+hsA .
+\]
+Simplicity gives \(AsA=A\) as a finite sum. The required two summands
+prescribe the first left factor and the same right ideal \(sA\).
+An element of quotient-matrix rank \(r\) requiring more than
+\(\lfloor n/r\rfloor+1\) two-sided multiples to obtain \(1\) refutes G3,
+where \(n\) is the Goldie rank of \(R\).
+[Equivalence](docs/lane-W32-R-rank-one-domain.md) · [Rank bound](docs/lane-W32-F-fullness-rank.md)
 For rings with a nontrivial idempotent and for two-sided matrix orders
 of size at least two, each failure requires the common simple types of
 R/I and R/tR to have infinite total smaller multiplicity (PR-75).
@@ -229,6 +249,7 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Lane | Mode | Target |
 | --- | --- | --- |
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
+| Two translates in a fixed domain | DISCOVER | For \(A=vRu\) and \(s\ne0\), construct \(h\in A\) with \(A=sA+hsA\). Equivalently, in the uniform Noetherian row module \(L=vR\) one needs \(L=sL+hsL\). Passing to \(Z(R)+A\) gives a right Ore domain that can fail to be right Noetherian. |
 | Common source on a critical quotient | DISCOVER | In a domain or at infinite total smaller multiplicity, construct one H such that I+HtR=R. In dimension one, a fixed nongenerator may have finite-length cokernel even though the two annihilator spaces needed for the next correction are infinite. A new mechanism must control the quotients on which the previous choice already succeeded. |
 | Counterexample outside the Frobenius model | FALSIFY | Supply a simple right Noetherian ring and a critical quotient whose nongenerators contain the entire image of a nonzero tail. The evaluations in the Frobenius covering model exclude every right Ore candidate containing its specified tail (BD-23). |
 | Bottom rung | DISCOVER | Winf at a cyclic 1-critical module (EQ-12). A failure at m means no product of elements outside m kills a nonzero element of N, forces unbounded multiplicities of R/m in the tops of cyclic submodules, and makes every annihilator maximal among right ideals avoiding those products (SJ-19); bounded tops cannot give the contradiction (SJ-20). The one-sided prime ideal principle adds nothing (SJ-21); a simple non-division subring with a simple submodule in N gives the rung (SJ-22). Next: in prime characteristic with finite centre, decide whether every 1-critical Goldie-torsion R/I has a simple non-Artinian subring A with A/(I ∩ A) of finite length, or find a ring where it fails |

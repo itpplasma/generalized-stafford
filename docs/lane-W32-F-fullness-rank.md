@@ -89,7 +89,11 @@ are \(aY_i\). This gives the required expression with \(m\) terms.
 
 In a simple Artinian ring ordinary matrix units show that \(n\)
 terms suffice for every \(a\ne0\), and rank one needs \(n\).
-This is also Cohn's Theorem 1. For a non-Artinian \(R\), first take
+This is Cohn's Theorem 1. Over a field Olszewski gives the exact
+elementwise matrix bound for any target of prescribed rank.
+[Olszewski, Proposition 2, pp. 4–5](https://www.degruyterbrill.com/document/doi/10.1515/dema-1994-0101/pdf#page=4)
+
+For a non-Artinian \(R\), first take
 any rank-one \(a\). If it has no inner inverse, (1) and (5) give
 \(\ell(a)=n+1\). Otherwise \(e=ab\) is a rank-one idempotent for
 an inner inverse \(b\). The corner \(eRe\) is a domain. If it
@@ -102,10 +106,13 @@ Thus \(\ell(a')=n+1\). \(\square\)
 ## The first Weyl algebra
 
 Cohn suggested that the first Weyl algebra over a characteristic-zero
-field was unlikely to be \(m\)-simple for any \(m\). Its exact value
-is two. The following direct proof uses only the finite length of
-principal quotients and elementary interpolation on their simple
-factors. [Cohn, §2, p. 303](https://link.springer.com/content/pdf/10.1007/s00012-005-1908-2.pdf#page=3)
+field was unlikely to be \(m\)-simple for any \(m\). Stafford's earlier
+Corollary 3.2(b) gives \(A_n=f d_1 A_n+g d_2 A_n\) for any two nonzero
+elements of the \(n\)-th Weyl algebra. Taking \(d_1=d_2=d\) gives
+two terms in every \(A_n\). A nonunit in a domain needs at least two.
+In \(A_1\) one can also prescribe \(f=1\), by finite length and
+interpolation on the simple factors of the principal quotient.
+[Stafford, Corollary 3.2(b), p. 435](https://doi.org/10.1112/jlms/s2-18.3.429) · [Cohn, §2, p. 303](https://link.springer.com/content/pdf/10.1007/s00012-005-1908-2.pdf#page=3)
 
 Let \(W=k\langle x,y\rangle/(yx-xy-1)\) with \(\operatorname{char}k=0\).
 It is a simple domain: iterated commutators with \(x,y\) reduce a

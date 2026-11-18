@@ -22,6 +22,29 @@ The object matters: Stafford (1978) proved **at most two generators for Weyl rig
 
 ## Main theorem packages
 
+**A single-element test for the unrestricted identity.** Let \(R\) be any
+simple right Noetherian ring. In its classical quotient \(M_n(D)\), choose
+one rank-one element \(uv\in R\), with \(u\) a column and \(v\) a row.
+Put \(A=vRu\subset D\). The unrestricted identity for \(R\) is equivalent
+to finding, for each \(0\ne s\in A\), an \(h\in A\) with
+\(A=sA+hsA\). This remains open. A solution gives a multiplier of rank
+at most one for every original offset and nonzero tail.
+[Two transfers and one-element criterion](docs/lane-W32-R-rank-one-domain.md)
+
+**A sufficient condition for two-generated right ideals.** It suffices to
+express \(1\) as \(f_1sv_1+f_2sv_2\) for every regular \(s\), with all four
+coefficients free. A regular element requiring three terms would refute the
+unrestricted affine identity. [Module and right-ideal bounds](docs/lane-W32-G-ordinary-fullness.md)
+
+**Two-sided multiples in the first Weyl algebra.** Stafford's 1978
+Corollary 3.2(b) already gives the two-term bound in every characteristic-zero
+Weyl algebra, settling the example Cohn discussed in 2005. A direct proof
+in the first Weyl algebra gives \(1=dU+HdV\) for each nonzero nonunit \(d\),
+with first left coefficient \(1\). For any simple right Noetherian ring satisfying the unrestricted
+identity, the corresponding sharp uniform bound is its Goldie rank in the
+Artinian case and its Goldie rank plus one otherwise.
+[Proof and rank-dependent bounds](docs/lane-W32-F-fullness-rank.md) · [Stafford, p. 435](https://doi.org/10.1112/jlms/s2-18.3.429) · [Cohn, p. 303](https://link.springer.com/content/pdf/10.1007/s00012-005-1908-2.pdf#page=3)
+
 **Generation on the actual quotient.** [The fixed-ideal proof](docs/fixed-ideal-finite-dimension-2026-11-01.md) keeps an arbitrary regular-containing right ideal I fixed through the descent. With infinite centre and finite integer `Kdim(R/I)`, every nonzero t and offset x admit `I+(x+Ht)R=R`, without bounding a principal presentation. Finite critical-factor assembly gives `M=(x+ht)R` for every finite-dimensional finitely generated Goldie-torsion M. A hypothetical infinite-centre failure of the unrestricted target therefore has a countable critical witness of nonfinite dimension. Both structural restrictions remain in the supported proof.
 
 **A shorter abstract theorem.** [The complete direct-quotient proof](docs/direct-quotient-descent-2026-10-31.md) gives the same-divisor identity for simple right Noetherian rings over an infinite central field, with regular anchor, any nonzero affine tail, and finite integer dimension of the anchor quotient. Its descent needs only ordinary pencils and the auxiliary quotient; no colon comparison is required. No filtration is needed in this abstract statement. [Centrally finite actual symbols of finite dimension](docs/core-audit-2026-10-31.md) verify the hypotheses even with nilpotents or zero divisors, covering simple quotients of enveloping algebras of finite-dimensional Lie algebras over an infinite field. If R/dR has finite integer dimension for EVERY regular nonunit d, the sharp generation consumer gives `ceil(rho(M)) <= mu(M) <= floor(rho(M))+1` for finitely generated M, in normalized Goldie rank. Anchor regularity remains necessary.

@@ -141,8 +141,7 @@ statements of Theorem 1 are also equivalent to
         \text{for every }0\ne s\in A\text{ there is }h\in A
                       \text{ with } A=sA+hsA .                         \tag{9}
 \]
-This requires only the ordinary multiplication of nonzero elements
-in the domain \(A\), which may lack an identity.
+This criterion is internal to \(A\) and needs no identity.
 
 *Proof.* Equation (6) with \(\delta=s,\ \beta=0,\ \alpha=1_T\)
 gives (9). Conversely take \(0\ne\delta,\alpha\in T\) and a fixed
