@@ -33,7 +33,7 @@ table has entries in \(L\). An invertible minor of order \(N\) solves
 uniquely for all coordinates of \(d\) over \(K\). Thus \(K=E\).
 
 For the ordinary expression take \(K\) from its coefficients.
-Write \(D_K=D\otimes_L K\), a subdivision algebra of \(D_E\).
+Write \(D_K=D\otimes_L K\), a division subalgebra of \(D_E\).
 Let \(T(z)=\sum a_i z b_i\) on \(D_K\). Replace the \(a_i\) by a basis
 of their \(K\)-span and combine the corresponding right coefficients.
 Discard zero terms to get \(s\le m\) independent left coefficients
@@ -58,6 +58,14 @@ A minor of this rank in \(T(d)=1\) solves for that many coordinates of
 \(d\) over \(K\) and the remaining coordinates. Since \(E=K(x_1,\ldots,x_N)\)
 and \(\operatorname{trdeg}_L E=N\), the claimed bound follows.
 
+The strict threshold \(q<2r\) and the ordinary lower bound are sharp
+already for two terms. In the rational Hamilton quaternion division
+algebra with generators \(i,j\), write the generic element as
+\(d=a+bi+cj+eij\). Then \(d+i d i^{-1}=2(a+bi)\).
+Right multiplication by \(2(a+bi)\)'s inverse gives a two-term
+expression for \(1\) over the field \(\mathbb Q(a,b)\). This field
+has transcendence degree two, half the number of divisor coordinates.
+
 **Theorem 2.** Fix a \(t\)-dimensional \(L\)-subspace of \(D\) with basis
 \(c_1=1,c_2,\ldots,c_t\). For \(j\ge0\) consider the words
 \[
@@ -78,8 +86,9 @@ Let \(F\) be an algebraic closure of \(L\) and identify
                          n\le t\operatorname{rank}_F A .                \tag{7}
 \]
 Indeed \(A D\) has \(L\)-dimension \(N\), since every nonzero element
-of \(D\) is invertible. Its coordinates in \((u_i)\) belong to the
-\(L\)-span of the \(\lambda_i\). It lies in \(A M_n(F)\), an \(F\)-space
+of \(D\) is invertible. For each \(v\in D\), the coordinates of
+\(Av=\sum_i\lambda_i(c_i v)\) in \((u_i)\) belong to the \(L\)-span of the
+\(\lambda_i\). It lies in \(A M_n(F)\), an \(F\)-space
 of dimension \(n\operatorname{rank}_F A\). That many coordinate positions
 give an injective projection on this space. Counting the \(L\)-dimension
 of the projected coordinates proves (7).
@@ -135,5 +144,5 @@ independently of \(n\). Expand in this basis. Equation (6) holds
 eventually and (5) separates the constant \(1\) from all positive
 lengths, even with arbitrary central rational coefficients. Hence
 any simple subdomain containing \(d\) needs a fullness witness outside
-\(\mathcal U\). Whether such witnesses can belong to a simple right
-Noetherian subdomain remains open.
+\(\mathcal U\). It remains open whether a simple right Noetherian
+subdomain of the original ultraproduct of the stage orders can contain \(d\).
