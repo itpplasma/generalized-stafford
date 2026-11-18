@@ -72,7 +72,9 @@ a unit, by the [simple Artinian component argument](lane-W62-S-strong-lattice-or
 **Commuting degrees.** Let \(J\) be the kernel of the action on \(C\).
 For \(j\in J\) the conjugation of a generic homogeneous unit on
 \(B_K\) is \(K\)-linear. By Skolem–Noether it is inner, so we can choose
-a unit \(u_j\) of that degree commuting with \(B_K\). Any two differ
+a unit \(u_j\) of that degree commuting with \(B_K\).
+[Skolem–Noether, Lemma 11.6.2](https://stacks.math.columbia.edu/tag/074R)
+Any two differ
 by a factor in \(K^\times\). As in the
 [alternating pairing construction](lane-W62-K-commutative-neutral.md),
 the commutators of these units give an alternating bicharacter
@@ -148,9 +150,10 @@ then the whole simple neutral ring. This algebra is finite dimensional
 over \((K')^T\) by (4), hence simple Artinian. Finally, by the fixed
 field theorem for the finite group of field automorphisms \(T\),
 the automorphisms of \(K'\) fixing \((K')^T\) are exactly \(T\).
+[Fixed field theorem, Lemma 9.21.6](https://stacks.math.columbia.edu/tag/09I3)
 Faithfulness on \(A\) therefore gives faithfulness of \(\Gamma/T\)
 on \(D\). All hypotheses of the faithful lattice theorem hold for
 this regrouping. When the lattice is zero the simple ring is already
-simple Artinian: its central domain \(D\) is a field, since any
-nonzero central element of a simple ring is a unit (or use finiteness
-and Nakayama). This proves (1).
+simple Artinian: any proper maximal ideal of \(D\) extends to a proper ideal by
+finiteness and Nakayama, hence is zero by simplicity. Thus \(D\) is a
+field and the ring is finite dimensional over it. This proves (1).
