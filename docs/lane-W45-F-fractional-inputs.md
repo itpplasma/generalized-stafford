@@ -32,56 +32,67 @@ one-member list. For the intermediate-ring assertion, a singular
 right denominator of that matrix gives a nonzero element of \(A\)
 killed by \(d\). Thus every regular element of \(S\) is invertible in \(Q\).
 
-**Two-sided multiplication of orders.** Let \(S\subseteq Q\) be a
-simple right Noetherian ring. If \(G(A)\) holds and
-\(pAq\subseteq S\) for some units \(p,q\in Q\), then \(G(S)\) holds.
-In particular the property agrees for two such orders when each
-contains a two-sided multiple of the other by units of their common
-quotient ring.
-
-*Proof.* Conjugate \(S\) by \(q\) to reduce to \(kA\subseteq S\)
-with \(k=qp\). Use products of additive subgroups for finite sums
-of products. Inside \(Q\) set
+**Transfer through rectangular matrices.** Let \(D\subseteq\Omega\)
+be division rings and \(S\subseteq M_m(\Omega)\) a simple right
+Noetherian ring. Suppose rectangular matrices \(p\in M_{m,n}(\Omega)\)
+and \(q\in M_{n,m}(\Omega)\) satisfy
 \[
-  M=AS,\qquad N=\{x:xM\subseteq S\},\qquad
-  E=\{x:xM\subseteq M\}.
+             0\ne pAq\subseteq S,\qquad qSp\subseteq M_n(D).             \tag{2}
 \]
-Then \(A\subseteq E\subseteq Q\), \(M\) is an \((E,S)\)-bimodule,
-and \(N\) is an \((S,E)\)-bimodule. The products \(MN\subseteq E\)
-and \(NM\subseteq S\) are two-sided ideals. We show both contain 1.
+Here \(pAq=\{paq:a\in A\}\), and likewise for \(qSp\).
+Then \(G(A)\) implies \(G(S)\). If \(\Omega=D\), the second
+inclusion is automatic. In particular, when \(A\) is a domain
+with quotient division ring \(D\), it suffices that \(S\subseteq
+M_m(D)\) contain \(pAq\) for one nonzero column \(p\) and one
+nonzero row \(q\). For square orders in the same quotient ring,
+containment of \(pAq\) for invertible \(p,q\) suffices in one
+direction, and mutual such containments give equivalence.
 
-Since \(1\in M\) and \(kM\subseteq S\), we have \(k\in N\) and
-\(k\in NM\). Simplicity gives \(NM=S\). Choose regular \(c\in A\)
-with \(kc\in A\). Then \(kc\in N\) because \(cM\subseteq M\). Thus
-\(0\ne kc\in A\cap MN\), a two-sided ideal of the simple ring
-\(A\). This gives \(1\in MN\), hence \(MN=E\).
+*Proof.* Construct a ring between \(A\) and \(Q\) that is Morita
+equivalent to \(S\). Products of additive subgroups denote finite
+sums of products. Put
+\[
+       M=AqS,\qquad N=SpA,\qquad E=MN=AqSpA\subseteq Q .
+\]
+The ideal \(NM=SpAqS\) is nonzero by (2), hence equals \(S\).
+Also \(qSp\ne0\), since otherwise a nonzero \(x\in pAq\) would
+satisfy \(xSx=0\) in the simple ring \(S\). Choose \(0\ne z\in qSp\)
+and clear a regular right denominator \(c\in A\) with \(zc\in A\).
+Then \(0\ne zc\in A\cap E\), a two-sided ideal of \(A\) since
+\(E=AqSpA\). Simplicity yields \(A\subseteq E\), and \(E^2=E\)
+follows from \(NM=S\). Thus \(E\) is a unital intermediate ring.
 
 Writing \(1=\sum m_i n_i\) in \(E\) splits \(M_S\) off a finite
 free module by the coordinate maps \(m\mapsto n_i m\). It also
-identifies \(E\) with \(\operatorname{End}_S(M)\), since every
-endomorphism \(F\) is multiplication on the left by
-\(\sum F(m_i)n_i\). Writing \(1=\sum n'_j m'_j\) in \(S\)
-makes the map \((v_j)\mapsto\sum n'_j v_j\) from finitely many
-copies of \(M\) onto \(S\) surjective. Thus \(M_S\) is a finitely
-generated projective generator, and \(E,S\) are Morita equivalent.
-In particular \(E\) is simple and right Noetherian. Fractional data
-give \(G(E)\) from \(G(A)\). The [corner transfer theorem, part 4](corner-transfer-torsion-absorption-2026-10-31.md)
+identifies \(E\) with \(\operatorname{End}_S(M)\). Every endomorphism
+\(F\) is multiplication on the left by \(\sum F(m_i)n_i\), and
+\(eM=0\) implies \(eMN=0\). Writing \(1=\sum n'_j m'_j\) in
+\(S\) makes the map \((v_j)\mapsto\sum n'_j v_j\) from finitely
+many copies of \(M\) onto \(S\) surjective. Thus \(M_S\) is a
+finitely generated projective generator, and \(E,S\) are Morita
+equivalent. In particular \(E\) is simple and right Noetherian.
+Fractional data give \(G(E)\) from \(G(A)\). The [corner transfer theorem, part 4](corner-transfer-torsion-absorption-2026-10-31.md)
 gives \(G(S)\).
+
+With \(A=D\), the intermediate ring is \(E=D\), so (2) would
+force \(S\) to be simple Artinian. For a non-Artinian target,
+using this transfer requires a different positive order and a
+pair satisfying (2).
 
 **Detection of the fraction division ring.** Suppose now that \(A\) is
 a domain in a division ring \(\Omega\), and identify \(Q\) with the
 division subring of right fractions of \(A\) in \(\Omega\).
 For \(z\in\Omega\) let \(w_z(j)\) be the least \(q\) for which
 \[
-           I_j=P(zI_q)T,\qquad P\in M_{j,q}(A),\quad T\in M_{q,j}(A),     \tag{2}
+           I_j=P(zI_q)T,\qquad P\in M_{j,q}(A),\quad T\in M_{q,j}(A),     \tag{3}
 \]
 or infinity if no such matrices exist. Then
 \[
  Q^\times
    =\{z:\exists j\ge1,\ w_z(j)<2j\}
-   =\{z:w_z(j)/j\longrightarrow1\}.                                    \tag{3}
+   =\{z:w_z(j)/j\longrightarrow1\}.                                    \tag{4}
 \]
-In particular (2) at this threshold detects precisely the nonzero
+In particular (3) at this threshold detects precisely the nonzero
 fractions, including those outside the original domain.
 
 *Proof.* For \(z\in Q^\times\), choose nonzero \(b,c\in A\) with \(zb=c\).
@@ -104,7 +115,7 @@ Then
 \[
         R_{s_0t_0}\subsetneq R_{s_0},\qquad
         Q(R_{s_0t_0})=Q(R_{s_0}),\qquad
-        R_{s_0t_0}^\times=R_{s_0}^\times=k^\times .                    \tag{4}
+        R_{s_0t_0}^\times=R_{s_0}^\times=k^\times .                    \tag{5}
 \]
 Both rings are simple right Noetherian domains. Every fractional
 input in their common division ring has witnesses (1) in the smaller
