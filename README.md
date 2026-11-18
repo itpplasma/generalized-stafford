@@ -123,6 +123,8 @@ units. [Singular-tail theorem](docs/lane-W38-S-singular-constant-tails.md) ·
 [Rank-two example](docs/lane-W39-C-circle-grading.md) ·
 [Regular tails with scalar multipliers](docs/lane-W37-L-locally-finite-degrees.md)
 
+**Tensor products.** A full tensor tail generates with one prescribed correction after extending a finite-length cyclic module of a simple non-Artinian ring by any algebra over its centre. On the Nagata differential ring this gives bounded witnesses on each finite-dimensional input space with divisor in its first Weyl algebra, allowing arbitrary operator tails. [Tensor tails and scalar extension](docs/lane-W48-T-tensor-tails.md)
+
 **Coefficient divisors.** The least derivative power that works at a coefficient in a rational differential algebra is the first order at which its derivatives generate the unit ideal. On a smooth affine variety, one vector field works for any finite list of bounded-multiplicity functions, and it can be Hamiltonian for a symplectic form. In the Weyl algebra over characteristic three, the full regular element z² requires three translates. This domain has a proper central ideal. [Coefficient criterion](docs/lane-W47-J-coefficient-jets.md) · [Global vector fields](docs/lane-W47-G-global-vector-fields.md)
 
 **A simple domain requiring three terms.** A countable simple two-sided Ore domain contains a nonzero element \(d\) for which \(1\) needs exactly three two-sided multiples of \(d\). Its right ideals contain an explicit infinite ascending chain. The amplified lower bound also excludes every unital simple right Noetherian subring containing \(d\). [Construction and bounds](docs/lane-W37-D-simple-ore-domain.md)

@@ -3665,3 +3665,39 @@ tasks:
     mechanism: Connect the coefficient and function-field criteria and locate the modular and Poisson failures.
     accept: Verified positive and negative hypotheses and privately validated records.
     outcome: Universal G3 remains open. The Nagata witness-escape test now requires some positive-order input among the anchor and prescribed tail.
+  - id: W48-T
+    lane: W48-T
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W48-T-tensor-tails.md
+    inputs: [lane-W6-T-localization-transfer.md, lane-W46-P-parametrized-inputs.md, additive-rank-source-selection-2026-10-31.md]
+    allowed_files: [docs/lane-W48-T-tensor-tails.md, research/lane_W48_check.py]
+    mechanism: Separate tensor coefficients by right multiplication on simple modules, lifting the top through a finite filtration.
+    accept: A full-tail test without Noetherianity of the coefficient algebra and a verified positive-order anchor case over function fields.
+    outcome: PR-100. Fullness is equivalent to prescribed generation at all offsets. Arbitrary tails work at every nonzero first-Weyl-factor divisor in the Nagata scalar extension.
+  - id: W48-T-R
+    lane: W48-T
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W48-T-tensor-tails.md
+    inputs: [lane-W6-T-localization-transfer.md]
+    allowed_files: []
+    mechanism: Audit division-ring actions, infinite coefficient spaces, preservation of a simple quotient, Bernstein degree growth and right denominators.
+    accept: Independent proof and reader review with mixed singular tensor coefficients.
+    outcome: PASS at 07fe210, with the clarified input quantifiers and corrected factor-intersection statement at b1f9c9c.
+  - id: W48-I
+    lane: W48-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W48-T-tensor-tails.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Record the bounded-witness exclusion and check the boundary of reduction to factor divisors.
+    accept: Private validation and an independently audited theorem without a universal promotion.
+    outcome: A prospective Nagata counterexample by witness escape requires divisors outside the first Weyl algebra.
