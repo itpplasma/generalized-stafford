@@ -68,9 +68,8 @@ the nonempty stage open on \(G,H\) where \(G\) and every nonzero
 \(f(G,H)\) for \(f\in k\langle X,Y\rangle\) of degree less than the
 matrix size are invertible. The latter open is established immediately
 after (2a) in the three-power construction. Affine space is irreducible,
-so both conditions hold at one triple. In particular evaluating with
-\(D=G\) already separates every nonzero word at each sufficiently
-large stage. This proves that evaluation of (3) at \(d,h\) embeds
+so both conditions hold at one triple. In particular each fixed nonzero word sum survives at every
+sufficiently large stage by taking \(D=G\). This proves that evaluation of (3) at \(d,h\) embeds
 the word algebra in \(S\), with image \(A\).
 
 **A denominator with zero value.** Choose a vector space complement
@@ -83,7 +82,8 @@ also lies in \(L_0\). Define the right ideal
 \]
 We show that a single unital homomorphism on \(S\) kills \(J_b\).
 
-Let \(P\) be the span of all prefixes of these terms of \(g\) ending
+Choose tensor representatives only for the nonzero homogeneous parts
+of \(g\). Let \(P\) be the span of the prefixes of those terms ending
 just before an occurrence of \(X\). Thus each prefix ends with a
 coefficient from \(L\). We have \(1\notin P\) because the first tensor
 factor of each prefix belongs to \(L_0\). Also
@@ -105,8 +105,8 @@ Take a row projection \(P_0\) which kills exactly \(W\) and fixes
 two and the left kernel of \(D\) is \(W\). The rows before each \(X\)
 are fixed by the projection. Reading each term of \(g\) from the left
 therefore gives \(e g(D,H)=u\). The pair \(D,H\) satisfies the stage
-conditions. Indeed, a row killing \([D\mid HD\mid H^2D]\) and its
-first two translates by \(H\) would lie in \(W\). If the row were
+conditions. Indeed, if a row kills \([D\mid HD\mid H^2D]\), that row and
+its first two translates by \(H\) lie in \(W\). If the row were
 nonzero, the first dependence among its three translates of orders
 zero through two would give an invariant subspace in \(W\) and hence
 an eigenvector. Condition (2a) follows by telescoping each polynomial
