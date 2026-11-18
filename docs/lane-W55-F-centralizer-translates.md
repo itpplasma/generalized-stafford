@@ -74,7 +74,8 @@ and \(w^n\in K\) since it centralizes \(E\) and is fixed by \(w\).
 
 In a split matrix representation the \(n\) embeddings of \(E\)
 give one-dimensional eigenspaces. The matrix of \(w\) permutes them
-in one cycle. The determinant takes just two terms, giving for any
+in one cycle. Write \(\operatorname{Nrd}\) for the determinant after splitting.
+Only two terms contribute, giving for any
 \(e\in E\), with \(t\) a central indeterminate,
 \[
      \operatorname{Nrd}(t-e-w)
@@ -108,8 +109,8 @@ prime-degree extension \(K(u)/K\). Put \(a_0=g(a)^{p^r}\).
 Then \(s-a_0\) has characteristic polynomial \(t^n-\eta\)
 for some \(\eta\in K^\times\), since \(n\nmid p^r\) and its
 \(n\)-th power is central. Formula (2) at \(e=c-a_0\) gives
-\(e^n\in K\), hence \(c\in K\) in these components. The embedding
-of \(F\) now gives \(c\in Z(F)\).
+\(e^n=\eta-w^n\in K\), hence \(c\in K\) in these components. The embedding
+of \(F\) now puts \(c\) in its centre \(Z(F)\).
 
 For the second specialization take \(v\in\mathbb F_{p^n}\setminus k\).
 For \(n\) larger than the numerator and denominator degrees of \(f\),

@@ -128,10 +128,10 @@ summand. If it uses none, neither does the difference. Formula (5)
 has nonempty support of span \(|h|-1\). This contradiction finishes
 (2).
 
-**A simple Noetherian order.** Take \(k=\mathbb F_5\) and the
-[generalized Weyl algebra with four units, (5)](lane-W45-F-fractional-inputs.md).
-Its coefficient ring is the shifted principal ideal domain with
-generators \(s_i,t_i\) from the [coefficient construction](lane-W35-U-central-units.md).
+**A simple Noetherian order.** Take \(k=\mathbb F_5\) and the order \(R_{s_0}\) in the
+[generalized Weyl algebra construction, (5)](lane-W45-F-fractional-inputs.md).
+Its coefficient ring is the shifted principal ideal domain containing
+the prime elements \(s_i,t_i\) from the [coefficient construction](lane-W35-U-central-units.md).
 Its fraction field is rational on infinite shift orbits, including
 the orbit of \(s_0\). Indeed each round adds an independent variable
 for every ordered pair, and no such pair is periodic. The order
@@ -143,13 +143,26 @@ coefficients uses only finitely many shift orbits and the coefficient
 ring contains the independent first-round variables in infinitely many
 orbits.
 
-This pair also satisfies the coefficient-ratio test for every
-presentation of every conjugate of \(d\). In the series field at
-\(z=0\) the lowest term of \(g d g^{-1}\), for \(g\in D^\times\),
-has degree zero and coefficient \(\sigma^{\operatorname{ord}_z g}(s_0)\).
-Thus in any presentation \(g d g^{-1}=A B^{-1}\) by Laurent
-polynomials, the lowest exponents of \(A,B\) agree and the ratio
-of their coefficients at that exponent is noncentral.
-The [centralizer translates theorem](lane-W55-F-centralizer-translates.md)
+This pair also satisfies the coefficient-ratio test in *every*
+commutative-coefficient skew Laurent presentation of its fraction
+division ring. Let \(D=E(w;\tau)\) be any such presentation and let
+\(v\) be the valuation at \(z=0\) in the original variables. Its
+residue field is \(L\), its residue action is \(\sigma\), and the
+fixed field of each nonzero power is \(k\) by finite support. The
+[valuation corollary, (3)](lane-W55-V-skew-field-valuations.md)
+therefore gives \(v(E^\times)=0\) and \(v(w)=\pm1\). The prime field
+\(k=\mathbb F_5\) belongs to every \(E\).
+
+For any \(g\in D^\times\), the value of \(g d g^{-1}\) is zero
+and its residue is \(\sigma^{v(g)}(s_0)\notin k\). In a right
+fraction \(g d g^{-1}=A B^{-1}\) of Laurent polynomials in \(w\),
+the terms of smallest value in \(A,B\) consequently have the same
+exponent. In \(A=(g d g^{-1})B\) the ratio of their left coefficients
+has residue \(\sigma^{v(g)}(s_0)\), since the common power of \(w\)
+cancels on the right. This ratio is noncentral. Indeed the centre of
+\(D\) is \(k\): in the series in \(z\), commuting with \(L\) forces
+every nonzero exponent to vanish, and commuting with \(z\) forces
+the remaining coefficient into \(k\). The
+[centralizer translates theorem](lane-W55-F-centralizer-translates.md)
 excludes this pair from both proposed counterexamples even though
 (1), (2) and the coefficient-ratio test hold.
