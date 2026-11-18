@@ -159,3 +159,41 @@ polynomial. Indeed evaluation of a Laurent polynomial with right
 coefficients at \(v_0\) kills every right multiple of \(w-v_0\),
 and \(v_0\) is transcendental over \(E\). Thus changing the lattice
 basis never supplies the bounded coefficient hypothesis.
+
+**The same coefficient division ring with a periodic module.** Keep
+\(D,\rho,\eta,c\) from the example, and change only the automorphism
+of \(D\) used by \(X\). Take
+\[
+       \tau'(t_i)=t_{i+1},\qquad \tau'(v_i)=t_0^{-1}v_i,
+                   \qquad \tau'(s)=s .                                 \tag{5}
+\]
+The formula on \(K\) is an automorphism (the inverse takes \(v_i\)
+to \(t_{-1}v_i\)) commuting with \(\rho\), so it extends to \(D\).
+The tests for simplicity and centre use only the action on \(E\)
+and the exclusion of \(t_0^m=u/\tau'(u)\) with \(u\in E^\times\).
+The sum of the \(t_i\)-orders on \(E\) still excludes this equality
+for \(m\ne0\). The new simple Noetherian ring again has centre
+\(\mathbb F_5\) and unbounded coefficient rings in every primitive
+direction, by the same argument.
+
+This time \(c=v_0/\tau'(v_0)\), so \([c]=1\) in \(G\).
+There is a one-dimensional right module over \(D\): on its underlying
+space \(D\), coefficients act on the right and the two operators are
+\[
+                      nX=(\tau')^{-1}(n),\qquad nZ=v_0 n .             \tag{6}
+\]
+Both are bijective. The relation \((nZ)X=((nc)X)Z\) follows from
+\((\tau')^{-1}(v_0)=v_0(\tau')^{-1}(t_0)\). Thus the vector one is
+annihilated by the regular coefficient \(X-1\) and by the monic
+polynomial \(Z-v_0\). This is an obstruction at the final inference
+of the Laurent proof.
+
+For every primitive \((a,b)\) with \(a\ne0\), every nonzero anchor
+in \(C'=D[(X^aZ^b)^{\pm1}]\) in the new ring nevertheless satisfies
+the affine identity for every offset and tail. Indeed \(C'\) is
+simple and non-Artinian by the outer action on \(E\). For \(d\in C'\)
+nonzero, \(C'/dC'\) has finite right \(D\)-dimension by the two
+extreme coefficients. In \(R/dR\) the summands for a complementary
+lattice direction restrict to twists of this finite-length module.
+Apply the [coefficient theorem](lane-W58-C-coefficient-generators.md)
+to their locally finite-length direct sum.
