@@ -176,3 +176,51 @@ attain \(\deg h_{j-r}=2r\) for \(0\le r<j\) at \(F=wz^2b\),
 where \(L_0=1\). Thus the distance-dependent estimate (4) is sharp
 already for this fixed divisor, while (2) holds with all the stated
 coefficient rings and tails.
+
+**One lower coefficient outside the transverse ideal.** Over
+\(k=\mathbb Q\) take \(D=k[z,v,v^{-1}]\), \(\partial z=1\),
+\(\partial v=v\), and \(c=z\). Then \(B\) is simple. Indeed, on a term
+\(a_i(z)v^i\) the derivation acts as \(d/dz+i\) on its polynomial
+coefficient. In any nonzero stable ideal start with a Laurent polynomial.
+For one chosen exponent \(i\), annihilate the other terms by
+\(\prod_{h\ne i}(\partial-h)^{1+\deg a_h}\) over its other nonzero
+terms. The \(i\)-th term survives since \(d/dz+i-h\) is injective
+there. Repeated \(\partial-i\) yields a nonzero scalar times the unit
+\(v^i\). Thus \(D\) is differentially simple. Commuting with \(z\)
+lowers positive \(b\)-order by one with nonzero leading term, so
+every nonzero ideal of \(B\) meets \(D\) and equals \(B\).
+
+Fix the single divisor
+\[
+ d=P-F,\qquad F=z b^2+(2wz-1)b+2zv-2w .                              \tag{9}
+\]
+Here \(m=2,n=1,p=1\); only the condition \(f_1\in zD[w]\) from (1)
+fails. For each integer \(N\ge1\), take the simple right module
+\(k[w,y]\) where \(w,b\) multiply by \(w,y\), \(P=-\partial_w\),
+\(z=\partial_y\), and \(v\) sends \(h(w,y)\) to \(N h(w,y+1)\).
+Translation is invertible, commutes with \(z\), and gives
+\([b,v]=v\) in right multiplication order. The Weyl actions on the
+two variables already make this module simple.
+
+The action of \(F=-2w(1-zb)+2zv-(b-zb^2)\) on the span of \(1,y\)
+over \(k[w]\) is
+\[
+                 (A+By)F=(-2wA+2NB)-Ay.                                \tag{10}
+\]
+Let \(h_N\) be the monic polynomial of degree \(N\) satisfying
+\(h_N''-2wh_N'+2Nh_N=0\). It exists by starting with leading
+coefficient 1, setting the coefficient in degree \(N-1\) to zero,
+and descending by \((r+2)(r+1)[w^{r+2}]h_N+2(N-r)[w^r]h_N=0\)
+for \(0\le r<N\). Then
+\[
+       e_N=h_N'+h_N y,\qquad e_Nd=e_Nz^2=0,\qquad
+                   \deg_w [y^1]e_N=N .                                 \tag{11}
+\]
+Equation (10) gives the first annihilation and two \(y\)-derivatives
+give the second. The \(z\)-slice is the same untwisted Weyl module
+\(k[w]\) for all \(N\), whose Weyl automorphisms are nonzero scalars.
+Thus even the highest coefficient at the *fixed* transverse degree
+one has unbounded polynomial degree in this family. The ambient ring
+has finite right Krull dimension by its commutative finite-dimensional
+associated graded ring for differential order, and satisfies the
+affine theorem by [the finite-dimension theorem](core-theorem.md).
