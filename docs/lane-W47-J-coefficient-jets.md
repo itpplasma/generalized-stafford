@@ -54,7 +54,7 @@ For \(a\in\widehat A\), define
        P(a)=\sum_{j\ge0}\frac{(-s)^j D^j a}{j!},\qquad
        a=\sum_{j\ge0}\frac{s^j P(D^j a)}{j!}.                        \tag{3}
 \]
-Both sums converge in the maximal-ideal topology. Differentiating the
+Modulo each power of \(s\) only finitely many terms survive. Differentiating the
 first termwise gives \(D P(a)=0\). In the second, the coefficient of
 \(s^nD^na\) after substitution is \((1-1)^n/n!\), giving the equality.
 In particular each finite truncation of \(P(a)\) starts with \(a\).
@@ -90,13 +90,16 @@ hypothesis already says that \(c\) is a unit.
 **One power for an entire coefficient space.** Suppose now that
 \(C\) is a domain, its only \(\delta\)-stable ideals are \(0,C\),
 and \(k\) is the field of constants of its fraction field.
-Assume \(k\subset C\). For any finite-dimensional \(k\)-subspace
+For any finite-dimensional \(k\)-subspace
 \(E\subset C\) there is an integer \(N\) such that for every
-field extension \(L/k\) and every nonzero
-\(c\in E\otimes_k L\), equation (1) holds in
-\((C\otimes_k L)[X;\delta]\) with this same \(N\).
+field extension \(L/k\), writing \(S_L=(C\otimes_k L)[X;\delta]\),
+\[
+               cS_L+X^N cS_L=S_L \quad(0\ne c\in E\otimes_k L).
+\]
+Indeed \(k\subseteq C\): for a constant fraction \(u\), the nonzero
+ideal \(\{a\in C:ua\in C\}\) is stable and hence equals \(C\).
 
-Indeed choose a basis \(c_1,\ldots,c_q\) of \(E\), omitting the
+Choose a basis \(c_1,\ldots,c_q\) of \(E\), omitting the
 vacuous case \(q=0\). The rows \((\delta^j c_i)_{i=1}^q\) span the
 full row space over the fraction field. Otherwise their kernel would
 contain a nonzero vector of minimal support. Normalize one nonzero
@@ -120,8 +123,7 @@ and [operator presentation, (1)](lane-W25-T-differential-jets.md).
 Its variables are \(z_i\) for \(i\ge1\). The operator
 \(X=b+(1+z_2)x\) induces \(\delta(z_i)=1+z_{i+1}\) for all \(i\).
 The cited construction proves differential simplicity and
-\(\ker(\delta|_C)=\mathbb Q\). Any constant fraction \(q\) belongs
-to \(C\), since \(\{a\in C:qa\in C\}\) is a nonzero stable ideal.
+\(\ker(\delta|_C)=\mathbb Q\).
 
 Fix a finite-dimensional rational subspace \(E_0\subset C\) and a
 nonnegative integer \(r\). For every finitely generated field
