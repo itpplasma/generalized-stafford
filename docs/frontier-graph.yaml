@@ -715,3 +715,19 @@ nodes:
     depends_on: [amplified-fullness-obstruction]
     dependency_scope: Only the asymptotic rank-one limit for regular coefficients is used.
     not_a_dependency_of: unrestricted-S
+  - id: bounded-projector-rank-obstruction
+    kind: proved-method-obstruction
+    statement: Cofinal independent-projector detections with bounded detecting degree per rank defect force a positive amplified width gap, excluding simple right Noetherian regular-anchor examples. Every admissible detection family has defect fraction tending to zero and detecting degree per defect tending to infinity.
+    source: lane-W38-F-rank-concentration.md
+    location: Lemmas 1-2, Proposition 3 and Corollary 4
+    depends_on: [amplified-fullness-obstruction]
+    dependency_scope: Only the asymptotic width theorem is used; no universal source condition is assumed.
+    not_a_counterexample_to: unrestricted-S
+  - id: singular-tail-scalar-multiplier-obstruction
+    kind: proved-method-obstruction
+    statement: In the precise locally finite class of PR-85, all multipliers in the scalar twisted algebra can fail at a nonzero singular tail while an explicit matrix multiplier succeeds.
+    source: lane-W38-S-singular-multipliers.md
+    location: Construction, row obstruction and explicit certificate
+    depends_on: []
+    dependency_scope: The direct ring construction and certificate need no general G3 theorem. PR-85 is used only to name the multiplier restriction being tested.
+    not_a_counterexample_to: unrestricted-S

@@ -2757,3 +2757,114 @@ tasks:
     allowed_files: []
     accept: Check ordered denominator clearing, right cosets, singular constants and the integrated hypotheses.
     outcome: PASS. In the twisted Klein group algebra over the field of three elements the rank bound is attained at a zero divisor, with nine preimages for each image. Singular tails in general remain open.
+  - id: W38-R-rank-one-source
+    lane: W38-R
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W32-R-rank-one-domain.md
+    packet_id: P-S
+    mechanism: Use ACC on the uniform row module to produce a source retaining the preceding
+      generated right submodule.
+    inputs:
+    - lane-W32-R-rank-one-domain.md
+    - ideal-exchange-2026-10-31.md
+    allowed_files: []
+    accept: Construct a strict retaining correction, or identify the first unsupported
+      equation without assuming it.
+    outcome: The exact missing retention equation remains open. An outside correction
+      gives incomparable maximal right ideals already in A_2; this is the known SJ-2
+      obstruction, so no duplicate note is persisted.
+  - id: W38-F-rank-concentration
+    lane: W38-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W38-F-rank-concentration.md
+    packet_id: P-S
+    mechanism: Compare finite-stage representation rank with the asymptotic fullness
+      bound, then test bounded-degree geometric detectors.
+    inputs:
+    - lane-W33-F-amplified-fullness.md
+    - lane-W37-D-simple-ore-domain.md
+    allowed_files:
+    - docs/lane-W38-F-rank-concentration.md
+    - research/lane_W38_check.py
+    accept: Prove a uniform rank restriction or an admissible width-three counterexample
+      with every hypothesis verified.
+    outcome: FA-27. Uniform rank concentration and a bounded-degree detection obstruction
+      are proved. Their detecting mechanism cannot survive with bounded block size in the
+      simple right Noetherian class.
+  - id: W38-F-R
+    lane: W38-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W38-F-rank-concentration.md
+    mechanism: Audit the immutable candidate b817aceae6e20900b8e205c91820b3840d60d91d81e1fb7b63397ef8ef7d21de
+      for cofinal quantifiers, rank zero, Chern detection and subring inheritance.
+    inputs:
+    - source-retaining-compression-2026-11-01.md
+    - lane-W33-F-amplified-fullness.md
+    allowed_files: []
+    accept: Check the primary ordinal dimension-drop premise on the opposite ring and
+      the independent-projector scope.
+    outcome: PASS. Unitality and the precise projector-block scope made explicit. No
+      universal implication is obtained from normalized rank.
+  - id: W38-S-singular-multipliers
+    lane: W38-S
+    rung: G3
+    mode: REPAIR
+    role: creative
+    status: done
+    packet: docs/lane-W38-S-singular-multipliers.md
+    packet_id: P-S
+    mechanism: Extend the scalar mixer for regular tails to singular tails, testing
+      whether its multiplier space can be retained.
+    inputs:
+    - lane-W37-L-locally-finite-degrees.md
+    - lane-W32-R-rank-one-domain.md
+    allowed_files:
+    - docs/lane-W38-S-singular-multipliers.md
+    - research/lane_W38_check.py
+    accept: Construct one singular-tail selector, or an exact obstruction within the
+      stated class with an unrestricted positive control.
+    outcome: DI-59. The scalar multiplier space fails for a singular matrix tail. A
+      fully explicit multiplier with matrix coefficients succeeds; a general coefficient
+      selector remains missing.
+  - id: W38-S-R
+    lane: W38-S
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W38-S-singular-multipliers.md
+    mechanism: Audit immutable candidate c18de8a79a5e18227dbe75ea96917628f574616ff92b8fc8dfc33cc92137de35
+      for prime-characteristic structure, all scalar multipliers and ordered reconstruction.
+    inputs:
+    - lane-W37-L-locally-finite-degrees.md
+    allowed_files: []
+    accept: Verify simplicity, both Noetherian sides, the scalar cocycle, regularity
+      and an independent exact certificate.
+    outcome: PASS. All structural hypotheses hold. Reversing noncommuting factors destroys
+      the successful certificate. The statement refutes only the scalar multiplier restriction.
+  - id: W38-I
+    lane: W38-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    mechanism: Check that the three lanes compose only to the stated method obstructions
+      and identify the exact missing producer.
+    inputs:
+    - lane-W38-F-rank-concentration.md
+    - lane-W38-S-singular-multipliers.md
+    - lane-W32-R-rank-one-domain.md
+    allowed_files: []
+    accept: Verify scopes, surviving ordered reconstruction and the unresolved terminal
+      input; no equivalence may be promoted to a premise.
+    outcome: Reviewed hard stop. Neither the rank condition nor the scalar obstruction constructs the universal rank-one source. Both method obstructions survive; G1-G3 remain open.

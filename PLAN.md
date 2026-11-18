@@ -1,7 +1,7 @@
 # Generalized Stafford: live plan
 
 Updated: 18 November 2026. Mode: **DISCOVER** (research only; paper and formal repository frozen).
-Baseline: `6c63522b9903e5d331a71fbd12d053915d2fd1f7`. Private research; work on `main`.
+Baseline: `93352494172e9f6034c28a5a68b070acb2e961a9`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
 wired as described in [AGENTS.md](AGENTS.md).
@@ -56,6 +56,8 @@ The [plan before the division-ring tests](PLAN.history-through-2026-11-18-divisi
 
 The [plan before the simple Ore example](PLAN.history-through-2026-11-18-simple-ore-domain.md) records the division-ring tests for the earlier ultraproduct.
 
+The [plan before the source obstructions](PLAN.history-through-2026-11-18-source-obstructions.md) records the locally finite regular-tail theorem and the simple Ore example.
+
 ## 1. Goal ladder
 
 All rings are nonzero, associative, unital, simple and right Noetherian unless
@@ -65,7 +67,7 @@ delta = Kdim(R/dR). Every product keeps its displayed order.
 
 | Rung | Statement | Status |
 | --- | --- | --- |
-| **G0. Theorem A** | Infinite centre and finite integer delta give, at that d, for all a != 0 and B, some H,U,V with `1 = dU + (B+Ha)dV`. If Kdim R <= omega, every regular d qualifies; then every finite Goldie-torsion module is cyclic with prescribed affine source, and right ideals are at most two-generated | WRITTEN, model-reviewed; Lean for domains with finite deviation |
+| **G0. Theorem A** | Infinite centre and finite integer delta give, at that d, for all a != 0 and B, some H,U,V with `1 = dU + (B+Ha)dV`. If Kdim R <= omega, every regular d qualifies; then every finite Goldie-torsion module is cyclic with prescribed affine source, and right ideals are at most two-generated | WRITTEN, model-reviewed; core and listed applications formalized, zero divisors allowed |
 | **G1. Two generators** | Every right ideal of every simple right Noetherian ring is two-generated (the conjecture recorded by Caro--Levcovitz 2010) | OPEN |
 | **G2. Universal Conjecture 3.4** | Every finite Goldie-torsion module over every simple right Noetherian ring is cyclic (Bellamy 2026, Conj. 3.4, lifted from A_n) | OPEN |
 | **G3. Terminal claim S** | G0's identity with no centre or dimension hypothesis | OPEN |
@@ -133,6 +135,8 @@ novelty or priority is claimed.
 
 | Area | Result | Evidence |
 | --- | --- | --- |
+| Limits of geometric repairs | In a simple right Noetherian ring, every sufficiently late finite-stage representation sends a fixed regular element to normalized rank arbitrarily close to one. A cofinal rank/Chern obstruction with detecting degree at most C times its rank defect forces amplified width greater than (C+2)/(C+1) times the matrix size. A retained Chern obstruction from independent projector blocks of bounded size cannot yield the required counterexample (FA-27). | [Rank concentration and geometric obstruction](docs/lane-W38-F-rank-concentration.md) |
+| Singular tails and scalar multipliers | Inside the exact PR-85 class, a matrix ring over a simple differential PID has a singular tail for which every multiplier in the scalar twisted algebra fails. An explicit matrix multiplier succeeds. Extending the regular-tail proof requires a larger multiplier space (DI-59). | [Construction and certificate](docs/lane-W38-S-singular-multipliers.md) |
 | Locally finite group of degrees | In a scalar-twisted crossed product with coefficients finite over a preserved commutative domain, one multiplier works for a finite list of regular anchors and regular tails over any fixed scalar field. Thus G1 and G2 hold in that class, and G3 holds for domains over any scalar field (PR-85). | [Coefficient and matrix argument](docs/lane-W37-L-locally-finite-degrees.md) |
 | Three terms in a simple domain | A countable simple two-sided Ore domain has a nonzero element of width exactly three. Its width on identity matrices of size \(r\) is at least \((16r+7)/9\), excluding every unital simple right Noetherian subring containing that element. The coefficient construction has an explicit infinite ascending chain of right ideals at every choice of copy numbers (FA-26). | [Domain, lower bound and right ideals](docs/lane-W37-D-simple-ore-domain.md) |
 | Fraction ring of a prospective width-three subdomain | Two faithful specializations restrict every noncentral \(s\) in the centralizer of the distinguished element \(d\). Conjugates of each noncommuting \(y\) by the powers of \(s\) are independent on both sides over this centralizer, and \(y\) cannot commute with \(sys^{-1}\). In a commutative skew Laurent fraction presentation, every expression \(d=AB^{-1}\) has a common exponent with noncentral coefficient ratio (FA-25). | [Two specializations and mixed fractions](docs/lane-W36-Q-division-specializations.md) |
@@ -214,6 +218,16 @@ Along prime matrix sizes, every unit in such a subdomain is a scalar.
 
 A separate construction makes a width-three domain simple by forcing the translates of every nonzero coefficient to generate the unit ideal. Infinitely many independent coefficient variables give a strict ascending chain of right ideals. In the right Noetherian case, a scalar-twisted locally finite group of degrees with coefficients finite over a preserved commutative domain instead gives G3 for domains.
 [Simple Ore construction](docs/lane-W37-D-simple-ore-domain.md) · [Locally finite degrees](docs/lane-W37-L-locally-finite-degrees.md)
+
+A repair retaining a cofinal width-two obstruction detected by independent
+projector blocks of uniformly bounded size still has a positive asymptotic
+width gap, even if the displayed ascending
+chain is removed. A detector of the displayed rank/Chern form in an admissible ring must have
+rank defect divided by matrix size tending to zero and detecting degree
+divided by rank defect tending to infinity (FA-27). For the locally finite
+positive theorem, retaining its scalar multiplier algebra at singular tails
+is false, even in a matrix ring where an explicit unrestricted multiplier
+succeeds (DI-59). [Geometric restriction](docs/lane-W38-F-rank-concentration.md) · [Scalar-source obstruction](docs/lane-W38-S-singular-multipliers.md)
 
 The two restrictions on a candidate subdomain, central units and no
 finite presentation, occur together in a simple right Noetherian
@@ -307,7 +321,8 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
 | Two translates in a fixed domain | DISCOVER | For \(A=vRu\) and \(s\ne0\), construct \(h\in A\) with \(A=sA+hsA\). Equivalently, in the uniform Noetherian row module \(L=vR\) one needs \(L=sL+hsL\). Passing to \(Z(R)+A\) gives a right Ore domain that can fail to be right Noetherian. |
 | Coefficients with faithful torsion modules | DISCOVER | For a simple skew Laurent ring with unbounded coefficients the proof gives a regular coefficient and a monic operator in the corrected ideal. A proper such ideal yields a faithful finitely generated coefficient-torsion module stable under the positive shift. In the skew Weyl example this happens for one multiplier and an explicit different multiplier succeeds (DI-58). |
-| Regular element requiring three terms | FALSIFY | Construct a unital simple right Noetherian subdomain containing \(d\) in the domain of FA-22, or exclude one using an additional property of such rings. A finite presentation over the prime field is excluded. Along prime sizes, every unit of the subdomain must be central. All nonzero scalar polynomials in the chosen element are full. The separate simple Ore construction FA-26 excludes every such subdomain by its amplified lower bound. |
+| Singular tails in locally finite gradings | DISCOVER | Construct one multiplier with coefficient entries transverse to every singular fibre kernel. The original scalar twisted algebra is insufficient (DI-59); a scalar right multiple of a singular tail is impossible. A full-corner transfer must preserve the hypotheses in the original ring. |
+| Regular element requiring three terms | FALSIFY | Construct a unital simple right Noetherian subdomain containing \(d\) in the domain of FA-22, or exclude one using an additional property of such rings. A finite presentation over the prime field is excluded. Along prime sizes, every unit of the subdomain must be central. All nonzero scalar polynomials in the chosen element are full. The separate simple Ore construction FA-26 excludes every such subdomain by its amplified lower bound. For the independent-projector geometric route, FA-27 also excludes every bounded-block repair: detecting degree divided by rank defect must become unbounded. |
 | Common source on a critical quotient | DISCOVER | In a domain or at infinite total smaller multiplicity, construct one H such that I+HtR=R. In dimension one, a fixed nongenerator may have finite-length cokernel even though the two annihilator spaces needed for the next correction are infinite. A new mechanism must control the quotients on which the previous choice already succeeded. |
 | Counterexample outside the Frobenius model | FALSIFY | Supply a simple right Noetherian ring and a critical quotient whose nongenerators contain the entire image of a nonzero tail. The evaluations in the Frobenius covering model exclude every right Ore candidate containing its specified tail (BD-23). |
 | Bottom rung | DISCOVER | Winf at a cyclic 1-critical module (EQ-12). A failure at m means no product of elements outside m kills a nonzero element of N, forces unbounded multiplicities of R/m in the tops of cyclic submodules, and makes every annihilator maximal among right ideals avoiding those products (SJ-19); bounded tops cannot give the contradiction (SJ-20). The one-sided prime ideal principle adds nothing (SJ-21); a simple non-division subring with a simple submodule in N gives the rung (SJ-22). Next: in prime characteristic with finite centre, decide whether every 1-critical Goldie-torsion R/I has a simple non-Artinian subring A with A/(I ∩ A) of finite length, or find a ring where it fails |
@@ -372,6 +387,16 @@ project-specific inputs are the differential slice, simultaneous choice
 of rational parameters over the blocks, and a dimension bound for modules
 finite over the one-operator subring. The general transfinite problem
 (P-Dω) and the finite-centre problem (P-C1) remain open.
+
+**Reviewed W38 stop.** The three investigated mechanisms do not supply the
+unrestricted source. The exact missing input is still a construction of
+\(h\in A\) with \(A=sA+hsA\), or an equivalent source that retains the old
+right ideal while adding an outside element. Asymptotic rank concentration
+supplies no two-term certificate, and enlarging the scalar multiplier space
+supplies no simultaneous selector. The existing transfer reconstructs all
+original cofactors once that input is proved. G1--G3 remain open; the two new
+obstructions are written and independently model-audited, with no new Lean
+or manuscript result.
 
 ## 6. Gates
 
