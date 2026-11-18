@@ -234,6 +234,28 @@ satisfy
 Thus right Noetherianity, simplicity, scalar units and a nonunit do
 not by themselves force a finite relation in (1).
 
+**A mixed element satisfying the coefficient test.** In the same
+four-unit domain put \(v=s_0^2+z^{-1}\). Its two degrees make it a nonunit by width additivity. It satisfies the
+necessary coefficient condition following (4) in the displayed skew presentation,
+for every conjugate and every right fraction of that conjugate.
+Moreover \(C_{F'}(v)\) contains no noncentral conjugate of a
+homogeneous element in this presentation.
+
+Indeed for \(g\in(F')^\times\), let \(h\) be its highest degree.
+Read highest and lowest terms using the skew series expansions in
+\(z^{-1}\) and \(z\), respectively. The highest degree of
+\(v_g=g^{-1}vg\) is zero, with coefficient
+\(\sigma^{-h}(s_0^2)\), and the lowest degree is \(-1\). Thus for
+\(v_g=AB^{-1}\), the highest terms of \(A=v_g B\) and \(B\) have
+the same degree, with coefficient ratio \(\sigma^{-h}(s_0^2)\).
+This ratio is noncentral. If \(b z^m\) commutes with \(v_g\), the
+highest terms force this same ratio to be fixed by \(\sigma^m\).
+It is aperiodic, so \(m=0\). The lowest terms then give
+\(\sigma^{-1}(b)=b\), hence \(b\in\mathbb F_5\). This proves the
+two assertions. The affine identity holds at \(v\) by the strong
+grading theorem. Tests (1)–(2) on all nonhomogeneous centralizer
+elements at \(v\) remain undecided.
+
 A simple right Noetherian domain containing the width-three element
 is still required for a counterexample to the unrestricted affine
 identity. The division-ring tests are necessary conditions on such
