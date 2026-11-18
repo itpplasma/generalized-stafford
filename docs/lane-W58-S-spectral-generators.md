@@ -107,9 +107,11 @@ spectrum. The forward implication follows by applying the condition to
 the spectrum of the quotient. The converse is the primary-decomposition
 argument above. Thus (1) still holds if this quotient condition is known
 for \(L=(m_i)_i A\) and each tail is full, meaning \(At_i A=A\).
-Finite spectrum of \(T\) alone leaves the separation step undecided.
+If \(T\) has finite spectrum and \(L=mA\ne0\), then (3) bounds the
+spectrum of \(L\) by \(P(m)*\operatorname{Spec}(T)\). In that case
+\(L\) itself prevents separation.
 
-For example, in the rational Weyl algebra with \(ba-ab=1\), the simple
+For example, in the first Weyl algebra over \(\mathbb Q\) with \(ba-ab=1\), the simple
 polynomial right module has \(a\) acting by multiplication by \(u\) and
 \(b\) by minus differentiation. For \(x=b\) both the additive operator
 on the algebra and the module operator have only root zero. Every
