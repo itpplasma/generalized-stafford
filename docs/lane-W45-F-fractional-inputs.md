@@ -15,7 +15,7 @@ such that
                1=d_iU_i+(f_i+Ht_i)V_i .                                  \tag{1}
 \]
 One may require \(H\) and every \(V_i\) to have matrix rank at most one
-over \(D\). In particular every intermediate ring \(A\subseteq S\subseteq Q\)
+over \(D\). If \(G(A)\) holds, every intermediate ring \(A\subseteq S\subseteq Q\)
 satisfies the affine identity, even with all witnesses in \(A\).
 
 *Proof.* Clear one common regular right denominator \(c\in A\) for
@@ -31,6 +31,42 @@ one-member list. For the intermediate-ring assertion, a singular
 \(d\in Q\) kills a nonzero matrix on its right. Clearing a regular
 right denominator of that matrix gives a nonzero element of \(A\)
 killed by \(d\). Thus every regular element of \(S\) is invertible in \(Q\).
+
+**Two-sided multiplication of orders.** Let \(S\subseteq Q\) be a
+simple right Noetherian ring. If \(G(A)\) holds and
+\(pAq\subseteq S\) for some units \(p,q\in Q\), then \(G(S)\) holds.
+In particular the property agrees for two such orders when each
+contains a two-sided multiple of the other by units of their common
+quotient ring.
+
+*Proof.* Conjugate \(S\) by \(q\) to reduce to \(kA\subseteq S\)
+with \(k=qp\). Use products of additive subgroups for finite sums
+of products. Inside \(Q\) set
+\[
+  M=AS,\qquad N=\{x:xM\subseteq S\},\qquad
+  E=\{x:xM\subseteq M\}.
+\]
+Then \(A\subseteq E\subseteq Q\), \(M\) is an \((E,S)\)-bimodule,
+and \(N\) is an \((S,E)\)-bimodule. The products \(MN\subseteq E\)
+and \(NM\subseteq S\) are two-sided ideals. We show both contain 1.
+
+Since \(1\in M\) and \(kM\subseteq S\), we have \(k\in N\) and
+\(k\in NM\). Simplicity gives \(NM=S\). Choose regular \(c\in A\)
+with \(kc\in A\). Then \(kc\in N\) because \(cM\subseteq M\). Thus
+\(0\ne kc\in A\cap MN\), a two-sided ideal of the simple ring
+\(A\). This gives \(1\in MN\), hence \(MN=E\).
+
+Writing \(1=\sum m_i n_i\) in \(E\) splits \(M_S\) off a finite
+free module by the coordinate maps \(m\mapsto n_i m\). It also
+identifies \(E\) with \(\operatorname{End}_S(M)\), since every
+endomorphism \(F\) is multiplication on the left by
+\(\sum F(m_i)n_i\). Writing \(1=\sum n'_j m'_j\) in \(S\)
+makes the map \((v_j)\mapsto\sum n'_j v_j\) from finitely many
+copies of \(M\) onto \(S\) surjective. Thus \(M_S\) is a finitely
+generated projective generator, and \(E,S\) are Morita equivalent.
+In particular \(E\) is simple and right Noetherian. Fractional data
+give \(G(E)\) from \(G(A)\). The [corner transfer theorem, part 4](corner-transfer-torsion-absorption-2026-10-31.md)
+gives \(G(S)\).
 
 **Detection of the fraction division ring.** Suppose now that \(A\) is
 a domain in a division ring \(\Omega\), and identify \(Q\) with the
