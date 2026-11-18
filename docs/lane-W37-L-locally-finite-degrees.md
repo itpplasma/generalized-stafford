@@ -1,0 +1,127 @@
+# Affine generation over locally finite groups of degrees
+
+Let \(R\) be a nonzero simple right Noetherian ring. Suppose it has a
+crossed product presentation \(R=\bigoplus_{g\in G}u_g B\), where \(G\) is
+a locally finite group (every finite subset generates a finite subgroup),
+the \(u_g\) are units normalizing \(B\), and \(u_1=1\). Assume that
+\(B\) is module-finite over a commutative domain \(C\subseteq Z(B)\)
+preserved by these units. Fix a field \(k\subseteq C\cap Z(R)\) such that
+\[
+                        u_g u_h=u_{gh}\alpha(g,h),\qquad
+                         \alpha(g,h)\in k^\times .                     \tag{1}
+\]
+Let \(T=\bigoplus_g u_g k\). Assume either that \(k\) is infinite or that
+\(T\) is a domain. The latter condition always holds if \(R\) is a domain.
+
+**Theorem.** For any finite list of two-sided regular \(d_i,t_i\in R\)
+and arbitrary \(f_i\in R\), one element \(H\in T\) and elements
+\(U_i,V_i\in R\) satisfy
+\[
+                     1=d_i U_i+(f_i+H t_i)V_i\quad\text{for every }i.  \tag{2}
+\]
+Every right ideal of \(R\) has at most two generators. If \(R\) is a
+domain, (2) gives the unrestricted affine identity at every nonzero
+\(d,a\) and every \(B_0\in R\), by taking \(t=ad,\ f=B_0d\). Every
+finitely generated Goldie-torsion right module over that domain is cyclic.
+
+We reduce the list to one coefficient \(c\in C\). In a finite group of
+degrees, the zero diagonal entries of \(c\) occupy a small fraction of
+the coordinates in every residue field. One matrix over \(k\) moves
+every vector supported on those coordinates outside them.
+
+**Reduction to one coefficient.** The right Ore condition for regular
+elements gives a regular \(b_i\) with \(f_i b_i=d_i e_i\) for some
+\(e_i\in R\). Every regular \(x\in R\) has a nonzero right multiple in
+\(C\). Indeed put its support in a finite subgroup \(F\). The subring
+\(R_F=\bigoplus_{g\in F}u_g B\) is a finite right \(C\)-module. Left
+multiplication by \(x\) is injective. Tensoring with \(\operatorname{Frac} C\)
+makes it an injective, hence surjective, linear map in finite dimension.
+Clearing a denominator in the image equation for \(1\) gives \(xv=c_x\)
+with \(v\in R_F\) and \(0\ne c_x\in C\), including when localization
+requires a further denominator to lift the equality. Multiply the
+coefficients for all \(d_i,t_i b_i\) in \(C\). Their nonzero product
+\(c\) satisfies
+\[
+                        c=d_i p_i=t_i b_i q_i\quad\text{for every }i.  \tag{3}
+\]
+If \(1=cP+HcQ\), substitution gives (2) with
+\(U_i=p_iP-e_i q_iQ\) and \(V_i=b_i q_iQ\).
+
+The elements of \(C\setminus\{0\}\) are regular in \(R\). To see this
+even if \(B\) has \(C\)-torsion, let \(J\subset B\) consist of the elements
+killed by some nonzero element of \(C\). Centrality makes \(J\) an ideal,
+normalization makes it \(G\)-stable, and \(1\notin J\). Then \(JR=RJ\)
+is a proper two-sided ideal, by its degree zero part. Simplicity gives
+\(J=0\). The direct sum and normalization now give regularity on both sides.
+
+**Few zero coordinates.** Fix \(\epsilon\in(0,1/2)\).
+For each \(r\), let \(w_c(r)\) be the least \(b\) such that
+\(I_r=A(cI_b)D\) over \(R\). Simple right Noetherian rings satisfy
+\(w_c(r)/r\to1\) for regular \(c\). Choose witnesses with
+\(r/b>1-\epsilon\) and take a finite subgroup \(F\) containing their
+supports. Put \(N=|F|\) and \(c_g=u_g^{-1}cu_g\).
+[Asymptotic generation, Proposition 1](lane-W33-F-amplified-fullness.md)
+
+On the right \(C\)-module \(R_F\), left multiplication by \(c\) has
+diagonal entries \(c_g\) on the summands \(u_gB\). At each maximal
+ideal \(\mathfrak m\) of \(C\), the vector space \(B/ B\mathfrak m\)
+over \(C/\mathfrak m\) is nonzero by finiteness, Nakayama's lemma
+and \(C\hookrightarrow B\). Applying the matrix identity to the
+fibre and cancelling its common positive block dimension gives
+\[
+    Z(\mathfrak m)=\{g:c_g\in\mathfrak m\},\qquad
+             rN\le b(N-|Z(\mathfrak m)|),\qquad |Z(\mathfrak m)|<\epsilon N.
+                                                                         \tag{4}
+\]
+
+**A matrix for all small supports.** For \(H=\sum_{x\in F}u_x a_x\),
+\(a_x\in k\), the matrix of left multiplication in the group basis
+has scalar entries
+\[
+                    M_{g,h}=a_{gh^{-1}}\alpha(gh^{-1},h).              \tag{5}
+\]
+We choose \(H\) so that no nonzero row \(v\) and its product \(vM\)
+both have at most \(\epsilon N\) nonzero coordinates. This property
+persists over all extension fields of \(k\): for all such supports
+\(I,J\), it says \(M_{I,F\setminus J}\) has full row rank.
+
+If \(k\) is infinite, every square minor of (5) is a nonzero polynomial
+in independent variables \(a_x\). Order the variables and take all
+occurrences of the first in the chosen rows and columns. They use
+distinct rows and columns and extend to a permutation. Maximizing its
+exponent forces every such occurrence. Delete their rows and columns
+and repeat. The lexicographically largest monomial thus comes from just
+one permutation and has nonzero coefficient by (1). Choose \((a_x)\)
+avoiding the zeros of the finite product of minors. Any \(\epsilon<1/2\)
+works in (4).
+
+If \(k\) has \(q\) elements, \(T_F=\bigoplus_{x\in F}u_x k\) is a
+finite-dimensional domain, hence a division algebra. Choose \(\epsilon\)
+so small that for every \(N\) the number \(L_N\) of vectors in \(k^N\)
+of support size at most \(\epsilon N\) satisfies \(L_N^2<q^N\).
+Indeed for \(0<z<1\) the binomial expansion gives
+\[
+           L_N\le [z^{-\epsilon}(1+(q-1)z)]^N.
+                                                                         \tag{6}
+\]
+Choose \(z\) with \(1+(q-1)z<\sqrt q\), then choose \(\epsilon\) small
+enough to keep the bracket below \(\sqrt q\). For a nonzero row
+\(v\in k^N\), the map \(H\mapsto v M(H)\) is a bijection on \(k^N\):
+the difference of two distinct \(H\)'s acts by an invertible matrix.
+Counting pairs of small-support vectors therefore excludes at most
+\((L_N-1)L_N<q^N\) choices for \(H\). This supplies (5) over finite
+fields as well.
+
+**Integral right cofactors.** On a fibre from (4), write
+\(D_c=\operatorname{diag}(c_g\bmod\mathfrak m)\). If a row annihilates
+\([D_c\mid M D_c]\), both it and its product with \(M\) are supported
+on \(Z(\mathfrak m)\). The chosen matrix forces the row to vanish.
+Thus the block row has full row rank. Tensoring it with the identity
+on \(B/B\mathfrak m\) shows that \((x,y)\mapsto cx+Hcy\) on
+\(R_F^2\to R_F\) is onto in every fibre. Its finite \(C\)-module
+cokernel vanishes by Nakayama's lemma. Lifting \(1\) gives
+\(1=cP+HcQ\) in \(R_F\), and (3) gives (2).
+Taking \(f=0,\ d=t\) gives the two-sided two-term condition for each
+regular element, which implies the assertion about right ideals.
+[Two generators, Theorem 1](lane-W32-G-ordinary-fullness.md) ·
+[Torsion cyclicity from the affine identity](unmarked-cyclicity-2026-11-01.md)
