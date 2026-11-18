@@ -136,11 +136,13 @@ A nonzero two-sided ideal of \(R_u\) generates the whole ring in
 either Laurent ring. Clear the finitely many coefficients of a
 two-sided expression for 1 on the left and on the right by powers
 of its Laurent variable. The ideal thus contains \(X^n,Y^m\) for
-some \(n,m\ge0\). Distinct shifts of \(u\) are coprime in the
-principal ideal domain \(C\). Consequently the [height formula, (3)–(5)](lane-W45-G-generalized-weyl.md)
-applies. A nonzero residue of 1 killed by \(X^n\) has its height
-raised by \(m\) under \(Y^m\), contradicting its annihilation.
-This proves simplicity and hence the affine identity by the
+some \(n,m\ge0\). It contains the two elements of \(C\)
+\[
+           X^nY^n=\prod_{j=1}^{n}\sigma^{j}(u),\qquad
+           Y^mX^m=\prod_{j=0}^{m-1}\sigma^{-j}(u).
+\]
+Their prime factors have disjoint indices, so they generate the unit
+ideal of \(C\). This proves simplicity and hence the affine identity by the
 [generalized Weyl algebra theorem](lane-W45-G-generalized-weyl.md).
 
 Both fraction rings are generated as division rings by \(C\) and \(X\).
