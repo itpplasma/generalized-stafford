@@ -159,8 +159,8 @@ This covers the [fixed Hermite example, (9)](lane-W51-J-triangular-weyl-divisors
 with \(J=1\), and the same family over every Nagata scalar field
 \(L/\mathbb Q(s)\) using \(c=z_i-s\), by finite descent and right clearing.
 
-**Failure of a uniform transverse degree.** Take an algebraically
-closed characteristic-zero field \(k\), \(D=k[z,v,v^{-1}]\),
+**Failure of a uniform transverse degree.** Take any
+characteristic-zero field \(k\), \(D=k[z,v,v^{-1}]\),
 \(\partial z=1,\ \partial v=v\), \(c=z\), and the fixed divisor
 \[
                       d=P-(z b^2-vb).                                   \tag{7}
@@ -171,11 +171,11 @@ For \(N\ge1\) let \(b\) multiply by \(y\), \(z=\partial_y\), and
 let \(v\) act by \(N\) times translation \(y\mapsto y+1\).
 On \(y^j\), the right action of \(F=z b^2-vb\) has top possible
 term \((j-N)y^{j+1}\) and all other terms of degree at most \(j\).
-It preserves \(k[y]_{\le N}\). Every eigenvector in that finite
-space has degree exactly \(N\), since each smaller degree is raised.
-Take one such eigenvector \(e_N\) with eigenvalue \(\lambda_N\), and
-extend to \(k[w,y]\) with the usual \(w\)-action and
-\(P=\lambda_N-\partial_w\). This module is simple by the two Weyl
+It sends \(k[y]_{\le N}\) into the span of \(y,\ldots,y^N\): both
+terms of \(F\) have a final factor \(b\). Hence its kernel contains
+a nonzero \(e_N\), whose degree is exactly \(N\) since each smaller
+degree is raised. Extend to \(k[w,y]\) with the usual \(w\)-action
+and \(P=-\partial_w\). This module is simple by the two Weyl
 pairs. Now \(e_Nd=0\), \(e_Nc^{N+1}=0\), and \(e_Nc^N\ne0\).
 The same divisor therefore admits no uniform \(J\). Its ambient ring
 has finite right Krull dimension and satisfies the affine identity.
