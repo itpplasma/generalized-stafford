@@ -19,10 +19,11 @@ and arbitrary \(f_i\in R\), one element \(H\in T\) and elements
 \[
                      1=d_i U_i+(f_i+H t_i)V_i\quad\text{for every }i.  \tag{2}
 \]
-Every right ideal of \(R\) has at most two generators. If \(R\) is a
+Every finitely generated Goldie-torsion right module over \(R\) is cyclic,
+and every right ideal has at most two generators. Here Goldie-torsion
+means that each element has a regular right annihilator. If \(R\) is a
 domain, (2) gives the unrestricted affine identity at every nonzero
-\(d,a\) and every \(B_0\in R\), by taking \(t=ad,\ f=B_0d\). Every
-finitely generated Goldie-torsion right module over that domain is cyclic.
+\(d,a\) and every \(B_0\in R\), by taking \(t=ad,\ f=B_0d\).
 
 We reduce the list to one coefficient \(c\in C\). In a finite group of
 degrees, the zero diagonal entries of \(c\) occupy a small fraction of
@@ -121,7 +122,9 @@ on \(B/B\mathfrak m\) shows that \((x,y)\mapsto cx+Hcy\) on
 \(R_F^2\to R_F\) is onto in every fibre. Its finite \(C\)-module
 cokernel vanishes by Nakayama's lemma. Lifting \(1\) gives
 \(1=cP+HcQ\) in \(R_F\), and (3) gives (2).
-Taking \(f=0,\ d=t\) gives the two-sided two-term condition for each
-regular element, which implies the assertion about right ideals.
-[Two generators, Theorem 1](lane-W32-G-ordinary-fullness.md) ·
-[Torsion cyclicity from the affine identity](unmarked-cyclicity-2026-11-01.md)
+For two elements \(x,y\) of a Goldie-torsion module, choose a common
+regular right annihilator \(s\). With \(d=t=s,\ f=0\), (2) gives
+\(1=sU+HsV\). Thus \((x+yH)sV=y\), and \(x+yH\) generates
+\(xR+yR\). Iteration proves cyclicity. Every right ideal then has at
+most two generators by the complement argument for simple right
+Noetherian rings. [Complement argument, Proposition C1](unmarked-cyclicity-2026-11-01.md)
