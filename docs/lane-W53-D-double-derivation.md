@@ -7,7 +7,7 @@ map \(\delta:A\to A\otimes_k A\) with
 the first tensor factor and right multiplication on the second.
 Suppose some \(x\in A\) satisfies \(\delta(x)=1\otimes1\).
 
-**Theorem.** If \(A\) is simple, then for every \(d,t\ne0\) and
+**Theorem.** If \(A\) is simple or noncommutative, then for every \(d,t\ne0\) and
 \(f\in A\) there exist \(H,U,V\in A\) with
 \[
                            1=dU+(f+Ht)V.                                \tag{1}
@@ -134,6 +134,55 @@ Thus \(mE_d(a_i)=0\) for every \(i\), contrary to the choice of the
 coefficients generating with \(d\). This proves (1) and the obstruction
 asserted for arbitrary domains.
 
+**The nonsimple case.** In fact every nonsimple right Ore domain with
+this double derivation is a localization of \(k[x]\). To prove this,
+let \(I\) be a nonzero proper two-sided ideal, write \(B=A/I\), and
+choose \(0\ne d\in I\). A bar on a tensor reduces its first factor
+modulo \(I\). The map \(u\mapsto\overline{\delta u}\) on \(I\) is right
+\(A\)-linear. Right Ore clearing therefore gives
+\(\overline{\delta u}=g u\) for \(u\in I\), with
+\(g=(\overline{\delta d})d^{-1}\in B\otimes Q\). Using \(u=ad\)
+and cancelling \(d\) on the right yields, for every \(a\in A\),
+\[
+                  \overline{\delta a}=g a-\bar a g.                     \tag{8}
+\]
+At \(a=x\) this is \(g x-\bar x g=\bar1\otimes1\). Use the right
+\(K\)-basis of \(Q\) as in (3), now with *left* multiplication by
+\(\bar x\) in place of \(R_x\). Injectivity forces \(g\in B\otimes K\)
+and denominator clearing gives a nonzero polynomial killing \(\bar1\)
+under left multiplication by \(\bar x\). Let \(p\) be the monic minimal
+polynomial of \(\bar x\), of degree \(l\ge1\). Formula (5) gives the
+coefficient \(1/p(X)\) of \(\bar x^{l-1}\) in \(g\), in the independent
+list \(\bar1,\ldots,\bar x^{l-1}\). By (8), \(g a\) belongs to
+\(B\otimes(A+K)\); extraction gives \(p(x)^{-1}A\subseteq A+K\).
+Thus \(A=p(x)A+C\), with \(C=A\cap K\). Since \(C\) is a localization
+of \(k[x]\) and the kernel on \(k[x]\) is \((p)\), one has
+\(I\cap C=p(x)C\): multiplying a fraction by its unit denominator
+reduces this assertion to polynomials. Hence
+\[
+                I=p(x)A,\qquad A/I\cong k[X]/(p).                       \tag{9}
+\]
+Indeed, every inverted denominator is coprime to \(p\), since its
+image is already a unit in the localization and cancelling any common
+prime factor in \(I\cap k[x]\) would contradict minimality of \(p\).
+
+For \(r\ge1\), the ideal \(I^r=p(x)^r A\) is nonzero and proper; the
+equality follows from \(Ap(x)\subseteq p(x)A\). Each quotient by \(I^r\)
+is commutative by (9). Their intersection is zero: a nonzero intersection
+would itself contain \(q(x)\ne0\) by (9), and
+\(q(x)/p(x)^r\in C\) for every \(r\ge1\). The exponent at a prime
+factor of \(p\) is negative for large \(r\), whereas this prime is not
+inverted in \(C\). Thus every commutator in \(A\) vanishes.
+
+Finally if \(A\) is commutative, apply \(\delta\) to \(ax=xa\) and
+map to \(Q\otimes_K Q\). The terms in \(\delta a\) cancel, giving
+\(a\otimes1=1\otimes a\). A basis of \(Q\) over \(K\) containing 1
+now gives \(a\in K\). Thus \(A=C\). This proves the dichotomy and
+the noncommutative case of (1). Conversely the polynomial ring has
+the double derivation with \(\delta x=1\otimes1\), which extends to
+each of its localizations by the inverse rule; a nonfield localization
+fails (1) at \(d=t\) any nonzero nonunit and \(f=0\).
+
 **Universal matrix localizations.** Let \(K_0\) be any division ring
 contained in a ring \(R_0\). Adjoin indeterminates in an infinite set
 \(X\) freely to \(R_0\) subject only to commuting with \(K_0\), then invert
@@ -160,7 +209,7 @@ blocks is invertible there, its upper block on inversion being
 including the supports of the inverted matrices in its expression.
 For a fresh \(x\), differentiating \((f+xt)q=db\) as above gives
 \[
-                       1\otimes tq=d\delta b-(f+xt)\delta q.            \tag{8}
+                       1\otimes tq=d\delta b-(f+xt)\delta q.           \tag{10}
 \]
 Since \(tq\ne0\), a left \(K_0\)-linear functional
 \(A\to K_0\) taking it to 1 extracts (1) in the original order.
