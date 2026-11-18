@@ -3929,3 +3929,63 @@ tasks:
     mechanism: Record the new structural producer and both its commutative classification and its Weyl limitation.
     accept: Validate the exact telescope, source, state and prior generator controls.
     outcome: Cohn’s rational-hull family has the marked identity. A full class outside the right Noetherian hypothesis is positive, while a tensor-valued slice is not supplied universally.
+  - id: W54-G
+    lane: W54-G
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W54-G-goldie-double-derivation.md
+    inputs: [lane-W53-D-double-derivation.md, lane-W38-T-fixed-tail.md]
+    allowed_files: [docs/lane-W54-G-goldie-double-derivation.md, research/lane_W54_check.py]
+    mechanism: Differentiate the second tensor factor to extract arbitrarily high translates at a singular tail.
+    accept: Keep every multiplier in the original ring, over arbitrary characteristic and all nonzero tail ranks.
+    outcome: PR-108. Primeness follows from finite right uniform dimension and the full dichotomy holds for right Goldie algebras.
+  - id: W54-G-R
+    lane: W54-G
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W54-G-goldie-double-derivation.md
+    inputs: [lane-W53-D-double-derivation.md]
+    allowed_files: []
+    mechanism: Check primeness, Goldie denominators, extension of both W53 reductions, degree separation and all singular tails.
+    accept: Independent proof and reader audit with a noncommuting exact test.
+    outcome: PASS at fac85b9 and at 85d6c14 for the strengthening to all right Goldie algebras.
+  - id: W54-F
+    lane: W54-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W54-F-ordinary-slices.md
+    inputs: [lane-W37-D-simple-ore-domain.md, lane-W33-D-domain-fullness.md]
+    allowed_files: [docs/lane-W54-F-ordinary-slices.md]
+    mechanism: Construct ordinary slices inside the two three-term domains while preserving their witnesses and obstructions.
+    accept: Centre-linear derivations, fresh directions in the simple domain and an inner slice in the Noetherian domain.
+    outcome: DI-70. Ordinary differential slices of both forms coexist with full regular three-term divisors.
+  - id: W54-F-R
+    lane: W54-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W54-F-ordinary-slices.md
+    inputs: [lane-W37-D-simple-ore-domain.md, lane-W33-D-domain-fullness.md]
+    allowed_files: []
+    mechanism: Audit ordinary derivations, centre and stage support, characteristic-p commutator and the imported width bounds.
+    accept: Independent proof and reader pass at the frozen counterexamples.
+    outcome: PASS at f18b514 for both constructions. Reader corrections applied at d97eb19.
+  - id: W54-I
+    lane: W54-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W54-G-goldie-double-derivation.md, lane-W54-F-ordinary-slices.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Record the right Goldie theorem and its ordinary-derivation limitation against the same affine equation.
+    accept: Staged-tree state and exact checks with the relevant earlier controls.
+    outcome: The double slice settles all ranks. A different input is needed in the remaining simple right Noetherian rings.

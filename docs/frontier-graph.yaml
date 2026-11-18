@@ -1074,3 +1074,15 @@ nodes:
     source: lane-W53-D-double-derivation.md
     location: Final Weyl calculation
     depends_on: []
+  - id: goldie-double-derivation-generation
+    kind: proved-positive
+    statement: Every noncommutative right Goldie algebra with a double derivation taking one value 1⊗1 is simple and admits a common prescribed multiplier at finite lists of regular divisors and nonzero tails of arbitrary rank.
+    source: lane-W54-G-goldie-double-derivation.md
+    location: Equations (1)–(6)
+    depends_on: [ore-double-derivation-generation, double-derivation-ideal-classification]
+  - id: ordinary-slice-three-term-divisor
+    kind: proved-method-obstruction
+    statement: Ordinary centre-linear slices coexist with a regular three-term divisor both in a simple Ore domain and in prime Noetherian domains.
+    source: lane-W54-F-ordinary-slices.md
+    location: Equations (1)–(2)
+    depends_on: []
