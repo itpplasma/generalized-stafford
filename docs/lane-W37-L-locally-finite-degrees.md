@@ -10,8 +10,7 @@ preserved by these units. Fix a field \(k\subseteq C\cap Z(R)\) such that
                         u_g u_h=u_{gh}\alpha(g,h),\qquad
                          \alpha(g,h)\in k^\times .                     \tag{1}
 \]
-Let \(T=\bigoplus_g u_g k\). Assume either that \(k\) is infinite or that
-\(T\) is a domain. The latter condition always holds if \(R\) is a domain.
+Let \(T=\bigoplus_g u_g k\).
 
 **Theorem.** For any finite list of two-sided regular \(d_i,t_i\in R\)
 and arbitrary \(f_i\in R\), one element \(H\in T\) and elements
@@ -27,8 +26,8 @@ domain, (2) gives the unrestricted affine identity at every nonzero
 
 We reduce the list to one coefficient \(c\in C\). In a finite group of
 degrees, the zero diagonal entries of \(c\) occupy a small fraction of
-the coordinates in every residue field. One matrix over \(k\) moves
-every vector supported on those coordinates outside them.
+the coordinates in every residue field. One matrix over \(k\) sends
+every nonzero row supported there to a row with a nonzero entry outside them.
 
 **Reduction to one coefficient.** The right Ore condition for regular
 elements gives a regular \(b_i\) with \(f_i b_i=d_i e_i\) for some
@@ -96,22 +95,45 @@ one permutation and has nonzero coefficient by (1). Choose \((a_x)\)
 avoiding the zeros of the finite product of minors. Any \(\epsilon<1/2\)
 works in (4).
 
-If \(k\) has \(q\) elements, \(T_F=\bigoplus_{x\in F}u_x k\) is a
-finite-dimensional domain, hence a division algebra. Choose \(\epsilon\)
-so small that for every \(N\) the number \(L_N\) of vectors in \(k^N\)
-of support size at most \(\epsilon N\) satisfies \(L_N^2<q^N\).
-Indeed for \(0<z<1\) the binomial expansion gives
+Suppose now that \(k\) has \(q\) elements. Write the classical right
+quotient of \(R\) as \(M_s(D_0)\), with \(D_0\) a division ring.
+For every finite subgroup \(F\) and nonzero \(b\in T_F=\bigoplus_{h\in F}u_h k\),
+the rank of left multiplication by \(b\) on \(T_F\) is at least \(N/s\).
+
+Indeed \(RbR=R\), so the right ideals \(abR\), \(a\in R\), span the
+quotient ring after localization. Its right regular module has length
+\(s\), so at most \(s\) of them suffice there: choose a new summand
+strictly increasing the localized sum until it is full. Their sum in
+\(R\) contains a regular \(x=\sum_{j=1}^s a_j b v_j\), by clearing
+right denominators in a representation of \(1\) in the localized sum.
+For any \(\delta>0\) choose witnesses \(I_l=A(x I_m)D\) with
+\(l/m>1-\delta\). Enlarge \(F\) to a finite subgroup \(E\) containing
+all the supports. In a fibre of \(R_E\) as above, the rank of \(x\)
+divided by the fibre dimension is at least \(l/m\). It is at most
+\(s\) times the corresponding fraction for \(b\). That fraction equals
+\(\operatorname{rank}_k M_F(b)/N\): the scalar matrix acts identically
+on each coefficient coordinate, and \(T_E\) as a left \(T_F\)-module
+is the direct sum of copies \(T_F u_h\) on the right cosets of \(F\).
+Letting \(\delta\) decrease proves the bound.
+
+Let \(\lambda:T_F\to k\) take the identity coefficient. Every row on
+\(T_F\) is uniquely \(v(x)=\lambda(bx)\). The pairing is nondegenerate
+since multiplying a nonzero homogeneous component by its inverse
+degree tests exactly that coefficient. Thus \(vM(H)\) corresponds to
+\(bH\). For nonzero \(v\), each fibre of \(H\mapsto vM(H)\) has at most
+\(q^{N-N/s}\) elements by the rank bound.
+
+Choose \(\epsilon\) in (4) so that for every \(N\) the number \(L_N\)
+of vectors of support size at most \(\epsilon N\) satisfies
+\(L_N^2<q^{N/s}\). For \(0<z<1\) the binomial expansion gives
 \[
-           L_N\le [z^{-\epsilon}(1+(q-1)z)]^N.
-                                                                         \tag{6}
+                         L_N\le[z^{-\epsilon}(1+(q-1)z)]^N .            \tag{6}
 \]
-Choose \(z\) with \(1+(q-1)z<\sqrt q\), then choose \(\epsilon\) small
-enough to keep the bracket below \(\sqrt q\). For a nonzero row
-\(v\in k^N\), the map \(H\mapsto v M(H)\) is a bijection on \(k^N\):
-the difference of two distinct \(H\)'s acts by an invertible matrix.
-Counting pairs of small-support vectors therefore excludes at most
-\((L_N-1)L_N<q^N\) choices for \(H\). This supplies (5) over finite
-fields as well.
+Choose \(z\) with \(1+(q-1)z<q^{1/(2s)}\), then choose \(\epsilon\)
+small enough to keep the bracket below \(q^{1/(2s)}\). Counting pairs
+of small-support vectors excludes at most
+\((L_N-1)L_N q^{N-N/s}<q^N\) choices for \(H\). This supplies (5)
+over every finite field.
 
 **Integral right cofactors.** On a fibre from (4), write
 \(D_c=\operatorname{diag}(c_g\bmod\mathfrak m)\). If a row annihilates
