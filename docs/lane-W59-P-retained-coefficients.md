@@ -41,7 +41,7 @@ and the ascending chain condition. Starting at any \(H_0\), it yields
 The support of each correction can in addition be made arbitrarily low
 in one auxiliary character positive on \(w\). Thus a specified coefficient
 of \(f+H_0t\) can be kept. If a nonzero vector \(v\) in a right module
-has finite support on one of these \(B\)-prime orbits and is killed by
+has finite nonempty support on one of these \(B\)-prime orbits and is killed by
 this ideal, localize at a prime of maximum character height in its support.
 The leading term \(v\) survives and every lower term vanishes by right
 support transport. This works over \(B\) because homogeneous elements
