@@ -54,7 +54,7 @@ at every other shape.
 
 Finite factorization using the \(p_S\) and the fresh-variable Bézout
 argument of the single-line construction show that \(B\) is a principal
-ideal domain with fraction field \(K\) and primes \(p_S)\).
+ideal domain with fraction field \(K\) and primes \((p_S)\).
 The stabilizer of each shape is its lattice direction \(D\), since a
 nonzero translation of \(G/D\simeq\mathbb Z\) cannot preserve a
 nonempty finite set. Thus all primes of \(B\) have infinite orbit.
