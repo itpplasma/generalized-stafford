@@ -27,7 +27,7 @@ with \(O^h\) to give a stable submodule \(E\). Cramer's rule gives
 \(mE\subseteq\sum_{i<r}O\nabla^i g\).
 
 The finite module \(V\) is torsion-free over \(O\). Its torsion is
-finite and stable under \(\nabla\); its nonzero annihilator ideal
+finitely generated and stable under \(\nabla\); its nonzero annihilator ideal
 is stable under differentiation, and repeated differentiation reduces
 a positive order of vanishing to zero. Thus \(V\) is free over this
 discrete valuation ring. If the image of \(g\) has order strictly
@@ -82,7 +82,7 @@ and equals \(V_0\) by simplicity. With \(\nabla=-P\) on the right
 it is a quotient of a free differential system of rank \(j+1\)
 with polynomial matrix of degree at most \(L\). Fix \(a\in k\) with
 \(p(a)\ne0\) and take \(x=w-a\). The module \(V_0\) embeds in
-its localization \(V\) at \((x)\): its polynomial torsion is a finite
+its localization \(V\) at \((x)\): its polynomial torsion is a finitely generated
 stable submodule, annihilated by a nonzero differentiation-stable
 ideal in \(\kappa[w,p^{-1}]\), which must be the unit ideal.
 Thus (1) applies to every nonzero coordinate with a polynomial lift.
@@ -145,7 +145,7 @@ a power of \(p\); monicity in \(P\) and commutation of \(F\) with
 the squarefree part of \(p\) give \(I=R\) by the
 [squarefree exponent calculation, (10)](lane-W49-W-mixed-weyl-boundary.md).
 
-**A second-order family.** In (2) take
+**A second-order family.** In (2) set \(m=2\) and take
 \[
  f_2=cp(w),\qquad f_1\equiv-J(\partial c)p(w)\pmod {cD[w]},
                  \qquad f_0\in D[w],\qquad J\ge0.                      \tag{6}
