@@ -1260,3 +1260,45 @@ nodes:
     source: lane-W60-C-linear-and-arbitrary-widths.md
     location: Congruence bounds and the diagonal example
     depends_on: [opposite-transverse-returns]
+  - id: coefficient-divisors-all-ranks
+    kind: proved-positive
+    statement: Faithful lattice crossed products over finite-dimensional commutative Noetherian domains have prescribed generation at every coefficient divisor.
+    source: lane-W61-B-coefficient-divisors.md
+    location: The two finite interference tests
+    depends_on: [uniform-laurent-arcs]
+  - id: finite-generic-coefficient-rank
+    kind: proved-positive
+    statement: Finite generic rank over a normal coefficient domain suffices for prescribed generation in simple faithful lattice crossed products.
+    source: lane-W61-L-finite-generic-rank.md
+    location: Height-one lattices and support closure
+    depends_on: [coefficient-divisors-all-ranks, prime-orbit-affine-selection]
+  - id: critical-modules-infinite-generic-rank
+    kind: proved-method-obstruction
+    statement: Critical principal quotients of infinite generic coefficient rank realize every positive finite critical dimension even in a positive simple finite-centre domain.
+    source: lane-W61-E-critical-infinite-rank.md
+    location: The submodule lattice
+    depends_on: [prime-orbit-affine-selection]
+  - id: strongly-graded-separated-modules
+    kind: proved-positive
+    statement: Prescribed generators exist for the stated Noetherian modules with disjoint coefficient types or a grading splitting all submodules.
+    source: lane-W61-G-separated-coefficient-modules.md
+    location: Separated corrections and fullness
+    depends_on: []
+  - id: finite-weight-support-at-failure
+    kind: proved-positive
+    statement: Under the bimodule fibre conditions failure of a prescribed class forces a quotient with finite weight support and an unbounded primary exponent.
+    source: lane-W61-W-finite-weight-support.md
+    location: Coefficient fibres and equation (2)
+    depends_on: []
+  - id: strongly-graded-finite-generic-rank
+    kind: proved-positive
+    statement: Strong lattice gradings in every finite rank allow all regular homogeneous divisors and, over normal coefficients, all modules of finite generic coefficient rank, including the indicated Morita transfers.
+    source: lane-W61-S-strong-coefficient-divisors.md
+    location: Spanning one, finite generic rank and the common multiplier
+    depends_on: [coefficient-divisors-all-ranks, finite-generic-coefficient-rank]
+  - id: transverse-rank-of-principal-quotients
+    kind: proved-positive
+    statement: Independent integral coordinate relations characterize finite generic rank. Over the coefficient field each mixed principal quotient in rank at least two is infinite dimensional and free of the stated width over the transverse algebra.
+    source: lane-W61-T-coordinate-relations.md
+    location: Coordinate rectangle and transverse rank
+    depends_on: []

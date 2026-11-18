@@ -4709,3 +4709,195 @@ tasks:
     mechanism: Compare the dimension-three pair failure with opposite extrema and integral witnesses.
     accept: Verify independent audits, scope, exact calculations and frontier files.
     outcome: The threefold examples satisfy the identity. The unrestricted ring claim remains open.
+  - id: W61-B
+    lane: W61-B
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W61-B-coefficient-divisors.md
+    inputs: [lane-W59-A-uniform-directions.md]
+    allowed_files: [docs/lane-W61-B-coefficient-divisors.md]
+    mechanism: The two finite interference tests.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: Faithful lattice crossed products over finite-dimensional commutative Noetherian domains have prescribed generation at every coefficient divisor.
+  - id: W61-B-R
+    lane: W61-B
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W61-B-coefficient-divisors.md
+    inputs: [lane-W59-A-uniform-directions.md]
+    allowed_files: []
+    mechanism: The two finite interference tests.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: PASS at 79938bc.
+  - id: W61-L
+    lane: W61-L
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W61-L-finite-generic-rank.md
+    inputs: [lane-W61-B-coefficient-divisors.md, lane-W58-G-prime-stabilizers.md]
+    allowed_files: [docs/lane-W61-L-finite-generic-rank.md]
+    mechanism: Height-one lattices and support closure.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: Finite generic rank over a normal coefficient domain suffices for prescribed generation in simple faithful lattice crossed products.
+  - id: W61-L-R
+    lane: W61-L
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W61-L-finite-generic-rank.md
+    inputs: [lane-W61-B-coefficient-divisors.md, lane-W58-G-prime-stabilizers.md]
+    allowed_files: []
+    mechanism: Height-one lattices and support closure.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: PASS at 80b5e35.
+  - id: W61-E
+    lane: W61-E
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W61-E-critical-infinite-rank.md
+    inputs: [lane-W58-G-prime-stabilizers.md]
+    allowed_files: [docs/lane-W61-E-critical-infinite-rank.md]
+    mechanism: The submodule lattice.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: Critical principal quotients of infinite generic coefficient rank realize every positive finite critical dimension even in a positive simple finite-centre domain.
+  - id: W61-E-R
+    lane: W61-E
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W61-E-critical-infinite-rank.md
+    inputs: [lane-W58-G-prime-stabilizers.md]
+    allowed_files: []
+    mechanism: The submodule lattice.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: PASS at 5386235.
+  - id: W61-G
+    lane: W61-G
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W61-G-separated-coefficient-modules.md
+    inputs: [lane-W61-E-critical-infinite-rank.md]
+    allowed_files: [docs/lane-W61-G-separated-coefficient-modules.md]
+    mechanism: Separated corrections and fullness.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: Prescribed generators exist for the stated Noetherian modules with disjoint coefficient types or a grading splitting all submodules.
+  - id: W61-G-R
+    lane: W61-G
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W61-G-separated-coefficient-modules.md
+    inputs: [lane-W61-E-critical-infinite-rank.md]
+    allowed_files: []
+    mechanism: Separated corrections and fullness.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: PASS at 9898839.
+  - id: W61-W
+    lane: W61-W
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W61-W-finite-weight-support.md
+    inputs: [lane-W61-G-separated-coefficient-modules.md]
+    allowed_files: [docs/lane-W61-W-finite-weight-support.md]
+    mechanism: Coefficient fibres and equation (2).
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: Under the bimodule fibre conditions failure of a prescribed class forces a quotient with finite weight support and an unbounded primary exponent.
+  - id: W61-W-R
+    lane: W61-W
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W61-W-finite-weight-support.md
+    inputs: [lane-W61-G-separated-coefficient-modules.md]
+    allowed_files: []
+    mechanism: Coefficient fibres and equation (2).
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: PASS at a7c46cf.
+  - id: W61-S
+    lane: W61-S
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W61-S-strong-coefficient-divisors.md
+    inputs: [lane-W61-B-coefficient-divisors.md, lane-W61-L-finite-generic-rank.md, lane-W34-S-simultaneous-inputs.md]
+    allowed_files: [docs/lane-W61-S-strong-coefficient-divisors.md, research/lane_W61_check.py]
+    mechanism: Spanning one, finite generic rank and the common multiplier.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: Strong lattice gradings in every finite rank allow all regular homogeneous divisors and, over normal coefficients, all modules of finite generic coefficient rank, including the indicated Morita transfers.
+  - id: W61-S-R
+    lane: W61-S
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W61-S-strong-coefficient-divisors.md
+    inputs: [lane-W61-B-coefficient-divisors.md, lane-W61-L-finite-generic-rank.md, lane-W34-S-simultaneous-inputs.md]
+    allowed_files: []
+    mechanism: Spanning one, finite generic rank and the common multiplier.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: Base theorem passed at feed751, finite-rank and Morita corollaries at a96d755, simultaneous homogeneous corollary at aee828b.
+  - id: W61-T
+    lane: W61-T
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W61-T-coordinate-relations.md
+    inputs: [lane-W61-S-strong-coefficient-divisors.md, lane-W58-Z-two-strong-gradings.md]
+    allowed_files: [docs/lane-W61-T-coordinate-relations.md]
+    mechanism: Coordinate rectangle and transverse rank.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: Independent integral coordinate relations characterize finite generic rank. Over the coefficient field each mixed principal quotient in rank at least two is infinite dimensional and free of the stated width over the transverse algebra.
+  - id: W61-T-R
+    lane: W61-T
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W61-T-coordinate-relations.md
+    inputs: [lane-W61-S-strong-coefficient-divisors.md, lane-W58-Z-two-strong-gradings.md]
+    allowed_files: []
+    mechanism: Coordinate rectangle and transverse rank.
+    accept: Verify the module quantifiers, integral multiplication order, hypothesis coverage and exact controls.
+    outcome: PASS at bbdeb12.
+  - id: W61-U
+    lane: W61-U
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W61-S-strong-coefficient-divisors.md, lane-W61-T-coordinate-relations.md, lane-W61-E-critical-infinite-rank.md, lane-W61-G-separated-coefficient-modules.md, lane-W61-W-finite-weight-support.md]
+    allowed_files: []
+    mechanism: Test coverage at a general critical quotient.
+    accept: Name the earliest universal inference without a proof and its surviving equivalent.
+    outcome: No structural theorem supplies the unrestricted critical source. Mixed principal divisors can have infinite generic coefficient rank, and finite transverse rank gives no integral multiplier by itself.
+  - id: W61-I
+    lane: W61-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W61-S-strong-coefficient-divisors.md, lane-W61-T-coordinate-relations.md, lane-W61-E-critical-infinite-rank.md, lane-W61-G-separated-coefficient-modules.md, lane-W61-W-finite-weight-support.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Reconcile the strong grading theorem with the exact principal rank calculation.
+    accept: Verify independent proofs, exact local computations and frontier state.
+    outcome: All regular homogeneous divisors in the stated class satisfy the simultaneous assertion. Universal G1 to G3 remain open.
