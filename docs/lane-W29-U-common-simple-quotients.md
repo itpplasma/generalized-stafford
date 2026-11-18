@@ -134,6 +134,16 @@ Here \(dR+tR\ne R\), and \(1+E_{21}\) works in (2): it takes a row
 \((0,v)\) in the common type to \((v,v)\), outside the other
 annihilator space if \(v\ne0\).
 
-For an arbitrary critical quotient the common types may be infinite
-in number, or a common type may occur with infinite multiplicity on
-both sides. In a domain \(X^2=0\) forces \(X=0\).
+**A simple cokernel at infinite common multiplicity.** In the same Weyl
+domain \(A\), take \(I=x_1 A,\ t=x_1,\ e=1+I\). The module \(A/I\) is
+1-critical. Its submodules correspond to right ideals of the first
+Weyl algebra in \(x_2,\partial_2\), by extracting the coefficients
+in \(\partial_1\). For \(H_0=\partial_1 x_2\) we have \(eH_0t=e x_2\).
+Its cokernel corresponds to the simple quotient by \(x_2\) in that first
+Weyl algebra. Yet \(S[I]=S[tA]\) for every simple \(S\). In each of the
+point modules at \((0,\lambda)\) above, this space contains all powers
+of \(\partial_2\), independent over its endomorphism ring \(\mathbb C\).
+Indeed an endomorphism sends \(1\) to a polynomial killed by both shifted
+coordinate operators, hence to a constant. Here \(H=\partial_1\) gives
+\(eHt=e\), whereas a square-zero element of a domain must vanish.
+[Submodule lattice and criticality, Example 1.6(a)](lane-W12-B-generic-Mt.md)
