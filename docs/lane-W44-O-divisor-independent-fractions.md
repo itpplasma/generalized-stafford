@@ -3,7 +3,7 @@
 Let \(S\) be the [three-power Ore domain](lane-W42-F-three-powers.md)
 with distinguished element \(d\) and companion \(h\). Write
 \(\mathcal V\) for its ultrafilter. At each stage of matrix size \(n\),
-write \(D_n^0\) for its constant division algebra over \(K\) and
+write \(D_n^0\) for its constant division algebra over \(K=\mathbb F_p((x))\) and
 \(\mathbf h\) for the independent central coordinates of the companion.
 Put
 \[
@@ -12,7 +12,9 @@ Put
 \]
 The \(\Delta_n\) are division algebras, by pure transcendence.
 View \(S\) and \(\Delta\) in the ultraproduct of the stage fraction
-division rings. Let \(A\) be the subring generated there by \(d\) and
+division rings. Here divisor-independent means membership in \(\Delta\):
+the coefficients use only the companion coordinates. The field \(L\) is
+central in this ambient division ring. Let \(A\) be the subring generated there by \(d\) and
 \(\Delta\). Coefficients from \(\Delta\) may have arbitrarily many
 terms and arbitrarily large degrees as functions of \(\mathbf h\).
 
