@@ -3185,3 +3185,51 @@ tasks:
     accept: Final integration review, exact checks, state consistency and expected-head push without rewriting concurrent history.
     outcome: Integrated PR-88, PR-89 and DI-61 on the preserved concurrent W39 head. Both proof routes end at an explicit reviewed universal gap; paper and formal repositories are unchanged.
     reconciled_parent: 404301e3fcb7afe518106e10f12a3b4e1b1eb2e6
+  - id: W41-C
+    lane: W41-C
+    rung: G3
+    mode: REPAIR
+    role: creative
+    status: done
+    packet: docs/lane-W41-C-invariant-subrings.md
+    inputs: [lane-W40-L-singular-selection.md]
+    allowed_files: [docs/lane-W41-C-invariant-subrings.md]
+    mechanism: Produce finite central subrings from the coefficients of a finite multiplication table and bound maximal support under the orbit norm.
+    accept: Remove the global invariant-extension assumptions while retaining the inputwise maximal-support bound.
+    outcome: PR-90. Any nonzero coefficient in dR with the stated bound suffices. DI-61 holds even at one Weyl generator with its fullness witnesses.
+  - id: W41-M
+    lane: W41-M
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W41-M-prescribed-copies.md
+    inputs: [lane-W33-P-polynomial-fullness.md, source-retaining-compression-2026-11-01.md]
+    allowed_files: [docs/lane-W41-M-prescribed-copies.md, research/lane_W41_check.py]
+    mechanism: Compute the exact number of prescribed generators in diagonal amplifications and test scalar descent.
+    accept: Universal asymptotic bound and a checked failure of descent with uniformly bounded marked count, with ring hypotheses explicit.
+    outcome: PR-91 and DI-62. The exact finite-stage count gives an Ore ultraproduct requiring precisely two prescribed columns at every size.
+  - id: W41-I
+    lane: W41-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W41-C-invariant-subrings.md, lane-W41-M-prescribed-copies.md]
+    allowed_files: [PLAN.md, README.md, docs/frontier-tasks.yaml, docs/frontier-graph.yaml, docs/idea-ledger.md]
+    mechanism: Reconcile the finite central selection proofs and distinguish marked amplification from scalar extraction.
+    accept: Consistent proof dependencies, independent frozen-note audit and preserved concurrent results.
+    outcome: The crossed-product theorem retains the principal maximal-support bound. Scalar descent still needs an argument using the ring hypotheses. Universal G1–G3 remain open.
+  - id: W41-I-R
+    lane: W41-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W41-C-invariant-subrings.md
+    inputs: [lane-W41-M-prescribed-copies.md, lane-W40-L-singular-selection.md]
+    allowed_files: []
+    mechanism: Audit finite subring construction, right-ideal inclusions, maximal-locus dimension, exact prescribed counts and Weyl signs at the frozen revision.
+    accept: Independent proof and reader audit with each extra hypothesis and excluded ring explicit.
+    outcome: PASS at a01204a following the right-multiple wording repair. The dimension bound matches the maximal-locus form of the earlier theorem. Exact marked widths were independently audited at 621b700.

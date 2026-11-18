@@ -1,7 +1,7 @@
 # Generalized Stafford: live plan
 
 Updated: 18 November 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
-Baseline: `404301e3fcb7afe518106e10f12a3b4e1b1eb2e6`. Private research; work on `main`.
+Baseline: `2afb8fa1db874386d34ca21e6f864f001b480580`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
 wired as described in [AGENTS.md](AGENTS.md).
@@ -61,6 +61,8 @@ The [plan before the source obstructions](PLAN.history-through-2026-11-18-source
 The [plan before the fixed-tail theorem](PLAN.history-through-2026-11-18-singular-ranks.md) records the scalar-multiplier obstruction.
 
 The [plan before finite central selection](PLAN.history-through-2026-11-18-finite-central-selection.md) preserves the concurrent fixed-tail, singular-constant and finite-extension results.
+
+The [plan before the finite coefficient construction](PLAN.history-through-2026-11-18-invariant-subrings.md) records the finite-central selection theorem and Stafford recovery.
 
 ## 1. Goal ladder
 
@@ -140,9 +142,10 @@ novelty or priority is claimed.
 | Area | Result | Evidence |
 | --- | --- | --- |
 | Finite central stages | For each regular nonunit anchor, suppose every finite subset of R lies in a unital subring finite over a commutative central ring, and the maximal support of its anchor quotient is Noetherian of uniformly bounded finite dimension. Then every nonzero tail, including singular tails, admits the full affine identity. No field, grading, centre-size, or dimension bound on R is needed. G3, G2 and G1 hold under these structural hypotheses (PR-88). | [Selection theorem, Section 1](docs/lane-W40-L-singular-selection.md) |
-| Locally finite invariant stages | The PR-88 corollary allows arbitrary unit cocycles and every nonzero tail when cofinal finite-group invariant extensions are finite Noetherian and every nonzero principal maximal support in the coefficient domain has finite dimension. The bound may depend on the input. The circle grading of DI-60 qualifies with support dimension zero, below its constant-rank threshold; its G3 conclusion was already known separately. | [Support proof and circle control, Sections 2–3](docs/lane-W40-L-singular-selection.md) |
+| Locally finite crossed products | Let the degree-zero ring be module-finite over a preserved commutative domain C. A nonzero coefficient in dR whose principal maximal vanishing locus has finite dimension gives the full affine identity at that anchor, for arbitrary unit cocycles. The bound may depend on the divisor. A finite table of coefficients constructs the required central stages (PR-90). | [Subring construction](docs/lane-W41-C-invariant-subrings.md) |
 | Stafford's exact source recovery | The original Sublemma 2.4 uses an explicit recovery equation. It transfers to the rank-one row module L=vR when L/sL has finite length, giving L=sL+hsL with h in A=vRu. A positive-dimensional critical quotient has no simple submodule to support that step (PR-89). | [Original-source audit and transfer](docs/lane-W40-S-stafford-source.md) |
 | Boundary of finite central selection | No unital subring of A_1(Q) containing both Weyl generators is finite over a commutative central subring. Thus the stage hypothesis is not universal, even in a known positive G3 example. Extending this method universally requires a different selector or a new coverage argument (DI-61). | [Weyl centralizer proof, Section 3](docs/lane-W40-L-singular-selection.md) |
+| Prescribed columns after direct sums | For each fixed regular d and nonzero t the minimum number of prescribed columns generating j copies of R/dR is o(j). In a two-sided Ore domain outside the hypotheses the minimum is exactly two for every j, including j=1 (PR-91, DI-62). | [Bounds and exact example](docs/lane-W41-M-prescribed-copies.md) |
 | Prescribed rank-one element | In every nonzero simple right Goldie ring, fix any rank-one \(z\in R\). Testing \(1=vU+XzvV\) on any set of regular anchors meeting every regular principal right ideal is equivalent to G3. Every finite list then admits a common multiplier and second cofactors of rank at most one. If the Goldie rank exceeds one, \(z\) can be square-zero (EQ-16). | [Fixed-tail transfer](docs/lane-W38-T-fixed-tail.md) |
 | Finite extensions | Let \(R\) be finite as a right module over a unital simple right Noetherian subring \(S\), with its regular elements regular in \(R\). Cyclicity of finite torsion modules ascends. If \(S\) satisfies G3 and has Goldie rank \(m\), an \(S\)-invariant left space of rows of dimension \(j>0\) gives G3 at all tails of rank at least \(j/m\). An invariant row line needs only the regular-tail identity in \(S\) (PR-87). | [Finite-extension theorem](docs/lane-W39-E-finite-extensions.md) |
 | Singular tails in crossed products | Allow twists in a normalized finite-dimensional coefficient algebra \(K\). Tails of rank at least the least nonzero rank in \(\bigoplus_g u_gK\) admit simultaneous certificates over any scalar field. In the matrix ring of DI-59 one can take \(K=M_2(k)\), which contains rank-one elements (PR-86). | [Constant separation](docs/lane-W38-S-singular-constant-tails.md) |
@@ -348,7 +351,7 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
 | Two translates in a fixed domain | DISCOVER | For A=vRu and nonzero s, construct h with A=sA+hsA. The finite-length row quotient is settled by PR-89. At a positive-dimensional critical quotient, supply the simultaneous spanning and annihilator-comaximality conditions in equation (7) of the Stafford source note. ACC alone does not provide recovery. |
 | Coefficients with faithful torsion modules | DISCOVER | For a simple skew Laurent ring with unbounded coefficients the proof gives a regular coefficient and a monic operator in the corrected ideal. A proper such ideal yields a faithful finitely generated coefficient-torsion module stable under the positive shift. In the skew Weyl example this happens for one multiplier and an explicit different multiplier succeeds (DI-58). |
-| Singular tails in locally finite gradings | DISCOVER | PR-88 handles every nonzero tail under finite invariant extensions and inputwise finite principal support. Beyond these hypotheses, produce a selector at a fixed rank-one tail that does not depend on either a low-rank constant (PR-86) or finite central support dimension (PR-88). The circle grading is now a control for both mechanisms. |
+| Singular tails in locally finite gradings | DISCOVER | PR-90 removes the finite invariant extension hypothesis. Beyond the inputwise finite principal maximal-support bound, produce a selector at a fixed rank-one tail that does not depend on either a low-rank constant (PR-86) or finite central support dimension (PR-88). The circle grading is now a control for both mechanisms. |
 | Regular element requiring three terms | FALSIFY | Construct a unital simple right Noetherian subdomain containing \(d\) in the domain of FA-22, or exclude one using an additional property of such rings. A finite presentation over the prime field is excluded. Along prime sizes, every unit of the subdomain must be central. All nonzero scalar polynomials in the chosen element are full. The separate simple Ore construction FA-26 excludes every such subdomain by its amplified lower bound. For the independent-projector geometric route, FA-27 also excludes every bounded-block repair: detecting degree divided by rank defect must become unbounded. |
 | Common source on a critical quotient | DISCOVER | In a domain or at infinite total smaller multiplicity, construct one H such that I+HtR=R. In dimension one, a fixed nongenerator may have finite-length cokernel even though the two annihilator spaces needed for the next correction are infinite. A new mechanism must control the quotients on which the previous choice already succeeded. |
 | Counterexample outside the Frobenius model | FALSIFY | Supply a simple right Noetherian ring and a critical quotient whose nongenerators contain the entire image of a nonzero tail. The evaluations in the Frobenius covering model exclude every right Ore candidate containing its specified tail (BD-23). |
@@ -420,13 +423,13 @@ of rational parameters over the blocks, and a dimension bound for modules
 finite over the one-operator subring. The general transfinite problem
 (P-Dω) and the finite-centre problem (P-C1) remain open.
 
-**Reviewed W40 stop.** The finite-central-stage theorem is proved under its
+**Reviewed universal boundary.** The finite-central-stage theorem is proved under its
 stated hypotheses, and Stafford's finite-length recovery transfers to the
 rank-one row module. The unrestricted input remains a construction of
 \(h\in A\) with \(A=sA+hsA\), or equivalently a source at a prescribed
 rank-one tail on a right-cofinal set of regular anchors (EQ-16). The
 finite-stage route cannot be universal as stated: its structural premise
-already fails in \(A_1(\mathbb Q)\) (DI-61). A universal continuation
+already fails for the fullness witnesses of a single Weyl generator (DI-61). All sufficiently large diagonal amplifications succeed universally, but a bounded column count of two at every size still permits scalar failure in a two-sided Ore domain (DI-62). A universal continuation
 therefore needs a replacement global selector or a new coverage theorem.
 For the Stafford route, equation (7) requires both spanning and
 \(\operatorname{ann}_R(y)+bR=R\); replacing the finite-length simple

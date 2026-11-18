@@ -2,8 +2,8 @@ schema_version: 1
 title: Generalized Stafford ladder and unrestricted frontier
 date: '2026-11-18'
 status_authority: ../PLAN.md
-baseline: 404301e3fcb7afe518106e10f12a3b4e1b1eb2e6
-previous_baseline: cc3a67e08bf29cdc1fe2aec6c303dcc6f5f61311
+baseline: 2afb8fa1db874386d34ca21e6f864f001b480580
+previous_baseline: 404301e3fcb7afe518106e10f12a3b4e1b1eb2e6
 task_record: frontier-tasks.yaml
 idea_ledger: idea-ledger.md
 terminal_claim: unrestricted-S
@@ -811,4 +811,27 @@ nodes:
     source: lane-W40-L-singular-selection.md
     location: Section 3, simultaneous centralizer calculation
     depends_on: []
+    not_a_counterexample_to: unrestricted-S
+  - id: finite-coefficient-subrings
+    kind: supported-scope
+    statement: In the locally finite crossed product, a nonzero coefficient in dR with finite-dimensional principal maximal locus gives full affine generation at the anchor whenever the coefficients are finite over a preserved commutative domain.
+    source: lane-W41-C-invariant-subrings.md
+    location: Theorem and equations (1)–(4)
+    depends_on: [finite-central-affine-generation]
+    dependency_scope: Right Noetherianity gives topological Noetherianity of the coefficient spectrum. The finite coefficient table and integral norm produce the bounded supports.
+    not_a_dependency_of: unrestricted-S
+  - id: prescribed-amplified-count
+    kind: universal-necessary-condition
+    statement: For each fixed regular anchor and nonzero tail in a nonzero simple right Noetherian ring, the minimum number of prescribed columns for j copies of its quotient is o(j).
+    source: lane-W41-M-prescribed-copies.md
+    location: Equations (1)–(2)
+    depends_on: []
+    dependency_scope: Uses simplicity and the asymptotic torsion-generator theorem cited in the proof.
+  - id: bounded-prescribed-count-obstruction
+    kind: proved-method-obstruction
+    statement: A two-sided Ore domain outside the eligible class has exact marked count two at every size, hence scalar failure despite successful diagonal tests in every size above one.
+    source: lane-W41-M-prescribed-copies.md
+    location: Equations (3)–(5) and ultraproduct
+    depends_on: []
+    dependency_scope: Uses the exact finite-stage ordinary widths of the polynomial fullness example.
     not_a_counterexample_to: unrestricted-S

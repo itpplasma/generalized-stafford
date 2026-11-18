@@ -19,8 +19,7 @@ identity, including singular nonzero tails, for simple right Noetherian
 rings with cofinal finite central stages and uniformly bounded Noetherian
 maximal support at each anchor. It uses amplified fullness and a
 prescribed-family selection theorem of Baidya. The crossed-product
-corollary permits arbitrary unit cocycles, with cofinal finite Noetherian invariant
-extensions and an inputwise finite principal-support bound. Independent
+corollary permits arbitrary unit cocycles when the degree-zero ring is finite over a preserved commutative domain and each nonzero nonunit coefficient has a finite-dimensional maximal vanishing locus. A finite multiplication table supplies the central subrings. Independent
 model proof-audits passed.
 
 A rereading of Stafford's original argument also supplies an exact recovery
@@ -28,7 +27,9 @@ lemma and a finite-length transfer to the rank-one row module. The
 unrestricted G1–G3 conjectures remain open: the finite-central-stage
 hypothesis already fails in the first rational Weyl algebra. The concurrent
 fixed-tail, constant-rank and finite-extension results are preserved.
-[New theorem and scope](docs/lane-W40-L-singular-selection.md) ·
+[Finite central selection](docs/lane-W40-L-singular-selection.md) ·
+[Crossed products without finite invariant extensions](docs/lane-W41-C-invariant-subrings.md) ·
+[Direct sums and scalar failure](docs/lane-W41-M-prescribed-copies.md) ·
 [Stafford source and transfer](docs/lane-W40-S-stafford-source.md) ·
 [Applied strategy from Stafford, Tao and Gowers](docs/lane-W40-M-strategy.md)
 
