@@ -40,13 +40,13 @@ which gives the ascending chain condition on right ideals of \(R_L\).
 View \(V_0^3\) as an affine space over \(k\) and write \(G\) for its
 admissible \(k\)-points. Let \(Y\) be a reduced closed irreducible
 subvariety on which \(Y(k)\cap G\) is dense. Read the three universal
-inputs at its generic point, with \(L=k(Y)\). The tail is nonzero:
-otherwise it would vanish on all of \(Y\). If the anchor had a
+inputs at its generic point, with \(L=k(Y)\). The generic value of \(a\) is nonzero,
+otherwise it would vanish on all of \(Y\). If \(d\) had a
 nonzero left or right annihilator in \(R_L\), clear central
 denominators and write that annihilator in a finite \(k\)-basis of
 its coefficient span in \(R\). Some coefficient function is nonzero.
 Specializing at an admissible point where it stays nonzero would
-annihilate the regular anchor on that side. Thus the generic triple
+give a nonzero annihilator of the regular value on that side. Thus the generic triple
 is admissible.
 
 If it has a certificate in \(R_L\), expand the three witnesses in
@@ -76,14 +76,13 @@ fixed finite length with one common multiplier.
 1. The Weyl algebra \(A_n(k)\), for \(k\) of characteristic zero.
 2. The ring of \(k\)-linear differential operators on a smooth
    integral affine variety over such a field.
-3. A simple infinite-dimensional characteristic-zero filtered
-   \(k\)-algebra as in Symplectic Stafford, with degree zero \(k\),
-   finite-dimensional filtration pieces and commutative affine
-   associated graded domain of finite Krull dimension.
+3. A simple infinite-dimensional \(k\)-algebra in characteristic zero with
+   an exhaustive multiplicative filtration \(F_0=k\subseteq F_1\subseteq\cdots\)
+   by finite-dimensional subspaces, whose associated graded ring is a
+   commutative affine domain of finite Krull dimension.
 
 Indeed the preceding specialization and induction only require
-solubility at the function fields encountered. If an integral
-\(k\)-algebra \(C\) is a domain and \(Y(k)\) is dense, then
+solubility at the function fields encountered. For any \(k\)-algebra \(C\) that is a domain, if \(Y(k)\) is dense, then
 \(C\otimes_k k(Y)\) is a domain. Otherwise specialize two nonzero
 factors of a zero product at a common point where each has a
 nonvanishing coefficient, contradicting the domain property of \(C\).
@@ -109,8 +108,9 @@ scalar extension of the original one by flatness, and stays an
 affine domain by density. The remaining filtration hypotheses
 and infinite dimension persist.
 
-Apply Stafford38 or Global Stafford to the same-divisor input over
-\(L\), or apply Symplectic Target A there. The
+At each \(0\ne e\in A_L\), Stafford38 or Global Stafford supplies
+\(1=eu+Hev\) in its class. In the filtered class take \(B=0,a=1\)
+in Symplectic Target A over \(L\). The
 [right denominator construction](lane-W46-W-common-weyl-direction.md)
 gives one common multiplier for each finite list over the resulting
 right Ore domain. For lists use the product parameter space in the
