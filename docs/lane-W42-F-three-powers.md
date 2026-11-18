@@ -10,6 +10,9 @@ For every \(j\ge1\), at most three columns of the form \(v d\),
 uniformly bounded column counts and a full orbit of length two can
 hold together at a scalar failure. The domain is an ultraproduct of
 two-sided Noetherian domains satisfying (1).
+The elements \(d,h\) generate a free algebra over \(\mathbb F_p\).
+Every nonzero element of that free algebra generates the unit ideal
+of \(S\) as a two-sided ideal.
 
 *Construction.* Fix \(K=\mathbb F_p((x))\) and an odd integer
 \(n=2k+1\) with \(k\ge2\). Take the degree-\(n\) central division algebra
@@ -25,7 +28,32 @@ closure \(F\) their matrices \(D,H\) run through all pairs of
 These are defined over \(K\) using left multiplication on the division
 algebra. After splitting, each column of an input matrix is acted on
 independently, so the ranks on the regular representation are \(n\) times
-the displayed ranks. The open set contains \(D=1\).
+the displayed ranks.
+
+For each nonzero polynomial \(f\in\mathbb F_p\langle X,Y\rangle\), let
+\(r(f)\) be twice the sum, over its distinct monomials with nonzero
+coefficient, of their numbers of occurrences of \(X\). At stage \(n\)
+also impose the finitely many open conditions
+\[
+      \operatorname{corank} f(D,H)\le r(f)
+             \qquad(0\ne f,\ \deg f<n).                                \tag{2a}
+\]
+These conditions admit a pair \(G,H_0\) for which every listed
+\(f(G,H_0)\) is invertible, \(G\) is invertible and the standard
+last column \(e_n\) is cyclic for \(H_0\). For each \(f\) choose a
+longest word of length \(a<n\). On a chain of \(a+1\) coordinates
+put a unit superdiagonal entry into the matrix for the corresponding
+letter at each position and zero elsewhere. The corner entry of the
+word evaluation is its nonzero coefficient in \(f\); constants are
+immediate. Thus \(f\) is not identically zero on matrix pairs.
+Coordinates in a \(K\)-basis of the division algebra give Zariski
+dense pairs over \(F\) since \(K\) is infinite. At a division-algebra
+pair where \(f\ne0\) its value is invertible. Hence invertibility is
+a nonempty open condition for each listed polynomial. Cyclicity of
+\(e_n\) is likewise a nonempty determinant condition, as the cyclic
+shift shows. The finite intersection of these open sets in affine matrix
+space is nonempty. In particular the open set defining the stage
+is nonempty.
 
 Let \(b_1,\ldots,b_s\) generate a defining ideal for the closed
 complement in the coordinate polynomial ring. Adjoin coordinates
@@ -48,19 +76,20 @@ extension give the first equality of (1).
 
 **Two-term obstruction.** Let \(X\) be the affine variety of rank-one
 projectors on \(F^k\), and let \(P_1,P_2\) be the projectors over the
-two factors of \(X\times X\). On the constant space \(F^n\) put
+two factors of \(X\times X\). Using the preceding pair over \(F\), put
 \[
-       D=\operatorname{diag}(1-P_1,1-P_2,1),\qquad
-       H e_i=e_{i+1}\ (i<n),\quad H e_n=e_1.                            \tag{3}
+       D=\operatorname{diag}(1-P_1,1-P_2,1)G,\qquad H=H_0.                            \tag{3}
 \]
 At every point the left kernel of \(D\) has dimension two and consists
 of rows with last coordinate zero. A row annihilating all three
 blocks in (2) would have \(v,vH,vH^2\) in this kernel. At the first
 linear dependence their preceding span would be nonzero and stable
 under \(H\) if \(v\ne0\). It would contain a left eigenvector over \(F\).
-Every nonzero left eigenvector of the cyclic shift has nonzero last
-coordinate, by the coordinate recurrence and invertibility of \(H\).
-This proves (2). The specialized \(b_i\) generate the unit ideal in
+A left eigenvector killing \(e_n\) kills all the columns \(H^je_n\),
+which span by cyclicity. This proves (2). Moreover \(D-G\) has rank at
+most two. Telescoping each word at its occurrences of \(D\) gives
+\(\operatorname{rank}(f(D,H)-f(G,H))\le r(f)\) at every point, so (2a)
+also holds. The specialized \(b_i\) generate the unit ideal in
 \(F[X\times X]\) by the Nullstellensatz. Coefficients expressing \(1\)
 extend (3) to the auxiliary \(y_i\).
 
@@ -111,6 +140,24 @@ In a nonprincipal ultraproduct along \(k\to\infty\), each fixed-size
 factorization passes to the ultraproduct, as does failure of any
 two-term scalar factorization. For every fixed \(j\), the bound
 \(n-2\ge2j\) holds eventually, giving the claimed uniform count.
+For every fixed nonzero \(f\in\mathbb F_p\langle X,Y\rangle\),
+(2a) implies that \(f(d_n,h_n)\) is nonzero eventually. It is full
+with a bound on the number of summands independent of the stage.
+Indeed put \(r=r(f)\). If \(r=0\), the fibre matrices are invertible
+and Nakayama gives a unit. Otherwise take \(n\ge2r\). Set \(q=r+2\).
+A generic \(n\)-dimensional space of \(n\)-by-\(q\) arrays avoids all
+nonzero arrays of rank at most \(r\), since their determinantal locus
+has codimension \((n-r)(q-r)\ge n\). As in the
+[constant-column construction](lane-W33-P-polynomial-fullness.md),
+choose the embedding of this space as the stacked images of \(q\)
+constant division-algebra matrices by density. Composing each matrix
+on the left with \(f(d_n,h_n)\) gives an injective stack on every
+geometric fibre, since its kernel would furnish an array of rank at
+most \(r\). Surjectivity of the map on block rows gives a left inverse
+over the stage by Nakayama and scalar descent. The resulting
+\(q\)-term fullness identity passes to the ultraproduct.
+This proves the assertions about the free subalgebra.
+
 The two Ore conditions and cancellation also pass. The reduced norms
 of \(d_n\) give nonzero central nonunits \(g_n\): the generic \(D\)
 is invertible and (3) is singular. Their class generates a proper
