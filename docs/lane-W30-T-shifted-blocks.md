@@ -138,8 +138,8 @@ In the rational case \(\beta_j=2^j\). In positive characteristic,
 These are pairwise distinct in either field. On any finite support
 Lagrange interpolation in \(k[z]\) projects onto any subset, since
 \(\sigma^j\) fixes the values \(0,1\). Right multiplication by
-\(w^{\pm1}\) translates degrees. Right multiplication by \(C\) on
-each degree ranges over \(C\). Consequently the submodules are exactly
+\(w^{\pm1}\) translates degrees. The coefficient multipliers on degree
+\(j\) range over \(\sigma^j(C)=C\). Consequently the submodules are exactly
 \(\bigoplus_j eJw^j\) for ideals \(J\subset C\), with inclusion
 preserved in both directions. Thus \(N\) is \(\omega\)-critical.
 For \(d=z-1\), the factors of the chain \(d^iR\supset d^{i+1}R\)
@@ -180,6 +180,6 @@ theorem there supplies \(H\) and a right Bézout identity, which also
 holds in \(R\). In particular \(f=Bd,\ t=ad\) gives
 \(1=dU+(B+Ha)dV\) for every \(d,a\ne0\) and \(B\in R\).
 For finite centre, (3) gives the same conclusion at \(d=z-1\).
-The proof of (7) for other principal quotients would require a way to
-recover the individual summands of a prospective generator there.
+Extending the proof of (3) to other principal quotients would require a
+way to recover the individual summands of a prospective generator there.
 [Fixed-ideal theorem, Theorem A′](core-theorem.md)
