@@ -14,6 +14,14 @@ the next lanes are in the [task record](docs/frontier-tasks.yaml). The research
 workflow is math-frontier, wired in [AGENTS.md](AGENTS.md). The previous plans
 and dated audits are preserved verbatim as evidence.
 
+**18 November research update.** Two independently model-audited method
+obstructions sharpen the remaining search: the retained Chern obstruction from independent projector blocks of bounded
+size cannot yield a simple right Noetherian width-three counterexample, and the
+scalar multiplier space in the locally finite theorem cannot handle arbitrary
+singular tails. Neither closes or refutes G3.
+[Rank restriction](docs/lane-W38-F-rank-concentration.md) ·
+[Singular-tail control](docs/lane-W38-S-singular-multipliers.md)
+
 ## Generator counts and 1 November 2026 status
 
 The object matters: Stafford (1978) proved **at most two generators for Weyl right ideals** and **at most two for finitely generated torsion modules**. In the supported all-anchor same-divisor classes, finitely generated Goldie-torsion modules are instead **cyclic (one generator)**; right ideals remain **at most two-generated**, and explicit nonprincipal ideals show this is sharp. The original 1978 Theorem 3.1 is itself a more precise three-to-two reduction with two prescribed right tails, not the later same-divisor conjecture. See [the exact historical statement, assumption matrix and corollaries](docs/generator-boundary-status-2026-11-01.md) and [the primary-source ledger](literature/SOURCES.md).
