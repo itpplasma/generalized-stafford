@@ -1018,3 +1018,16 @@ nodes:
     source: lane-W50-D-differential-euler-divisors.md
     location: Equation (11)
     depends_on: []
+  - id: triangular-weyl-source-generation
+    kind: proved-positive
+    statement: First-order Weyl divisors of form (1) admit all prescribed sources at every nonnegative leading power and all positive differential orders.
+    source: lane-W51-J-triangular-weyl-divisors.md
+    location: Equations (1)–(8)
+    depends_on: [simultaneous-integral-source]
+    additional_inputs: [Differential torsion dimension estimate, transverse kernel and right-module Weyl action, squarefree exponent test]
+  - id: hermite-top-degree
+    kind: proved-method-obstruction
+    statement: With one lower-coefficient divisibility removed a fixed divisor on simple modules has unbounded top polynomial degrees at fixed transverse degree one.
+    source: lane-W51-J-triangular-weyl-divisors.md
+    location: Equations (9)–(11)
+    depends_on: []

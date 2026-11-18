@@ -3821,3 +3821,39 @@ tasks:
     mechanism: Record the theorem for arbitrary scalar extensions and the failure of its degree bound at the neighbouring double zero.
     accept: Staged-tree validation and resolution of the extra-parameter test at the mixed anchor.
     outcome: The bound fails in one simple Weyl module at a double zero even though the affine identity holds in that ring.
+  - id: W51-J
+    lane: W51-J
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W51-J-triangular-weyl-divisors.md
+    inputs: [lane-W49-O-integral-selection.md, lane-W50-D-differential-euler-divisors.md]
+    allowed_files: [docs/lane-W51-J-triangular-weyl-divisors.md, research/lane_W51_check.py]
+    mechanism: Use a two-sided certificate for the tail to test near the highest transverse degree, then separate differential expressions with polynomial coefficients.
+    accept: Restore generation at repeated transverse factors and exhibit the first failed inference when a lower divisibility is removed.
+    outcome: PR-105 and DI-67. The degree estimate is sharp at a double zero and fails at the top for the fixed Hermite divisor.
+  - id: W51-J-R
+    lane: W51-J
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W51-J-triangular-weyl-divisors.md
+    inputs: [lane-W50-D-differential-euler-divisors.md]
+    allowed_files: []
+    mechanism: Audit the two order ranges, right-module recurrence, support of the fullness certificate, sparse interpolation, Hermite action and locality of the obstruction.
+    accept: Independent proof and reader audit and signed model checks.
+    outcome: PASS at ebcb118 for (1)–(8) and at 12ae398 for (9)–(11).
+  - id: W51-I
+    lane: W51-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W51-J-triangular-weyl-divisors.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Compare the proved divisor family with a single missing lower-coefficient divisibility at a fixed Hermite divisor.
+    accept: Verified research state and the exact limit of the polynomial degree argument.
+    outcome: All monomial mixed divisors work over arbitrary scalar fields. At the adjacent Hermite divisor no absolute or near-top polynomial degree bound suffices.
