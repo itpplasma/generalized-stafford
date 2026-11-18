@@ -207,8 +207,9 @@ a nonzero constant using the two derivatives. Thus
 Right differentiation in \(w\) gives \(e_jP=w e_j C\), since
 \(y^j C^j=0\). Also \(e_j c^j=0\) and
 \(\deg_w e_j=2(j-1)\), since \(y^j C^{j-1}\ne0\). For \(j=2\) this
-is \(e_2=y^2-w^2y\). The coefficient of \(y^j\) is always 1, fixing
-the identification in (6) for the untwisted Weyl module. Thus vectors
+is \(e_2=y^2-w^2y\). Here the transverse coordinate is \(z\): its kernel is \(k[w,w^{-1}]\), and
+\(y^l\) indexes its right translates by \(b^l\). The coefficient of \(y^j\)
+is always 1, fixing the identification (6) on this slice. Thus vectors
 killed by this one divisor on this one module have unbounded polynomial
 degree. The full Weyl algebra satisfies the affine identity here by
 [Stafford 3.8 and right denominator transfer](lane-W46-W-common-weyl-direction.md).
