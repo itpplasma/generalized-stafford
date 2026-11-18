@@ -9,12 +9,20 @@ elements has a regular right annihilator.
 
 **Theorem.** Suppose \(S\) satisfies the unrestricted affine identity.
 Choose a nonzero left \(D\)-subspace \(W\) of the rows, invariant under
-right multiplication by \(S\), and any nonzero \(b\in S\) with
-\(Wb\ne0\). Put \(r=\dim_D Wb\). Every finite list of regular anchors,
-offsets and tails of rank at least \(r\) in \(R\) admits a common
+right multiplication by \(S\), and any nonzero \(b\in S\). Put \(r=\dim_D Wb\). Every finite list of regular anchors,
+arbitrary offsets and tails of rank at least \(r\) in \(R\) admits a common
 multiplier and individual second cofactors of rank at most \(r\).
 In particular, an invariant row line gives the full affine identity
 in \(R\) by taking \(b=1\).
+
+If \(Q(S)=M_m(E)\) for a division ring \(E\), one can attain
+\(r=\dim_D(W)/m\). Indeed \(W\) is stable under \(Q(S)\), since each
+regular denominator acts bijectively on \(W\). The diagonal matrix
+units split \(W\) into \(m\) left spaces of equal dimension, by the
+off-diagonal matrix units. Take \(b\) to be a diagonal matrix unit
+multiplied on the right by a regular denominator placing it in \(S\).
+More generally \(Wb\ne0\) for every nonzero \(b\in S\), since the
+annihilator in \(S\) of the right module \(W\) is a proper two-sided ideal.
 
 For \(b=1\) it suffices that \(1=vU+XvV\) hold in \(S\) for every
 regular \(v\in S\). Independently, if every finitely generated torsion
