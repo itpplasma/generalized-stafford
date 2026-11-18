@@ -123,7 +123,9 @@ units. [Singular-tail theorem](docs/lane-W38-S-singular-constant-tails.md) ·
 [Rank-two example](docs/lane-W39-C-circle-grading.md) ·
 [Regular tails with scalar multipliers](docs/lane-W37-L-locally-finite-degrees.md)
 
-**Mixed differential divisors.** In the Nagata operator ring over an algebraic extension of ℚ(s), every offset and nonzero tail works at the divisor (zᵢ−s)bx+z₁. Every integer shift fails the test that uses only the variable zᵢ−s over ℚ(s). One integral multiplier can also satisfy the missing Weyl algebra quotients. The same proof gives the two families (2) and (11). [Mixed-divisor theorem](docs/lane-W49-W-mixed-weyl-boundary.md) · [Shift obstruction](docs/lane-W49-E-mixed-euler-divisors.md) · [Integral selection](docs/lane-W49-O-integral-selection.md)
+**Polynomial Euler divisors.** In a Weyl extension of a simple differential operator ring, every offset and nonzero tail works at P−Φ(w,cb) when c and its derivative generate the commutative Noetherian coefficient ring in characteristic zero. For (zᵢ−s)bx+z₁ this gives every scalar field extension of ℚ(s). At a double zero, the polynomial degree used in the proof can grow without bound in one simple module. [Theorem and example](docs/lane-W50-D-differential-euler-divisors.md)
+
+**Mixed differential divisors.** Over ℚ(s), every integer shift fails the test that uses only zᵢ−s at (zᵢ−s)bx+z₁. A joint Weyl residue argument gives the two further families (2) and (11) over algebraic extensions of ℚ(s). [Mixed-divisor theorem](docs/lane-W49-W-mixed-weyl-boundary.md) · [Shift obstruction](docs/lane-W49-E-mixed-euler-divisors.md) · [Integral selection](docs/lane-W49-O-integral-selection.md)
 
 **Tensor products.** A full tensor tail generates with one prescribed correction after extending a finite-length cyclic module of a simple non-Artinian ring by any algebra over its centre. On the Nagata differential ring this gives bounded witnesses on each finite-dimensional input space with divisor in its first Weyl algebra, allowing arbitrary operator tails. [Tensor tails and scalar extension](docs/lane-W48-T-tensor-tails.md)
 

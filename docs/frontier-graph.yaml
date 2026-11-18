@@ -1005,3 +1005,16 @@ nodes:
     location: Equations (3), (7), (9) and (13)
     depends_on: [simultaneous-integral-source, simultaneous-weyl-power-bound]
     additional_inputs: [Transverse coefficient theorem, product extension, hidden Weyl localization, one-operator dimension estimate]
+  - id: differential-euler-divisor-generation
+    kind: proved-positive
+    statement: A Weyl extension of a simple differential Ore algebra over a commutative Noetherian domain in characteristic zero admits every prescribed source at P−Φ(w,cb) when c and its derivative generate the unit ideal.
+    source: lane-W50-D-differential-euler-divisors.md
+    location: Equations (1)–(10)
+    depends_on: [simultaneous-integral-source]
+    additional_inputs: [Differential torsion dimension estimate, Nagata localization for the application]
+  - id: double-zero-residue-degree
+    kind: proved-method-obstruction
+    statement: One simple localized Weyl module at a double zero has vectors of unbounded polynomial degree killed by a single divisor.
+    source: lane-W50-D-differential-euler-divisors.md
+    location: Equation (11)
+    depends_on: []

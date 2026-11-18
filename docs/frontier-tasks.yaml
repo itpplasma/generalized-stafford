@@ -3785,3 +3785,39 @@ tasks:
     mechanism: Compare the failure of the shift and the full affine generation theorem at the same mixed divisor.
     accept: Private verification of reviewed inputs and the final research state.
     outcome: The single-chart obstruction survives and the same anchor satisfies the affine theorem over one-parameter algebraic extensions.
+  - id: W50-D
+    lane: W50-D
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W50-D-differential-euler-divisors.md
+    inputs: [lane-W49-O-integral-selection.md, lane-W49-W-mixed-weyl-boundary.md]
+    allowed_files: [docs/lane-W50-D-differential-euler-divisors.md, research/lane_W50_check.py]
+    mechanism: Diagonalize the transverse Euler action on a simple quotient and separate every coefficient of the tail by spaced polynomial degrees.
+    accept: A common multiplier independent of the simple quotient and of the scalar field of the Nagata application.
+    outcome: PR-104 and DI-66. All polynomial Euler divisors with a transverse coefficient qualify. A double zero gives unbounded degrees.
+  - id: W50-D-R
+    lane: W50-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W50-D-differential-euler-divisors.md
+    inputs: [lane-W49-O-integral-selection.md]
+    allowed_files: []
+    mechanism: Check the localized slice and its scalar endomorphisms, repeated eigenvalue potentials, right actions, spectral separation and the double-zero example.
+    accept: Frozen independent proof and reader pass checked against exact signed actions.
+    outcome: PASS at 3941d34 for the theorem and at 1af650e for the double-zero example.
+  - id: W50-I
+    lane: W50-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W50-D-differential-euler-divisors.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Record the theorem for arbitrary scalar extensions and the failure of its degree bound at the neighbouring double zero.
+    accept: Staged-tree validation and resolution of the extra-parameter test at the mixed anchor.
+    outcome: The bound fails in one simple Weyl module at a double zero even though the affine identity holds in that ring.
