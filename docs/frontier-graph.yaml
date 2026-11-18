@@ -107,6 +107,23 @@ nodes:
     source: lane-W32-G-ordinary-fullness.md
     location: Theorem 1
     depends_on: [regular-two-term-fullness, goldie-ore]
+  - id: amplified-fullness-obstruction
+    kind: proved-method-obstruction
+    statement: In every ring of the conjecture the least number of copies of a regular d through which I_j factors has limiting ratio one to j. A two-sided Ore domain has exact widths j+2 with every nonzero scalar polynomial in d full. Its two-sided Noetherian stages each have scalar width three.
+    source: lane-W33-P-polynomial-fullness.md
+    location: Theorem and final paragraph
+    depends_on: []
+    additional_inputs: [Asymptotic generation of torsion modules, Chern classes of the complementary hyperplane bundle in lane-W33-F-amplified-fullness.md]
+    excluded_hypotheses: All stages and the ultraproduct have proper central ideals. The ultraproduct also fails the ascending chain condition on right ideals.
+    not_a_counterexample_to: unrestricted-S
+  - id: noetherian-ultraproduct-quotients
+    kind: proved-method-obstruction
+    statement: Every right Noetherian quotient of a nonprincipal ultraproduct of unital rings indexed by the positive integers is semiperfect. Every simple right Noetherian quotient is simple Artinian.
+    source: lane-W33-Q-simple-quotients.md
+    location: Theorem
+    depends_on: []
+    additional_inputs: [Goldie theorem for semiprime right Noetherian rings]
+    not_a_counterexample_to: unrestricted-S
   - id: supported-direct-quotient
     formalize: required
     kind: supported-scope

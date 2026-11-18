@@ -47,6 +47,7 @@ The [plan before separation of common simple quotients](PLAN.history-through-202
 The [plan before the trace-domain theorems](PLAN.history-through-2026-11-18-trace-domains.md) records the earlier Frobenius coefficient obstruction.
 The [plan before division-ring coefficient selection](PLAN.history-through-2026-11-18-division-coefficients.md) records the critical-quotient kernel obstruction.
 The [plan before the rank-one reduction](PLAN.history-through-2026-11-18-rank-one-domain.md) records the sharp order bound for right factors.
+The [plan before the three-term examples](PLAN.history-through-2026-11-18-amplified-fullness.md) records the one-element reduction and its generator consequence.
 
 ## 1. Goal ladder
 
@@ -125,6 +126,7 @@ novelty or priority is claimed.
 
 | Area | Result | Evidence |
 | --- | --- | --- |
+| Three-term obstruction | In the polynomial ring over the rational Hamilton quaternions, \(1\) needs exactly three two-sided multiples of \(1+ui+vj+wk\). The ring is a two-sided Noetherian domain with a proper central ideal. In a positive-characteristic Ore domain all nonzero scalar polynomials in \(d\) generate the unit ideal, yet \(d\) still needs three terms (DI-57, FA-22). | [Quaternion identity (5)](docs/lane-W33-D-domain-fullness.md#a-polynomial-example-over-the-rational-quaternions) · [Ore domain](docs/lane-W33-P-polynomial-fullness.md) |
 | Rank-one reduction | For every ring in G3 choose one rank-one factorization \(uv\in R\) in the classical quotient ring. G3 for \(R\) is equivalent to \(A=sA+hsA\) for every nonzero \(s\) in the fixed domain \(A=vRu\) and some \(h\in A\). The reverse construction gives a multiplier of rank at most one for arbitrary offsets and singular tails (EQ-14). | [Domain construction, Theorem 1 and (9)](docs/lane-W32-R-rank-one-domain.md) |
 | Ordinary two-term condition | If every regular \(s\) admits \(1=f_1sv_1+f_2sv_2\), every right ideal has at most two generators. Every finitely generated torsion module is a quotient of a projective module \(P\) with \(P\oplus R\cong R^2\). A module whose localization needs \(m>0\) generators needs at most \(m+1\) over \(R\) (UM-14). | [Two-generator theorem and three-to-two reduction](docs/lane-W32-G-ordinary-fullness.md) |
 | Two-sided multiples | Write \(n\) for the Goldie rank of \(R\) and \(r\) for the rank of \(a\ne0\). Under G3 the identity is a sum of at most \(\lfloor n/r\rfloor+1\) two-sided multiples of \(a\). The lower bound is \(\lceil n/r\rceil\), with an exact equality criterion when \(r\) divides \(n\). Stafford’s Corollary 3.2(b) gives the ordinary bound two in every characteristic-zero Weyl algebra. A finite-length proof fixes the first left factor in the first Weyl algebra (PR-82). | [Bounds and Weyl proof](docs/lane-W32-F-fullness-rank.md) |
@@ -181,6 +183,24 @@ An element of quotient-matrix rank \(r\) requiring more than
 \(\lfloor n/r\rfloor+1\) two-sided multiples to obtain \(1\) refutes G3,
 where \(n\) is the Goldie rank of \(R\).
 [Equivalence](docs/lane-W32-R-rank-one-domain.md) · [Rank bound](docs/lane-W32-F-fullness-rank.md)
+
+Write \(w_d(j)\) for the fewest copies of \(d\) through which the identity
+matrix of size \(j\) factors. Every ring in G3 satisfies
+\(\lim_j w_d(j)/j=1\) for regular \(d\). A positive-characteristic Ore
+domain has \(w_d(j)=j+2\) even though every nonzero scalar polynomial
+in \(d\) is full. The domain has proper central ideals. A unital simple
+right Noetherian subdomain containing \(d\) would refute G3,
+and it would have to lack a finite presentation over the prime field.
+Along prime matrix sizes, every unit in such a subdomain is a scalar.
+[Limit and exact widths](docs/lane-W33-F-amplified-fullness.md) · [Subdomain criterion](docs/lane-W33-P-polynomial-fullness.md)
+
+Taking a simple right Noetherian quotient of this ultraproduct cannot
+give the counterexample. Every right Noetherian quotient of a
+nonprincipal ultraproduct over the positive integers is semiperfect.
+Consequently every simple right Noetherian quotient is simple
+Artinian, where a regular element is invertible.
+[Quotient theorem](docs/lane-W33-Q-simple-quotients.md)
+
 For rings with a nontrivial idempotent and for two-sided matrix orders
 of size at least two, each failure requires the common simple types of
 R/I and R/tR to have infinite total smaller multiplicity (PR-75).
@@ -250,6 +270,7 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | --- | --- | --- |
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
 | Two translates in a fixed domain | DISCOVER | For \(A=vRu\) and \(s\ne0\), construct \(h\in A\) with \(A=sA+hsA\). Equivalently, in the uniform Noetherian row module \(L=vR\) one needs \(L=sL+hsL\). Passing to \(Z(R)+A\) gives a right Ore domain that can fail to be right Noetherian. |
+| Regular element requiring three terms | FALSIFY | Construct a unital simple right Noetherian subdomain containing \(d\) in the domain of FA-22, or exclude one using an additional property of such rings. A finite presentation over the prime field is excluded. Along prime sizes, every unit of the subdomain must be central. All nonzero scalar polynomials in the chosen element are full. |
 | Common source on a critical quotient | DISCOVER | In a domain or at infinite total smaller multiplicity, construct one H such that I+HtR=R. In dimension one, a fixed nongenerator may have finite-length cokernel even though the two annihilator spaces needed for the next correction are infinite. A new mechanism must control the quotients on which the previous choice already succeeded. |
 | Counterexample outside the Frobenius model | FALSIFY | Supply a simple right Noetherian ring and a critical quotient whose nongenerators contain the entire image of a nonzero tail. The evaluations in the Frobenius covering model exclude every right Ore candidate containing its specified tail (BD-23). |
 | Bottom rung | DISCOVER | Winf at a cyclic 1-critical module (EQ-12). A failure at m means no product of elements outside m kills a nonzero element of N, forces unbounded multiplicities of R/m in the tops of cyclic submodules, and makes every annihilator maximal among right ideals avoiding those products (SJ-19); bounded tops cannot give the contradiction (SJ-20). The one-sided prime ideal principle adds nothing (SJ-21); a simple non-division subring with a simple submodule in N gives the rung (SJ-22). Next: in prime characteristic with finite centre, decide whether every 1-critical Goldie-torsion R/I has a simple non-Artinian subring A with A/(I ∩ A) of finite length, or find a ring where it fails |

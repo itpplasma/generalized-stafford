@@ -2309,3 +2309,107 @@ tasks:
     allowed_files: []
     accept: Check common denominators, generating tuple lifts, the projective splitting and the distinction between G1, G2 and G3.
     outcome: PASS. A two-by-two Weyl matrix certificate checks both right-cofactor orders at a singular third generator. Stafford’s Corollary 3.2(b) is the Weyl instance with both left coefficients free.
+  - id: W33-F-amplified-fullness
+    lane: W33-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Compare exact integral factorizations at one copy with increasing matrix size on the variety of complementary lines and hyperplanes.
+    inputs: [lane-W32-G-ordinary-fullness.md, source-retaining-compression-2026-11-01.md]
+    allowed_files: [docs/lane-W33-F-amplified-fullness.md, research/lane_W33_F_check.py]
+    accept: Compute the asymptotic invariant in the standing class and the exact scalar cost in a regular example.
+    outcome: DI-57. The limiting ratio is one for each regular element in the standing class. In the prime matrix ultraproduct the exact width is j+2.
+  - id: W33-F-R
+    lane: W33-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W33-F-amplified-fullness.md
+    packet_id: P-S
+    mechanism: Audit the proof at f15c5fa with its sources on asymptotic generator counts and the integral Chow ring.
+    inputs: [lane-W33-F-amplified-fullness.md]
+    allowed_files: []
+    accept: Verify the fibre obstruction, constant matrices, both product orders, the limit and the finite-presentation exclusion.
+    outcome: PASS. The complementary hyperplane Chern classes survive in all characteristics. The cyclic permutation preserves the exact widths. The citation for the Whitney formula was localized to Stacks Lemma 42.40.3.
+  - id: W33-D-domain-fullness
+    lane: W33-D
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Introduce a generic element of a division algebra, use geometric fibres to rule out two terms and descend a three-term identity to the domain.
+    inputs: [lane-W33-F-amplified-fullness.md, integral-marked-obstructions-2026-11-01.md]
+    allowed_files: [docs/lane-W33-D-domain-fullness.md, research/lane_W33_F_check.py]
+    accept: Obtain a regular element of width three in a two-sided Noetherian domain and test possible simple quotients and subrings.
+    outcome: FA-22. The bound is exact in positive-characteristic domain stages and in a rational quaternion polynomial ring. In the first ultraproduct d−1 excludes every unital simple subring containing d.
+  - id: W33-D-R
+    lane: W33-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W33-D-domain-fullness.md
+    packet_id: P-S
+    mechanism: Audit the descent and Ore domain at 77bff14 and the strengthened subring exclusion and quaternion example at 227356b.
+    inputs: [lane-W33-D-domain-fullness.md, lane-W33-F-amplified-fullness.md]
+    allowed_files: []
+    accept: Check the division algebra, singular fibres, Nakayama argument, adjugate signs, rank-one specialization and quaternion identity.
+    outcome: PASS at both pins. At the singular projector d−1 has rank one in every size. The quaternion coefficients give exactly four in the written order, and the Chern lower bound excludes two terms.
+  - id: W33-P-polynomial-fullness
+    lane: W33-P
+    rung: G3
+    mode: REPAIR
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Restrict the generic element to small eigenspaces while preserving a lift of the entire complementary-projector variety.
+    inputs: [lane-W33-F-amplified-fullness.md, lane-W33-D-domain-fullness.md]
+    allowed_files: [docs/lane-W33-P-polynomial-fullness.md, research/lane_W33_F_check.py]
+    accept: Keep scalar width three in an Ore domain while giving uniform fullness certificates for every nonzero scalar polynomial.
+    outcome: FA-22. All nonzero scalar polynomials are full. The ultraproduct admits no simple unital subring containing d that is finitely presented over the prime field. Along prime sizes every unit of such a simple subring is central in the ambient domain.
+  - id: W33-P-R
+    lane: W33-P
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W33-P-polynomial-fullness.md
+    packet_id: P-S
+    mechanism: Check the geometric open conditions, the affine lift and the scalar-polynomial witnesses at a1295d8, then the units and specializations at 3e7221b.
+    inputs: [lane-W33-P-polynomial-fullness.md, lane-W33-D-domain-fullness.md]
+    allowed_files: []
+    accept: Audit all residue characteristics, density, constant-column embeddings, finite presentation and the distinction from an eligible simple subdomain.
+    outcome: PASS. Exact checks at n=3 lift the full projector variety. The incidence bound is attained in a four-dimensional array space at n=q=4. The column condition is explicit for every nonzero vector. The bad loci contain no divisor and every noncentral constant of prime degree can replace the generic element in a specialization.
+  - id: W33-Q-simple-quotients
+    lane: W33-Q
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W33-P-polynomial-fullness.md
+    packet_id: P-S
+    mechanism: Use geometric sums of increasing lengths and the ascending chain condition to test whether taking a simple quotient can preserve the nonsplit identity.
+    inputs: [lane-W33-D-domain-fullness.md, lane-W32-F-fullness-rank.md]
+    allowed_files: [docs/lane-W33-Q-simple-quotients.md, research/lane_W33_F_check.py]
+    accept: Determine which simple right Noetherian quotients can retain a regular nonunit and whether the argument depends on the stage rings.
+    outcome: FA-23. Every right Noetherian quotient of a nonprincipal ultraproduct on the positive integers is semiperfect. A simple right Noetherian quotient is simple Artinian.
+  - id: W33-Q-R
+    lane: W33-Q
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W33-Q-simple-quotients.md
+    packet_id: P-S
+    mechanism: Audit the rank-one inverse and domain at 7cef8b5 and the semisimple radical quotient and idempotent lifting at a6d71f3.
+    inputs: [lane-W33-Q-simple-quotients.md]
+    allowed_files: []
+    accept: Verify telescoping, the side of the ascending chain, rank one across product factors, and lifting in mixed characteristic.
+    outcome: PASS. The reverse order rh can fail in the inner inverse hr. Every primitive summand can be split off and the integral idempotent polynomial works in all characteristics.

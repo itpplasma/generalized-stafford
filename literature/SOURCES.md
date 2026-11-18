@@ -1544,3 +1544,13 @@ The determinant argument is on pp. 66–67. The Nagata proof uses a vector
 constrained by a prescribed differential expression, a finite presentation
 that allows relations, and one choice of rational parameters over every
 surviving block. [Katz, pp. 65–67](https://web.math.princeton.edu/~nmk/old/simplealgorithm.pdf) · [Prescribed expressions, Lemmas 1–2](../docs/lane-W25-T-differential-jets.md)
+
+## Chow classes of a complementary hyperplane
+
+Burt Totaro, *Group Cohomology and Algebraic Cycles*, Lemma 2.2, p. 10,
+gives invariance of Chow groups under affine bundles. For the space of
+a line with a chosen complementary hyperplane, the projection to the
+line is such a bundle. The projective bundle formula gives its integral
+Chow ring, and the Whitney formula computes the Chern classes of the
+complementary hyperplane and its direct sums.
+[Totaro, Lemma 2.2](https://assets.cambridge.org/97811070/15777/excerpt/9781107015777_excerpt.pdf#page=10) · [Stacks, Lemma 42.36.2](https://stacks.math.columbia.edu/tag/02TX) · [Stacks, Lemma 42.40.3](https://stacks.math.columbia.edu/tag/02UI) · [Application to factorizations](../docs/lane-W33-F-amplified-fullness.md)

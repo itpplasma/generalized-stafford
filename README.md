@@ -36,6 +36,19 @@ express \(1\) as \(f_1sv_1+f_2sv_2\) for every regular \(s\), with all four
 coefficients free. A regular element requiring three terms would refute the
 unrestricted affine identity. [Module and right-ideal bounds](docs/lane-W32-G-ordinary-fullness.md)
 
+**A Noetherian domain requiring three terms.** Over the rational Hamilton
+quaternions, let \(u,v,w\) be central variables. The identity is a sum
+of exactly three two-sided multiples of \(1+ui+vj+wk\). This polynomial
+ring has a proper central ideal. In a positive-characteristic Ore domain
+the same obstruction persists even though every nonzero scalar polynomial
+in the chosen element generates the unit ideal. A simple right Noetherian
+subdomain containing that element would settle the unrestricted identity
+negatively. [Quaternion example](docs/lane-W33-D-domain-fullness.md#a-polynomial-example-over-the-rational-quaternions) · [Positive-characteristic construction](docs/lane-W33-P-polynomial-fullness.md)
+
+Every simple right Noetherian quotient of a nonprincipal ultraproduct
+indexed by the positive integers is simple Artinian. In such a quotient
+every regular element is invertible. [Quotient theorem](docs/lane-W33-Q-simple-quotients.md)
+
 **Two-sided multiples in the first Weyl algebra.** Stafford's 1978
 Corollary 3.2(b) already gives the two-term bound in every characteristic-zero
 Weyl algebra, settling the example Cohn discussed in 2005. A direct proof
