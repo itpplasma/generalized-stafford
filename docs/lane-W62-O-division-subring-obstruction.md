@@ -51,12 +51,17 @@ degree zero, since a nonzero element of nonzero degree would have its
 sum with one a nonhomogeneous unit. Thus every lattice grading of
 \(U\) is trivial. A strong grading by a finitely generated abelian
 group coarsens to a strong grading by its free quotient. Here that
-quotient must be zero, so only a finite grading is possible. A simple
-ring finitely group graded as in the
-[finite central theorem](lane-W62-A-finite-central-neutral.md) is
-Artinian: the component and fixed-field reductions in that proof
-yield a full simple Artinian corner, since every remaining group is
-finite. This excludes such a grading of \(U\).
+quotient must be zero, so only a finite grading is possible.
+Write \(B\) for the neutral ring of such a finite strong grading
+and \(C=Z(B)\). For every nonzero \(c\in C\) its orbit product
+under the grading group is nonzero in the domain and central in
+\(U\), so is a unit. Its inverse is in degree zero and central.
+Multiplying that inverse by the other factors gives \(c^{-1}\in C\).
+Thus \(C\) is a field. If \(B\) were finite over \(C\), the finitely
+many homogeneous components, each finite as a right \(B\)-module,
+would make \(U\) finite dimensional as a right \(C\)-space. The
+injection given by left multiplication by any nonzero element would
+be surjective. This contradicts the nonunit just exhibited.
 
 Finally, a nonnegative filtration with associated graded domain has
 additive degrees on nonzero products. Every unit has degree zero.
