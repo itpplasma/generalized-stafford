@@ -158,12 +158,24 @@ The denominator is a unit in \(T_L\), so \(ts\ne0\) when \(t\ne0\).
 Apply (3) to \(N=W/dW\), offset \(fs\) and tail \(ts\), then absorb
 \(s\) into the right cofactor to obtain (5).
 
-In particular, on each fixed finite-dimensional rational input space
-with divisors in \(A_1(\mathbb Q)\), both cofactors and a multiplier
-can be chosen in one finite-dimensional space for all admissible
-triples there, by [function-field specialization](lane-W46-P-parametrized-inputs.md).
-Any witness-escape example in \(T\) must include a divisor outside
-this Weyl algebra or must use another family of rings.
+Take \(f=gd\) and \(t=ad\), where \(d,a\ne0\) and \(g\) is arbitrary.
+The operator ring is a domain by its polynomial associated graded ring.
+Thus (5) gives \(H,U,V\) satisfying
+\[
+                        1=dU+(g+Ha)dV.                                   \tag{6}
+\]
+On fixed finite-dimensional rational input spaces for \(d,a,g\), with
+the space for \(d\) contained in \(A_1(\mathbb Q)\), one finite-dimensional
+space contains witnesses \(H,U,V\) for every such triple, by
+[function-field specialization](lane-W46-P-parametrized-inputs.md).
+Witness escape in \(T\) therefore requires divisors outside this Weyl algebra.
+
+In a tensor product the factor divisors need not have nonzero right
+multiples in common with all principal right ideals. If \(bB\ne B\)
+then \((1\otimes b)A=W\otimes bB\) meets \(W\otimes1\) only in zero:
+a \(k\)-linear functional on \(B\) killing \(bB\) and taking 1 to 1
+detects every nonzero \(w\otimes1\). This occurs even for
+\(B=A_1(k)\) in characteristic zero with \(b\) a position generator.
 
 **Artinian boundary of (3).** For \(W=N=k\), \(B=M_2(k)\) and the
 matrix unit \(t=E_{12}\), the tail generates the unit two-sided ideal.
