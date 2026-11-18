@@ -5658,7 +5658,7 @@ tasks:
     rung: G3
     mode: FALSIFY
     role: falsifier
-    status: ready
+    status: running
     packet: docs/lane-W64-S-sibling-mechanisms.md#5-open-points
     inputs: [lane-W64-S-sibling-mechanisms.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-S-F-*.md]
