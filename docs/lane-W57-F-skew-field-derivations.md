@@ -81,4 +81,4 @@ to an absolute double derivation with a slice in \(Q\) over \(k\).
 The proposition excludes this: the reversed product
 \(a\otimes b\mapsto ba\) kills every inner value at an element and
 sends \(1\otimes1\) to \(1\). Nevertheless \(R\) satisfies the
-affine identity by the [opposite-localization proof](lane-W45-F-fractional-inputs.md).
+affine identity by the [opposite-localization proof, (6)–(7)](lane-W45-G-generalized-weyl.md).
