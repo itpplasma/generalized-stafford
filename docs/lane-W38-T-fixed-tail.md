@@ -89,8 +89,17 @@ at \(t=ad,\ f=Bd\), and specialize the unrestricted identity at
 list of prescribed rank-one elements therefore has a common regular
 anchor at which they all fail: take a common regular right multiple
 of their individual bad anchors. In a domain take \(z=1\). A bad
-anchor for (1) then fails at every nonzero tail at zero offset, since
-\(Ha\) is an allowed left multiplier of \(v\).
+anchor for (1) then fails for **every** nonzero \(a\) and every offset
+\(B\) in the original identity, since \(B+Ha\) is an allowed left
+multiplier of \(v\).
+
+When \(n>1\) one may prescribe a square-zero rank-one \(z\). In the
+lattices used in (3), fix a nonzero \(l\in L\). Its column kernel
+contains a nonzero \(y\). Express \(y\) as a finite right \(D\)-linear
+combination of columns in \(P\). Clearing the coefficients on the right
+in \(Z(R)+\ell Ru\) gives a nonzero column \(p\in P\) in that kernel,
+since \(P\) is a right module over this ring. The integral outer product
+\(z=pl\) has rank one and \(z^2=p(lp)l=0\).
 
 **Transfer along a finite extension.** Let \(S\subseteq R\) be a
 unital semiprime right Goldie subring, with classical quotient
