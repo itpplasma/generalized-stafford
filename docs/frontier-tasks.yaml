@@ -3605,3 +3605,63 @@ tasks:
     mechanism: Connect the three sibling results to uniform generation and test both generic-divisor orders against unbounded-complexity witnesses.
     accept: Audited proofs at the stated scopes, independent controls, and coherent research records.
     outcome: The remaining alternatives include a bounded input slice with escaping witnesses or an eligible subdomain containing the bad divisor and surviving both obstructions.
+  - id: W47-J
+    lane: W47-J
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W47-J-coefficient-jets.md
+    inputs: [lane-W46-P-parametrized-inputs.md, lane-W25-T-differential-jets.md]
+    allowed_files: [docs/lane-W47-J-coefficient-jets.md, research/lane_W47_check.py]
+    mechanism: Localize at a surviving coefficient prime and measure the rise in its killing exponent along a transverse derivative.
+    accept: Exact derivative-power criterion, uniform specialization test, and a sharp modular control.
+    outcome: PR-98 and FA-35. The coefficient criterion holds without Noetherianity and all multiplier choices are counted in the modular example.
+  - id: W47-J-R
+    lane: W47-J
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W47-J-coefficient-jets.md
+    inputs: [lane-W46-P-parametrized-inputs.md]
+    allowed_files: []
+    mechanism: Audit completion in one principal ideal, right actions, field extensions, both bounds on translate counts and the scope of the counterexample.
+    accept: Independent proof and reader audit with signed Ore calculations.
+    outcome: PASS at 3cf5cc5. Mixed nilpotent coefficient and modular three-translate certificates verified.
+  - id: W47-G
+    lane: W47-G
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W47-G-global-vector-fields.md
+    inputs: [lane-W47-J-coefficient-jets.md]
+    allowed_files: [docs/lane-W47-G-global-vector-fields.md, research/lane_W47_check.py]
+    mechanism: Interpolate along truncated arcs to bound contact, then realize the arcs by fields and Hamiltonians.
+    accept: One power for arbitrarily long finite lists, with dimension and multiplicity explicit.
+    outcome: PR-99. The exponent nM works. Every Hamiltonian fails on the displayed Poisson degeneracy divisor.
+  - id: W47-G-R
+    lane: W47-G
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W47-G-global-vector-fields.md
+    inputs: [lane-W47-J-coefficient-jets.md]
+    allowed_files: []
+    mechanism: Audit the contact codimension, jet realization for nonconstant forms, incidence descent and the ordered substitution.
+    accept: Independent proof and reader audit with a nonconstant symplectic form.
+    outcome: PASS at 69dfe18 with the degeneracy example and reader edits at c4ae5e5.
+  - id: W47-I
+    lane: W47-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W47-J-coefficient-jets.md, lane-W47-G-global-vector-fields.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Connect the coefficient and function-field criteria and locate the modular and Poisson failures.
+    accept: Verified positive and negative hypotheses and privately validated records.
+    outcome: Universal G3 remains open. The Nagata witness-escape test now requires some positive-order input among the anchor and prescribed tail.
