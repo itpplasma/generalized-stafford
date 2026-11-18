@@ -127,6 +127,9 @@ find a common nonzero right multiple of \(av,bv\) in \(R\); its
 cofactors after \(a,b\) belong to \(vR\). Its quotient is \(Q(R)\):
 for any \(r\in R\), a common nonzero right multiple of \(v,rv\)
 when \(r\ne0\) gives \(r(vc)\in vR\) with \(vc\in T_v\setminus0\).
+For every nonzero \(b\in T_v\) the product
+\((vR)b(vR)=vR(bv)R=vR\) by simplicity; hence \(vR\) is the unique
+nonzero proper two-sided ideal and the quotient is \(k\).
 The full element \(v\) gives the same projective dual basis and
 endomorphism ring computation. Equation (4) makes \(R/vR\) a
 noncyclic torsion \(T_v\)-module satisfying \((R/vR)J_v=R/vR\),
