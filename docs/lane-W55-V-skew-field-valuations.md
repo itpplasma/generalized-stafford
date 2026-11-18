@@ -14,10 +14,9 @@ of \(L\) induced by conjugation by \(\pi\). Write
 for every \(a\in L\) transcendental over \(k\) the field \(L\) is
 finite over \(k(a)\).
 
-*Proof.* Right multiplication by a lift of \(a\) carries all but a
-bounded number of polynomial coefficients back into the same degree
-range. Taking leading coefficients gives the same bound in the
-residue field.
+*Proof.* Right multiplication by a lift of \(a\) preserves the degree bound
+on a subspace of bounded codimension. The same bound on residues
+controls growth under multiplication by \(a\).
 
 Choose \(u\in D\) of value zero with residue \(a\). Write
 \(u=A^{-1}B\) as a left fraction of skew polynomials, and let \(q\)
@@ -98,8 +97,40 @@ the values of distinct terms in a skew polynomial are distinct.
 Every value on \(D^\times\) is a multiple of \(v(w)\), so
 \(v(w)=\pm1\). The image of \(E\) is stable under both \(\sigma\)
 and its inverse by conjugating with \(w^{\pm1}\). To obtain any
-residue, write a lift as a left fraction of polynomials with the
+nonzero residue, write a lift as a left fraction of polynomials with the
 same value. Their terms of least value have the same exponent \(i\)
 of \(w\). The residue is therefore the image under \(\sigma^{-i v(w)}\)
 of a ratio of coefficients from \(E\). This proves surjectivity
 and the compatibility in (3).
+
+**Finite base fields and the dimension bound.** If \(k\) is finite,
+the corollary only requires \(L\ne k\) and \(L^{\sigma^m}=k\)
+for every nonzero \(m\). Any element of \(L\) algebraic over \(k\)
+has finite orbit, so there is a transcendental \(a\). A nontrivial
+restriction to \(E\) would again give \(\overline E=k\) and
+\(r=[L:k(a)]<\infty\). For every \(b=\sigma^j(a)\) we also have
+\([L:k(b)]=r\). The irreducible polynomial relation \(P(a,b)=0\)
+over \(k\) has degree at most \(r\) in each variable: by Gauss's
+lemma these degrees are \([k(a,b):k(b)]\) and \([k(a,b):k(a)]\).
+Over the finite field there are only finitely many nonzero polynomials
+of these bidegrees. None becomes identically zero on substituting
+\(X=a\), so they allow only finitely many values of \(b\). This
+contradicts the infinite orbit of \(a\).
+
+Over \(k=\mathbb Q\) transcendence degree one can occur with
+\(v(E^\times)\ne0\) even when every nonzero power of \(\sigma\)
+has fixed field \(k\). Take \(L=k(b)\) for an indeterminate \(b\),
+\(\sigma(b)=2b\), and the valuation at \(z=0\) of
+\(D=L(z;\sigma)\). A rational function fixed by a nonzero power
+of this scaling has no zero or pole outside zero and infinity,
+so is a monomial, and invariance makes it constant. For any
+\(m\ge1\) put \(t=bz^m\). Then \(ztz^{-1}=2t\) and
+\[
+                  D=k(t)(z;\ t\mapsto2t),\qquad v(t)=m.                \tag{4}
+\]
+Indeed \(t^i z^j=2^{mi(i-1)/2} b^i z^{mi+j}\) for \(i\ge0\).
+For fixed \(mi+j\) the distinct powers of \(b\) are independent,
+giving the skew polynomial presentation after clearing coefficient
+denominators. Since \(b=t z^{-m}\), its division closure is all of
+\(D\). The restricted value group is \(m\mathbb Z\) and its residue
+field is \(k\).
