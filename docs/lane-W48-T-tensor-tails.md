@@ -170,8 +170,8 @@ space contains witnesses \(H,U,V\) for every such triple, by
 [function-field specialization](lane-W46-P-parametrized-inputs.md).
 Witness escape in \(T\) therefore requires divisors outside this Weyl algebra.
 
-In a tensor product the factor divisors need not have nonzero right
-multiples in common with all principal right ideals. If \(bB\ne B\)
+A nonzero principal right ideal of \(A\) need not contain a nonzero
+element of \(W\otimes1\). If \(bB\ne B\)
 then \((1\otimes b)A=W\otimes bB\) meets \(W\otimes1\) only in zero:
 a \(k\)-linear functional on \(B\) killing \(bB\) and taking 1 to 1
 detects every nonzero \(w\otimes1\). This occurs even for
