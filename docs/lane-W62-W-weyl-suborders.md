@@ -10,8 +10,10 @@ for some nonzero \(p,q\in D\),
 \]
 Then \(S=\mathbb Q\). In particular \(W\) contains no right-cofinal
 subring of this kind: even the nonzero right ideal \(xW\) misses
-\(\mathbb Q^\times\). Stafford's prescribed identity holds in \(W\).
-[Weyl result](https://github.com/itpplasma/stafford38-formal)
+\(\mathbb Q^\times\). The Stafford38 identity \(1=dU+XdV\) in \(W\) gives
+the full prescribed identity by the domain case of the fixed-tail theorem.
+[Weyl result](https://github.com/itpplasma/stafford38-formal) ·
+[Fixed-tail theorem](lane-W38-T-fixed-tail.md)
 
 *Proof.* Use the degree bound in (1) twice. It makes every unit of
 \(S\) scalar and every nonidentity action on a coefficient curve a
