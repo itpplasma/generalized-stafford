@@ -1,7 +1,7 @@
 # Generalized Stafford: live plan
 
 Updated: 18 November 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
-Baseline: `d2dded035ce3428d7b974c0b416d253bc74fa81b`. Private research; work on `main`.
+Baseline: `04a2968887d5efc3e262a1ffc283a94a24b7ee91`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
 wired as described in [AGENTS.md](AGENTS.md).
@@ -91,6 +91,8 @@ The [plan before the double-derivation theorem](PLAN.history-through-2026-11-18-
 The [plan before the singular-tail theorem](PLAN.history-through-2026-11-18-goldie-double-derivation.md) records the right Ore domain result.
 
 The [plan before the translated centralizer test](PLAN.history-through-2026-11-18-centralizer-translates.md) records the right Goldie double-derivation theorem.
+
+The [plan before rational double derivations](PLAN.history-through-2026-11-18-rational-derivations.md) records the translated centralizer obstruction.
 
 ## 1. Goal ladder
 
@@ -194,6 +196,7 @@ novelty or priority is claimed.
 | First-order Weyl divisors with arbitrary leading power | In the same Weyl extension, let P−F be first-order in P. Suppose F has b-order m≥1, leading coefficient v cⁿp(w) for n≥0, v a unit and p a nonzero scalar polynomial, and lower coefficients of bˡ divisible by cˡ. Every offset and nonzero tail works. The proof bounds polynomial degree by distance from the highest transverse coefficient (PR-105). Dropping one lower-coefficient divisibility permits unbounded degree at the very top of one fixed divisor (DI-67). | [Theorem (1)–(2) and example (9)–(11)](docs/lane-W51-J-triangular-weyl-divisors.md) |
 | Vanishing at an ordinary point | In every differential quotient of a polynomial system of rank h and matrix degree L, a nonzero polynomial lift of degree G has order at most h−1+hG+Lh(h−1)/2. This gives the affine identity for first-order divisors (2) at bounded transverse degree, including the second-order family (6) beyond triangular lower coefficients. A fixed neighbouring divisor admits every positive transverse degree (PR-106, DI-68). | [Multiplicity estimate and divisors](docs/lane-W52-V-ordinary-point-bound.md) |
 | Right Goldie algebras with a double derivation | Over any central field, a double derivation taking one value 1⊗1 implies that the algebra is a localization of a univariate polynomial ring or is noncommutative simple with simultaneous affine generation for all nonzero tails, including zero divisors (PR-107, PR-108). A fresh indeterminate supplies the multiplier in Cohn’s rational-hull domains. The first Weyl algebra lacks a double slice over its base field (DI-69). Ordinary derivations with slices coexist with three-term divisors (DI-70). | [Goldie theorem](docs/lane-W54-G-goldie-double-derivation.md) · [Cohn and Weyl](docs/lane-W53-D-double-derivation.md) · [Ordinary slices](docs/lane-W54-F-ordinary-slices.md) |
+| Rational double derivations | For a simple right Goldie algebra, a nonzero regular diagonal polynomial value of an integral double derivation suffices (PR-109). For a simple right Noetherian algebra finitely generated over a central field, a double derivation of the classical fraction ring sending an integral coordinate x to 1⊗1 suffices when all nonzero polynomials in x are regular (PR-110). A reducible irreducible-polynomial value forces a factor in the diagonal ideal, and the Weyl division ring has no rational slice over any central field (DI-71). | [Goldie proof](docs/lane-W56-D-polynomial-denominators.md) · [Noetherian proof](docs/lane-W56-N-noetherian-denominators.md) · [Sharp examples](docs/lane-W56-F-reducible-fibres.md) |
 | Prescribed rank-one element | In every nonzero simple right Goldie ring, fix any rank-one \(z\in R\). Testing \(1=vU+XzvV\) on any set of regular anchors meeting every regular principal right ideal is equivalent to G3. Every finite list then admits a common multiplier and second cofactors of rank at most one. If the Goldie rank exceeds one, \(z\) can be square-zero (EQ-16). | [Fixed-tail transfer](docs/lane-W38-T-fixed-tail.md) |
 | Finite extensions | Let \(R\) be finite as a right module over a unital simple right Noetherian subring \(S\), with its regular elements regular in \(R\). Cyclicity of finite torsion modules ascends. If \(S\) satisfies G3 and has Goldie rank \(m\), an \(S\)-invariant left space of rows of dimension \(j>0\) gives G3 at all tails of rank at least \(j/m\). An invariant row line needs only the regular-tail identity in \(S\) (PR-87). | [Finite-extension theorem](docs/lane-W39-E-finite-extensions.md) |
 | Singular tails in crossed products | Allow twists in a normalized finite-dimensional coefficient algebra \(K\). Tails of rank at least the least nonzero rank in \(\bigoplus_g u_gK\) admit simultaneous certificates over any scalar field. In the matrix ring of DI-59 one can take \(K=M_2(k)\), which contains rank-one elements (PR-86). | [Constant separation](docs/lane-W38-S-singular-constant-tails.md) |
@@ -270,6 +273,8 @@ A bad anchor stays bad at every regular right multiple. In a domain one
 may take \(z=1\), and a bad anchor then fails for every original offset
 and every nonzero tail. [Fixed-tail theorem](docs/lane-W38-T-fixed-tail.md)
 For a simple right Goldie algebra with a double derivation sending one element to 1⊗1, differentiation twice gives a simultaneous certificate even at a square-zero tail. The simple three-term Ore counterexample has arbitrarily many ordinary commuting slices over its centre. A noncommutative right Goldie algebra with a double slice can never give such a counterexample. [Goldie theorem](docs/lane-W54-G-goldie-double-derivation.md) · [Ordinary slices](docs/lane-W54-F-ordinary-slices.md)
+
+For simple right Noetherian orders the field-of-fractions criterion also works with noncentral denominators. If the algebra is finitely generated over its central field, a counterexample must lack a quotient-ring double derivation taking an integral polynomially regular coordinate to 1⊗1. Without finite generation, it must lack every such derivation whose tensor factors lie in fixed finite one-sided modules. The Weyl division ring shows that looking for this derivation alone cannot settle the universal claim. [Right Noetherian proof](docs/lane-W56-N-noetherian-denominators.md) · [Weyl obstruction](docs/lane-W56-F-reducible-fibres.md)
 
 An element of quotient-matrix rank \(r\) requiring more than
 \(\lfloor n/r\rfloor+1\) two-sided multiples to obtain \(1\) refutes G3,

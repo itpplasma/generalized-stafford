@@ -1104,3 +1104,27 @@ nodes:
     source: lane-W55-C-mixed-shift-centralizer.md
     location: Equations (1)–(6) and the simple Noetherian order
     depends_on: [skew-residue-coefficient-rigidity]
+  - id: polynomial-diagonal-generation
+    kind: proved-positive
+    statement: A simple right Goldie algebra admitting a double derivation with a regular diagonal polynomial value has a common multiplier for every finite list.
+    source: lane-W56-D-polynomial-denominators.md
+    location: Equations (1)–(10)
+    depends_on: [goldie-double-derivation-generation]
+  - id: rational-derivation-noetherian-generation
+    kind: proved-positive
+    statement: A rational double slice at an integral polynomially regular coordinate gives simultaneous affine generation for finite type simple right Noetherian algebras and more generally under the two finite module bounds.
+    source: lane-W56-N-noetherian-denominators.md
+    location: Equations (1)–(7)
+    depends_on: [goldie-double-derivation-generation]
+  - id: reducible-fibre-diagonal-obstruction
+    kind: proved-method-obstruction
+    statement: Nonunit factors of irreducible polynomial values impose divisibility on the diagonal ideal. A nonunit denominator is attained at a fixed coordinate of a simple principal ideal domain.
+    source: lane-W56-F-reducible-fibres.md
+    location: Equations (1)–(4)
+    depends_on: [polynomial-diagonal-generation]
+  - id: weyl-division-slice-obstruction
+    kind: proved-method-obstruction
+    statement: The first Weyl division ring in characteristic zero has no rational double slice over any central field.
+    source: lane-W56-F-reducible-fibres.md
+    location: Central fields and the Weyl division ring
+    depends_on: []

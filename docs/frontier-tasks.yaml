@@ -4073,3 +4073,87 @@ tasks:
     mechanism: Distinguish the new two-stage exclusion from the older tests using one common positive example.
     accept: Run the state and exact algebra checks and archive the plan.
     outcome: Mixed divisors with a single shift cannot realize either three-term candidate. General subdomains remain open.
+  - id: W56-D
+    lane: W56-D
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W56-D-polynomial-denominators.md
+    inputs: [lane-W53-D-double-derivation.md, lane-W54-G-goldie-double-derivation.md]
+    allowed_files: [docs/lane-W56-D-polynomial-denominators.md]
+    mechanism: Recover a finite simple quotient after cancelling common factors of pole and annihilator.
+    accept: Handle polynomial torsion of every multiplicity and nonzero singular tails.
+    outcome: PR-109 proves simultaneous generation for simple right Goldie algebras with regular diagonal value.
+  - id: W56-D-R
+    lane: W56-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W56-D-polynomial-denominators.md
+    inputs: []
+    allowed_files: []
+    mechanism: Audit one-sided regularity, cancellation, cyclic coefficients and singular-tail extraction.
+    accept: Check all signs, repeated factors and the equivalent rational condition.
+    outcome: PASS at f76f639, reader edits verified at 2be4814.
+  - id: W56-F
+    lane: W56-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W56-F-reducible-fibres.md
+    inputs: [lane-W56-D-polynomial-denominators.md, lane-W53-D-double-derivation.md]
+    allowed_files: [docs/lane-W56-F-reducible-fibres.md]
+    mechanism: Project the derivative of a factorization through both proper one-sided ideals and analyze rationally dependent coordinates.
+    accept: Give a sharp example at one eligible coordinate and test all central fields in the Weyl division ring.
+    outcome: DI-71 gives the exact ideal (X) in a simple principal ideal domain and a rational Weyl obstruction.
+  - id: W56-F-R
+    lane: W56-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W56-F-reducible-fibres.md
+    inputs: [lane-W56-D-polynomial-denominators.md]
+    allowed_files: []
+    mechanism: Audit inseparable division, the Cohn construction and the central-field dimension argument.
+    accept: Check the primary source and verify reversed balancing, signs and variable changes.
+    outcome: PASS for the factorization and Cohn results at 2be4814 and for the central-field analysis at 1e2a6b9 and its sharpening at 693281c.
+  - id: W56-N
+    lane: W56-N
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W56-N-noetherian-denominators.md
+    inputs: [lane-W56-D-polynomial-denominators.md, lane-W54-G-goldie-double-derivation.md]
+    allowed_files: [docs/lane-W56-N-noetherian-denominators.md, research/lane_W56_check.py]
+    mechanism: Use Noetherian intersections with a rational line and separate full Laurent series by descending degree intervals.
+    accept: Remove integral derivative assumptions for finite type algebras and use only right denominators.
+    outcome: PR-110 proves the rational quotient ring criterion with a common multiplier for singular tails.
+  - id: W56-N-R
+    lane: W56-N
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W56-N-noetherian-denominators.md
+    inputs: [lane-W56-D-polynomial-denominators.md]
+    allowed_files: []
+    mechanism: Audit the rational intersections, arbitrary denominator, unit saturation and infinite lower Laurent tails.
+    accept: Verify shifted coefficients and noncommuting denominator order independently.
+    outcome: PASS at 2a8160b.
+  - id: W56-I
+    lane: W56-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W56-N-noetherian-denominators.md, lane-W56-D-polynomial-denominators.md, lane-W56-F-reducible-fibres.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Compare the two uses of the ascending chain condition with the fixed-coordinate and Weyl obstructions.
+    accept: Run exact checks and the frontier checker and preserve the previous plan.
+    outcome: The rational criterion closes this class. General rank-one integral recovery remains open.
