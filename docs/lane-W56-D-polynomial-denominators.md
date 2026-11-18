@@ -147,7 +147,7 @@ generation with \(d\). This proves (2).
 
 **A necessary condition for a counterexample.** Fix \(x\) at which all
 nonzero polynomials are regular. The diagonal values \(P(X,X)\) of all
-integral double derivations taking a polynomial value as in (1) form
+integral double derivations satisfying \(\delta x=P(x\otimes1,1\otimes x)\), including the zero derivation, form
 an ideal of \(k[X]\). Add derivations for sums and multiply on the
 right in the first tensor factor by \(a(x)\) for multiplication by
 \(a(X)\). Hence failure of (2) forces this ideal to vanish for *every*
@@ -163,6 +163,6 @@ imply (2) even for a simple two-sided Ore domain. In the
 [three-term example](lane-W54-F-ordinary-slices.md) take the
 transcendental coordinate \(x=y_1+I\) over its centre. The inner
 derivation \(a\mapsto a\otimes1-1\otimes a\) has nonzero polynomial
-value \(X-Y\) there, whereas the regular divisor \(d\) of width three
-violates (2) at \(f=0,\ t=d\). This example has an infinite ascending
+value \(X-Y\) there, whereas expressing \(1\) as a sum of terms \(u d v\) at its regular
+divisor \(d\) requires at least three terms. Hence this divisor violates (2) at \(f=0,\ t=d\). This example has an infinite ascending
 chain of right ideals.
