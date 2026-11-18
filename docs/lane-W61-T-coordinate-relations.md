@@ -15,10 +15,11 @@ basis follows from its equivalence to finite rank.
 
 For \(r\ge2\) the generic rank at a principal ideal \(dR\), \(d\ne0\),
 is zero when \(d\) is homogeneous and countably infinite otherwise.
-Thus the [finite-rank generation theorem](lane-W61-S-strong-coefficient-divisors.md)
-covers mixed critical quotients with independent relations, but cannot
-settle a mixed principal divisor in a domain by applying its rank
-hypothesis directly to \(R/dR\). Other methods do settle such divisors
+For simple \(R\) and normal finite-dimensional \(C\), the
+[finite-rank generation theorem](lane-W61-S-strong-coefficient-divisors.md)
+therefore applies to critical quotients with independent relations. A
+mixed principal quotient \(R/dR\) in lattice rank at least two always
+exceeds that rank bound. Other methods do settle such divisors
 in the [surface theorem](lane-W59-S-two-shifts-over-surfaces.md).
 
 *Proof.* Invert the nonzero coefficients. As in the
