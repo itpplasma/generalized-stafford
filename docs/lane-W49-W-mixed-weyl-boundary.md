@@ -196,3 +196,53 @@ For an extra independent parameter \(t_0\), (6) need no longer be a
 field. For example, if \(j\in F\setminus\{i\}\), substitution
 \(t_0=z_j\) kills \(z_j-t_0\) and preserves all denominators in
 \(\mathbb Q(z_F)\otimes_{\mathbb Q(s)}\mathbb Q(s,t_0)\).
+
+**Arbitrary lower coefficients at a power of the transverse divisor.**
+In (1) let
+\[
+           d= v c^nY^m+\sum_{l<m} a_lY^l,
+       \qquad v\in D^\times,\quad n,m\ge0,\quad a_l\in U.             \tag{11}
+\]
+Then (3) holds in \(R\) and in \(T_L\). The lower coefficients have
+unrestricted Weyl order and unrestricted orders of vanishing at \(c\).
+Both (2) and (11) also hold over every algebraic extension of
+\(\mathbb Q(s)\), since any given finite list of input coefficients
+and the inverse of \(v\) descend to a finite extension.
+
+*Proof.* Multiply on the right by a large power of \(c\) and remove
+the common left power. This moves the finitely many zero integer
+residues of (4) out of the nonnegative range. Apply (4) to \(d\) in
+place of \(t\), writing \(b=\nu(d)\) and \(D(J)\) for its polynomial.
+Choose \(M\ge m\) so that \(M-b\ge0\) and \(D(j+M-b)\ne0\)
+for every \(j\ge0\). In the localization at \(c\) put
+\[
+                     d'=c^{b-M}dc^M.                                    \tag{12}
+\]
+In the expansion of \(a_lY^lc^M\), the coefficient at \(Y^{l-k}\)
+is \(\binom lk(M)_k a_l c^{M-k}\), for \(0\le k\le l\).
+Since the \(c\)-order of \(a_l\) is at least \(l-b\), after division
+by \(c^{M-b}\) the coefficient is divisible by \(c^{l-k}\).
+Thus \(d'\in R\) preserves the degree in the sense of (5) (it can
+lower it). Its leading \(Y\)-coefficient is \(vc^{n+b}\), a unit
+after inverting \(c\). Let \(D'_j\) denote its diagonal Weyl coefficient
+on degree \(j\). The identity \(c^{M-b}d'=dc^M\) gives
+\[
+                  (j+M-b)_{M-b}D'_j=(j+M)_M D(j+M-b).                  \tag{13}
+\]
+Indeed, act on the formal degree \(j+M-b\) vector in
+\((U/cU)\otimes_U R\) whose coefficient is 1 and take degree \(j\).
+Both integer factors are nonzero. Thus each \(D'_j\) is a nonzero
+Weyl operator, and their Weyl degrees are uniformly bounded by those
+of the finitely many normal coefficients of \(d'\).
+
+Apply (6)–(9) to \(d'\) with \(p=1\), using these \(D'_j\).
+The finite block chart still has finite dimension and inverting \(c\)
+makes the leading \(Y\)-coefficient a unit. For \(m=0\) the localized
+principal quotient is zero. Equations (7) and (9) give generation on
+the omitted divisor. Complementary denominators give (3) at \(d'\)
+in \(R\). The [transverse coefficient theorem](lane-W28-D-transverse-coefficients.md)
+gives (3) at \(c\), since \([Y,c]=1\) and \(U/cU\) is left Noetherian.
+The [product argument](lane-W49-E-mixed-euler-divisors.md) now gives
+(3) at \(c^{M-b}d'=dc^M\). Enlarging the first right ideal to \(dR\)
+proves (3) in \(R\), and original right denominator clearing gives it
+in \(T_L\).
