@@ -120,8 +120,8 @@ This proves (2). A commutative subfield normalized nontrivially by
 \(F=K'(z;\sigma)\) is the division ring of fractions of a skew
 Laurent ring over a commutative field \(K'\). Then \(L\) contains
 no noncentral element conjugate in \(F\) to \(b z^m\), \(b\in K'^\times\).
-This rules out every noncentral rational function of a homogeneous
-element as the distinguished \(d\), also after conjugation.
+This rules out every noncentral rational function over the centre
+of a homogeneous element as the distinguished \(d\), also after conjugation.
 
 Indeed the two tests transport under conjugation. For \(s=bz^m\),
 if \(\sigma^m\) acts nontrivially on \(K'\), then \(s\) normalizes
@@ -133,6 +133,64 @@ rational function over the centre of a homogeneous element, that
 element belongs to \(L\) and is noncentral. The argument uses only
 the fraction division ring and the distinguished element.
 
+**A coefficient test for mixed fractions.** In the same presentation
+\(F=K'(z;\sigma)\) with \(K'\) commutative, write
+\[
+             d=A B^{-1},\qquad A=\sum_i a_i z^i,\quad B=\sum_i b_i z^i
+                    \quad(a_i,b_i\in K').                              \tag{4}
+\]
+For **each** such presentation there is a common exponent \(i\) with
+\(a_i,b_i\ne0\) and \(a_i/b_i\) noncentral in \(F\). In particular a
+Laurent polynomial candidate must have a nonzero, noncentral constant
+coefficient. This test applies also to a presentation of any conjugate
+of \(d\), by composing the embedding with the inverse conjugation.
+
+To prove it, use the substitution \(d_n=\lambda_n\) and the valuation
+\(v(u)=1\) on \(D_n\). Its residue field is \(\mathbb F_{p^n}\), and
+\(v(K^\times)=n\mathbb Z\). The automorphism \(\sigma\) is nontrivial
+since \(F\) is noncommutative. Choose \(c\in K'\) with
+\(zcz^{-1}\ne c\). On a set of indices in the ultrafilter,
+\(E=K(c_n)\) is maximal, contains all the finitely many specified
+coefficients of \(A,B\), and is normalized nontrivially by the image
+\(w\) of \(z\). Indeed \(wc_nw^{-1}\) commutes with \(c_n\), has
+degree \(n\) over \(K\), and belongs to \(E\). Conjugation by \(w\)
+therefore induces an automorphism \(\gamma\) of order \(n\) on \(E\)
+with fixed field \(K\).
+
+First \(v(E^\times)=n\mathbb Z\). Otherwise take \(t\in E\) with
+\(n\nmid v(t)\). The powers \(1,t,\ldots,t^{n-1}\) form a \(K\)-basis
+by their distinct values modulo \(n\). In an element of value zero
+only its constant basis term can have value zero. Thus the residue
+of \(E\) is \(\mathbb F_p\). The residue of \(\gamma(t)/t\) lies in
+\(\mathbb F_p^\times\) and its \(n\)-th power is \(1\), by multiplying
+its \(n\) conjugates. Hence it is \(1\). All \(\gamma^j(t)\) have
+the same leading term as \(t\), so
+\(n^{-1}\sum_{j=0}^{n-1}\gamma^j(t)\in K\) has value \(v(t)\), a
+contradiction. With value group \(n\mathbb Z\), the residue of \(E\)
+cannot be just \(\mathbb F_p\): subtracting consecutive terms in
+\(\mathbb F_p x^j\) would express every element as a Laurent series
+in the complete field \(K\). Hence its residue is \(\mathbb F_{p^n}\).
+The automorphism \(\gamma\) acts nontrivially on the residue, since
+otherwise averaging an element with residue outside \(\mathbb F_p\)
+would give an element of \(K\) with that residue. Conjugation by \(w\)
+acts on residues by the \(v(w)\)-th power of Frobenius, by the leading
+term multiplication in \(D_n\). It follows that \(n\nmid v(w)\).
+
+For large \(n\) the values \(v(a_iw^i)\) are distinct modulo \(n\)
+within \(A\), and likewise within \(B\). Each sum has a unique least
+term. The equality \(A_n=\lambda_n B_n\), with \(v(\lambda_n)=0\),
+forces the two least exponents to agree modulo \(n\), hence to be the
+same exponent \(i\) in the fixed finite supports. The leading-term
+quotient is the residue of \(a_{i,n}/b_{i,n}\) and equals
+\(\lambda_n\notin\mathbb F_p\), since the matching powers of \(w\)
+cancel on the right. If all the ratios at common exponents were
+central in \(F\), their images would lie in \(K\) on a set of indices
+in the ultrafilter. Indeed they commute with \(c_n,w\), which
+generate \(D_n\) over \(K\): their algebra is a division subalgebra
+by finite dimension, of dimension divisible by \(n\) and dividing
+\(n^2\), and strictly contains \(E\). Every value-zero element of
+\(K\) has residue in \(\mathbb F_p\), giving the contradiction.
+
 **Infinite conjugation orbits at a nonunit.** In the four-unit domain
 of the construction below take \(e=z^{-1}\). Its right fraction
 division ring is \(F'=K'(z;\sigma)\), where \(K'\) is the fraction
@@ -143,7 +201,8 @@ division ring contains \(z\) and \(K'\). The element \(e\) is a
 nonunit since it has negative degree.
 [Four-unit domain, (1)–(5)](lane-W35-U-central-units.md)
 
-In \(F'\) the independence in (1) holds with \(e\) in place of \(d\).
+In \(F'\) the conjugates \(e^jye^{-j}\) of each \(y\notin C_{F'}(e)\)
+are linearly independent over \(C_{F'}(e)\) on both sides.
 Embed \(F'\) in the skew Laurent series field over \(K'\), with
 coefficients on the left. Every element commuting with \(e\) has
 all its coefficients in \(k\). For \(y\) outside its centralizer,
@@ -153,12 +212,12 @@ and let \(i\) be the least degree occurring among them. Reading
 degree \(i+\nu\), where \(\nu\) is the degree of this coefficient of
 \(y\), gives
 \[
-                     \sum_j a_j\sigma^{i-j}(h)\in k,                    \tag{4}
+                     \sum_j a_j\sigma^{i-j}(h)\in k,                    \tag{5}
 \]
 where the \(a_j\in k\) are not all zero. Contributions from
 higher coefficient degrees involve only earlier coefficients of
 \(y\), all in \(k\). For a right relation the same calculation
-has exponents \(-j\) in (4). A recurrence (4) puts all positive
+has exponents \(-j\) in (5). A recurrence (5) puts all positive
 shifts of \(h\) in the \(k\)-span of \(1\) and finitely many shifts.
 That span is a finite set, so \(h\) is periodic, contrary to the
 fixed-field property.
@@ -170,7 +229,7 @@ with \(s_{-1}^2X+s_0^2Y=1\). Both are invariant under sign changes.
 The degree-one elements \(U=s_0^2\sigma(X)z\) and \(H=s_0^2Yz\)
 satisfy
 \[
-                             eU+He=1.                                  \tag{5}
+                             eU+He=1.                                  \tag{6}
 \]
 Thus right Noetherianity, simplicity, scalar units and a nonunit do
 not by themselves force a finite relation in (1).
