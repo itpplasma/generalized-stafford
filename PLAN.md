@@ -50,6 +50,8 @@ The [plan before the rank-one reduction](PLAN.history-through-2026-11-18-rank-on
 The [plan before the three-term examples](PLAN.history-through-2026-11-18-amplified-fullness.md) records the one-element reduction and its generator consequence.
 The [plan before the Laurent theorem](PLAN.history-through-2026-11-18-laurent-generation.md) records the obstruction from simple Noetherian quotients.
 
+The [plan before the strong grading theorem](PLAN.history-through-2026-11-18-strong-grading.md) records the skew Laurent result and the reduction of finite lists.
+
 ## 1. Goal ladder
 
 All rings are nonzero, associative, unital, simple and right Noetherian unless
@@ -127,6 +129,8 @@ novelty or priority is claimed.
 
 | Area | Result | Evidence |
 | --- | --- | --- |
+| Strong integer gradings | Let \(R=\bigoplus R_i\) be simple right Noetherian, with \(R_iR_j=R_{i+j}\). G3, G2 and G1 hold if every essential right ideal of \(R_0\) contains a nonzero two-sided ideal, in particular if \(R_0\) is commutative. No homogeneous unit is required in \(R\). The finite-list rank and degree bounds hold (PR-84). | [Strong grading theorem](docs/lane-W35-Z-strong-grading.md) |
+| Finite centre and only scalar units | A simple right Noetherian domain has centre \(\mathbb F_5\), has only the four scalar units, and is not finitely generated over \(\mathbb F_5\). It satisfies G3. At one regular anchor every multiplier in the degree zero ring fails, while the note gives integral cofactors in every nonzero degree (FA-24). | [Construction and certificate (7)](docs/lane-W35-U-central-units.md) |
 | Simple skew Laurent rings | G3, G2 and G1 hold for \(C[z^{\pm1};\sigma]\) when \(C\) is semiprime right Noetherian and every essential right ideal of \(C\) contains a nonzero two-sided ideal. This includes every commutative Noetherian domain. For any finite list the common multiplier can have rank at most one and all its exponents beyond a prescribed bound on either chosen side (PR-83). | [Laurent theorem and faithful torsion example](docs/lane-W34-L-skew-laurent.md) |
 | Simultaneous inputs | For every ring in G3, a finite list reduces to a single zero-offset input with regular anchor and rank-one tail, except that finite rings are solved by inversion. Every solution of that one input gives a shared multiplier and individual second right cofactors of rank at most one (EQ-15). | [Common test and ordered formula (3)](docs/lane-W34-S-simultaneous-inputs.md) |
 | Three-term obstruction | In the polynomial ring over the rational Hamilton quaternions, \(1\) needs exactly three two-sided multiples of \(1+ui+vj+wk\). The ring is a two-sided Noetherian domain with a proper central ideal. In a positive-characteristic Ore domain all nonzero scalar polynomials in \(d\) generate the unit ideal, yet \(d\) still needs three terms (DI-57, FA-22). | [Quaternion identity (5)](docs/lane-W33-D-domain-fullness.md#a-polynomial-example-over-the-rational-quaternions) · [Ore domain](docs/lane-W33-P-polynomial-fullness.md) |
@@ -200,6 +204,13 @@ right Noetherian subdomain containing \(d\) would refute G3,
 and it would have to lack a finite presentation over the prime field.
 Along prime matrix sizes, every unit in such a subdomain is a scalar.
 [Limit and exact widths](docs/lane-W33-F-amplified-fullness.md) · [Subdomain criterion](docs/lane-W33-P-polynomial-fullness.md)
+
+The two restrictions on a candidate subdomain, central units and no
+finite presentation, occur together in a simple right Noetherian
+domain where G3 holds. In this example every unit is a prime-field
+scalar, and the successful multipliers at \(d=s_0^2,\ a=1,\ B=0\)
+must leave even the commutative degree zero ring.
+[Example and certificates](docs/lane-W35-U-central-units.md)
 
 Taking a simple right Noetherian quotient of this ultraproduct cannot
 give the counterexample. Every right Noetherian quotient of a

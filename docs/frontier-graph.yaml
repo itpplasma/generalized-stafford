@@ -675,3 +675,19 @@ nodes:
     depends_on: [goldie-ore, finite-list-rank-one-test]
     dependency_scope: The single-input construction is unconditional in this class. The finite-list test is only used for the simultaneous rank and support conclusion.
     not_a_dependency_of: unrestricted-S
+  - id: strongly-graded-generation
+    kind: supported-scope
+    statement: A simple right Noetherian strongly integer-graded ring satisfies G3, G2 and G1 if every essential right ideal of the degree zero ring contains a nonzero two-sided ideal. The finite-list rank bounds and arbitrary one-sided degree bounds hold.
+    source: lane-W35-Z-strong-grading.md
+    location: Theorem and equations (2)–(7)
+    depends_on: [goldie-ore, finite-list-rank-one-test]
+    dependency_scope: A unit in a positive degree is produced in the coefficient localization. All integral steps use finite opposite-component products.
+    not_a_dependency_of: unrestricted-S
+  - id: finite-centre-scalar-unit-domain
+    kind: supported-scope
+    statement: A simple right Noetherian domain of centre five has just four units, is not finitely generated over its prime field, and satisfies G3. At one anchor every division-subring multiplier fails and a homogeneous multiplier in each nonzero degree succeeds.
+    source: lane-W35-U-central-units.md
+    location: Equations (1)–(7)
+    depends_on: [strongly-graded-generation]
+    dependency_scope: Only the full affine identity uses the graded theorem. The centre, units, integral coefficients and failure at degree zero follow from the construction.
+    not_a_counterexample_to: unrestricted-S

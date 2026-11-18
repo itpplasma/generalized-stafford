@@ -2478,3 +2478,94 @@ tasks:
     allowed_files: []
     accept: Check disjoint singular tail images, the finite-division-ring exception, reconstruction and the first unsupported universal implication.
     outcome: PASS. Matrix calculations in the first Weyl algebra verify the ordered reconstruction. The three lines in a two-dimensional space over the field of two elements show why the common nonzero sandwich needs the finite exception.
+  - id: W35-Z-strong-grading
+    lane: W35-Z
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Replace an integral homogeneous shift by finite products in opposite components and construct a unit only over the classical coefficient quotient.
+    inputs: [lane-W34-L-skew-laurent.md, lane-W34-S-simultaneous-inputs.md]
+    allowed_files: [docs/lane-W35-Z-strong-grading.md, research/lane_W35_Z_check.py]
+    accept: Prove (1) with no integral homogeneous unit hypothesis, including singular tails, arbitrary offsets, both degree bounds and the common rank bound.
+    outcome: PR-84. Integral orbit sums, coefficient localization and descent across opposite components prove the theorem when essential coefficient ideals contain nonzero two-sided ideals.
+  - id: W35-Z-L
+    lane: W35-Z
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W35-Z-strong-grading.md
+    packet_id: P-S
+    mechanism: Audit the leading coefficient ascent, ideal orbits and descent at 6343a0e.
+    inputs: [lane-W35-Z-strong-grading.md]
+    allowed_files: []
+    accept: Check two-sided regularity, signs of the grading and both directions of the support assertion.
+    outcome: PASS. In a three-by-three grading with rectangular blocks, two explicit low corrections enlarged the coefficient ideal although no odd component contained a unit.
+  - id: W35-Z-R
+    lane: W35-Z
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W35-Z-strong-grading.md
+    packet_id: P-S
+    mechanism: Audit right Ore localization, existence of a homogeneous unit after localization and finite-length coordinate selection at 6343a0e.
+    inputs: [lane-W35-Z-strong-grading.md]
+    allowed_files: []
+    accept: Check integral right denominators, semilinear invariance, the semisimple multiplicities and singular tails.
+    outcome: PASS. An explicit asymmetric right denominator and a singular-tail identity in every odd degree were verified in a block matrix ring.
+  - id: W35-U-central-units
+    lane: W35-U
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Preserve prime elements and scalar units while making pairs coprime, then take independent sign invariants to obtain nonprincipal ideal products in every positive degree.
+    inputs: [lane-W33-P-polynomial-fullness.md, lane-W35-Z-strong-grading.md]
+    allowed_files: [docs/lane-W35-U-central-units.md, research/lane_W35_Z_check.py]
+    accept: Test both restrictions on a prospective width-three subdomain together, including all nonzero integral degrees and a nonunit at which every division-subring multiplier fails.
+    outcome: FA-24. A finite-centre simple right Noetherian domain with four units satisfies G3, has no finite generating set over the prime field, and has an ordered certificate in every nonzero degree at the specified anchor.
+  - id: W35-U-R
+    lane: W35-U
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W35-U-central-units.md
+    packet_id: P-S
+    mechanism: Audit the prime and unit preservation of (2), all simultaneous variable actions and non-finite generation at 3d9a511.
+    inputs: [lane-W35-U-central-units.md]
+    allowed_files: []
+    accept: Check reductions where one coefficient vanishes or both become associates, the shift field, finite sign orbits and the absence of a periodic transcendence variable.
+    outcome: PASS. The exceptional fibres and two simultaneous independent forcing equations were tested in characteristic five.
+  - id: W35-U-D
+    lane: W35-U
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W35-U-central-units.md
+    packet_id: P-S
+    mechanism: Audit the invariant Dedekind ring, centre, units and ordered ideal products at 3d9a511 and aab6ede.
+    inputs: [lane-W35-U-central-units.md, lane-W33-P-polynomial-fullness.md]
+    allowed_files: []
+    accept: Check the prime-orbit and discrete-valuation arguments without a finite-extension assumption and verify ambient centrality in every unital embedding.
+    outcome: PASS. The proof supplies exactly four prime-field units and the independent sign obstruction in all positive degrees. The different ring containing the width-three element is still missing.
+  - id: W35-U-C
+    lane: W35-U
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W35-U-central-units.md
+    packet_id: P-S
+    mechanism: Audit the integral cofactors in both degree directions at 24b747f.
+    inputs: [lane-W35-U-central-units.md]
+    allowed_files: []
+    accept: Verify the order of the right cofactor, its integral ideal membership, first-round invariance and both endpoint cases.
+    outcome: PASS. The right cofactor has coefficient in the inverse-shifted ideal and gives equation (7). Reversing the shift failed the independent symbolic checks.

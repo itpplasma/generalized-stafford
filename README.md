@@ -22,14 +22,21 @@ The object matters: Stafford (1978) proved **at most two generators for Weyl rig
 
 ## Main theorem packages
 
-**Simple skew Laurent rings.** Let \(C\) be a commutative Noetherian
-domain and \(\sigma\) an automorphism. If \(C[z^{\pm1};\sigma]\) is
-simple, the unrestricted affine identity holds there in every
-characteristic and Krull dimension. Every finitely generated
-Goldie-torsion module is cyclic and every right ideal has two
-generators or fewer. The theorem also covers noncommutative
-coefficients under the stated condition on essential right ideals.
-[Laurent theorem](docs/lane-W34-L-skew-laurent.md)
+**Strongly graded simple rings.** Let \(R=\bigoplus_{i\in\mathbb Z}R_i\)
+be simple right Noetherian, with \(R_iR_j=R_{i+j}\). If \(R_0\) is
+commutative, the affine identity holds in every characteristic and
+Krull dimension. Every finitely generated Goldie-torsion module is
+cyclic and every right ideal has at most two generators. The theorem
+also covers noncommutative \(R_0\) when every essential right ideal
+contains a nonzero two-sided ideal. Simple skew Laurent rings over
+commutative Noetherian domains are one case.
+[Strong grading theorem](docs/lane-W35-Z-strong-grading.md) · [Skew Laurent proof](docs/lane-W34-L-skew-laurent.md)
+
+There is a simple right Noetherian domain with centre \(\mathbb F_5\)
+and exactly four units where the full identity holds. At the displayed
+nonunit anchor every multiplier from a division subring fails. Explicit
+certificates work in each nonzero degree.
+[Construction and formulas (6)–(7)](docs/lane-W35-U-central-units.md)
 
 **One test for a finite list.** In any simple right Noetherian ring,
 a finite list of regular anchors, offsets and nonzero tails reduces to
