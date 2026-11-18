@@ -11,8 +11,8 @@ idempotent \(e\in M_n(S)\), let \(r\) be its rank over \(Q\).
 **Theorem.** Every division subring \(D\subseteq eM_n(S)e\) with
 identity \(e\) is a finite field and \([D:k]\) divides \(r\), with
 \(k\) acting by multiples of \(e\). Each divisor of \(r\) occurs in
-the standard corner \(M_r(S)\) by the regular representation of the
-corresponding finite field.
+the standard corner \(M_r(S)\) by taking \(r/m\) copies of the regular
+representation of the degree-\(m\) extension.
 
 *Proof.* A transcendental element of \(D\) would have all scalar
 resolvents. They put its powers in a fixed finite range of Laurent
@@ -78,7 +78,7 @@ independence of a \(k\)-basis of \(k'\) over \(L\) in each Laurent
 coefficient. The domain \(Q\otimes_k k'\) is finite dimensional over
 \(Q\), so nonzero elements are invertible. If \(k'\subseteq D\), its
 action on \(eQ^n\) commutes with the right \(Q\)-action and makes this
-space a right module over \(Q\otimes_k k'\). Its \(Q\)-dimension \(r\)
+space a right module over \(Q\otimes_k k'\) by \(v\cdot(q\otimes f)=fvq\). Its \(Q\)-dimension \(r\)
 is consequently a multiple of \(m\).
 
 In particular all elements of \(D\) satisfy \(a^{p^{r!}}=a\).

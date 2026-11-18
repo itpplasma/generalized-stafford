@@ -20,7 +20,7 @@ an intermediate ring
 \]
 Every intermediate ring in (2) is a left and right principal ideal
 domain with a derivation satisfying (1). For every \(A\) under (1),
-the unrestricted affine identity holds exactly when \(A\) is simple.
+the identity \(1=dU+(B+Ha)dV\) for all regular \(d\), arbitrary \(B\), and nonzero \(a\) holds exactly when \(A\) is simple.
 In that case one multiplier suffices for every finite list, including
 nonzero zero-divisor tails.
 
