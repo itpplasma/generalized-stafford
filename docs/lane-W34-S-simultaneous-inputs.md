@@ -19,7 +19,7 @@ gives solutions of all the prescribed equations, by the formula
 \[
         1=d_i(r_iU-e_iV)+\bigl(f_i+(Xc)t_i\bigr) w_iV .                \tag{3}
 \]
-The common multiplier \(Xc\) and all right cofactors \(w_iV\) have
+The common multiplier \(Xc\) and all second right cofactors \(w_iV\) have
 rank at most one. The construction of (1) is unconditional.
 
 The proof uses a common row and column to turn all nonzero tails,
@@ -72,7 +72,7 @@ This proves (1), and substitution gives (3). \(\square\)
 **Equivalence for every simple right Noetherian ring.** The unrestricted
 affine identity for \(R\) is equivalent to a single multiplier of rank
 at most one working for every member of any given finite list, with
-right cofactors also of rank at most one. To obtain (2) from the
+second right cofactors also of rank at most one. To obtain (2) from the
 unrestricted identity, take anchor \(d_*\), tail \(a_*\), and offset zero,
 and absorb the repeated \(d_*\) into \(V\). Conversely a one-element
 list with \(f=Bd\), \(t=ad\) gives the original identity. If \(D\)

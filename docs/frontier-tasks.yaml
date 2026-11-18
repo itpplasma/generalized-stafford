@@ -2413,3 +2413,68 @@ tasks:
     allowed_files: []
     accept: Verify telescoping, the side of the ascending chain, rank one across product factors, and lifting in mixed characteristic.
     outcome: PASS. The reverse order rh can fail in the inner inverse hr. Every primitive summand can be split off and the integral idempotent polynomial works in all characteristics.
+  - id: W34-L-skew-laurent
+    lane: W34-L
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Preserve finitely many leading coefficients and release a new one through a common right multiple, then clear denominators without changing the selected leading coefficients.
+    inputs: [lane-W30-F-trace-operators.md, lane-W31-D-division-coefficients.md]
+    allowed_files: [docs/lane-W34-L-skew-laurent.md, research/lane_W34_L_check.py]
+    accept: Recover an integral affine certificate without a centre or dimension bound and identify the exact use of coefficient annihilators.
+    outcome: PR-83 and DI-58. The theorem holds over every commutative Noetherian domain and under the stated essential-right-ideal condition in the semiprime case. A faithful torsion module defeats the final implication for arbitrary coefficients.
+  - id: W34-L-leading-review
+    lane: W34-L
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W34-L-skew-laurent.md
+    packet_id: P-S
+    mechanism: Audit leading ideals, integral descent and the Weyl control at ed47c70 and 893c2a9, then the single-input composition at f0526bf.
+    inputs: [lane-W34-L-skew-laurent.md, lane-W34-S-simultaneous-inputs.md]
+    allowed_files: []
+    accept: Check sidedness and rank in singular products, termination, the shift of the annihilator and both support bounds for the integral certificate.
+    outcome: PASS. Disjoint tails in a translated matrix coefficient ring gave common rank-one multipliers supported entirely below and entirely above zero. The skew Weyl representation detects the proper ideal.
+  - id: W34-L-localization-review
+    lane: W34-L
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W34-L-skew-laurent.md
+    packet_id: P-S
+    mechanism: Audit the half-ring head selection and the finite-length bound (4) at ed47c70.
+    inputs: [lane-W34-L-skew-laurent.md]
+    allowed_files: []
+    accept: Check right coefficient denominators, length in a semisimple coefficient quotient, endomorphism sidedness and the low-degree integral lift.
+    outcome: PASS. A regular two-by-two diagonal Laurent operator with singular extreme coefficients gave interval length three against upper bound six. Both factor orders were tested over quaternions.
+  - id: W34-S-simultaneous-inputs
+    lane: W34-S
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    packet_id: P-S
+    mechanism: Convert several singular tails to integral rank-one matrices with the same product and absorb the offsets into common right denominators.
+    inputs: [lane-W32-R-rank-one-domain.md, ideal-exchange-2026-10-31.md]
+    allowed_files: [docs/lane-W34-S-simultaneous-inputs.md, research/lane_W34_L_check.py]
+    accept: Exhibit a single test independent of its solution, preserve every product order, and separate the finite-division-ring case.
+    outcome: EQ-15. The common test gives a single rank-at-most-one multiplier and individual second right cofactors of rank at most one.
+  - id: W34-S-R
+    lane: W34-S
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W34-S-simultaneous-inputs.md
+    packet_id: P-S
+    mechanism: Test the row and column choices, the simultaneous reduction and the cofactor orders at beef8f0.
+    inputs: [lane-W34-S-simultaneous-inputs.md, lane-W32-R-rank-one-domain.md]
+    allowed_files: []
+    accept: Check disjoint singular tail images, the finite-division-ring exception, reconstruction and the first unsupported universal implication.
+    outcome: PASS. Matrix calculations in the first Weyl algebra verify the ordered reconstruction. The three lines in a two-dimensional space over the field of two elements show why the common nonzero sandwich needs the finite exception.

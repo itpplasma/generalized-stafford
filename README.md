@@ -22,6 +22,23 @@ The object matters: Stafford (1978) proved **at most two generators for Weyl rig
 
 ## Main theorem packages
 
+**Simple skew Laurent rings.** Let \(C\) be a commutative Noetherian
+domain and \(\sigma\) an automorphism. If \(C[z^{\pm1};\sigma]\) is
+simple, the unrestricted affine identity holds there in every
+characteristic and Krull dimension. Every finitely generated
+Goldie-torsion module is cyclic and every right ideal has two
+generators or fewer. The theorem also covers noncommutative
+coefficients under the stated condition on essential right ideals.
+[Laurent theorem](docs/lane-W34-L-skew-laurent.md)
+
+**One test for a finite list.** In any simple right Noetherian ring,
+a finite list of regular anchors, offsets and nonzero tails reduces to
+one regular anchor with zero offset and a rank-one tail when the
+classical quotient division coefficients are infinite. Any solution
+gives one common multiplier and second right cofactors of rank at most
+one. In finite rings the regular anchors are units.
+[Construction and reconstruction formula](docs/lane-W34-S-simultaneous-inputs.md)
+
 **A single-element test for the unrestricted identity.** Let \(R\) be any
 simple right Noetherian ring. In its classical quotient \(M_n(D)\), choose
 one rank-one element \(uv\in R\), with \(u\) a column and \(v\) a row.

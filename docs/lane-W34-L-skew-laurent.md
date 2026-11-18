@@ -204,8 +204,9 @@ On \(\mathbb Q[u]\) define the right action of the three generators by
 These operators satisfy the Weyl and skew commutation relations.
 The vector \(1\) is killed by both \(y\) and \(z-1\), so
 \(yR+(z-1)R\) is proper although it contains the regular coefficient
-\(y\) and the monic operator \(z-1\). This cyclic module is faithful over \(C\) by simplicity, and every polynomial is killed by
-a power of \(y\). At \(d=y,\ f=z-1,\ t=y\) a different multiplier
+\(y\) and the monic operator \(z-1\). This cyclic module is faithful
+over \(C\) by simplicity, and every polynomial is killed by a power of
+\(y\). At \(d=y,\ f=z-1,\ t=y\) a different multiplier
 does succeed: \(H=2xz\) gives
 \[
                     f+Ht=z-1+xyz=yxz-1.                               \tag{10}

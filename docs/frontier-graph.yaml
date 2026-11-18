@@ -659,3 +659,19 @@ nodes:
     depends_on: []
     additional_inputs: [Additive rank selection, module form of G3 for Proposition 2, Nagata quotient for Proposition 3]
     not_a_counterexample_to: unrestricted-S
+  - id: finite-list-rank-one-test
+    kind: written-equivalence
+    statement: Every finite list of regular anchors and nonzero tails reduces to a single zero-offset input with a rank-one tail over infinite quotient division coefficients. Its solution gives a common multiplier and second right cofactors of rank at most one. Finite rings are immediate.
+    source: lane-W34-S-simultaneous-inputs.md
+    location: Equations (1)–(3) and equivalence
+    depends_on: [rank-one-domain-transfer, goldie-ore]
+    dependency_scope: Only the row and column lattices and their right coefficient denominators are needed.
+    equivalent_to: unrestricted-S
+  - id: bounded-coefficient-laurent-generation
+    kind: supported-scope
+    statement: A simple skew Laurent ring over a semiprime right Noetherian coefficient ring in which every essential right ideal contains a nonzero two-sided ideal satisfies the full affine identity, torsion cyclicity and two-generated right ideals. One rank-at-most-one multiplier with support arbitrarily far on either chosen side serves a finite list.
+    source: lane-W34-L-skew-laurent.md
+    location: Theorem and equations (1)–(8)
+    depends_on: [goldie-ore, finite-list-rank-one-test]
+    dependency_scope: The single-input construction is unconditional in this class. The finite-list test is only used for the simultaneous rank and support conclusion.
+    not_a_dependency_of: unrestricted-S
