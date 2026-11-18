@@ -121,4 +121,5 @@ For a counterexample using the theorem, the inputs must stay in one
 finite-dimensional space and every possible choice of the three
 witnesses must escape a proposed bound at some input. Growth of
 cofactors for a preassigned multiplier alone leaves this criterion
-open.
+open. Over a finite centre the slice itself is finite, so individual
+solubility there already gives a common witness space.
