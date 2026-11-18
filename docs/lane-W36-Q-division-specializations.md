@@ -104,6 +104,48 @@ Noncentrality forces \(\sigma(b)\ne b\). In that case \(z\) conjugates
 \(d z d^{-1}=d(zdz^{-1})^{-1}z\), a left \(L\)-multiple of \(z\).
 The obstruction therefore applies even if \(T\) itself has no grading.
 
+**Infinite conjugation orbits at a nonunit.** In the four-unit domain
+of the construction below take \(e=z^{-1}\). Its right fraction
+division ring is \(F'=K'(z;\sigma)\), where \(K'\) is the fraction
+field of the commutative degree zero ring and
+\((K')^{\sigma^m}=k=\mathbb F_5\) for every \(m\ne0\). Indeed \(R\)
+contains \(z^{-1}\) and its degree zero ring. Thus its fraction
+division ring contains \(z\) and \(K'\). The element \(e\) is a
+nonunit since it has negative degree.
+[Four-unit domain, (1)–(5)](lane-W35-U-central-units.md)
+
+In \(F'\) the independence in (1) holds with \(e\) in place of \(d\).
+Embed \(F'\) in the skew Laurent series field over \(K'\), with
+coefficients on the left. Every element commuting with \(e\) has
+all its coefficients in \(k\). For \(y\) outside its centralizer,
+let \(h\) be its first coefficient outside \(k\). Suppose a finite
+left relation among \(e^jye^{-j}\) has nonzero coefficient series,
+and let \(i\) be the least degree occurring among them. Reading
+degree \(i+\nu\), where \(\nu\) is the degree of this coefficient of
+\(y\), gives
+\[
+                     \sum_j a_j\sigma^{i-j}(h)\in k,                    \tag{4}
+\]
+where the \(a_j\in k\) are not all zero. Contributions from
+higher coefficient degrees involve only earlier coefficients of
+\(y\), all in \(k\). For a right relation the same calculation
+has exponents \(-j\) in (4). A recurrence (4) puts all positive
+shifts of \(h\) in the \(k\)-span of \(1\) and finitely many shifts.
+That span is a finite set, so \(h\) is periodic, contrary to the
+fixed-field property.
+
+The other test fails here: \(s_0^2\) and \(e s_0^2e^{-1}=s_{-1}^2\)
+are distinct commuting coefficients. There is an explicit two-term
+identity at \(e\). In the first coefficient round choose \(X,Y\)
+with \(s_{-1}^2X+s_0^2Y=1\). Both are invariant under sign changes.
+The degree-one elements \(U=s_0^2\sigma(X)z\) and \(H=s_0^2Yz\)
+satisfy
+\[
+                             eU+He=1.                                  \tag{5}
+\]
+Thus right Noetherianity, simplicity, scalar units and a nonunit do
+not by themselves force a finite relation in (1).
+
 A simple right Noetherian domain containing the width-three element
 is still required for a counterexample to the unrestricted affine
 identity. The division-ring tests are necessary conditions on such
