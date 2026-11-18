@@ -135,6 +135,27 @@ gives the integral \(U,V\) in the stated order. \(\square\)
 
 ## A test for failure
 
+**One-element criterion.** For the fixed \(A\) in (1), the two
+statements of Theorem 1 are also equivalent to
+\[
+        \text{for every }0\ne s\in A\text{ there is }h\in A
+                      \text{ with } A=sA+hsA .                         \tag{9}
+\]
+This requires only the ordinary multiplication of nonzero elements
+in the domain \(A\), which may lack an identity.
+
+*Proof.* Equation (6) with \(\delta=s,\ \beta=0,\ \alpha=1_T\)
+gives (9). Conversely take \(0\ne\delta,\alpha\in T\) and a fixed
+\(0\ne b\in A\). Use (9) at the nonzero element
+\(s=\delta b\alpha\delta\in A\). Its two occurrences give
+\[
+                  sA\subset\delta T,\qquad
+               hsA=(h\delta b)\alpha\delta A
+                            \subset (h\delta b)\alpha\delta T .        \tag{10}
+\]
+This is precisely (2) with zero offset. Only that case is used to
+prove (7), which gives (8) for every offset in \(R\). \(\square\)
+
 **Corollary 2.** If the least nonzero ideal \(A\) needs more than
 two generators as a right ideal of \(T\), statement 1 fails for
 \(R\). More precisely, for every \(0\ne\delta\in A\), statement 1
@@ -144,18 +165,18 @@ If \(A\) is proper it cannot be principal: \(A=bT\) would give
 \(b\in A^2=bA\), forcing \(1\in A\) by cancellation.
 
 For \(R\) a domain and \(0\ne c\in R\), choose \(u=1,\ v=c\).
-Then \(A=cR\) and \(T=k+cR\). Its least number of right generators
+Then \(A=cR\) and \(T=k+cR\). The least number of generators of \(A\) as a right ideal of \(T\)
 equals the least number of terms in
 \[
-                         1=\sum_j r_j c s_j,\qquad r_j,s_j\in R .       \tag{9}
+                         1=\sum_j r_j c s_j,\qquad r_j,s_j\in R .       \tag{11}
 \]
 Indeed generators \(cr_j\) of \(A\) over \(T\) extend on the right
-by \(L=cR\), giving \(cR=\sum_j c r_j cR\). Cancel \(c\) to get (9).
-Conversely (9) yields \(cR=\sum_j c r_j cR=\sum_j(cr_j)A\).
+by \(L=cR\), giving \(cR=\sum_j c r_j cR\). Cancel \(c\) to get (11).
+Conversely (11) yields \(cR=\sum_j c r_j cR=\sum_j(cr_j)A\).
 Thus the test is necessary even in a domain. The reduction leaves
-(2) to be proved for each such \(T\). Simplicity of \(A\) gives
-the finite sums in (4) without giving the two prescribed summands
-in (2).
+(9) to be proved for each such \(A\). Simplicity gives the finite
+sums in (4) without giving the two prescribed summands in (9).
+[Fullness-length obstruction, §4](integral-marked-obstructions-2026-11-01.md)
 
 ## Right Noetherianity of the auxiliary domain
 
@@ -163,7 +184,7 @@ in (2).
 for every right \(R\)-submodule \(U\subset L\) the following space
 is finite-dimensional over \(k\):
 \[
-              \{a\in A:aL\subset U\}\big/UP .                          \tag{10}
+              \{a\in A:aL\subset U\}\big/UP .                          \tag{12}
 \]
 For \(R\) a domain with \(u=1,\ v=c\), this is equivalent to finite
 \(k\)-dimension of the kernel of right multiplication by \(c\) on
@@ -174,13 +195,13 @@ is a right \(R\)-submodule of \(L\). For fixed \(U\), write
 \(S_U=\{a\in A:aL\subset U\}\). The ideals with \(XL=U\) are exactly
 the intermediate \(k\)-spaces
 \[
-                               UP\ \subset X\ \subset S_U .            \tag{11}
+                               UP\ \subset X\ \subset S_U .            \tag{13}
 \]
 Indeed \(XA=(XL)P\subset X\), \((UP)L=U\), and \(S_U A\subset UP\).
 The last inclusion makes every intermediate space stable under \(T\).
 The cyclic \(R\)-module \(L\) is Noetherian. In an ascending chain
-of ideals \(X\) the submodules \(XL\) therefore stabilize, and (11)
-proves that \(A_T\) is Noetherian exactly under (10). The quotient
+of ideals \(X\) the submodules \(XL\) therefore stabilize, and (13)
+proves that \(A_T\) is Noetherian exactly under (12). The quotient
 \(T/A\) is zero or \(k\), which gives the criterion for \(T\).
 In the domain case \(P=R,\ L=cR,\ UP=U\) and \(aL\subset U\)
 means \(ac\in U\). Left multiplication by \(c\) identifies \(R_R\)
