@@ -146,3 +146,55 @@ In particular \(T\) cannot be generated over its centre by \(d\)
 and one further element, even without a finite-presentation assumption.
 The possibility of a simple right Noetherian subdomain outside these
 restrictions remains open.
+
+## Full orbit and scalar failure for every multiplier
+
+There is a two-sided Noetherian Ore domain contained in a simple
+two-sided Ore domain, with the same nonzero elements \(d,h\) in both,
+such that
+\[
+ \sum_{j=0}^{m}h^j dR=R\quad\text{for some finite }m,
+ \qquad dR+HdR\ne R\quad\text{for every }H\in R                         \tag{8}
+\]
+in each ring \(R\). Thus even allowing all multipliers in the ring
+does not in general extract the scalar identity from a full orbit.
+
+Use the [simple Ore domain and its finite stages, equations (3)–(7)](lane-W37-D-simple-ore-domain.md).
+Its coefficient field is \(K=\mathbb Q(s_1,s_2,\ldots)\). In the
+rational quaternion algebra choose units \(i,j\) with
+\(i^2=j^2=-1\) and \(ij=-ji\). With commuting central coefficient
+variables \(u,v,w\) at stage zero, set
+\[
+   d=1+ui+vj+wij,\qquad c=d(1-ui-vj-wij)=1+u^2+v^2+w^2.               \tag{9}
+\]
+Choose the finite stage \(R_a\) at which the construction processes
+the nonzero coefficient \(c\). The finite group \(G_a\) acts on the
+commutative coefficient domain \(C_a\), and its translates of \(c\)
+generate the unit ideal of \(C_a\) by equation (4) of the construction.
+
+The commuting units \(z_1,\ldots,z_a\in R_a\) implement the group
+generators and are algebraic over the central field \(K\). They
+generate a commutative finite-dimensional domain over \(K\), hence a
+field. There is an \(h\) with \(K[z_1,\ldots,z_a]=K[h]\). Indeed, in
+characteristic zero the distinct embeddings of this field into an
+algebraic closure are separated by
+\(h=z_1+t z_2+\cdots+t^{a-1}z_a\) outside finitely many \(t\in K\).
+Such an \(h\) has degree equal to the field degree. For each
+\(g\in G_a\), a monomial \(z_g\) in these units implements \(g\).
+Since \(z_g\in K[h]\) and \(c\in dR_a\),
+\[
+        g(c)=z_g c z_g^{-1}\in \sum_{j\ge0} h^j dR_a.                  \tag{10}
+\]
+The coefficients expressing \(1\) in the ideal of these translates
+belong to \(C_a\) and can be placed on the right. This gives the
+finite certificate in (8) in \(R_a\) and hence in the union.
+
+The width-three bound (2) in the cited construction excludes
+\(1=dU+HdV\) even in the union. The stage is a finite left and right
+module over the Noetherian ring \(C_a\), giving both Noetherian
+conditions. It is a two-sided Ore domain by its central division-ring
+localization. Its central element \(\prod_{g\in G_a}g(c)\) is nonzero
+and belongs to \(cR_a\subseteq dR_a\), so it is a nonunit. Thus the
+stage is nonsimple. The union is simple and fails right Noetherianity
+by the explicit ascending chain in the construction. Whether (8)
+can hold in a simple right Noetherian domain remains open.
