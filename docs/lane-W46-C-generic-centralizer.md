@@ -123,3 +123,30 @@ Hence a differential or skew chart over \(C\) with \(d\) as a
 coefficient and a noncommuting generator satisfying such a relation
 cannot supply the required order. The construction of a simple
 right Noetherian subdomain from unrestricted witnesses remains open.
+
+**The divisor as a shift.** Either construction may be run along odd
+prime sizes. In that case, for any \(b\in\Omega\) one has
+\[
+           [b,dbd^{-1}]=0\quad\Longrightarrow\quad [b,d]=0,              \tag{4}
+\]
+where \([x,y]=xy-yx\). Thus every commutative subfield carried into
+itself by conjugation by \(d\) is fixed pointwise. This excludes
+also the use of the divisor as a shift acting nontrivially on a
+commutative coefficient field.
+
+To prove (4), work first in a stage of prime degree \(n\). A noncentral
+element \(b\) generates a maximal subfield \(E(b)\) of degree \(n\).
+Indeed the degree divides \(n^2\) by the vector-space dimension of
+\(D\) over the subfield, and is at most \(n\) by the reduced
+characteristic polynomial. Its centralizer equals \(E(b)\): adjoining
+any further commuting element outside it would give a subfield of
+degree \(n^2\) by the same divisibility, making \(D\) commutative.
+If \(dbd^{-1}\) commutes with \(b\), it belongs to \(E(b)\) and has
+the same degree, so conjugation by \(d\) induces an automorphism of
+\(E(b)\) over \(E\). The automorphism has finite order, say \(h\).
+Hence \(b\) commutes with \(d^h\). All eigenvalue ratios
+\(\lambda_i/\lambda_j\), \(i\ne j\), have infinite order: in the
+generic polynomial description the roots are independent variables.
+Thus \(d^h\) has the same distinct eigenlines as \(d\), for every
+positive integer \(h\). Its centralizer is \(K\). This gives (4)
+stagewise, including central \(b\), and hence in the ultraproduct.
