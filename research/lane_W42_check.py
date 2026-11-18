@@ -1,6 +1,7 @@
 """Exact controls for one-multiplier generation and the right Weyl action."""
 
-from sympy import Matrix, eye, symbols, zeros
+from sympy import GF, Matrix, diag, eye, symbols, zeros
+from sympy.polys.matrices import DomainMatrix
 
 
 def check_permutation_orbit(n):
@@ -42,8 +43,35 @@ def check_weyl_order(n):
     assert (first + reversed_second - row).applyfunc(lambda f: f.expand()) != zeros(1, n)
 
 
+def check_three_block_fibre(k, prime):
+    n = 2 * k + 1
+    basis = eye(k)
+    projector1 = (basis[:, -1] + basis[:, 0]) * basis[-1, :]
+    projector2 = (basis[:, 0] + basis[:, -1]) * basis[0, :]
+    g = eye(n)
+    g[-1, 0] = 1
+    h = zeros(n)
+    for col in range(n):
+        h[(col + 1) % n, col] = 1
+    d = diag(basis - projector1, basis - projector2, eye(1)) * g
+
+    def rank(matrix):
+        return DomainMatrix.from_Matrix(matrix).convert_to(GF(prime)).rank()
+
+    assert rank(d) == n - 2
+    assert rank(Matrix.hstack(d, h * d)) == n - 1
+    assert rank(Matrix.hstack(d, h * d, h**2 * d)) == n
+    assert rank(Matrix.hstack(d, d * h, d * h**2)) == n - 2
+    commutator_change = (d * h - h * d) - (g * h - h * g)
+    assert rank(commutator_change) <= 4
+    assert rank(h * (d - g) * h) == 2
+
+
 if __name__ == '__main__':
     for size in range(3, 9):
         check_permutation_orbit(size)
         check_weyl_order(size)
-    print('PASS: orbit lengths 2–7, constant row obstructions and ordered Weyl certificates')
+    for k in (2, 3, 4):
+        for prime in (2, 3, 5):
+            check_three_block_fibre(k, prime)
+    print('PASS: Weyl orbit lengths 2–7 and ordered three-block fibres in characteristics 2, 3, 5')
