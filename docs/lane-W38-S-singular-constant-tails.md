@@ -4,11 +4,9 @@ Let \(R=\bigoplus_{g\in G}u_g B\) be simple right Noetherian, with
 \(G\) locally finite and \(u_1=1\). The units \(u_g\) normalize \(B\)
 and preserve a commutative domain \(C\subset Z(B)\) over which \(B\)
 is module-finite. Fix a field \(k\subset C\cap Z(R)\) and a finite-dimensional
-unital Frobenius \(k\)-subalgebra \(K\subseteq B\): there is a linear
-functional \(\lambda_K\) such that \((x,y)\mapsto\lambda_K(xy)\) is
-nondegenerate. Assume the units normalize \(K\) and
+unital \(k\)-subalgebra \(K\subseteq B\). Assume the units normalize \(K\) and
 \(u_g u_h\in u_{gh} K^\times\). Put \(T=\bigoplus_g u_g K\) and
-\(m=\dim_k K\). Scalar twists correspond to \(K=k\).
+\(m=\dim_k K\). Scalar twists are included by taking \(K=k\).
 The classical right quotient ring is \(Q=M_s(D)\) over a division
 ring \(D\). Rank means matrix rank in \(Q\). Put
 \[
@@ -20,7 +18,7 @@ ring \(D\). Rank means matrix rank in \(Q\). Put
 rank at least \(\rho\), there are a common \(H\in R\) and
 \(U_i,V_i\in R\) with
 \[
-                              1=d_iU_i+(f_i+Ht_i)V_i.                             \tag{2}
+                              1=d_iU_i+(f_i+Ht_i)V_i.                      \tag{2}
 \]
 The ranks of \(H\) and the \(V_i\) can be bounded by \(\rho\). In
 particular a rank-one element of \(T\) suffices for the full affine
@@ -30,8 +28,8 @@ inputs \(0\ne a\in R,\ B_0\in R\).
 
 Over \(Q\) the tail can be multiplied on both sides to give a fixed
 \(z\in T\) of rank \(\rho\). After clearing denominators, we use a sum
-of translates of a fullness relation for \(z\) to separate the few coordinates at which
-a regular coefficient vanishes.
+of left multiples of \(z\) to separate the few coordinates at which a regular
+coefficient vanishes.
 
 **Integral reduction.** Right Ore gives regular \(b_i\) and elements
 \(e_i\) with \(f_i b_i=d_i e_i\). Fix a rank-\(\rho\) element \(z\in T\).
@@ -73,52 +71,77 @@ An identity \(1=cU'+H'zcV'\) now gives (2) with
 \(H=H'p,\ V_i=b_i q_iV',\ U_i=w_i v^2U'-e_i q_iV'\). These products
 retain the asserted rank bounds.
 
-**Ranks in the finite-dimensional algebra.** For a finite subgroup \(F\),
-put \(N=|F|\) and \(T_F=\bigoplus_{g\in F}u_g K\). For every nonzero
-\(a\in T_F\) one has \(\dim_k aT_F\ge N/s\).
-Indeed simplicity and length \(s\) of \(Q_Q\) give a regular element
-which is a sum of at most \(s\) two-sided multiples of \(a\): select
-right ideals \(b aQ\) strictly increasing their sum until it is \(Q\),
-then clear a common right denominator in an expression for \(1\).
-In a finite stage \(E\supset F\) containing the factors, the generic
-coefficient fibre represents this regular sum by an invertible matrix.
+**Dimensions of the simple modules.** For a finite subgroup \(F\) put
+\(N=|F|\) and \(T_F=\bigoplus_{g\in F}u_g K\). Every simple right or left
+\(T_F\)-module has \(k\)-dimension at least \(N/s\). We prove this first
+for right modules by removing the radical of \(K\) from the generic
+coefficient representation.
 
-For either the fraction field or a residue field \(L\) of \(C\), write
-\(W=B\otimes_C L\), and choose an \(L\)-basis of this finite nonzero
-space, of size \(n\). A residue fibre is nonzero by finiteness,
-\(C\hookrightarrow B\) and Nakayama's lemma. The left action of
-\(K\otimes_k L\) on \(W\) gives a surjection from \(n\) copies of its
-regular module to \(W\), by applying elements to these basis vectors.
-Multiplication identifies \(R_E\) with \(T_E\otimes_K B\) by the degree
-decomposition. Inducing the preceding surjection gives a degreewise
-surjection from \((T_E\otimes_k L)^n\) to \(R_E\otimes_C L\), commuting
-with every left action from \(T_E\). On the generic fibre, consequently,
-the rank of \(a\) is at most \(n[E:F]\dim_k(aT_F)\), using the copies
-\(T_F u_g\) on right cosets. The invertible sum has rank \(n|E|\),
-which proves the bound.
+Put \(L=\operatorname{Frac} C\), \(W=B\otimes_C L\), \(n=\dim_L W\) and
+\(S_E=\bigoplus_{g\in E}u_g W\) for a finite subgroup \(E\). The central
+localizations above identify \(Q=\bigcup_E S_E\). Let \(J\) be the
+Jacobson radical of \(K\), which is nilpotent and preserved by the
+units. Filter the right \(Q\)-module \(Q\) by the right ideals \(J^iQ\),
+starting at \(i=0\). Write \(Y=\bigoplus_i J^iQ/J^{i+1}Q\) for the sum
+of successive quotients. Since \(Q\) is semisimple, \(Y\cong Q_Q\).
+Left multiplication on \(Y\) embeds
+\(\bar T=\bigoplus_g u_g(K/J)\), where the units denote their images.
+Indeed, in degree \(g\) the filtration is exactly \(u_g J^iW\). If an
+element acts as zero on \(Y\), each of its coefficients sends every
+\(J^iW\) into \(J^{i+1}W\). The elements of \(K\) doing this form a
+nilpotent ideal because \(W\) is faithful. This ideal is exactly \(J\).
 
-The left regular module of \(T_F\) has length at most \(s\). Let
-\(\lambda\) apply \(\lambda_K\) to the identity component. The pairing
-\((x,y)\mapsto\lambda(xy)\) is nondegenerate: multiplying by an inverse
-basis unit brings any selected nonzero component into degree one, and
-multiplication by an element of \(K\) then detects it. For left ideals \(I\subsetneq J\) choose a
-functional \(\lambda(-y)\) killing \(I\) and nonzero somewhere on \(J\).
-Then \(Iy=0\), by testing all left multiples in \(T_F\), and
-\(Jy\ne0\). Their right annihilators in \(Q\) are strictly nested.
-A chain of left ideals therefore has length at most \(s\).
+Let \(Y_E=\bigoplus_i J^i S_E/J^{i+1}S_E\), embedded in \(Y\) by the degree
+decomposition. For nonzero \(a\in\bar T_F=\bigoplus_{g\in F}u_g(K/J)\),
+there are at most \(s\) pairs of right \(Q\)-linear maps \(P_j,Q_j\) on
+\(Y\) with \(\sum_j P_j a Q_j=1\), by matrix rank in
+\(\operatorname{End}_Q(Y)\cong M_s(D)\).
+They preserve \(Y_E\) for some finite \(E\supseteq F\): place their
+values on bases over \(k\) of the finitely many \(J^i/J^{i+1}\), viewed
+in the corresponding layers, in \(Y_E\). Those images of bases
+generate the layers as right \(S_E\)-modules, including the layer at
+\(i=0\). Hence the restricted maps are right \(L\)-linear and
+\(s\operatorname{rank}_L(a|Y_E)\ge n|E|\).
 
-For \(z\in T_F\), the ideal \(T_F zT_F\) is consequently the sum of
-at most \(s\) left ideals \(T_F z q_j\). If \(a z\ne0\), then
+On the other hand \(Y_E\) is, degree by degree, induced from the left
+\(K/J\)-module \(\bigoplus_i J^iW/J^{i+1}W\) of \(L\)-dimension \(n\).
+Applying elements of \((K/J)\otimes_k L\) to an \(L\)-basis surjects
+from \(n\) regular copies onto this module. Induction gives a surjection
+from \((\bar T_E\otimes_k L)^n\) onto \(Y_E\). The right cosets of \(F\)
+split \(\bar T_E\) into left regular copies \(\bar T_F u_g\), giving
 \[
-      (az)T_F\subseteq\sum_j (a T_F z)q_j,\qquad
-                         \dim_k(a T_F z)\ge N/s^2 .                    \tag{4}
+ n|E|\le s\operatorname{rank}_L(a|Y_E)
+           \le sn[E:F]\dim_k(a\bar T_F).
 \]
 
-**Simultaneous separation.** Fix \(1=\sum_{i=1}^{l}p_i z q_i\) in
+Every simple right \(T_F\)-module factors through \(\bar T_F\), since
+\(JT_F\) is nilpotent. The finite-dimensional semisimple algebra \(K/J\)
+has a nondegenerate multiplication pairing: on each matrix factor
+compose matrix trace with a nonzero functional on its division algebra.
+Apply the resulting functional to the identity coefficient on \(\bar T_F\).
+Inverse basis units and multiplication in \(K/J\) detect any nonzero
+component on either side, so the new pairing is nondegenerate as well.
+A simple right module embeds in the dual of \(\bar T_F\) by
+\(v\mapsto(x\mapsto f(vx))\) for any nonzero linear functional \(f\).
+The pairing identifies this dual with the right regular module.
+Thus the bound on \(a\bar T_F\) applies to every simple right module.
+Dualizing simple modules gives the same lower bound on the left.
+
+In particular the left regular module of \(T_F\) has length at most
+\(ms\), by its dimension \(mN\). The ideal \(T_F z T_F\) is therefore
+the sum of at most \(ms\) left ideals \(T_F z r_j\). For a row \(w\) on
+\(T_F\), use the right action \((wx)(y)=w(xy)\). If \(wz\ne0\), the
+module \((wz)T_F\) contains a simple submodule. Consequently
+\[
+     (wz)T_F\subseteq\sum_j(wT_Fz)r_j,\qquad
+                            \dim_k(wT_Fz)\ge N/(ms^2).                 \tag{4}
+\]
+
+**Simultaneous separation.** Fix \(1=\sum_{i=1}^{l}r_i z s_i\) in
 \(R\) by simplicity, and let \(h\) be the maximum support size of the
-\(p_i\). We use \(F\) containing all these supports, those of the
-\(q_i\), and \(A\). Write \(M(x)\) for the scalar matrix of left
-multiplication by \(x\in T_F\) in a basis consisting of the group units times a fixed basis of \(K\).
+\(r_i\). We use \(F\) containing all these supports, those of the
+\(s_i\), and \(A\). Write \(M(x)\) for the scalar matrix of left
+multiplication by \(x\in T_F\) in the group units times a fixed basis of \(K\).
 For sufficiently small \(\epsilon>0\) depending only on \(l,h,s,m\)
 and the scalar field, there exist \(X_i\in T_F\) such that
 \[
@@ -134,9 +157,8 @@ supports and a fixed allowed output support \(J\), (5) is a kernel
 inclusion between linear maps over \(k\), so it suffices to arrange
 all these inclusions over \(k\).
 
-Represent each row as \(w_i=\lambda(a_i-)\). If some \(w_i M(z)\ne0\),
-then \(a_i z\ne0\), and varying \(X_i\) gives an output space of
-dimension at least \(N/s^2\) by (4). Over an infinite field choose
+If some \(w_i M(z)\ne0\), varying \(X_i\) gives an output space of
+dimension at least \(N/(ms^2)\) by (4). Over an infinite field choose
 the tuple \((X_i)\) maximizing the rank of each support-restricted
 map to coordinates outside \(J\) simultaneously. This is possible
 since each maximum is a nonempty open condition in an affine space,
@@ -146,17 +168,17 @@ maximal-rank map. For every variation \(S\), \(S(\ker L)\subseteq
 zeros, the coefficients of degree one in the minors of size
 \(\operatorname{rank}L+1\) of \(L+xS\) kill the opposite zero block
 of \(S\). An input violating (5) in \(\ker L\) would give variations
-of dimension at least \(N/s^2-m|J|\), exceeding the entire source
-dimension if \(m(lh+1)\epsilon<1/s^2\).
+of dimension at least \(N/(ms^2)-m|J|\), exceeding the entire source
+dimension if \(m(lh+1)\epsilon<1/(ms^2)\).
 
 Over a field of \(q\) elements take the \(X_i\) independently and
-uniformly. For each input with some \(a_i z\ne0\) and each specified
-output, the probability of that output is at most \(q^{-N/s^2}\).
+uniformly. For each input with some \(w_i z\ne0\) and each specified
+output, the probability of that output is at most \(q^{-N/(ms^2)}\).
 For any \(0<y<1\), the number of rows of support at most \(\delta N\)
 is at most \([y^{-\delta}(1+(q^m-1)y)]^N\), by the binomial expansion.
 Choose \(y\) and then \(\epsilon\) small enough that
 \[
-          y^{-(lh+1)\epsilon}(1+(q^m-1)y)^{l+1}<q^{1/s^2}.
+          y^{-(lh+1)\epsilon}(1+(q^m-1)y)^{l+1}<q^{1/(ms^2)}.
 \]
 The union bound over all allowed inputs and outputs is strictly
 less than one. This proves (5) for all fields.
@@ -170,20 +192,23 @@ any prescribed finite set of additional degrees.
 [Zero-coordinate bound (4)](lane-W37-L-locally-finite-degrees.md)
 
 On the corresponding right coefficient fibre of \(R_F\), let
-\(P_i,Q_i,Z\) represent left multiplication by \(p_i,q_i,z\), and
+\(P_i,Q_i,Z\) represent left multiplication by \(r_i,s_i,z\), and
 \(D_c\) multiplication by \(c\). Thus \(D_c\) is scalar \(c_g\) in
-each degree block. Put \(H'=\sum_i p_i X_i\). A row \(v\) killing
+each degree block. Put \(H'=\sum_i r_i X_i\). A row \(v\) killing
 \(D_c\) is supported on its zero blocks. Each \(vP_i\) has at most
 \(h\epsilon N\) occupied blocks, since each homogeneous term sends a
 block into one block. If \(v\) also kills left multiplication by
 \(H'zc\), the row \(v\,L_{H'z}\) is supported on the zero blocks as well.
 
-Pull these rows back along the degreewise surjection constructed above
-with \(E=F,\ L=C/\mathfrak m\). On each free copy the pullbacks of
-\(vP_i\) satisfy (5), since the surjection intertwines \(X_i,z\)
-and pullback preserves the support bounds. It follows that every
-\(vP_i Z\) vanishes on the surjection, so it is zero. The identity
-\(\sum_i P_i Z Q_i=1\) forces \(v=0\). Thus
-\((x,y)\mapsto cx+H'zc y\) is surjective on every fibre. Its cokernel
-is a finite \(C\)-module and vanishes by Nakayama's lemma.
-Lift \(1\) in \(R_F\) and apply (3).
+Let \(L'=C/\mathfrak m\), \(W'=B\otimes_C L'\). Applying elements
+of \(K\otimes_k L'\) to a basis of \(W'\) gives, after induction, a
+degreewise surjection from \((T_F\otimes_k L')^{\dim W'}\) to this
+fibre. In degree \(g\) this is the same surjection prefixed by
+\(u_g\). It intertwines left multiplication by \(T_F\).
+Pull back the rows \(vP_i\) along this surjection. On each free copy
+they satisfy (5), by the intertwining and the support bounds.
+Thus every \(vP_i Z\) vanishes on the surjection, so it is zero.
+The identity \(\sum_i P_i Z Q_i=1\) forces \(v=0\).
+It follows that \((x,y)\mapsto cx+H'zc y\) is surjective on
+every fibre. Its cokernel is a finite \(C\)-module and vanishes by
+Nakayama's lemma. Lift \(1\) in \(R_F\) and apply (3).
