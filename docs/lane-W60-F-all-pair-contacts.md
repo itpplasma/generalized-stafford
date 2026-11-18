@@ -80,7 +80,7 @@ domain, and \(\dim C=3\) by the polynomial dimension theorem.
 shows that no nonzero shift preserves its principal ideal. Fix \(s\ne0\).
 For all but finitely many \(D\), we have \(R_D\ge\|s\|\) and \(s\notin D\).
 For the collection \(S\) centered at the origin the lines \(D\) and
-\(s+D\) are distinct members. Over the field \(B/(p_S))\), the residues
+\(s+D\) are distinct members. Over the field \(B/(p_S)\), the residues
 \(\beta=\overline{\beta_s}\) and \(\gamma=\overline{\gamma_s}\) are nonzero,
 because reduction identifies indices only within each separate line.
 The equations of the two curves become
