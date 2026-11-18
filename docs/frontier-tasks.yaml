@@ -4901,3 +4901,94 @@ tasks:
     mechanism: Reconcile the strong grading theorem with the exact principal rank calculation.
     accept: Verify independent proofs, exact local computations and frontier state.
     outcome: All regular homogeneous divisors in the stated class satisfy the simultaneous assertion. Universal G1 to G3 remain open.
+  - id: RC1-R
+    lane: RC1-R
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-RC1-R-critical-recovery.md
+    packet_id: P-S
+    inputs: [lane-W40-S-stafford-source.md, ideal-exchange-2026-10-31.md]
+    allowed_files: [docs/lane-RC1-R-critical-recovery.md, research/lane_RC1_check.py]
+    mechanism: Test exact recovery, the annihilator maximum and the power-kernel ACC proposal.
+    accept: Complete ordered proof, retained hypotheses and independent frozen review.
+    outcome: A simple Noetherian critical-module control defeats the unweighted merge; a cofactor change succeeds.
+  - id: RC1-R-R
+    lane: RC1-R
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC1-R-critical-recovery.md
+    inputs: [lane-W40-S-stafford-source.md, ideal-exchange-2026-10-31.md]
+    allowed_files: []
+    mechanism: Audit multiplication order, hypotheses, source preservation and the distinction between a mechanism obstruction and G3.
+    accept: No unsupported bridge in the frozen stated scope.
+    outcome: PASS at local proof freeze 76c8e3adcb4df3fd6b0a08778e77c0ed5f61e32f; the cofactor sidedness repair is applied and the final composition audit passed.
+    canonical_note_sha256: 5ed79d536be771ac39a30db1be3897839f25cbca089ff0f50aca6695dfb0b667
+  - id: RC1-M
+    lane: RC1-M
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-RC1-M-finite-recovery-menus.md
+    packet_id: P-S
+    inputs: [lane-W21-E-window-sieve.md, lane-W28-F-fixed-multipliers.md, lane-W27-R-mixed-ends.md]
+    allowed_files: [docs/lane-RC1-M-finite-recovery-menus.md, research/lane_RC1_check.py]
+    mechanism: Interpolate independent simple quotients while preserving a fixed spanning equation.
+    accept: Complete ordered proof, retained hypotheses and independent frozen review.
+    outcome: Every finite correction menu can fail under the stated hypotheses; an explicit F_2 control defeats the full central pencil.
+  - id: RC1-M-R
+    lane: RC1-M
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC1-M-finite-recovery-menus.md
+    inputs: [lane-W21-E-window-sieve.md, lane-W28-F-fixed-multipliers.md, lane-W27-R-mixed-ends.md]
+    allowed_files: []
+    mechanism: Audit multiplication order, hypotheses, source preservation and the distinction between a mechanism obstruction and G3.
+    accept: No unsupported bridge in the frozen stated scope.
+    outcome: PASS at local proof freeze 76c8e3adcb4df3fd6b0a08778e77c0ed5f61e32f; the cofactor sidedness repair is applied and the final composition audit passed.
+    canonical_note_sha256: f0244000ec0830bff6f2fe83890865aa490b4d7fada8eafa5258408725505bd6
+  - id: RC1-N
+    lane: RC1-N
+    rung: G1
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-RC1-N-projective-fullness.md
+    packet_id: P-S
+    inputs: [lane-W32-R-rank-one-domain.md, lane-W32-G-ordinary-fullness.md, lane-W33-F-amplified-fullness.md]
+    allowed_files: [docs/lane-RC1-N-projective-fullness.md, research/lane_RC1_check.py]
+    mechanism: Construct a finite dual basis and recover matrix fullness from generators over an idealizer.
+    accept: Complete ordered proof, retained hypotheses and independent frozen review.
+    outcome: All amplified widths equal projective generator numbers under only fullness and injective left multiplication; the scalar bound remains open.
+  - id: RC1-N-R
+    lane: RC1-N
+    rung: G1
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC1-N-projective-fullness.md
+    inputs: [lane-W32-R-rank-one-domain.md, lane-W32-G-ordinary-fullness.md, lane-W33-F-amplified-fullness.md]
+    allowed_files: []
+    mechanism: Audit multiplication order, hypotheses, source preservation and the distinction between a mechanism obstruction and G3.
+    accept: No unsupported bridge in the frozen stated scope.
+    outcome: PASS at local proof freeze 76c8e3adcb4df3fd6b0a08778e77c0ed5f61e32f; the cofactor sidedness repair is applied and the final composition audit passed.
+    canonical_note_sha256: b2000319be0ba1089a83d5e07f52e943f265c992120f8b3c8b838dcb50c22bf4
+  - id: RC1-I
+    lane: RC1-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-RC1-R-critical-recovery.md, lane-RC1-M-finite-recovery-menus.md, lane-RC1-N-projective-fullness.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Preserve concurrent W61 results and integrate only the checked recovery obstructions and projective formulation.
+    accept: Frozen proof-audits, exact identity checks, state consistency and a non-forced expected-head update.
+    outcome: PR-134, DI-80 and DI-81 recorded; stale BD-7 status reconciled with the existing FA-26 counterexample. G1--G3 remain open.
+    source_baseline: 7d424f210c6827ac3f986869024ce9bfbed9a9ff

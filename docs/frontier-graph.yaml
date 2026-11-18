@@ -1302,3 +1302,24 @@ nodes:
     source: lane-W61-T-coordinate-relations.md
     location: Coordinate rectangle and transverse rank
     depends_on: []
+  - id: projective-fullness-generator-numbers
+    kind: written-equivalence
+    statement: For every full left-cancellable d and unital dR subset T subset its left idealizer, A=dR is faithful finitely generated projective with trace A, End_T(A)=R and mu_T(A^j)=w_d(j).
+    source: lane-RC1-N-projective-fullness.md
+    location: Theorem and ordered matrix reconstruction
+    depends_on: []
+    not_a_proof_of: regular-two-term-fullness
+  - id: critical-recovery-spanning-obstruction
+    kind: proved-method-obstruction
+    statement: A cyclic 1-critical torsion module over A_2(Q) satisfies gb=0 and K=gR+ybR but g, y and g+y all have simple nonzero residuals. The displayed cofactor correction succeeds.
+    source: lane-RC1-R-critical-recovery.md
+    location: Construction, generated submodules and exact repair
+    depends_on: []
+    not_a_counterexample_to: unrestricted-S
+  - id: finite-recovery-menu-obstruction
+    kind: proved-method-obstruction
+    statement: Any fixed finite menu of permitted corrections can fail while the fixed spanning equation K=gR+ybR holds, under the stated radical-zero and finite-colength hypotheses; the full central pencil fails in an explicit centre-F_2 positive control.
+    source: lane-RC1-M-finite-recovery-menus.md
+    location: Sections 1 to 3
+    depends_on: []
+    not_a_counterexample_to: unrestricted-S
