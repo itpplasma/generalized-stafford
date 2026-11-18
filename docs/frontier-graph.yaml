@@ -985,3 +985,23 @@ nodes:
     depends_on: []
     additional_inputs: [Additive rank lemma 1, hidden Weyl localization lemmas 2.1–2.4]
     dependency_scope: Only the Nagata application uses the localization. The bounded-witness corollary uses function-field-counterexample-criterion. A principal right ideal from the other factor can miss the first factor.
+  - id: simultaneous-integral-source
+    kind: proved-positive
+    statement: One selection in the original ring solves a finite list of prescribed source problems in right Noetherian intermediate rings with finite quotient dimension and regular elements in the ideals.
+    source: lane-W49-O-integral-selection.md
+    location: Equations (1) and (5)
+    depends_on: []
+  - id: transverse-integer-residues
+    kind: proved-positive
+    statement: The Euler divisor generates with the h-th power of a transverse element precisely when its first h residue values are units.
+    source: lane-W49-E-mixed-euler-divisors.md
+    location: Equation (2) and the shifted application
+    depends_on: [simultaneous-integral-source]
+    dependency_scope: Only the affine application uses integral selection.
+  - id: mixed-weyl-boundary-generation
+    kind: proved-positive
+    statement: Every offset and nonzero tail works at the divisors (2) and (11) over every algebraic extension of the one-parameter field.
+    source: lane-W49-W-mixed-weyl-boundary.md
+    location: Equations (3), (7), (9) and (13)
+    depends_on: [simultaneous-integral-source, simultaneous-weyl-power-bound]
+    additional_inputs: [Transverse coefficient theorem, product extension, hidden Weyl localization, one-operator dimension estimate]

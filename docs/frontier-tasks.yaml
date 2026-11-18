@@ -3701,3 +3701,87 @@ tasks:
     mechanism: Record the bounded-witness exclusion and check the boundary of reduction to factor divisors.
     accept: Private validation and an independently audited theorem without a universal promotion.
     outcome: A prospective Nagata counterexample by witness escape requires divisors outside the first Weyl algebra.
+  - id: W49-O
+    lane: W49-O
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W49-O-integral-selection.md
+    inputs: [core-theorem.md]
+    allowed_files: [docs/lane-W49-O-integral-selection.md, research/lane_W49_check.py]
+    mechanism: Restrict escape and all pencil choices to the original order.
+    accept: Common integral multipliers with prescribed leading term.
+    outcome: PR-101. All finite integer quotient dimensions suffice.
+  - id: W49-O-R
+    lane: W49-O
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W49-O-integral-selection.md
+    inputs: [core-theorem.md]
+    allowed_files: []
+    mechanism: Audit denominators, vanishing residuals, recursive lower bounds and the final scalar.
+    accept: Independent proof and reader check.
+    outcome: PASS at 2b15421 including the weighted refinement.
+  - id: W49-E
+    lane: W49-E
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W49-E-mixed-euler-divisors.md
+    inputs: [lane-W49-O-integral-selection.md, lane-W25-T-differential-jets.md]
+    allowed_files: [docs/lane-W49-E-mixed-euler-divisors.md, research/lane_W49_check.py]
+    mechanism: Compute necessity by triangular lifting and sufficiency by a shift.
+    accept: Exact criterion and a mixed-divisor boundary.
+    outcome: PR-102 and DI-65. A single shift never detects the stated mixed example.
+  - id: W49-E-R
+    lane: W49-E
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W49-E-mixed-euler-divisors.md
+    inputs: [lane-W49-O-integral-selection.md]
+    allowed_files: []
+    mechanism: Audit both directions, tensor base change, the two dimensions and the original maximal ideals.
+    accept: Independent proof and reader check.
+    outcome: PASS for the result at 38c1f36.
+  - id: W49-W
+    lane: W49-W
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W49-W-mixed-weyl-boundary.md
+    inputs: [lane-W49-O-integral-selection.md, lane-W49-E-mixed-euler-divisors.md, lane-W46-W-common-weyl-direction.md]
+    allowed_files: [docs/lane-W49-W-mixed-weyl-boundary.md, research/lane_W49_check.py]
+    mechanism: Prescribe an original Weyl direction on the localization and test it at all missing integer residues.
+    accept: Arbitrary tails at the shifted-test obstruction and a general mixed family.
+    outcome: PR-103. Families (2) and (11) permit all sources over algebraic extensions of the one-parameter field.
+  - id: W49-W-R
+    lane: W49-W
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W49-W-mixed-weyl-boundary.md
+    inputs: [lane-W49-O-integral-selection.md, lane-W49-E-mixed-euler-divisors.md]
+    allowed_files: []
+    mechanism: Audit the weight filtration, specialization, right actions, two localizations and product descent.
+    accept: Independent audit at immutable revisions and exact signed checks.
+    outcome: PASS at a70179f for (2) and at 2bcf9c1 for (11) including algebraic field descent.
+  - id: W49-I
+    lane: W49-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W49-O-integral-selection.md, lane-W49-E-mixed-euler-divisors.md, lane-W49-W-mixed-weyl-boundary.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Compare the failure of the shift and the full affine generation theorem at the same mixed divisor.
+    accept: Private verification of reviewed inputs and the final research state.
+    outcome: The single-chart obstruction survives and the same anchor satisfies the affine theorem over one-parameter algebraic extensions.
