@@ -5659,7 +5659,8 @@ tasks:
     rung: G3
     mode: FALSIFY
     role: falsifier
-    status: running
+    status: done
+    outcome: FA-38 constructs finite-centre charts, refuting the exclusion; every instance is covered by PR-9 or PR-139, and charts keep centre (CF-58) and dimension (DI-93, DI-94). PR-142 stays conditional and gives nothing new so far.
     packet: docs/lane-W64-S-sibling-mechanisms.md#5-open-points
     inputs: [lane-W64-S-sibling-mechanisms.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-S-F-*.md]
@@ -5677,4 +5678,16 @@ tasks:
     allowed_files: [docs/lane-W64-F2-*.md, research/lane_W64_F2_*.py]
     mechanism: Compute c(tb) on FA-20 and on R_P at w-1, where C holds, to see which b realize ann(g)+bR=R; then test whether that selection uses only ACC on right ideals, and whether ACC bounds c along right multiples.
     accept: A proof that ACC bounds c(tb) at 1-critical modules in a named cell, or a ring where c is unbounded on tR.
+    budget: one wave
+  - id: W64-S-T
+    lane: W64-S
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: docs/lane-W64-S-F-adnilpotent-charts.md#3-limits-on-the-charts
+    inputs: [lane-W64-S-F-adnilpotent-charts.md, lane-W64-S-sibling-mechanisms.md, idea-ledger.md]
+    allowed_files: [docs/lane-W64-S-T-*.md]
+    mechanism: For a finite-centre simple Noetherian domain T outside the producers, decide whether some chart of T (x) L[u^±;sigma] at phi(u) falls under PR-139 or PR-140 while the ring does not; otherwise retire PR-142 for E1.
+    accept: A ring where PR-142 gives a new case, or a proof that every chart producer already applies to the ring.
     budget: one wave
