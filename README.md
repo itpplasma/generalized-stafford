@@ -123,6 +123,8 @@ units. [Singular-tail theorem](docs/lane-W38-S-singular-constant-tails.md) ·
 [Rank-two example](docs/lane-W39-C-circle-grading.md) ·
 [Regular tails with scalar multipliers](docs/lane-W37-L-locally-finite-degrees.md)
 
+**Vanishing at one point.** In a polynomial differential system of rank h and matrix degree L, every nonzero image of a lift of degree G in a differential quotient vanishes at an ordinary point to order at most h−1+hG+Lh(h−1)/2. This proves affine generation at the bounded-height mixed divisors (2), including the second-order family (6) over all Nagata scalar extensions. A neighbouring fixed divisor realizes all transverse heights. [Estimate and examples](docs/lane-W52-V-ordinary-point-bound.md)
+
 **Near the highest transverse degree.** In the Nagata ring over every extension of ℚ(s), every offset and nonzero tail works at (zᵢ−s)ⁿbᵐx+z₁ for all n≥0 and m≥1. The general theorem permits lower coefficients divisible by the corresponding powers of the transverse variable. If just the first-order lower coefficient misses its factor, the polynomial degree used in the proof can be unbounded even at the top. A fixed divisor realizes all the monic Hermite polynomials there. [Theorem and example](docs/lane-W51-J-triangular-weyl-divisors.md)
 
 **Polynomial Euler divisors.** In a Weyl extension of a simple differential operator ring, every offset and nonzero tail works at P−Φ(w,cb) when c and its derivative generate the commutative Noetherian coefficient ring in characteristic zero. For (zᵢ−s)bx+z₁ this gives every scalar field extension of ℚ(s). At a double zero, the polynomial degree used in the proof can grow without bound in one simple module. [Theorem and example](docs/lane-W50-D-differential-euler-divisors.md)

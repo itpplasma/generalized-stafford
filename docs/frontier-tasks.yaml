@@ -3857,3 +3857,39 @@ tasks:
     mechanism: Compare the proved divisor family with a single missing lower-coefficient divisibility at a fixed Hermite divisor.
     accept: Verified research state and the exact limit of the polynomial degree argument.
     outcome: All monomial mixed divisors work over arbitrary scalar fields. At the adjacent Hermite divisor no absolute or near-top polynomial degree bound suffices.
+  - id: W52-V
+    lane: W52-V
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W52-V-ordinary-point-bound.md
+    inputs: [lane-W49-O-integral-selection.md, lane-W50-D-differential-euler-divisors.md, lane-W51-J-triangular-weyl-divisors.md]
+    allowed_files: [docs/lane-W52-V-ordinary-point-bound.md, research/lane_W52_check.py]
+    mechanism: Use a nonzero derivative minor to bound contact in every differential quotient and separate Taylor orders of the corrective source.
+    accept: A bound surviving the Hermite polynomial obstruction, a nontriangular family and a test of the remaining height hypothesis.
+    outcome: PR-106 and DI-68. Bounded transverse height suffices and can fail in a fixed divisor with the same leading coefficient.
+  - id: W52-V-R
+    lane: W52-V
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W52-V-ordinary-point-bound.md
+    inputs: [lane-W51-J-triangular-weyl-divisors.md]
+    allowed_files: []
+    mechanism: Audit saturation in the univariate local ring, torsion-free quotients, polynomial lifts, uniform valuation intervals and the two order-two families.
+    accept: Independent proof and reader pass against exact identities.
+    outcome: PASS at 7176abc for the multiplicity bound, bounded-height selection and unbounded heights over a characteristic-zero field.
+  - id: W52-I
+    lane: W52-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W52-V-ordinary-point-bound.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Record the new ordinary-point argument alongside the fixed divisor of arbitrarily large transverse height.
+    accept: Staged-tree and frontier verification; preserve the distinction between a method counterexample and a terminal counterexample.
+    outcome: The fixed-height family beyond the Hermite degree obstruction is settled. The missing unrestricted ingredient for this method is control across unbounded transverse heights.

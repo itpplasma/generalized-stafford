@@ -1031,3 +1031,22 @@ nodes:
     source: lane-W51-J-triangular-weyl-divisors.md
     location: Equations (9)–(11)
     depends_on: []
+  - id: ordinary-point-quotient-multiplicity
+    kind: proved-positive
+    statement: The ordinary-point vanishing order of a nonzero polynomial lift in a differential quotient has an explicit bound in the rank, lift degree and connection degree.
+    source: lane-W52-V-ordinary-point-bound.md
+    location: Estimate (1)
+    depends_on: []
+  - id: bounded-transverse-affine-generation
+    kind: proved-positive
+    statement: For the differential Weyl divisors (2), bounded transverse height implies prescribed generation in the original ring.
+    source: lane-W52-V-ordinary-point-bound.md
+    location: Equations (2)–(6)
+    depends_on: [simultaneous-integral-source, ordinary-point-quotient-multiplicity]
+    additional_inputs: [Differential localization and transverse slice, right squarefree exponent test]
+  - id: unbounded-transverse-height
+    kind: proved-method-obstruction
+    statement: A fixed differential Weyl divisor with leading coefficient z has simple modules with every positive transverse degree.
+    source: lane-W52-V-ordinary-point-bound.md
+    location: Equation (7)
+    depends_on: []
