@@ -110,3 +110,13 @@ is a unit in \(S\). All units are rational scalars and lie in the
 neutral component. Thus only the neutral degree occurs, \(S=B\), and
 simplicity leaves just \(\mathbb Q\). Finally \(xW\) has no nonzero
 scalar by Bernstein degree.
+
+The same obstruction holds in any larger division ring containing
+\(W\). If \(pSq\subset W\) there, then \(pq\in W\setminus\{0\}\)
+and \(pSp^{-1}=(pSq)(pq)^{-1}\subset D\). Apply (1) to that
+conjugate with right factor \(pq\). It follows that every scalar
+sandwich from a finite-central strongly graded simple domain to
+\(W\) has scalar source. A scalar source cannot give the
+[order transfer](lane-W45-F-fractional-inputs.md) to the non-Artinian
+ring \(W\), since its only intermediate ring in its fraction field
+is the field itself.
