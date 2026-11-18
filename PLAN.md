@@ -1,7 +1,7 @@
 # Generalized Stafford: live plan
 
 Updated: 18 November 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
-Baseline: `e26c480a4e11dbfbbc224c6f83a1c1578bc1e3ec`. Private research; work on `main`.
+Baseline: `6b5cd97cac5b13f5c9f3171430bfe0c423186a02`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
 wired as described in [AGENTS.md](AGENTS.md).
@@ -72,6 +72,8 @@ The [plan before the generic-divisor coefficient bound](PLAN.history-through-202
 
 The [plan before the generalized Weyl algebra and order transfer theorems](PLAN.history-through-2026-11-18-generalized-weyl.md) records the generic-divisor coefficient tests.
 
+The [plan before common Weyl directions and generic-input tests](PLAN.history-through-2026-11-18-weyl-directions.md) records the generalized Weyl and order transfer theorems.
+
 ## 1. Goal ladder
 
 All rings are nonzero, associative, unital, simple and right Noetherian unless
@@ -100,10 +102,14 @@ or G2.** A counterexample to G2 refutes G3. Rungs G1--G3 are each groundbreaking
 at universal scope; G0 is the publishable theorem now in hand.
 
 Already answered at their own scopes (see [Bellamy consequences](docs/bellamy-consequences.md)):
-Stafford's Conjecture 3.4/3.8 for A_n (stafford38-formal, Lean); Björk's
-Problem 2.10 for smooth affine D(X) (global-stafford, generalized filtered
-theorem); Bellamy's §7.1 request for Stafford's results on simple quantizations
-(symplectic-stafford-formal Target A, Lean). Bellamy's printed Q7.3 top
+[Stafford38](https://github.com/itpplasma/stafford38-formal) proves Stafford's
+Conjecture 3.8 and torsion cyclicity for characteristic-zero Weyl algebras.
+[Global Stafford](https://github.com/itpplasma/global-stafford-formal) proves
+the same-divisor identity on smooth integral affine D(X), giving the ideal
+bound of Björk's Problem 2.10. [Symplectic Stafford, Target A](https://github.com/itpplasma/symplectic-stafford-formal)
+proves the affine identity for simple filtered algebras under its characteristic-zero,
+commutative graded-domain and finite-dimension hypotheses, including the stated
+simple quantizations in Bellamy's §7.1. Bellamy's printed Q7.3 top
 endpoint is impossible ([note](docs/bellamy-endpoint-correction-2026-10-31.md)).
 Bellamy Q7.1, 7.2, 7.4, 7.6 and Conjecture 7.5 are outside this programme.
 
@@ -159,6 +165,8 @@ novelty or priority is claimed.
 | Recovery of a generic divisor | Let d have n² independent central coordinates in a degree-n division algebra. At q<2r a size-r identity factorization through q copies of d recovers d by one ordered right quotient after Gaussian elimination over the coefficient division ring. This recovers all its central coordinates. An ordinary certificate of m terms requires transcendence degree at least ⌈n²/m⌉ over the original centre. A quaternion example attains the bound at m=2. | [Coordinate theorem](docs/lane-W44-C-generic-anchor-witnesses.md) |
 | Simple rank-one generalized Weyl algebras | Every finite list of regular anchors, arbitrary offsets and nonzero tails has an integral solution with a common multiplier if every essential right ideal of the coefficient ring contains a nonzero two-sided ideal. This includes every commutative coefficient ring. Torsion cyclicity and two-generated right ideals follow (PR-94). | [Two Laurent rings and the height formula](docs/lane-W45-G-generalized-weyl.md) |
 | Transfer between orders | If A satisfies G3, its elements supply all witnesses even for fractional inputs. For simple right Noetherian S, a single nonzero set of rectangular products pAq in S with reverse products qSp in the classical quotient of A transfers G3 to S (PR-95). | [Order transfer and precise dimensions](docs/lane-W45-F-fractional-inputs.md) |
+| One Weyl coordinate for a finite list | For triples (d,f,t) of Bernstein degree at most D in a characteristic-zero Weyl algebra of rank n≥1 with D≥1, any exponent N≥8nD admits one linear coordinate ℓ with H=ℓ^N for the entire list. The least size of a predetermined set of coordinates grows linearly with list length at fixed n,D,N (PR-96). | [Degree and direction bounds](docs/lane-W46-W-common-weyl-direction.md) |
+| Function-field counterexample criterion | If all certificates escape every finite-dimensional witness space on one fixed finite-dimensional input slice of a simple right Noetherian ring, a finitely generated extension of its centre gives a counterexample in a simple right Noetherian ring. Stafford38, Global and Symplectic Stafford each rule out that escape in their geometric class (PR-97). | [Specialization theorem](docs/lane-W46-P-parametrized-inputs.md) |
 | Prescribed rank-one element | In every nonzero simple right Goldie ring, fix any rank-one \(z\in R\). Testing \(1=vU+XzvV\) on any set of regular anchors meeting every regular principal right ideal is equivalent to G3. Every finite list then admits a common multiplier and second cofactors of rank at most one. If the Goldie rank exceeds one, \(z\) can be square-zero (EQ-16). | [Fixed-tail transfer](docs/lane-W38-T-fixed-tail.md) |
 | Finite extensions | Let \(R\) be finite as a right module over a unital simple right Noetherian subring \(S\), with its regular elements regular in \(R\). Cyclicity of finite torsion modules ascends. If \(S\) satisfies G3 and has Goldie rank \(m\), an \(S\)-invariant left space of rows of dimension \(j>0\) gives G3 at all tails of rank at least \(j/m\). An invariant row line needs only the regular-tail identity in \(S\) (PR-87). | [Finite-extension theorem](docs/lane-W39-E-finite-extensions.md) |
 | Singular tails in crossed products | Allow twists in a normalized finite-dimensional coefficient algebra \(K\). Tails of rank at least the least nonzero rank in \(\bigoplus_g u_gK\) admit simultaneous certificates over any scalar field. In the matrix ring of DI-59 one can take \(K=M_2(k)\), which contains rank-one elements (PR-86). | [Constant separation](docs/lane-W38-S-singular-constant-tails.md) |
@@ -255,6 +263,8 @@ In the corank-one width-three ultraproduct, even all the powers of a single left
 In the three-power example let A be the subring generated by d and the field of rational functions in h over the prime field k. The fraction division ring of any simple right Ore subdomain containing d intersects A exactly in k[d] (FA-29). In particular even hd is excluded. Every fixed complex over k[d] exact over k(d) has bounded middle homology at all sufficiently large stages. A subdomain containing d alone is still possible on these tests. [Intersection theorem](docs/lane-W43-O-ore-denominators.md) · [Comparison of the two systems](docs/lane-W43-E-kernel-lifting.md)
 
 For the same example, allow arbitrary central rational functions and every element of the division algebra over the divisor-independent stage coordinates. In the algebra they generate with d, even ordinary fullness of d fails. The fraction ring of any simple right Ore subdomain T containing d meets the word algebra over the companion coordinates exactly in Z(T)[d], where Z(T) is its centre. Every unit of T is central. An eligible T must have fixed matrix witnesses whose coordinates recover all n² independent divisor coordinates (FA-31, FA-32). [Generic divisor](docs/lane-W44-C-generic-anchor-witnesses.md) · [Fraction intersection and units](docs/lane-W44-O-divisor-independent-fractions.md)
+
+In both generic-divisor candidates, write C for the centralizer of d in a prospective fraction ring F, with centre Z. For every b outside C, the map from C⊗_Z C to F/C sending a⊗c to abc+C is injective. Along prime sizes d acts trivially on every commutative field that its conjugation preserves (FA-33). Moreover, in every integral fullness identity for d some coefficient has reduced norm transcendental over the joint field of the divisor and companion coordinates, even without degree bounds (FA-34). [Spectral obstruction](docs/lane-W46-C-generic-centralizer.md) · [Auxiliary norm](docs/lane-W46-H-auxiliary-coordinates.md)
 
 The obstruction also applies to adjoining common multiples while keeping the fixed cyclic matrix and both projector families. On one fibre every common multiple has rank at most k+1 in size 2k+1, where k is the block size. A simple right Noetherian domain supplies a common multiple of rank greater than three quarters of the size in every representation containing its finite witnesses (FA-30). [Projector theorem](docs/lane-W43-G-projector-intersections.md)
 
@@ -377,7 +387,8 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Coefficients with faithful torsion modules | DISCOVER | For a simple skew Laurent ring with unbounded coefficients the proof gives a regular coefficient and a monic operator in the corrected ideal. A proper such ideal yields a faithful finitely generated coefficient-torsion module stable under the positive shift. In the skew Weyl example this happens for one multiplier and an explicit different multiplier succeeds (DI-58). |
 | Singular tails in locally finite gradings | DISCOVER | PR-90 removes the finite invariant extension hypothesis. Beyond the inputwise finite principal maximal-support bound, produce a selector at a fixed rank-one tail that does not depend on either a low-rank constant (PR-86) or finite central support dimension (PR-88). The circle grading is now a control for both mechanisms. |
 | Regular element requiring three terms | FALSIFY | Construct a unital simple right Noetherian subdomain containing \(d\) in the domain of FA-22, or exclude one using an additional property of such rings. A finite presentation over the prime field is excluded. Along prime sizes, every unit of the subdomain must be central. All nonzero scalar polynomials in the chosen element are full. The separate simple Ore construction FA-26 excludes every such subdomain by its amplified lower bound. For the independent-projector geometric route, FA-27 also excludes every bounded-block repair: detecting degree divided by rank defect must become unbounded. |
-| The distinguished element without its companion | FALSIFY | In the three-power example, construct or exclude a simple right Noetherian subdomain containing d whose witnesses recover every central coordinate of d. At least one ordinary fullness witness must lie outside the algebra generated by d, all central functions and all divisor-independent coefficients. Every unit of the subdomain is central. Test witnesses whose degrees or coefficient-space dimensions grow with matrix size. |
+| The distinguished element without its companion | FALSIFY | In the three-power example, construct or exclude a simple right Noetherian subdomain containing d whose witnesses recover every central coordinate of d. Every unit of the subdomain is central. Test auxiliary-dependent coefficients whose reduced norms have poles of order at least the matrix size in the radial valuations. Every noncommuting fraction must also satisfy the centralizer tensor test. |
+| Unbounded witnesses on a fixed input space | FALSIFY | In an infinite-centre ring outside the three geometric classes, vary all inputs within a fixed finite-dimensional space and exclude all certificates in successively larger witness spaces. Failure for preassigned multipliers is insufficient. A successful exclusion gives an eligible counterexample by [function-field specialization](docs/lane-W46-P-parametrized-inputs.md). |
 | Extraction from powers | DISCOVER | In a simple right Noetherian domain, test whether a full finite orbit of dR gives a single prescribed column, allowing arbitrary integral multipliers. It does at simple-module kernel dimension at most one. Polynomial extraction already fails in a simple Noetherian matrix ring. The simple Ore example admits common full orbits at every finite list but fails right Noetherianity. |
 | Common source on a critical quotient | DISCOVER | In a domain or at infinite total smaller multiplicity, construct one H such that I+HtR=R. In dimension one, a fixed nongenerator may have finite-length cokernel even though the two annihilator spaces needed for the next correction are infinite. A new mechanism must control the quotients on which the previous choice already succeeded. |
 | Counterexample outside the Frobenius model | FALSIFY | Supply a simple right Noetherian ring and a critical quotient whose nongenerators contain the entire image of a nonzero tail. The evaluations in the Frobenius covering model exclude every right Ore candidate containing its specified tail (BD-23). |

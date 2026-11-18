@@ -47,6 +47,10 @@ The object matters: Stafford (1978) proved **at most two generators for Weyl rig
 
 ## Main theorem packages
 
+**A common Weyl coordinate.** In a characteristic-zero Weyl algebra of rank n≥1, suppose d, f and t all have Bernstein degree at most D≥1, with d and t nonzero. For every finite list and every N≥8nD, one linear Weyl coordinate ℓ gives 1=dU+(f+ℓ^N t)V throughout the list. Choosing the coordinate from a predetermined set requires and suffices to allow a number of choices linear in the length of the list. [Degree bound and explicit set](docs/lane-W46-W-common-weyl-direction.md)
+
+**Parametrized inputs.** Over each of the Weyl, smooth affine differential-operator and simple filtered algebras covered by Stafford38, Global and Symplectic Stafford respectively, finite-dimensional input families admit finitely many rational witness formulas on locally closed pieces. In an arbitrary simple right Noetherian ring, failure of any finite-dimensional witness bound on a fixed slice over its centre would give a counterexample over a finitely generated field extension. [Criterion and the three applications](docs/lane-W46-P-parametrized-inputs.md)
+
 **Simple rank-one generalized Weyl algebras.** The full affine identity holds for all such algebras over a commutative coefficient ring, and also for noncommutative coefficients when every essential right ideal contains a nonzero two-sided ideal. The algebra is assumed right Noetherian. One multiplier works for any prescribed finite list, including nonzero tails that are zero divisors. Every finitely generated Goldie-torsion right module is cyclic and every right ideal has at most two generators. [Theorem and proof](docs/lane-W45-G-generalized-weyl.md)
 
 **Transfer between orders.** If a simple right Noetherian ring satisfies the identity, all finite lists in its classical quotient ring admit integral witnesses, provided the anchors are invertible and the tails nonzero. This transfers the identity to overorders and, by a pair of rectangular matrices, to simple right Noetherian rings of different matrix sizes. [Transfer theorem and four-unit example](docs/lane-W45-F-fractional-inputs.md)

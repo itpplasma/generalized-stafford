@@ -2,8 +2,8 @@ schema_version: 1
 title: Generalized Stafford ladder and unrestricted frontier
 date: '2026-11-18'
 status_authority: ../PLAN.md
-baseline: e26c480a4e11dbfbbc224c6f83a1c1578bc1e3ec
-previous_baseline: 9bb4808b6806ab256455f1aa6658b2a857d8edf7
+baseline: 6b5cd97cac5b13f5c9f3171430bfe0c423186a02
+previous_baseline: e26c480a4e11dbfbbc224c6f83a1c1578bc1e3ec
 task_record: frontier-tasks.yaml
 idea_ledger: idea-ledger.md
 terminal_claim: unrestricted-S
@@ -921,4 +921,37 @@ nodes:
     location: Detection of the fraction division ring and Nested domains with four units
     depends_on: [generic-divisor-coefficient-recovery, amplified-fullness-obstruction]
     dependency_scope: The formula uses only coefficient extraction and amplified fullness. The generalized Weyl theorem gives affine generation in the nested example.
+    not_a_counterexample_to: unrestricted-S
+  - id: simultaneous-weyl-power-bound
+    kind: supported-scope
+    statement: For any finite list of independent affine inputs of Bernstein degree at most D≥1 in a characteristic-zero Weyl algebra of rank n≥1, every N≥8nD admits a common linear coordinate to the power N. A predetermined set of coordinates can have size linear in list length and this growth order is necessary.
+    source: lane-W46-W-common-weyl-direction.md
+    location: Theorem and equations (1)–(6)
+    depends_on: []
+    additional_inputs: [Stafford38 normalized fixed-source support vanishing]
+    not_a_dependency_of: unrestricted-S
+  - id: generic-centralizer-tensor-obstruction
+    kind: proved-method-obstruction
+    statement: In both generic-divisor constructions any noncommuting fraction b gives an injection from the tensor square of the centralizer C over the fraction centre to the additive quotient by C via ordered left and right multiplication of b. At prime sizes the divisor cannot shift a commutative coefficient field nontrivially.
+    source: lane-W46-C-generic-centralizer.md
+    location: Equations (1)–(4)
+    depends_on: [three-power-bounded-count-obstruction, amplified-fullness-obstruction, divisor-independent-fraction-intersection]
+    dependency_scope: Only the stage definitions and the centralizer independence lemma are imported. The tensor calculation also applies to the unrestricted ambient generic central division algebra.
+    not_a_counterexample_to: unrestricted-S
+  - id: auxiliary-norm-obstruction
+    kind: proved-method-obstruction
+    statement: In both candidate stage orders, every integral fullness relation for d has a coefficient whose reduced norm depends transcendently on the auxiliary coordinates. At each radial chart some coefficient has norm valuation at most minus the matrix size.
+    source: lane-W46-H-auxiliary-coordinates.md
+    location: Theorem and equations (1)–(4)
+    depends_on: [three-power-bounded-count-obstruction, amplified-fullness-obstruction, divisor-independent-fraction-intersection]
+    dependency_scope: Uses the stage definitions and the two-projector hypersurface calculation. No bound on word or coefficient degrees is assumed.
+    not_a_counterexample_to: unrestricted-S
+  - id: function-field-counterexample-criterion
+    kind: proved-conditional
+    statement: Failure of a uniform finite-dimensional witness space on a finite-dimensional slice over the centre yields a generic insoluble triple over a finitely generated central field extension of a simple right Noetherian ring. The three geometric Stafford classes admit finite rational stratifications on such slices.
+    source: lane-W46-P-parametrized-inputs.md
+    location: Theorem and Uniform certificates in the three geometric classes
+    depends_on: []
+    additional_inputs: [Stafford38 Theorem 1.1, Global Stafford same-divisor theorem, Symplectic Stafford Target A]
+    dependency_scope: Only the positive corollaries use the sibling projects and the elementary finite-list denominator construction. No witness escape on an eligible ring is established.
     not_a_counterexample_to: unrestricted-S

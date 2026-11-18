@@ -3497,3 +3497,111 @@ tasks:
     mechanism: Integrate the direct generalized Weyl theorem and the independent order transfer at their proved scopes.
     accept: Scoped proof and reader audits, exact controls and consistent research records.
     outcome: The unrestricted case still requires a generator at arbitrary critical quotients or coverage by independently positive orders admitting the two rectangular inclusions.
+  - id: W46-W
+    lane: W46-W
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W46-W-common-weyl-direction.md
+    inputs: [affine-weyl-baseline.md, lane-W45-F-fractional-inputs.md]
+    allowed_files: [docs/lane-W46-W-common-weyl-direction.md, research/lane_W46_check.py]
+    mechanism: Intersect three right denominator constraints per input using the Hilbert function and normalize all resulting top symbols on one axis.
+    accept: A common power with a linear degree bound independent of list length and a predetermined finite set of directions.
+    outcome: PR-96. The exponent 8nD works for independent inputs, and the number of predetermined coordinates grows linearly in list length.
+  - id: W46-W-R
+    lane: W46-W
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W46-W-common-weyl-direction.md
+    inputs: [affine-weyl-baseline.md]
+    allowed_files: []
+    mechanism: Verify codimension, common symplectic basis, unconditional Stafford38 support vanishing, degree lower bound and all base fields.
+    accept: Audit of the frozen note and a right-action check in two distinct quotients.
+    outcome: PASS at c04c0d7. Exact Weyl quotients at x and the derivative checked one common eighth power.
+  - id: W46-C
+    lane: W46-C
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W46-C-generic-centralizer.md
+    inputs: [lane-W44-O-divisor-independent-fractions.md, lane-W42-F-three-powers.md, lane-W33-P-polynomial-fullness.md]
+    allowed_files: [docs/lane-W46-C-generic-centralizer.md, research/lane_W46_check.py]
+    mechanism: Use the full permutation group on generic eigenvalues to test arbitrary centralizer coefficients without a degree bound.
+    accept: A restriction on all elements of an eligible fraction subring, with a sharp finite-stage threshold.
+    outcome: FA-33. The centralizer tensor map is injective for every noncommuting element in the ultraproduct. At prime sizes the divisor cannot shift a commutative subfield nontrivially.
+  - id: W46-C-R
+    lane: W46-C
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W46-C-generic-centralizer.md
+    inputs: [lane-W44-O-divisor-independent-fractions.md]
+    allowed_files: []
+    mechanism: Check the twisted generic Galois group, tensor rank, prime-degree normalizer, independence over the two centres, and both stage-order scopes.
+    accept: Frozen proof and reader audit with a concrete noncommutative spectral example.
+    outcome: PASS at e4b909b. A degree-three cyclic division algebra in characteristic three checked all six off-diagonal pairs and the exact threshold.
+  - id: W46-H
+    lane: W46-H
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W46-H-auxiliary-coordinates.md
+    inputs: [lane-W44-O-divisor-independent-fractions.md, lane-W42-F-three-powers.md, lane-W33-P-polynomial-fullness.md]
+    allowed_files: [docs/lane-W46-H-auxiliary-coordinates.md, research/lane_W46_check.py]
+    mechanism: Intersect all input-coordinate charts and measure reduced norms by radial scaling of the divisor.
+    accept: A restriction on integral fullness witnesses of arbitrary degree, including conjugacy and auxiliary-coordinate dependence.
+    outcome: FA-34. At least one reduced norm is transcendental over the full input field and in every chosen radial chart some norm has value at most minus the matrix size.
+  - id: W46-H-R
+    lane: W46-H
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W46-H-auxiliary-coordinates.md
+    inputs: [lane-W44-O-divisor-independent-fractions.md]
+    allowed_files: []
+    mechanism: Check both excluded loci, coordinate rings, norm degrees, radial valuations, rational conjugation, and the ultraproduct slot.
+    accept: Frozen proof and reader audit with an exact division-algebra norm calculation.
+    outcome: PASS at cf93367. A degree-five cyclic algebra in characteristic three gave norm degree 35 and valuation minus 35.
+  - id: W46-P
+    lane: W46-P
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W46-P-parametrized-inputs.md
+    inputs: [lane-W46-W-common-weyl-direction.md, lane-W31-I-right-factor-windows.md]
+    allowed_files: [docs/lane-W46-P-parametrized-inputs.md, research/lane_W46_check.py]
+    mechanism: Specialize successful generic triples over function fields of strata with dense admissible points.
+    accept: An actual counterexample criterion within the simple right Noetherian class and checked geometric controls.
+    outcome: PR-97. Failure of uniform finite-dimensional witnesses would give a counterexample after finitely generated scalar extension. The geometric classes have finite rational pieces.
+  - id: W46-P-R
+    lane: W46-P
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W46-P-parametrized-inputs.md
+    inputs: [lane-W46-W-common-weyl-direction.md]
+    allowed_files: []
+    mechanism: Audit simplicity, right Noetherianity and two-sided regularity after scalar extension, Noetherian induction, field of constants and each geometric application.
+    accept: A frozen proof audit covering singular tails and nongeneric input strata.
+    outcome: PASS at e888afc with final wording at eb1f981. Two parametric Weyl certificates and splitting over a nondense field specialization tested the geometric scope.
+  - id: W46-I
+    lane: W46-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W46-W-common-weyl-direction.md, lane-W46-C-generic-centralizer.md, lane-W46-H-auxiliary-coordinates.md, lane-W46-P-parametrized-inputs.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Connect the three sibling results to uniform generation and test both generic-divisor orders against unbounded-complexity witnesses.
+    accept: Audited proofs at the stated scopes, independent controls, and coherent research records.
+    outcome: The remaining alternatives include a bounded input slice with escaping witnesses or an eligible subdomain containing the bad divisor and surviving both obstructions.
