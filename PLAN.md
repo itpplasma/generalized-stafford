@@ -1,7 +1,7 @@
 # Generalized Stafford: live plan
 
 Updated: 18 November 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
-Baseline: `33fd498556d6a8d0dbbf5602e7bcc4c482818ab7`. Private research; work on `main`.
+Baseline: `21e0a7fca8ebb64c93cd2bed4d652a203fe7ad36`. Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/b17bf622cb7fc45c4e04e64fcb92bbb2d264af8b/skills/proof-audit/SKILL.md),
 wired as described in [AGENTS.md](AGENTS.md).
@@ -85,6 +85,8 @@ The [plan before the differential Euler theorem](PLAN.history-through-2026-11-18
 The [plan before the transverse-degree estimate](PLAN.history-through-2026-11-18-triangular-weyl.md) records the differential Euler theorem.
 
 The [plan before the ordinary-point estimate](PLAN.history-through-2026-11-18-ordinary-point.md) records the triangular divisor theorem and its Hermite degree obstruction.
+
+The [plan before the double-derivation theorem](PLAN.history-through-2026-11-18-double-derivation.md) records the ordinary-point multiplicity criterion.
 
 ## 1. Goal ladder
 
@@ -187,6 +189,7 @@ novelty or priority is claimed.
 | Polynomial Euler divisors | In the Weyl extension of a simple differential operator ring D[b;∂] over a commutative Noetherian domain in characteristic zero, every offset and nonzero tail works at P−Φ(w,cb) if c and ∂c generate D. This includes (zᵢ−s)bx+z₁ in the Nagata ring over every field extension of ℚ(s). Replacing the transverse variable by a square can give unbounded residue degrees in one simple module (PR-104, DI-66). | [Divisor theorem and double-zero example](docs/lane-W50-D-differential-euler-divisors.md) |
 | First-order Weyl divisors with arbitrary leading power | In the same Weyl extension, let P−F be first-order in P. Suppose F has b-order m≥1, leading coefficient v cⁿp(w) for n≥0, v a unit and p a nonzero scalar polynomial, and lower coefficients of bˡ divisible by cˡ. Every offset and nonzero tail works. The proof bounds polynomial degree by distance from the highest transverse coefficient (PR-105). Dropping one lower-coefficient divisibility permits unbounded degree at the very top of one fixed divisor (DI-67). | [Theorem (1)–(2) and example (9)–(11)](docs/lane-W51-J-triangular-weyl-divisors.md) |
 | Vanishing at an ordinary point | In every differential quotient of a polynomial system of rank h and matrix degree L, a nonzero polynomial lift of degree G has order at most h−1+hG+Lh(h−1)/2. This gives the affine identity for first-order divisors (2) at bounded transverse degree, including the second-order family (6) beyond triangular lower coefficients. A fixed neighbouring divisor admits every positive transverse degree (PR-106, DI-68). | [Multiplicity estimate and divisors](docs/lane-W52-V-ordinary-point-bound.md) |
+| Right Ore domains with a double derivation | If a double derivation over a central field sends one element to 1⊗1, every noncommutative right Ore domain is simple and has one multiplier for arbitrary finite lists of prescribed sources. The commutative domains in this class are localizations of a polynomial ring in one variable. In Cohn’s rational-hull right principal Bézout domains a fresh indeterminate itself is a multiplier, also at arbitrary ordinal Krull dimension (PR-107). The first Weyl algebra has no such slice (DI-69). | [Theorem, classification and rational-hull application](docs/lane-W53-D-double-derivation.md) |
 | Prescribed rank-one element | In every nonzero simple right Goldie ring, fix any rank-one \(z\in R\). Testing \(1=vU+XzvV\) on any set of regular anchors meeting every regular principal right ideal is equivalent to G3. Every finite list then admits a common multiplier and second cofactors of rank at most one. If the Goldie rank exceeds one, \(z\) can be square-zero (EQ-16). | [Fixed-tail transfer](docs/lane-W38-T-fixed-tail.md) |
 | Finite extensions | Let \(R\) be finite as a right module over a unital simple right Noetherian subring \(S\), with its regular elements regular in \(R\). Cyclicity of finite torsion modules ascends. If \(S\) satisfies G3 and has Goldie rank \(m\), an \(S\)-invariant left space of rows of dimension \(j>0\) gives G3 at all tails of rank at least \(j/m\). An invariant row line needs only the regular-tail identity in \(S\) (PR-87). | [Finite-extension theorem](docs/lane-W39-E-finite-extensions.md) |
 | Singular tails in crossed products | Allow twists in a normalized finite-dimensional coefficient algebra \(K\). Tails of rank at least the least nonzero rank in \(\bigoplus_g u_gK\) admit simultaneous certificates over any scalar field. In the matrix ring of DI-59 one can take \(K=M_2(k)\), which contains rank-one elements (PR-86). | [Constant separation](docs/lane-W38-S-singular-constant-tails.md) |
@@ -261,6 +264,8 @@ exceeds one. On any right-cofinal set of regular \(v\), the exact test is
 A bad anchor stays bad at every regular right multiple. In a domain one
 may take \(z=1\), and a bad anchor then fails for every original offset
 and every nonzero tail. [Fixed-tail theorem](docs/lane-W38-T-fixed-tail.md)
+For a right Ore domain with a double derivation taking one element to 1⊗1, the Ore relation differentiates to a simultaneous certificate, including in Cohn’s rational-hull domains. This also excludes all such slices over central fields in the simple three-term Ore counterexample (FA-26). [Double-derivation theorem](docs/lane-W53-D-double-derivation.md)
+
 An element of quotient-matrix rank \(r\) requiring more than
 \(\lfloor n/r\rfloor+1\) two-sided multiples to obtain \(1\) refutes G3,
 where \(n\) is the Goldie rank of \(R\).

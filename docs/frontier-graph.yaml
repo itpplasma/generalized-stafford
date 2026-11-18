@@ -1050,3 +1050,27 @@ nodes:
     source: lane-W52-V-ordinary-point-bound.md
     location: Equation (7)
     depends_on: []
+  - id: ore-double-derivation-generation
+    kind: proved-positive
+    statement: A simple right Ore domain over a central field with a double derivation taking one value 1⊗1 admits a common multiplier at arbitrary finite lists, over every characteristic.
+    source: lane-W53-D-double-derivation.md
+    location: Equations (1)–(7)
+    depends_on: []
+  - id: double-derivation-ideal-classification
+    kind: proved-positive
+    statement: Every nonsimple right Ore domain with such a derivation is a localization of a univariate polynomial ring; in particular the finite-list theorem holds already under noncommutativity.
+    source: lane-W53-D-double-derivation.md
+    location: Equations (8)–(9)
+    depends_on: []
+  - id: fresh-rational-hull-generation
+    kind: proved-positive
+    statement: Matrix localization of a centralizing-free tensor ring with infinitely many letters has fixed-ideal generation whenever the regular right denominators exist; in the rational-hull right principal domains a fresh letter works for any finite list.
+    source: lane-W53-D-double-derivation.md
+    location: Equation (10) and the Cohn application
+    depends_on: []
+  - id: inner-weyl-double-derivations
+    kind: proved-method-obstruction
+    statement: Every double derivation of the first Weyl algebra over its characteristic-zero ground field is inner and none has a slice.
+    source: lane-W53-D-double-derivation.md
+    location: Final Weyl calculation
+    depends_on: []

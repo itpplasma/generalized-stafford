@@ -3893,3 +3893,39 @@ tasks:
     mechanism: Record the new ordinary-point argument alongside the fixed divisor of arbitrarily large transverse height.
     accept: Staged-tree and frontier verification; preserve the distinction between a method counterexample and a terminal counterexample.
     outcome: The fixed-height family beyond the Hermite degree obstruction is settled. The missing unrestricted ingredient for this method is control across unbounded transverse heights.
+  - id: W53-D
+    lane: W53-D
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W53-D-double-derivation.md
+    inputs: [lane-W38-T-fixed-tail.md, integral-marked-obstructions-2026-11-01.md, lane-W46-W-common-weyl-direction.md]
+    allowed_files: [docs/lane-W53-D-double-derivation.md, research/lane_W53_check.py]
+    mechanism: Differentiate an Ore relation and separate the second tensor factors by powers of one slice; extract the finite simple quotient forced by failure.
+    accept: A direct unrestricted affine certificate in a structural class including one-sided rational-hull domains of arbitrary dimension.
+    outcome: PR-107 and DI-69. A noncommutative right Ore domain with a double slice is simple and satisfies the finite-list theorem. A positive Weyl algebra lacks a double slice.
+  - id: W53-D-R
+    lane: W53-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W53-D-double-derivation.md
+    inputs: [integral-marked-obstructions-2026-11-01.md]
+    allowed_files: []
+    mechanism: Audit fractional sidedness, the tensor resolvent, rank-one coefficient extraction, the common multiplier, repeated polynomial factors, Cohn scope and the Weyl obstruction.
+    accept: Frozen proof and independent reader pass with noncommuting tests.
+    outcome: PASS at 56174a6 for the Ore theorem and applications and at f04813a for the nonsimple classification and sharpened hypothesis.
+  - id: W53-I
+    lane: W53-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W53-D-double-derivation.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml, literature/SOURCES.md]
+    mechanism: Record the new structural producer and both its commutative classification and its Weyl limitation.
+    accept: Validate the exact telescope, source, state and prior generator controls.
+    outcome: Cohn’s rational-hull family has the marked identity. A full class outside the right Noetherian hypothesis is positive, while a tensor-valued slice is not supplied universally.

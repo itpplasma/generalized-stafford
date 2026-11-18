@@ -1115,6 +1115,8 @@ Primary sources checked for the [integral marked-square note](../docs/integral-m
   [Oberwolfach 18/1986, printed p.4](https://oda.mfo.de/bitstream/handle/mfo/876/full-text.pdf?isAllowed=y&sequence=1).
   [Full-paper metadata](https://doi.org/10.1112/jlms/s2-35.2.263), JLMS 35 (1987), 263--275.
 
+Cohn’s Oberwolfach abstract, printed p. 4, specifies free indeterminates centralizing the coefficient division ring and a universal matrix localization with an infinite set of indeterminates. The [right Ore and tensor-derivative proof](../docs/lane-W53-D-double-derivation.md) supplies the prescribed multiplier in the stated right principal Bézout examples from this presentation.
+
 The additional fullness-length falsifier check examined the author preprint
 of Bovdi--Zabavsky, [Reduction of matrices over simple Ore domains](https://arxiv.org/pdf/1908.04545),
 especially Theorems 2 and 4 and Corollary 1. Conditional theorems about
