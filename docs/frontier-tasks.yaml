@@ -3047,3 +3047,141 @@ tasks:
     allowed_files: []
     accept: Verify all imported lattice and denominator arguments without right Noetherianity and test the known simple Ore obstruction.
     outcome: PASS. Simplicity and classical right fractions suffice for the equivalence. The simple Ore domain of FA-26 has bad anchors and an infinite ascending chain of right ideals.
+  - id: W40-S
+    lane: W40-S
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W40-S-stafford-source.md
+    packet_id: P-S
+    mechanism: Reread Stafford's original finite-length recovery and two-slot syzygy, then transfer the actual retention move to the rank-one row module.
+    inputs: [lane-W32-R-rank-one-domain.md, ideal-exchange-2026-10-31.md]
+    allowed_files: [docs/lane-W40-S-stafford-source.md]
+    accept: Exact original locations, retained multiplication order and a proved transfer or precise missing input.
+    outcome: PR-89. Recovery lemma and finite-length rank-one transfer; no construction of the simultaneous conditions at general critical quotients.
+  - id: W40-S-R
+    lane: W40-S
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W40-S-stafford-source.md
+    mechanism: Audit source applicability, sidedness, the finite-length induction and exact noncommutative recovery.
+    inputs: [lane-W32-R-rank-one-domain.md]
+    allowed_files: []
+    accept: Checked original Stafford Sublemma 2.4 and Theorem 3.1 with source hypotheses and ordered identities.
+    outcome: REPAIR applied. Historical nonzero and characteristic-zero setup clarified, and right-Ore refinement makes both cofactors nonzero. Confirmed at 4074cd2 and reader delta 7949769; the new finite-length proposition needs no field hypothesis.
+    review_naming: The frozen note was named lane-W39-S-stafford-source.md before remote W39 reconciliation.
+  - id: W40-M
+    lane: W40-M
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W40-M-strategy.md
+    mechanism: Compare identifiable Stafford, Tao and Gowers proof tactics and apply them to the exact current source-selection gap.
+    inputs: [lane-W40-S-stafford-source.md, lane-W38-S-singular-multipliers.md, lane-W33-F-amplified-fullness.md]
+    allowed_files: [docs/lane-W40-M-strategy.md]
+    accept: A route-changing decision with primary-source locators and no methodological analogy promoted to a theorem.
+    outcome: Selected prescribed-family local-to-global extraction, retained singular tails, then removed unused grading and field hypotheses. The theorem and strategy remain distinct from a universal solution.
+  - id: W40-L
+    lane: W40-L
+    rung: G3
+    mode: REPAIR
+    role: creative
+    status: done
+    packet: docs/lane-W40-L-singular-selection.md
+    packet_id: P-S
+    mechanism: Replace the failed scalar family by coefficient-valued multiplication maps, amplify local surjective capacity, and select one map globally.
+    inputs: [lane-W38-S-singular-multipliers.md, lane-W33-F-amplified-fullness.md]
+    allowed_files: [docs/lane-W40-L-singular-selection.md, research/lane_W40_check.py]
+    accept: Full ordered affine identity at arbitrary nonzero tails under explicit independently checked structural hypotheses, with unnecessary assumptions removed.
+    outcome: PR-88. Direct simple-fibre rank estimates remove grading, fields and Noetherianity of the central rings. The crossed-product corollary needs only inputwise principal support bounds and arbitrary unit cocycles.
+  - id: W40-L-R
+    lane: W40-L
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W40-L-singular-selection.md
+    mechanism: Independently audit the general theorem and the separate support-to-finite-stage composition at frozen revisions.
+    inputs: [lane-W33-F-amplified-fullness.md, cyclic-critical-reduction-2026-10-31.md, unmarked-cyclicity-2026-11-01.md, lane-W34-S-simultaneous-inputs.md]
+    allowed_files: []
+    accept: Check Baidya's exact prescribed-family theorem, non-Noetherian central semilocality, E/op convention, reduction kernel, support topology and ordered reconstruction.
+    outcome: PASS. General Section 1 and Sections 2-3 independently audited at 4074cd2. The support lemma's fixed-divisor and closed-image proof passed separately. Unit anchors, singular tails and all three downstream bridges are covered within the stated scope.
+    review_naming: Initial narrower proof at 3f650a0; minimized proof at 4074cd2; reader and structural-boundary delta at 7949769. Those freezes used the pre-reconciliation W39 path.
+  - id: W40-D-R
+    lane: W40-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W40-L-singular-selection.md
+    mechanism: Audit the rational Weyl obstruction and the source-based strategy boundary without reusing an unproved universal premise.
+    inputs: [lane-W40-M-strategy.md, lane-W40-S-stafford-source.md]
+    allowed_files: []
+    accept: Exact Weyl signs, finite rational-span contradiction even when the subring does not contain Q, and honest methodological attribution.
+    outcome: PASS at 7949769. DI-61 excludes a universal finite-central-stage hypothesis; it does not refute G3. Source and reader repairs pass. Renumbering from the earlier DI-60 freeze changes no mathematics.
+  - id: W40-V
+    lane: W40-V
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W40-L-singular-selection.md
+    mechanism: Verify exact bounded controls for local capacity, noncommutative reconstruction, radical reduction and Stafford recovery.
+    inputs: [../research/lane_W40_check.py]
+    allowed_files: []
+    accept: Distinguish finite controls from global existence and include negative order controls and a nonzero reduction kernel.
+    outcome: PASS at 7949769 before filename reconciliation. 195 capacity cases and 30 reconstruction identities pass; reversed cofactors fail all 30 controls. The dual-number source has a three-dimensional extra reduction kernel and surjects to the six-dimensional target. Stafford recovery passes with noncommuting factors.
+  - id: W40-C
+    lane: W40-C
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W40-L-singular-selection.md
+    mechanism: Check composition with the concurrent fixed-tail and finite-extension results before integration.
+    inputs: [lane-W38-T-fixed-tail.md, lane-W39-E-finite-extensions.md]
+    allowed_files: []
+    accept: Preserve the concurrent scopes and persist only a meaningful new implication.
+    outcome: Right-cofinal good anchors are equivalent to the existing stage hypothesis by quotient support containment, so the redundant reformulation was omitted. Ambient stage hypotheses give all ranks; having them only in a subring does not remove the finite-extension rank threshold.
+  - id: W40-RC
+    lane: W40-RC
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W40-L-singular-selection.md
+    mechanism: Perform a separate reader pass and compare the theorem to concurrent constant selection using the circle grading.
+    inputs: [lane-W38-S-singular-constant-tails.md, lane-W39-C-circle-grading.md, lane-W40-S-stafford-source.md]
+    allowed_files: []
+    accept: Define notation, preserve the hard singular case, and verify every extra hypothesis in the circle control.
+    outcome: Reader repairs applied. The circle coefficient curve has finite invariant extensions and zero-dimensional principal supports, so PR-88 handles its rank-one tail below the fixed grading's constant threshold. G3 there was already known by finite length; PR-86 also permits final multipliers in the whole ring.
+  - id: W40-I-R
+    lane: W40-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    mechanism: Audit the reconciled final proof, source links, theorem graph, status ladder and exact universal hard stop.
+    inputs: [lane-W40-L-singular-selection.md, lane-W40-S-stafford-source.md, lane-W40-M-strategy.md]
+    allowed_files: []
+    accept: No lost concurrent result, no scope promotion, verified finite checks and consistent state.
+    outcome: PASS with README scope repairs applied. Proof and circle integration passed at 920c260; exact summary corrections passed at e94d17a. Canonical proofs and all concurrent results are preserved; universal G1-G3 remain open.
+    final_review_revision: e94d17ac6c050595cdb0efe069dd9139c46ca996
+  - id: W40-I
+    lane: W40-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#3-established-scope
+    mechanism: Preserve remote W39, integrate PR-88 and PR-89 with DI-61, archive the live plan and publish one non-forced expected-head commit.
+    inputs: [lane-W40-L-singular-selection.md, lane-W40-S-stafford-source.md, lane-W40-M-strategy.md]
+    allowed_files: [PLAN.md, README.md, docs/frontier-tasks.yaml, docs/frontier-graph.yaml, docs/idea-ledger.md]
+    accept: Final integration review, exact checks, state consistency and expected-head push without rewriting concurrent history.
+    outcome: Integrated PR-88, PR-89 and DI-61 on the preserved concurrent W39 head. Both proof routes end at an explicit reviewed universal gap; paper and formal repositories are unchanged.
+    reconciled_parent: 404301e3fcb7afe518106e10f12a3b4e1b1eb2e6

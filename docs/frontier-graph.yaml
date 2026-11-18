@@ -1,9 +1,9 @@
 schema_version: 1
 title: Generalized Stafford ladder and unrestricted frontier
-date: '2026-11-01'
+date: '2026-11-18'
 status_authority: ../PLAN.md
-baseline: 1efa52c9d203c264c26ddc98e205030a5ac638e9
-previous_baseline: be5adc93f2f8b7c2509b06608d9cc2ff882840f9
+baseline: 404301e3fcb7afe518106e10f12a3b4e1b1eb2e6
+previous_baseline: cc3a67e08bf29cdc1fe2aec6c303dcc6f5f61311
 task_record: frontier-tasks.yaml
 idea_ledger: idea-ledger.md
 terminal_claim: unrestricted-S
@@ -28,6 +28,9 @@ conventions:
   regular: two-sided regular
   dimension: ordinal Gabriel--Rentschler dimension, not vector-space dimension
 review_boundary: >-
+  W40 finite-central selection, crossed-product support, Stafford finite-length
+  recovery and the Weyl structural obstruction received independent scoped
+  model proof-audits. The concurrent W39 results retain their prior reviews.
   Selected reductions, the combined witness, the fixed-I theorem and the
   bounded-matrix/trace and ordinal-minimum obstructions received scoped model review. The controller
   checked the additive argument and the primary-author normal-form import.
@@ -763,3 +766,49 @@ nodes:
     depends_on: [prescribed-tail-transfer]
     additional_inputs: [Prescribed generation in cyclic-critical-reduction-2026-10-31.md, Proposition B2 in unmarked-cyclicity-2026-11-01.md]
     not_a_dependency_of: unrestricted-S
+  - id: prescribed-family-capacity
+    kind: imported
+    statement: For a module-finite algebra over a commutative central ring, a prescribed submodule of Hom with local surjective capacity at least D+1 on a Noetherian maximal support of dimension at most D contains one global surjection.
+    source: lane-W40-L-singular-selection.md
+    location: Section 1, imported results; Baidya Theorem 2.4(2)(a), printed page 9
+    depends_on: []
+    primary_source: https://arxiv.org/abs/1710.06010v2
+    dimension_convention: Topological Krull dimension of the induced maximal-spectrum subspace.
+  - id: finite-central-affine-generation
+    kind: supported-scope
+    statement: A simple right Noetherian ring satisfies full G3 for every nonzero tail if each regular nonunit anchor has cofinal subrings finite over commutative central rings with uniformly bounded Noetherian maximal support of the anchor quotient. The bound may depend on the anchor.
+    source: lane-W40-L-singular-selection.md
+    location: Section 1, equations (3)-(12)
+    depends_on: [goldie-ore, amplified-fullness-obstruction, prescribed-family-capacity]
+    dependency_scope: Only the asymptotic fullness part of amplified-fullness-obstruction is used. The selected maps are actual left multiplications on the prescribed right ideal; no injectivity of its radical reduction is assumed.
+    dimension_convention: Topological central support dimension, not Gabriel-Rentschler dimension of R.
+    not_a_dependency_of: unrestricted-S
+  - id: invariant-stage-singular-generation
+    kind: supported-scope
+    statement: In a simple right Noetherian locally finite crossed product whose coefficients are finite over a preserved commutative domain C, full G3 holds if cofinal finite-group invariant extensions are finite Noetherian and each nonzero principal maximal vanishing locus in C has finite dimension. Unit cocycles are arbitrary; no minimum constant rank or global dimension bound is required.
+    source: lane-W40-L-singular-selection.md
+    location: Sections 2-3, equations (13)-(18) and circle control
+    depends_on: [finite-central-affine-generation]
+    dependency_scope: A fixed coefficient c=dp bounds all later support spaces by a closed finite image of its principal maximal locus. The circle application is a control below the constant-rank threshold, not a new G3 ring.
+    not_a_dependency_of: unrestricted-S
+  - id: stafford-source-recovery
+    kind: written-conditional-lemma
+    statement: In a right module, gb=0, M=gR+ybR and ann_R(y)+bR=R imply M=(g+y)R, with y=(g+y)bq and g=(g+y)(1-bq) for y=ybq.
+    source: lane-W40-S-stafford-source.md
+    location: Lemma 1 and original Sublemma 2.4 comparison
+    depends_on: []
+  - id: finite-length-rank-one-source
+    kind: supported-scope
+    statement: For the rank-one construction A=vRu and L=vR in a simple right Noetherian ring, finite length of L/sL at nonzero s gives L=sL+hsL and A=sA+hsA for some h in A.
+    source: lane-W40-S-stafford-source.md
+    location: Proposition 2
+    depends_on: [rank-one-domain-transfer, goldie-ore, stafford-source-recovery]
+    dependency_scope: Uses source fullness after every regular tail and finite-length induction. Positive-dimensional critical quotients do not supply the required simple submodule.
+    not_a_dependency_of: unrestricted-S
+  - id: finite-central-stage-weyl-obstruction
+    kind: proved-method-obstruction
+    statement: No unital subring of the first rational Weyl algebra containing both Weyl generators is finite over a commutative central subring. Hence finite-central stages cannot be a universal structural premise, although this Weyl ring satisfies G3 by another theorem.
+    source: lane-W40-L-singular-selection.md
+    location: Section 3, simultaneous centralizer calculation
+    depends_on: []
+    not_a_counterexample_to: unrestricted-S
