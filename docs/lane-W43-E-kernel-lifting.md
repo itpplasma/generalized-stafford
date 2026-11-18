@@ -9,7 +9,7 @@ multiplication. Consider matrices over \(R\)
 \]
 The last equality is for right \(Q\)-modules. For a unital subring
 \(R_0\subseteq R\) and a unital representation
-\(\rho:R_0\to M_n(F)\) over a field \(F\), let \(B_\rho,C_\rho\)
+\(\rho:R_0\to M_n(F)\) over a field \(F\), with \(n\ge1\), let \(B_\rho,C_\rho\)
 denote the expanded block matrices over \(F\).
 
 **Theorem.** For every \(\epsilon>0\) there is a finite subset of \(R\)
@@ -94,6 +94,19 @@ kernel must satisfy \(ry=0\) for every row \(r\), by (7) applied
 to the lifted equation. Hence \(y=0\) and \(Dx=0\), leaving
 dimension at most two. The fibre kernel of this \(n\)-by-\(2n\)
 matrix has dimension at least \(n\). The lost dimension is
-therefore at least \(n-2\), even though both nonzero entries of
-\(C\) have the scalar asymptotic width bounds. The example lies
-outside the simple right Noetherian class.
+therefore at least \(n-2\). For each fixed identity size, the scalar
+factorizations of the two nonzero word entries hold at all
+sufficiently large stages as in [equation (6)](lane-W42-F-three-powers.md).
+Their limiting width ratios equal one in the ultraproduct. These
+point evaluations and lifts are on the finite stages.
+
+By comparison, consider a fixed complex (1) over \(k[d]\), where
+\(k=\mathbb F_p\), exact after passing to \(k(d)\). Apply the
+completion and denominator clearing in (3) over this polynomial ring.
+The resulting \(a\) is a nonzero polynomial. At every geometric fibre
+of every sufficiently large stage, condition (2a) of the same
+construction gives \(\operatorname{corank}a(D)\le r(a)\), twice the total
+number of occurrences of the variable in its distinct monomials.
+Then (4) bounds the middle homology dimension by \((q+p)r(a)\),
+independently of the stage size and point. Thus these tests restricted
+to \(k[d]\) all satisfy (2) as the stage size increases.
