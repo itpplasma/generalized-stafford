@@ -123,7 +123,8 @@ is
 \]
 The inner sum uses the coordinate of \(1\). The second factors in \(E\)
 belong to a fixed finite-dimensional \(k\)-space independent of \(m,N_i\):
-they come from the finitely many second factors of \(S(f),Dt\) and
+they come from applying the coefficient of \(\partial\) selected by the
+functional to the second factors of \(S(f),Dt\), and from
 the first factors produced by applying \(\partial\) to the second
 factors of each \(S(a_i)\), as in the cited extraction. Their Laurent
 degrees are bounded above by some \(B\ge0\).

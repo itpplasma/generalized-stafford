@@ -83,3 +83,55 @@ In (3) every nonconstant rational function \(z=f(x)\in A\) with
 All nonzero polynomials in \(z\) are regular.
 In particular the same simple Noetherian domain has \(I_{x^m}=0\) for
 every \(m\ge2\) in every characteristic.
+
+**Central fields and the Weyl division ring.** Let \(Q\) be a simple
+Artinian \(k\)-algebra and \(k(x)\subset Q\) a rational function field.
+If a double derivation of \(Q\) over \(k\) sends \(x\) to \(1\otimes1\),
+then either \(Z(Q)=k\) or \(Q\) is finite dimensional over its centre.
+Indeed (4) puts each \(z\in Z(Q)\setminus k\) in \(k(x)\). Write
+\(z=N(x)/H(x)\) in lowest terms and put \(n=\max(\deg N,\deg H)\ge1\).
+The polynomial \(N(T)-zH(T)\) is irreducible of degree \(n\) over
+\(k(z)\): viewed first with \(z\) as an indeterminate, it is primitive
+and linear in \(z\) over \(k[T]\) by coprimality, and has no scalar
+factor in \(k[z]\). Map the tensor \(\partial z\) to
+\(Q\otimes_{k(z)} Q\). Its image is nonzero. In the subspace
+\(k(x)\otimes_{k(z)}k(x)\), represented by the polynomial variable \(T\)
+on the first factor and \(x\) on the second, the image is
+\[
+                \frac{N(T)-zH(T)}{(T-x)H(T)}
+                \pmod{N(T)-zH(T)} .                                   \tag{5}
+\]
+The numerator after division by \(T-x\) has degree \(n-1\), and \(H(T)\)
+is invertible modulo the defining polynomial. This also covers
+inseparability. Differentiating \(az=za\) for \(a\in Q\) shows that this
+tensor commutes with \(a\) for the outer actions, since \(z\) is balanced
+over \(k(z)\). Its first-factor span over \(k(z)\) is therefore a nonzero
+left ideal of \(Q\), of dimension at most \(n\). The action on that ideal
+is faithful. Consequently \(\dim_{k(z)}Q\le n^2\).
+
+In particular the first Weyl division ring in characteristic zero admits
+no such double derivation over *any* central field. To see this write
+\(B=F\langle u,v\mid vu-uv=1\rangle\) over a characteristic-zero
+field \(F\), and take its division ring \(Q\). It has infinite dimension
+over its centre: if that dimension were finite, the trace of the
+commutator of the two left multiplication operators would be both zero
+and the dimension. The preceding paragraph forces a proposed base field
+\(k\subseteq Z(Q)\) to equal \(Z(Q)\), hence to contain \(F\). A
+\(k\)-linear double derivation takes values in \(Q\otimes_k Q\).
+Here \(Z(Q)=F\), as one sees from the presentation
+\(Q=F(u)(v;d/du)\): the formal expansion in descending powers of \(v\)
+has \([v^j,u]=jv^{j-1}\) for every integer \(j\); commutation with \(u\)
+therefore leaves only \(F(u)\), and commutation with \(v\) leaves \(F\).
+The expansion follows by inverting a nonzero differential polynomial
+recursively at its leading term.
+
+It remains to exclude the base \(F\). Clear the first and second factors
+of the values on \(u,v\) by multiplying on the right and on the left,
+respectively, by common nonzero elements of \(B\). Both denominators exist
+since \(B\) is a left and right Noetherian domain. This gives an integral
+double derivation on \(B\), which is inner by the
+[Weyl calculation](lane-W53-D-double-derivation.md). Undoing the two
+multiplications preserves innerness in \(Q\otimes_F Q\), and the inverse
+rule extends the equality from \(B\) to \(Q\). The reversed product
+\(b\otimes c\mapsto cb\) kills every inner value at every \(x\), whereas
+it sends \(1\otimes1\) to \(1\).
