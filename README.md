@@ -14,13 +14,23 @@ the next lanes are in the [task record](docs/frontier-tasks.yaml). The research
 workflow is math-frontier, wired in [AGENTS.md](AGENTS.md). The previous plans
 and dated audits are preserved verbatim as evidence.
 
-**18 November research update.** Two independently model-audited method
-obstructions sharpen the remaining search: the retained Chern obstruction from independent projector blocks of bounded
-size cannot yield a simple right Noetherian width-three counterexample, and the
-scalar multiplier space in the locally finite theorem cannot handle arbitrary
-singular tails. Neither closes or refutes G3.
-[Rank restriction](docs/lane-W38-F-rank-concentration.md) ·
-[Singular-tail control](docs/lane-W38-S-singular-multipliers.md)
+**18 November research update.** A new written proof gives the full affine
+identity, including singular nonzero tails, for simple right Noetherian
+rings with cofinal finite central stages and uniformly bounded Noetherian
+maximal support at each anchor. It uses amplified fullness and a
+prescribed-family selection theorem of Baidya. The crossed-product
+corollary permits arbitrary unit cocycles, with cofinal finite Noetherian invariant
+extensions and an inputwise finite principal-support bound. Independent
+model proof-audits passed.
+
+A rereading of Stafford's original argument also supplies an exact recovery
+lemma and a finite-length transfer to the rank-one row module. The
+unrestricted G1–G3 conjectures remain open: the finite-central-stage
+hypothesis already fails in the first rational Weyl algebra. The concurrent
+fixed-tail, constant-rank and finite-extension results are preserved.
+[New theorem and scope](docs/lane-W40-L-singular-selection.md) ·
+[Stafford source and transfer](docs/lane-W40-S-stafford-source.md) ·
+[Applied strategy from Stafford, Tao and Gowers](docs/lane-W40-M-strategy.md)
 
 ## Generator counts and 1 November 2026 status
 
@@ -29,6 +39,23 @@ The object matters: Stafford (1978) proved **at most two generators for Weyl rig
 **Verification and scope:** the unrestricted affine identity for every simple right Noetherian ring is neither proved nor disproved in this dossier. The abstract written proof now covers prescribed generation on any finitely generated Goldie-torsion module of finite integer dimension over a simple right Noetherian ring with infinite centre. The fixed-anchor scalar identity follows when its quotient has finite integer dimension; other positive classes retain their own hypotheses. Core filtered endpoints have Lean counterparts, but all broader written claims and human review remain separately scoped in [PLAN.md](PLAN.md).
 
 ## Main theorem packages
+
+**Generation from finite central stages.** Let \(R\) be a nonzero simple
+right Noetherian ring. At every regular nonunit
+\(d\in R\), suppose there is a cofinal family of unital subrings \(A\subseteq R\)
+containing \(d\),
+each finite over a commutative central subring \(Z_A\). Require
+\(\operatorname{Max}(Z_A)\cap\operatorname{Supp}_{Z_A}(A/dA)\)
+to be Noetherian with a finite dimension bound independent of \(A\)
+(the bound may depend on \(d\)). Then every nonzero \(t\), including
+singular elements, and every \(f\) admit
+\[
+                         1=dU+(f+Ht)V.
+\]
+Thus G3 and its torsion-module, right-ideal and simultaneous-input
+consequences hold in this class. The central rings need not themselves
+be Noetherian or domains. No field or grading is required.
+[Theorem, proof and precise crossed-product corollary](docs/lane-W40-L-singular-selection.md)
 
 **Strongly graded simple rings.** Let \(R=\bigoplus_{i\in\mathbb Z}R_i\)
 be simple right Noetherian, with \(R_iR_j=R_{i+j}\). If \(R_0\) is
