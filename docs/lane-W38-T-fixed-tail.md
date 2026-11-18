@@ -1,6 +1,7 @@
-# One prescribed tail in a simple right Noetherian ring
+# One prescribed tail in a simple right Goldie ring
 
-Let \(R\) be a nonzero simple right Noetherian ring. Its classical right
+Let \(R\) be a nonzero simple right Goldie ring, in particular any
+nonzero simple right Noetherian ring. Its classical right
 quotient ring is \(Q=M_n(D)\), where \(D\) is a division ring. Rank means
 matrix rank in \(Q\). Fix **any** nonzero \(z\in R\) and write
 \(r=\operatorname{rank}(z)\). Let \(\mathcal V\) consist of two-sided
@@ -92,6 +93,11 @@ of their individual bad anchors. In a domain take \(z=1\). A bad
 anchor for (1) then fails for **every** nonzero \(a\) and every offset
 \(B\) in the original identity, since \(B+Ha\) is an allowed left
 multiplier of \(v\).
+
+This occurs in the [simple Ore domain with an element requiring three
+two-sided multiples](lane-W37-D-simple-ore-domain.md): a sum
+\(vU+XvV\) at its displayed element \(v\) would use only two. The
+domain has an infinite strictly ascending chain of right ideals.
 
 When \(n>1\) one may prescribe a square-zero rank-one \(z\). In the
 lattices used in (3), fix a nonzero \(l\in L\). Its column kernel
