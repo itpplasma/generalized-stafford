@@ -16,7 +16,7 @@ Zariski open subset of \(W\) consists of fields \(v\) satisfying
 \]
 If \(X\) is symplectic, \(W\) may consist entirely of Hamiltonian fields.
 One may take \(N=nM\), where \(M\ge1\) bounds the order of vanishing of
-members of \(E\) at geometric points after scalar extension. The power
+nonzero members of \(E_{\bar k}\) at geometric points. The power
 and the parameter space are independent of the length of the list.
 The open subset contains a \(k\)-rational field since \(k\) is infinite.
 
@@ -38,8 +38,8 @@ Noetherianity gives the bound. For \(E=0\) the assertion is vacuous.
 **Contact at one point.** Take \(N=nM\) and fix \(0\ne c\in E\)
 and a geometric point \(P\) of its zero set.
 In formal parameters at \(P\), the lowest term of \(c\) is a nonzero
-homogeneous polynomial of degree \(1\le m\le M\). Choose the last
-coordinate axis where this polynomial is nonzero. An arc of order
+homogeneous polynomial of degree \(1\le m\le M\). Make a linear change of
+parameters so this polynomial is nonzero on the last coordinate axis. An arc of order
 \(N\) at \(P\) has coordinates
 \(u(t)=\sum_{b=1}^N u_b t^b\) modulo \(t^{N+1}\),
 with \(u_b\in\bar k^n\). Fix the first \(n-1\) coordinate series.
@@ -95,7 +95,7 @@ successive step the new coefficients therefore solve an affine
 linear system of constant rank \(n\), proving the fibre assertion.
 
 The fields with \(v(P)=0\) have codimension \(n\). Among the others,
-(2) and the fibre assertion give codimension at least \(n\) for the
+the contact bound and the fibre assertion give codimension at least \(n\) for the
 fields satisfying \(v^j(c)(P)=0\) for \(0\le j\le N\), since
 \([t^j]c(u(t))=v^j(c)(P)/j!\). The points of \(V(c)\) have dimension
 at most \(n-1\). The closed incidence of bad fields and points in
@@ -123,6 +123,15 @@ then admits a common \(v^N\) and cofactors in \(R\) satisfying
 Indeed \(c_i=a_i d_i^{r+1}\) is nonzero, and commuting with \(d_i\)
 lowers differential order. The substitution in the
 [Nagata application, (6)](lane-W47-J-coefficient-jets.md) proves (3).
+
+**A degeneracy divisor.** On the affine plane with coordinates \(x,y\),
+the Poisson bracket \(\{x,y\}=x\) is symplectic off the line \(x=0\).
+Every Hamiltonian field preserves \((x)\), since
+\(\{h,x\}=-x\,\partial h/\partial y\). For \(c=x\), all its iterated
+derivatives along every Hamiltonian field thus vanish on that line.
+Evaluation there rules out (1) for every Hamiltonian field and every
+power. The full differential-operator ring admits the multiplier
+\(\partial/\partial x\), by the relation \([\partial/\partial x,x]=1\).
 
 Global Stafford gives an unrestricted source at every nonzero
 differential operator. Here the divisors and prescribed tails are
