@@ -170,3 +170,47 @@ The coefficient hypothesis enters only after (7). Without it, the
 construction still gives a monic element and a regular coefficient
 in each ideal. A nonzero module finite over \(C\) and torsion over
 its classical quotient can have zero two-sided annihilator.
+
+## A faithful torsion module at the last step
+
+For arbitrary semiprime right Noetherian coefficients, a proper ideal
+left by the first two steps gives a nonzero finitely generated
+Goldie-torsion \(C\)-module \(N\) with zero two-sided annihilator.
+Indeed the generators in (7) have regular right annihilators. Their
+finite \(C\)-span is torsion by right Ore. Any nonzero two-sided
+annihilator of \(N\) would give (8) and force \(v=0\). Right
+multiplication by \(z\) maps \(N\) injectively into itself, and
+\(R/I=\bigcup_{j\ge0}Nz^{-j}\).
+
+Such a module occurs even when the skew Laurent ring is simple
+and right Noetherian. Let \(C\) be the rational Weyl algebra
+\(\mathbb Q\langle x,y\rangle/(yx-xy-1)\), and take
+\(\sigma(x)=2x,\ \sigma(y)=y/2\).
+This algebra \(C\) is simple by successive commutators, and its
+standard polynomial filtration shows that its only units are the
+nonzero scalars. For completeness, a nonzero two-sided ideal of
+\(R=C[z^{\pm1};\sigma]\) has an element of least exponent width.
+Shift its lowest exponent to zero. Using simplicity of \(C\), take
+a sum of two-sided coefficient multiples to make its constant term
+\(1\). Commuting the result with any \(b\in C\) lowers the width
+unless the commutator is zero. Thus each remaining coefficient \(a_i\)
+satisfies \(a_i\sigma^i(b)=b a_i\) for every \(b\). A nonzero
+\(a_i\) is normal and hence a unit by simplicity. Being scalar,
+it would force \(\sigma^i(x)=x\), impossible for \(i\ne0\).
+The ideal therefore contains \(1\).
+[Weyl algebra conventions and simplicity](lane-W32-F-fullness-rank.md#the-first-weyl-algebra)
+
+On \(\mathbb Q[u]\) define the right action of the three generators by
+\[
+           w x=uw,\qquad w y=-w',\qquad w z=w(u/2).                    \tag{9}
+\]
+These operators satisfy the Weyl and skew commutation relations.
+The vector \(1\) is killed by both \(y\) and \(z-1\), so
+\(yR+(z-1)R\) is proper although it contains the regular coefficient
+\(y\) and the monic operator \(z-1\). Its image on this cyclic
+module is faithful over \(C\), and every polynomial is killed by
+a power of \(y\). At \(d=y,\ f=z-1,\ t=y\) a different multiplier
+does succeed: \(H=2xz\) gives
+\[
+                    f+Ht=z-1+xyz=yxz-1.                               \tag{10}
+\]
