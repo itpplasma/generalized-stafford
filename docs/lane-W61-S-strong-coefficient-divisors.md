@@ -101,3 +101,89 @@ right coefficient module. Thus the localized right ideal contains
 primes proves (1). The module assertion follows by a finite filtration
 with cyclic quotients and the
 [prescribed extension calculation](cyclic-critical-reduction-2026-10-31.md).
+
+**Finite generic rank.** If \(C\) is normal, (1) extends in module
+form to every finite right module \(M\) with
+\(\dim_K(M\otimes_C K)<\infty\). We give the changes to the
+[height-one lattice proof](lane-W61-L-finite-generic-rank.md).
+
+For a finite-dimensional generic representation and a lattice \(L\)
+at a height-one prime \(p\), transport in degree \(g\) sends it to
+\(L R_g\), taking finite sums, at \(\sigma_{-g}p\). This is a
+lattice: the localized component is an invertible line, and a local
+generator acts invertibly between the two generic vector spaces.
+The coefficient commutation rule makes it a module over the target
+local ring. The identities \(R_gR_h=R_{g+h}\) give the group action
+exactly on lattices. For each signed lattice generator \(g\), choose
+finite coefficient generating lists of \(R_g,R_{-g}\). Outside the
+finitely many height-one primes occurring in the denominators of their
+action matrices or the corresponding shifted primes, all maps carry
+standard lattice to standard lattice by inclusion in each direction
+and \(R_gR_{-g}=C\). Thus the same finite repair on one-ended orbits,
+the discarded two-ended orbits and the support conclusion (4) of the
+lattice proof apply. Invariance of the support of an \(R\)-module
+follows from \(R_gR_{-g}=C\) and coefficient commutation: localization
+at \(p\) is zero exactly when localization at \(\sigma_{-g}p\) is zero.
+
+In the rank induction the zero-rank case is the module theorem above.
+A vector has a nonzero annihilator in \(R\): in its generic module
+use one nonzero homogeneous vector of each of more than
+\(\dim_K(M\otimes_C K)\) distinct degrees as right multipliers.
+Clear the resulting dependence and any remaining coefficient torsion.
+On an integral lattice \(W\) in a simple generic submodule, take
+\(0\ne m\in W\cap M\) exactly as in the cited proof. To retain a monic
+for each of the finitely many discarded stabilizer directions, use
+step 1 of the [strongly graded construction](lane-W58-Z-two-strong-gradings.md):
+if every sufficiently low correction of the form there fails to
+enlarge the current leading ideal, the entire selected component
+\(R_{-Nw}\) would lie in that ideal, forcing it to be the whole ring.
+This step uses simplicity and strong grading in any lattice rank.
+For the final nonvanishing correction choose \(x\in R_{-Nw}\) with
+\(mx\ne0\) using \(R_{-Nw}R_{Nw}=C\). Some \(m x A_a t\ne0\) by
+fullness. Taking \(N\) large first preserves every monic. A monic
+has highest term one. Every lower homogeneous term shifts support
+by its degree whenever it survives, by the coefficient commutation
+rule. The same maximum on the finite prime orbit support of the
+class of \(m\) proves generation. Neither step needs generic
+specialization by a coefficient automorphism.
+
+**Matrix rings and full corners.** More generally let the neutral
+ring be Morita equivalent to a commutative Noetherian domain \(C\) of
+finite dimension, identified with its centre. The prescribed module
+conclusion holds for every finite right module with zero generic
+coefficient rank, and for every finite generic coefficient rank if
+\(C\) is normal. The tail may now be singular.
+
+Indeed choose a full coefficient idempotent \(e\) in a matrix ring
+over the neutral ring with corner \(C\). Then \(S=M_k(R)\) is strongly
+graded and \(eSe\) is strongly graded over \(C\), by inserting matrix
+coefficient multiples of \(e\) between components. For a given
+\(R\)-module \(M\) consider the row module \(P=M^k\) over \(S\).
+Its direct summand \(Pe\) as a coefficient module still has the
+required generic rank, and is finite over \(eSe\) by fullness. It
+has the prescribed generators by the preceding results. In particular
+\(Pe\) is Goldie-torsion over the domain \(eSe\), as shown above.
+Goldie torsion passes through full Morita equivalences: essential
+submodules correspond under the equivalence, and it carries finitely
+generated projectives to finitely generated projectives. More explicitly,
+the singular modules are precisely the quotients of projectives by
+essential submodules, and in a prime right Noetherian ring elementwise
+singularity is equivalent to having regular right annihilators.
+For the projective characterization, in a free presentation
+\(F\to X\) of a singular module, a nonzero vector in \(F\) has a
+nonzero multiple in the kernel: choose a regular annihilator of its
+image. Conversely if a projective presentation has essential kernel,
+the annihilator of each image is essential, by testing every nonzero
+right ideal on a lift of the image. Thus \(P\) is Goldie-torsion.
+
+Given \(y\in P\) and \(0\ne t\in S\), take a regular \(b\) with
+\(yb=0\). Fullness gives \(p\in eS,q\in Se\) with \(s=ptbq\ne0\).
+Choose \(h\in Pe\) with \(Pe=(hs)eSe\). Then
+\[
+                    z=y+hpt,\qquad zbq=hs,\qquad zS\supseteq PeS=P.
+\]
+Finally for a prescribed offset and nonzero tail in \(R\), put the
+offset in the first entry of \(P\) and the tail in the first diagonal
+entry of \(S\), setting the other entries to zero. The resulting
+generator is supported in the first entry. Its orbit under the first
+matrix corner generates \(M\) in the prescribed class.
