@@ -5698,7 +5698,8 @@ tasks:
     rung: G3
     mode: FALSIFY
     role: falsifier
-    status: running
+    status: done
+    outcome: No counterexample. The best finite-centre candidate of Krull dimension two is a control with c identically 0 (FA-40), proved by the new constant-sequence theorem PR-145. Finite extension transfer PR-146 enlarges the covered crossed products.
     packet: docs/lane-W64-F2-bounded-colength.md
     inputs: [lane-W64-F-fable-attack.md, lane-W64-F2-bounded-colength.md, lane-W64-S-F-adnilpotent-charts.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-F3-*.md, research/lane_W64_F3_*.py]
@@ -5913,3 +5914,15 @@ tasks:
     accept: Exact incoming note and PLAN archive, task and ledger additions preserved, reviewed proof hashes unchanged, and no promotion to a universal selector.
     local_reviewed_commit: 51d6104e01821fe14db3fce09a55c5784ad0dd96
     outcome: PASS for preservation only. Remote 3f77b32 and incoming local 66093a3 share tree 14a9692b282edc39d924b38d9355d87b83c66b73. All eleven declared integration paths are accounted for; the vanishing-route note and new PLAN archive have exact incoming blobs, X done and X2 running task blocks survive, and all six new ledger rows are byte-identical. Previous archives, README, graph and seven reviewed proof hashes are unchanged. State and diff checks pass with 435 rows. No proof audit of the new note or change to G1--G3 is claimed.
+  - id: W64-F4
+    lane: W64-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: ready
+    packet: docs/lane-W64-F3-colength-sequence.md#6-open
+    inputs: [lane-W64-F2-bounded-colength.md, lane-W64-F3-colength-sequence.md, idea-ledger.md]
+    allowed_files: [docs/lane-W64-F4-*.md, research/lane_W64_F4_*.py]
+    mechanism: In R_P, with a 1-critical module other than R_P/(w-1)R_P and a cofinal Ore sequence where neither Rs+sR=R nor the commutation condition of PR-145 holds, compute c(ts^k) by the exact formula of EQ-19.
+    accept: An unbounded sequence with all hypotheses proved, or a proof of boundedness by a mechanism other than PR-145.
+    budget: one wave
