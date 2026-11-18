@@ -60,6 +60,10 @@ express \(1\) as \(f_1sv_1+f_2sv_2\) for every regular \(s\), with all four
 coefficients free. A regular element requiring three terms would refute the
 unrestricted affine identity. [Module and right-ideal bounds](docs/lane-W32-G-ordinary-fullness.md)
 
+**Locally finite groups of degrees.** For a scalar-twisted crossed product domain over a locally finite group, assume the coefficient ring is finite as a module over a preserved commutative domain. Simplicity and right Noetherianity then give the full affine identity. With zero divisors the regular-tail theorem still gives cyclicity of finitely generated Goldie-torsion modules and two generators for right ideals over every scalar field. [Theorem and proof](docs/lane-W37-L-locally-finite-degrees.md)
+
+**A simple domain requiring three terms.** A countable simple two-sided Ore domain contains a nonzero element \(d\) for which \(1\) needs exactly three two-sided multiples of \(d\). Its right ideals contain an explicit infinite ascending chain. The amplified lower bound also excludes every unital simple right Noetherian subring containing \(d\). [Construction and bounds](docs/lane-W37-D-simple-ore-domain.md)
+
 **A Noetherian domain requiring three terms.** Over the rational Hamilton
 quaternions, let \(u,v,w\) be central variables. The identity is a sum
 of exactly three two-sided multiples of \(1+ui+vj+wk\). This polynomial

@@ -54,6 +54,8 @@ The [plan before the strong grading theorem](PLAN.history-through-2026-11-18-str
 
 The [plan before the division-ring tests](PLAN.history-through-2026-11-18-division-specializations.md) records the strong grading theorem and the domain with four units.
 
+The [plan before the simple Ore example](PLAN.history-through-2026-11-18-simple-ore-domain.md) records the division-ring tests for the earlier ultraproduct.
+
 ## 1. Goal ladder
 
 All rings are nonzero, associative, unital, simple and right Noetherian unless
@@ -131,6 +133,8 @@ novelty or priority is claimed.
 
 | Area | Result | Evidence |
 | --- | --- | --- |
+| Locally finite group of degrees | In a scalar-twisted crossed product with coefficients finite over a preserved commutative domain, one multiplier works for a finite list of regular anchors and regular tails over any fixed scalar field. Thus G1 and G2 hold in that class, and G3 holds for domains over any scalar field (PR-85). | [Coefficient and matrix argument](docs/lane-W37-L-locally-finite-degrees.md) |
+| Three terms in a simple domain | A countable simple two-sided Ore domain has a nonzero element of width exactly three. Its width on identity matrices of size \(r\) is at least \((16r+7)/9\), excluding every unital simple right Noetherian subring containing that element. The coefficient construction has an explicit infinite ascending chain of right ideals at every choice of copy numbers (FA-26). | [Domain, lower bound and right ideals](docs/lane-W37-D-simple-ore-domain.md) |
 | Fraction ring of a prospective width-three subdomain | Two faithful specializations restrict every noncentral \(s\) in the centralizer of the distinguished element \(d\). Conjugates of each noncommuting \(y\) by the powers of \(s\) are independent on both sides over this centralizer, and \(y\) cannot commute with \(sys^{-1}\). In a commutative skew Laurent fraction presentation, every expression \(d=AB^{-1}\) has a common exponent with noncentral coefficient ratio (FA-25). | [Two specializations and mixed fractions](docs/lane-W36-Q-division-specializations.md) |
 | Strong integer gradings | Let \(R=\bigoplus R_i\) be simple right Noetherian, with \(R_iR_j=R_{i+j}\). G3, G2 and G1 hold if every essential right ideal of \(R_0\) contains a nonzero two-sided ideal, in particular if \(R_0\) is commutative. No homogeneous unit is required in \(R\). The finite-list rank and degree bounds hold (PR-84). | [Strong grading theorem](docs/lane-W35-Z-strong-grading.md) |
 | Finite centre and only scalar units | A simple right Noetherian domain has centre \(\mathbb F_5\), has only the four scalar units, and is not finitely generated over \(\mathbb F_5\). It satisfies G3. At one regular anchor every multiplier in the degree zero ring fails, while the note gives integral cofactors in every nonzero degree (FA-24). | [Construction and certificate (7)](docs/lane-W35-U-central-units.md) |
@@ -207,6 +211,9 @@ right Noetherian subdomain containing \(d\) would refute G3,
 and it would have to lack a finite presentation over the prime field.
 Along prime matrix sizes, every unit in such a subdomain is a scalar.
 [Limit and exact widths](docs/lane-W33-F-amplified-fullness.md) · [Subdomain criterion](docs/lane-W33-P-polynomial-fullness.md)
+
+A separate construction makes a width-three domain simple by forcing the translates of every nonzero coefficient to generate the unit ideal. Infinitely many independent coefficient variables give a strict ascending chain of right ideals. In the right Noetherian case, a scalar-twisted locally finite group of degrees with coefficients finite over a preserved commutative domain instead gives G3 for domains.
+[Simple Ore construction](docs/lane-W37-D-simple-ore-domain.md) · [Locally finite degrees](docs/lane-W37-L-locally-finite-degrees.md)
 
 The two restrictions on a candidate subdomain, central units and no
 finite presentation, occur together in a simple right Noetherian
@@ -300,7 +307,7 @@ with Kdim R <= omega·k (infinite centre) (UM-13).
 | Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
 | Two translates in a fixed domain | DISCOVER | For \(A=vRu\) and \(s\ne0\), construct \(h\in A\) with \(A=sA+hsA\). Equivalently, in the uniform Noetherian row module \(L=vR\) one needs \(L=sL+hsL\). Passing to \(Z(R)+A\) gives a right Ore domain that can fail to be right Noetherian. |
 | Coefficients with faithful torsion modules | DISCOVER | For a simple skew Laurent ring with unbounded coefficients the proof gives a regular coefficient and a monic operator in the corrected ideal. A proper such ideal yields a faithful finitely generated coefficient-torsion module stable under the positive shift. In the skew Weyl example this happens for one multiplier and an explicit different multiplier succeeds (DI-58). |
-| Regular element requiring three terms | FALSIFY | Construct a unital simple right Noetherian subdomain containing \(d\) in the domain of FA-22, or exclude one using an additional property of such rings. A finite presentation over the prime field is excluded. Along prime sizes, every unit of the subdomain must be central. All nonzero scalar polynomials in the chosen element are full. |
+| Regular element requiring three terms | FALSIFY | Construct a unital simple right Noetherian subdomain containing \(d\) in the domain of FA-22, or exclude one using an additional property of such rings. A finite presentation over the prime field is excluded. Along prime sizes, every unit of the subdomain must be central. All nonzero scalar polynomials in the chosen element are full. The separate simple Ore construction FA-26 excludes every such subdomain by its amplified lower bound. |
 | Common source on a critical quotient | DISCOVER | In a domain or at infinite total smaller multiplicity, construct one H such that I+HtR=R. In dimension one, a fixed nongenerator may have finite-length cokernel even though the two annihilator spaces needed for the next correction are infinite. A new mechanism must control the quotients on which the previous choice already succeeded. |
 | Counterexample outside the Frobenius model | FALSIFY | Supply a simple right Noetherian ring and a critical quotient whose nongenerators contain the entire image of a nonzero tail. The evaluations in the Frobenius covering model exclude every right Ore candidate containing its specified tail (BD-23). |
 | Bottom rung | DISCOVER | Winf at a cyclic 1-critical module (EQ-12). A failure at m means no product of elements outside m kills a nonzero element of N, forces unbounded multiplicities of R/m in the tops of cyclic submodules, and makes every annihilator maximal among right ideals avoiding those products (SJ-19); bounded tops cannot give the contradiction (SJ-20). The one-sided prime ideal principle adds nothing (SJ-21); a simple non-division subring with a simple submodule in N gives the rung (SJ-22). Next: in prime characteristic with finite centre, decide whether every 1-critical Goldie-torsion R/I has a simple non-Artinian subring A with A/(I ∩ A) of finite length, or find a ring where it fails |

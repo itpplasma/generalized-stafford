@@ -699,3 +699,19 @@ nodes:
     depends_on: []
     additional_inputs: [Prime-degree specializations in lane-W33-P-polynomial-fullness.md, Frobenius skew series division algebras in lane-W33-D-domain-fullness.md]
     not_a_counterexample_to: unrestricted-S
+  - id: simple-ore-three-terms
+    kind: supported-scope
+    statement: A countable simple Ore domain has a nonzero d of width three and amplified widths at least (16r+7)/9. Every choice of copy numbers in the construction leaves a strict ascending chain of right ideals.
+    source: lane-W37-D-simple-ore-domain.md
+    location: Theorem and final ascending-chain argument
+    depends_on: [amplified-fullness-obstruction]
+    dependency_scope: The asymptotic theorem excludes all simple right Noetherian subrings containing d. The ascending chain excludes right Noetherianity directly.
+    not_a_counterexample_to: unrestricted-S
+  - id: locally-finite-degree-generation
+    kind: supported-scope
+    statement: With a scalar cocycle, locally finite degrees and coefficients finite over a preserved commutative domain, G3 holds in simple right Noetherian domains. For regular tails in rings with zero divisors the same conclusion holds over every scalar field, giving G2 and G1.
+    source: lane-W37-L-locally-finite-degrees.md
+    location: Theorem and equations (2)–(6)
+    depends_on: [amplified-fullness-obstruction]
+    dependency_scope: Only the asymptotic rank-one limit for regular coefficients is used.
+    not_a_dependency_of: unrestricted-S

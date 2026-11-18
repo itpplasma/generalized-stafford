@@ -2647,3 +2647,113 @@ tasks:
     allowed_files: []
     accept: Check both endpoint coefficients and distinguish the necessary fraction condition from a counterexample.
     outcome: PASS. The highest coefficient of the conjugate is the inverse shift of the aperiodic coefficient, and the lowest degree is minus one. A general integral source or an eligible width-three subdomain is still missing.
+  - id: W37-D-simple-ore-domain
+    lane: W37-D
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W37-D-simple-ore-domain.md
+    packet_id: P-S
+    mechanism: Force coefficient ideals to fill the ring while retaining independent quaternion projector blocks in the other copies.
+    inputs: [lane-W33-D-domain-fullness.md, lane-W33-F-amplified-fullness.md]
+    allowed_files: [docs/lane-W37-D-simple-ore-domain.md, research/lane_W37_check.py]
+    accept: Prove simplicity, the two Ore conditions and the exact width, and test right Noetherianity and subring inheritance.
+    outcome: FA-26. The domain has width three, and the amplified lower bound excludes simple right Noetherian subrings containing the element.
+  - id: W37-D-R
+    lane: W37-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W37-D-simple-ore-domain.md
+    mechanism: Audit coefficient embeddings, division localization, both Ore conditions and simplicity at 0d0fa5b.
+    inputs: [lane-W37-D-simple-ore-domain.md]
+    allowed_files: []
+    accept: Check sidedness, faithfulness, invariant denominators and a noncommutative finite-stage instance.
+    outcome: PASS. At degree sixteen the two Ore equations hold with central denominator 1 minus 16 factorial times the central parameter.
+  - id: W37-D-C
+    lane: W37-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W37-D-simple-ore-domain.md
+    mechanism: Audit the geometric specializations, sign conventions and amplified rank obstruction at 0d0fa5b.
+    inputs: [lane-W33-F-amplified-fullness.md]
+    allowed_files: []
+    accept: Verify the diagonal and shift representations, splitting, top Chern coefficient, and subring exclusion.
+    outcome: PASS. A first-stage two-term witness would leave rank two with nonzero degree-fifteen Chern class.
+  - id: W37-L-locally-finite-degrees
+    lane: W37-L
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W37-L-locally-finite-degrees.md
+    packet_id: P-S
+    mechanism: Use the Noetherian asymptotic rank bound to make the zero coordinates sparse, then choose one scalar twisted group matrix to separate every small support.
+    inputs: [lane-W33-F-amplified-fullness.md, lane-W37-D-simple-ore-domain.md, unmarked-cyclicity-2026-11-01.md]
+    allowed_files: [docs/lane-W37-L-locally-finite-degrees.md, research/lane_W37_check.py]
+    accept: Construct common multipliers and integral cofactors. State the exact scope for domains and singular tails.
+    outcome: PR-85. Full G3 in the domain class and G2 and G1 in the regular-tail class over every scalar field.
+  - id: W37-L-M
+    lane: W37-L
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W37-L-locally-finite-degrees.md
+    mechanism: Audit the sparse-support argument over infinite and finite fields at d57b7dd.
+    inputs: [lane-W37-L-locally-finite-degrees.md]
+    allowed_files: []
+    accept: Check the generic minors, twisted product indices, counting and base extension.
+    outcome: PASS. All 923 nonempty square minors were nonzero in the twisted symmetric group test. An extension-field test checked every row of weight at most two.
+  - id: W37-L-R
+    lane: W37-L
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W37-L-locally-finite-degrees.md
+    mechanism: Audit Ore reduction, regular coefficients, fibre rank and lifting at d57b7dd.
+    inputs: [lane-W37-L-locally-finite-degrees.md, unmarked-cyclicity-2026-11-01.md]
+    allowed_files: []
+    accept: Check regular tails, torsion, noninvariant maximal ideals and ordered integral cofactors.
+    outcome: PASS. The module merge works with zero divisors. Reversing the two noncommuting factors in the correction failed in all twelve control cases.
+  - id: W37-I
+    lane: W37-I
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W37-L-locally-finite-degrees.md
+    mechanism: Check the ascending-chain retraction at every copy number, the right-module merge and the applications of the two results at df422e7.
+    inputs: [lane-W37-D-simple-ore-domain.md, lane-W37-L-locally-finite-degrees.md, lane-W34-S-simultaneous-inputs.md]
+    allowed_files: []
+    accept: Separate domain, regular-tail and unmarked conclusions, and test the retraction even at two copies.
+    outcome: The chain works for arbitrary copy numbers. The displayed slope excludes subrings for the stated sizes. The closed module merge includes zero divisors. The unrestricted integral equation remains open.
+  - id: W37-L-G
+    lane: W37-L
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W37-L-locally-finite-degrees.md
+    mechanism: Audit the lower bound from Goldie rank and the identity-coefficient pairing at d4ec9cf.
+    inputs: [lane-W37-L-locally-finite-degrees.md]
+    allowed_files: []
+    accept: Check the bound for singular scalar constants and the size and order of each fibre in the finite-field argument.
+    outcome: PASS. In the four-dimensional twisted algebra over the field of five elements, 144 nonzero singular constants have multiplication rank two, and the tested singular constant attains fibre size 25.
+  - id: W37-L-I
+    lane: W37-L
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W37-L-locally-finite-degrees.md
+    mechanism: Audit the generic coefficient fibre and the universal scalar-field conclusion at 38533c1.
+    inputs: [lane-W37-L-locally-finite-degrees.md]
+    allowed_files: []
+    accept: Check ordered denominator clearing, right cosets, singular constants and the integrated hypotheses.
+    outcome: PASS. In the twisted Klein group algebra over the field of three elements the rank bound is attained at a zero divisor, with nine preimages for each image. Singular tails in general remain open.
