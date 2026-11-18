@@ -7,14 +7,14 @@ satisfy \([P,w]=1\). Fix \(0\ne c\in D\) with \(cD+(\partial c)D=D\).
 Suppose \(m\ge1\) and
 \[
        d=P-F,\qquad F=\sum_{l=0}^m f_l(w)b^l,\qquad
-       f_l\in c^l D[w],\qquad f_m=v c^n p(w),                          \tag{1}
+       f_l\in c^l D[w]\ (l<m),\qquad f_m=v c^n p(w),                          \tag{1}
 \]
-where \(v\in D^\times,\ n\ge m\) and \(0\ne p\in k[w]\).
+where \(v\in D^\times,\ n\ge0\) and \(0\ne p\in k[w]\).
 For every \(f,t\in R\) with \(t\ne0\), some \(H,U,V\in R\) satisfy
 \[
                               1=dU+(f+Ht)V.                              \tag{2}
 \]
-In particular (2) holds at \(d=P-wc^n b\) for *every* \(n\ge1\).
+In particular (2) holds at \(d=P-wc^n b^m\) for *every* \(n\ge0,\ m\ge1\).
 In the Nagata ring \(T_L\) one may take \(c=z_i-s\) for \(i\ge2\),
 \(w=x\), \(P=-z_1\) over every field extension \(L/\mathbb Q(s)\).
 The offsets and tails in this application may be arbitrary operators
@@ -47,8 +47,21 @@ it by at most one. Their actions on individual coordinates use scalars
 in \(\kappa\), independent of \(w\).
 
 Write \(e=\sum_{i=0}^j e_iY^i\) with \(e_j\ne0\), and let
-\(L_0=\max_l\deg_w f_l\), omitting zero coefficients. Right action
-of \(F\) on degree \(i\) has terms in degrees \(l\le i\), with
+\(L_0=\max_l\deg_w f_l\), omitting zero coefficients. If \(n<m\) and \(j\ge n\), the component of \(eF\) at
+degree \(j+m-n\) is
+\[
+                     (j)_n e_j\bar v\,p(w)\bar u^m\ne0.
+\]
+Here \((j)_n=j(j-1)\cdots(j-n+1)\), and \((j)_0=1\).
+Right multiplication by \(c^n\) lowers degree by exactly \(n\)
+on the top component and \(b^m\) raises it by \(m\) with leading
+scalar \(\bar u^m\). The images of \(v,u,p\) are units on the slice.
+All other terms of (1) preserve or lower degree, contradicting \(ed=0\).
+Thus \(j<n\) when \(n<m\), and the leading term of \(F\) kills all
+degrees through \(j\). This includes the empty-support case \(n=0<m\).
+
+In either range, the right action of \(F\) on each degree \(i\le j\)
+has terms in degrees \(l\le i\), with
 coefficients \(q_{il}(w)\in\kappa[w]\) of degrees at most \(L_0\).
 Indeed the factor \(c^a\) in \(f_a\) lowers degree by \(a\) (or
 kills the vector), and \(b^a\) raises it by at most \(a\).
