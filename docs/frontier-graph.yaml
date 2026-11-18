@@ -1421,3 +1421,17 @@ nodes:
     location: Theorem 1, Corollaries 2 to 3, Proposition 4 and Corollary 5
     depends_on: []
     not_a_counterexample_to: unrestricted-S
+  - id: ore-domain-cyclicity-equivalence
+    kind: written-equivalence
+    statement: Universal G3 holds iff every finitely generated torsion module M with MJ=M over every auxiliary right Ore domain T (End_T(P) simple right Noetherian, J the trace ideal) is cyclic; square projective presentations over simple T or T with field quotient by a unique ideal suffice.
+    source: lane-W63-C-unmarked-ore-domain-test.md
+    location: Theorem and proof
+    depends_on: []
+    not_a_proof_of: unrestricted-S
+  - id: k0-two-generator-filter
+    kind: universal-necessary-condition
+    statement: G1 forces P (+) Q = R^2 for every projective right ideal P; a simple right Noetherian ring with 2[R]-[P] not projective refutes G1--G3.
+    source: lane-W64-K-k0-filter.md
+    location: Lemma 1 and Corollary 2
+    depends_on: []
+    dependency_scope: Uses only splitting of surjections onto projectives and UM-7.

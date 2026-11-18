@@ -5579,3 +5579,63 @@ tasks:
     accept: Exact preservation of the newest incoming notes, task and graph entries; justified refinement of the shared projective next-work row; byte-identical latest PLAN archive.
     local_reviewed_commit: b100c89c061e4cd3e7cc454f3c4a0c8c96dd3af4
     outcome: PASS. All 550 incoming non-state files, 184 graph nodes and 408 task entries are unchanged; the three reviewed notes and checker are byte-identical. Incoming RC2-I and DI-84/85 are retained, local IDs are distinct, and the latest incoming PLAN is archived exactly. The shared projective row preserves both routes and G1--G3 remain OPEN.
+  - id: W63-I
+    lane: W63
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [lane-W63-C-unmarked-ore-domain-test.md, lane-W63-D-intrinsic-domain-criterion.md, lane-W63-F-two-generator-ranks.md, lane-W63-G-ideal-generator-bound.md, lane-W63-I-nonoetherian-idealizer.md, lane-W63-M-weyl-matrix-orders.md, lane-W64-K-k0-filter.md]
+    allowed_files: [PLAN.md, docs/frontier-tasks.yaml, docs/frontier-graph.yaml, docs/idea-ledger.md, docs/lane-W64-K-k0-filter.md]
+    mechanism: Integrate the W63 Ore-domain reformulation, generator counts and two transfer obstructions, and the W64-K K_0 filter, deviation bound and E1 discards.
+    accept: Ledger rows EQ-17, EQ-18, PR-141, DI-89 to DI-92, UM-15 and CF-56; state check and diff check pass; G1--G3 unchanged.
+    outcome: Integrated as written proofs without independent audit, except UM-15 (controller check). Universal G1--G3 remain open.
+  - id: W64-K0
+    lane: W64-K
+    rung: G1
+    mode: FALSIFY
+    role: falsifier
+    status: ready
+    packet: docs/lane-W64-K-k0-filter.md
+    inputs: [lane-W64-K-k0-filter.md, idea-ledger.md]
+    allowed_files: [docs/lane-W64-K0-*.md, research/lane_W64_K0_*.py]
+    mechanism: In cell E1 or E2, construct a simple right Noetherian ring with a projective right ideal P such that 2[R]-[P] is not projective, using an invariant on K_0 that is nonnegative on projectives and not a function of rank.
+    accept: Simplicity, right Noetherianity and the K_0 obstruction proved; the ring is outside every PR producer.
+    reject: A ring that is finite-dimensional block by block (PR-101) or covered by PR-139.
+    budget: one wave
+  - id: W64-V
+    lane: W64-K
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: docs/lane-W64-K-k0-filter.md#2-a-bound-by-the-deviation-of-varphi-stable-submodules
+    inputs: [lane-W64-K-k0-filter.md, bilateral-merge-2026-11-01.md, idea-ledger.md]
+    allowed_files: [docs/lane-W64-V-*.md, research/lane_W64_V_*.py]
+    mechanism: Prove or refute the closing lemma DI-92 at an omega-critical quotient, using simplicity to exclude one-parameter families of e-dimensional fibres.
+    accept: A proof at a named ordinal level, or a simple right Noetherian ring where every good second source has dev_phi(X_g^{>e}) > e.
+    reject: Arguments that fix g before varying phi_g (DI-12).
+    budget: one wave
+  - id: W64-F
+    lane: W64-F
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#5-next-work
+    inputs: [core-theorem.md, lane-W63-C-unmarked-ore-domain-test.md, lane-W63-D-intrinsic-domain-criterion.md, idea-ledger.md]
+    allowed_files: [docs/lane-W64-F-fable-attack.md]
+    mechanism: Free attack on E1 or E2, or a counterexample satisfying the candidate filter, by one independent model worker.
+    accept: A proof or counterexample with all hypotheses proved, or an exact first gap.
+  - id: W64-S
+    lane: W64-S
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: PLAN.md#5-next-work
+    inputs: [core-theorem.md, lane-W63-C-unmarked-ore-domain-test.md, lane-W64-K-k0-filter.md, idea-ledger.md]
+    allowed_files: [docs/lane-W64-S-sibling-mechanisms.md]
+    mechanism: Extract transferable selection, recovery, descent and counting mechanisms from the Stafford38, Global Stafford and Symplectic Stafford proofs and work out the most promising untried transfer.
+    accept: Each mechanism mapped to E1, E2, EQ-14 or a falsifier with its missing hypothesis and ledger status; one transfer worked to an exact first gap.
