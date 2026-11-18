@@ -1194,3 +1194,51 @@ nodes:
     source: lane-W58-Z-two-strong-gradings.md
     location: Theorem and the three integral choices
     depends_on: [two-shift-coefficient-curves]
+  - id: uniform-laurent-arcs
+    kind: proved-positive
+    statement: A compact arc shorter than a semicircle admits one multiplier. A unit coefficient at one vertex suffices for the full identity at that divisor in arbitrary coefficient dimension.
+    source: lane-W59-A-uniform-directions.md
+    location: Finite refinement and the unit-vertex conclusion
+    depends_on: [prime-orbit-affine-selection]
+  - id: one-coefficient-all-stabilizers
+    kind: proved-method-obstruction
+    statement: Every stabilizer line occurs over one prime coefficient in the same simple Noetherian surface order.
+    source: lane-W59-F-one-coefficient-all-slopes.md
+    location: Equations (1) to (3) and the induced right module
+    depends_on: [fixed-laurent-direction-obstruction]
+  - id: retained-polynomial-coefficient
+    kind: proved-positive
+    statement: Over a principal ideal domain, products of base elements and polynomial factors aperiodic over its fraction field admit all affine corrections.
+    source: lane-W59-P-retained-coefficients.md
+    location: Polynomial isolation and interpolation
+    depends_on: [prime-orbit-affine-selection]
+  - id: bounded-transverse-returns
+    kind: proved-positive
+    statement: A uniform bound for transverse returns outside finitely many lines per coefficient gives the simultaneous identity for all divisors in arbitrary coefficient dimension.
+    source: lane-W59-T-all-surface-operators.md
+    location: Three vertices and the resultant calculation
+    depends_on: [one-coefficient-all-stabilizers, prime-orbit-affine-selection]
+  - id: unbounded-transverse-returns
+    kind: proved-method-obstruction
+    statement: There is a finite-centre simple surface order with all finite-list affine witnesses and unbounded return distances at the single coefficient X.
+    source: lane-W59-D-unbounded-returns.md
+    location: Preservation of witnesses and failure of the bound
+    depends_on: [bounded-transverse-returns]
+  - id: compact-surface-witness-lists
+    kind: proved-positive
+    statement: The compact family consists entirely of simple Noetherian rings. Failure at one common polynomial anchor would be detected by rejection of every finite menu. PR-124 gives a finite covering menu for each anchor.
+    source: lane-W59-K-compact-witnesses.md
+    location: Clopen membership and the cofinal polynomial order
+    depends_on: [unbounded-transverse-returns]
+  - id: two-shift-coefficient-surfaces
+    kind: proved-positive
+    statement: All simple two-direction crossed products over commutative Noetherian domains of dimension at most two satisfy the full simultaneous affine identity.
+    source: lane-W59-S-two-shifts-over-surfaces.md
+    location: Finite intersections and the tied-edge calculation
+    depends_on: [prime-orbit-affine-selection]
+  - id: strongly-graded-coefficient-surfaces
+    kind: proved-positive
+    statement: All simple strongly rank-two graded rings over Morita equivalents of commutative Noetherian rings of dimension at most two satisfy the simultaneous identity.
+    source: lane-W59-Z-strongly-graded-surfaces.md
+    location: Equations (2) and (3) and the local generators
+    depends_on: [two-shift-coefficient-surfaces, two-strong-gradings-curves]

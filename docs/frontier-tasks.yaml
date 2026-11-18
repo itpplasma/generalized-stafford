@@ -4421,3 +4421,207 @@ tasks:
     mechanism: Compare divisor-dependent positive results with a single ring defeating all fixed directional tests.
     accept: Verify exact calculations, frozen reviews, scope and frontier files.
     outcome: The two-direction case over coefficient curves is settled. The general simple right Noetherian case remains open.
+  - id: W59-A
+    lane: W59-A
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W59-A-uniform-directions.md
+    inputs: [lane-W58-G-prime-stabilizers.md]
+    allowed_files: [docs/lane-W59-A-uniform-directions.md]
+    mechanism: Finite refinement and the unit-vertex conclusion.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: A compact arc shorter than a semicircle admits one multiplier. A unit coefficient at one vertex suffices for the full identity at that divisor in arbitrary coefficient dimension.
+  - id: W59-A-R
+    lane: W59-A
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W59-A-uniform-directions.md
+    inputs: [lane-W58-G-prime-stabilizers.md]
+    allowed_files: []
+    mechanism: Finite refinement and the unit-vertex conclusion.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: PASS at 51efd42.
+  - id: W59-F
+    lane: W59-F
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W59-F-one-coefficient-all-slopes.md
+    inputs: [lane-W58-D-two-shifts.md]
+    allowed_files: [docs/lane-W59-F-one-coefficient-all-slopes.md]
+    mechanism: Equations (1) to (3) and the induced right module.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: Every stabilizer line occurs over one prime coefficient in the same simple Noetherian surface order.
+  - id: W59-F-R
+    lane: W59-F
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W59-F-one-coefficient-all-slopes.md
+    inputs: [lane-W58-D-two-shifts.md]
+    allowed_files: []
+    mechanism: Equations (1) to (3) and the induced right module.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: PASS at 75188f8.
+  - id: W59-P
+    lane: W59-P
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W59-P-retained-coefficients.md
+    inputs: [lane-W59-F-one-coefficient-all-slopes.md, lane-W58-G-prime-stabilizers.md]
+    allowed_files: [docs/lane-W59-P-retained-coefficients.md]
+    mechanism: Polynomial isolation and interpolation.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: Over a principal ideal domain, products of base elements and polynomial factors aperiodic over its fraction field admit all affine corrections.
+  - id: W59-P-R
+    lane: W59-P
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W59-P-retained-coefficients.md
+    inputs: [lane-W59-F-one-coefficient-all-slopes.md, lane-W58-G-prime-stabilizers.md]
+    allowed_files: []
+    mechanism: Polynomial isolation and interpolation.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: PASS at f7243eb after repair.
+  - id: W59-T
+    lane: W59-T
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W59-T-all-surface-operators.md
+    inputs: [lane-W59-F-one-coefficient-all-slopes.md, lane-W38-T-fixed-tail.md]
+    allowed_files: [docs/lane-W59-T-all-surface-operators.md]
+    mechanism: Three vertices and the resultant calculation.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: A uniform bound for transverse returns outside finitely many lines per coefficient gives the simultaneous identity for all divisors in arbitrary coefficient dimension.
+  - id: W59-T-R
+    lane: W59-T
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W59-T-all-surface-operators.md
+    inputs: [lane-W59-F-one-coefficient-all-slopes.md, lane-W38-T-fixed-tail.md]
+    allowed_files: []
+    mechanism: Three vertices and the resultant calculation.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: PASS at f7243eb.
+  - id: W59-D
+    lane: W59-D
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W59-D-unbounded-returns.md
+    inputs: [lane-W59-T-all-surface-operators.md, lane-W45-F-fractional-inputs.md]
+    allowed_files: [docs/lane-W59-D-unbounded-returns.md]
+    mechanism: Preservation of witnesses and failure of the bound.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: There is a finite-centre simple surface order with all finite-list affine witnesses and unbounded return distances at the single coefficient X.
+  - id: W59-D-R
+    lane: W59-D
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W59-D-unbounded-returns.md
+    inputs: [lane-W59-T-all-surface-operators.md, lane-W45-F-fractional-inputs.md]
+    allowed_files: []
+    mechanism: Preservation of witnesses and failure of the bound.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: PASS at dc33e72.
+  - id: W59-K
+    lane: W59-K
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W59-K-compact-witnesses.md
+    inputs: [lane-W59-D-unbounded-returns.md, lane-W38-T-fixed-tail.md]
+    allowed_files: [docs/lane-W59-K-compact-witnesses.md]
+    mechanism: Clopen membership and the cofinal polynomial order.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: The compact family consists entirely of simple Noetherian rings. Failure at one common polynomial anchor would be detected by rejection of every finite menu. PR-124 gives a finite covering menu for each anchor.
+  - id: W59-K-R
+    lane: W59-K
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W59-K-compact-witnesses.md
+    inputs: [lane-W59-D-unbounded-returns.md, lane-W38-T-fixed-tail.md]
+    allowed_files: []
+    mechanism: Clopen membership and the cofinal polynomial order.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: PASS at 0554b48.
+  - id: W59-S
+    lane: W59-S
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W59-S-two-shifts-over-surfaces.md
+    inputs: [lane-W58-G-prime-stabilizers.md, lane-W59-K-compact-witnesses.md]
+    allowed_files: [docs/lane-W59-S-two-shifts-over-surfaces.md, research/lane_W59_check.py]
+    mechanism: Finite intersections and the tied-edge calculation.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: All simple two-direction crossed products over commutative Noetherian domains of dimension at most two satisfy the full simultaneous affine identity.
+  - id: W59-S-R
+    lane: W59-S
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W59-S-two-shifts-over-surfaces.md
+    inputs: [lane-W58-G-prime-stabilizers.md, lane-W59-K-compact-witnesses.md]
+    allowed_files: []
+    mechanism: Finite intersections and the tied-edge calculation.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: PASS at 16d97f9.
+  - id: W59-Z
+    lane: W59-Z
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W59-Z-strongly-graded-surfaces.md
+    inputs: [lane-W59-S-two-shifts-over-surfaces.md, lane-W58-Z-two-strong-gradings.md]
+    allowed_files: [docs/lane-W59-Z-strongly-graded-surfaces.md]
+    mechanism: Equations (2) and (3) and the local generators.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: All simple strongly rank-two graded rings over Morita equivalents of commutative Noetherian rings of dimension at most two satisfy the simultaneous identity.
+  - id: W59-Z-R
+    lane: W59-Z
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-W59-Z-strongly-graded-surfaces.md
+    inputs: [lane-W59-S-two-shifts-over-surfaces.md, lane-W58-Z-two-strong-gradings.md]
+    allowed_files: []
+    mechanism: Equations (2) and (3) and the local generators.
+    accept: Check the right-module calculations, hypotheses, quantifiers and boundary.
+    outcome: PASS at 9ea7971.
+  - id: W59-I
+    lane: W59-I
+    rung: G3
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-W59-A-uniform-directions.md, lane-W59-F-one-coefficient-all-slopes.md, lane-W59-P-retained-coefficients.md, lane-W59-T-all-surface-operators.md, lane-W59-D-unbounded-returns.md, lane-W59-K-compact-witnesses.md, lane-W59-S-two-shifts-over-surfaces.md, lane-W59-Z-strongly-graded-surfaces.md]
+    allowed_files: [PLAN.md, README.md, docs/idea-ledger.md, docs/frontier-graph.yaml, docs/frontier-tasks.yaml]
+    mechanism: Integrate the coefficient surface theorem and both sharp failures of directional tests.
+    accept: Verify exact calculations, independent frozen reviews, stated scopes and frontier files.
+    outcome: Surface orders are settled even with unbounded transverse returns. Arbitrary simple right Noetherian rings remain open.
