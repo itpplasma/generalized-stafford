@@ -9,7 +9,8 @@ reduction modulo \(cU\). For
               d=\sum_{i=0}^m a_i E^i,\qquad a_i\in U,\qquad
               P_d(J)=\sum_{i=0}^m\bar a_i J^i\in\bar U[J]              \tag{1}
 \]
-the variable \(J\) is central. All ideals below are right ideals.
+the variable \(J\) is central. All ideals displayed as sums of principal ideals are right ideals. Dimension
+means right Gabriel–Rentschler Krull dimension for modules.
 
 **Integer residue test.** For \(h\ge1\),
 \[
@@ -57,7 +58,7 @@ Choose \(N\ge0\) beyond the last bad integer, taking zero if there
 are none. In \(S\), \(d_N=c^{-N}dc^N\) has the same principal
 quotient dimension as \(d\), by left multiplication by \(c^N\).
 Its polynomial is \(P_d(J+N)\), so (2) applies at every height.
-The [integral selection theorem, (5)](lane-W49-O-integral-selection.md)
+The [integral selection theorem, (6)](lane-W49-O-integral-selection.md)
 gives (3) at \(d_N\).
 
 The [transverse coefficient theorem](lane-W28-D-transverse-coefficients.md)
@@ -192,7 +193,7 @@ For \(d=c b x+z_1=u x E+z_1\), the polynomial in (1) is
 value has positive \(x\)-order in the coefficient quotient and is a
 nonunit there. The value at zero is also a nonunit in \(C_K/cC_K\):
 the first block survives on inverting the nonzero polynomials in
-\(z_i\), \(i\ge2\). Thus \(d_N R+cR\ne R\) over \(K\) for every
+\(z_i\), \(i\ge2\). Thus \(d_N T_K+cT_K\ne T_K\) for every
 shift. Yet \([x,d]=1\) gives the unmarked identity
 \(1=d(-x)+xd\) in the same ring. The failed implication is recovery
 of every cyclic quotient from the single localization, even after
