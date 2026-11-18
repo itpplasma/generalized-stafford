@@ -127,4 +127,4 @@ regular right annihilator \(s\). With \(d=t=s,\ f=0\), (2) gives
 \(1=sU+HsV\). Thus \((x+yH)sV=y\), and \(x+yH\) generates
 \(xR+yR\). Iteration proves cyclicity. Every right ideal then has at
 most two generators by the complement argument for simple right
-Noetherian rings. [Complement argument, Proposition C1](unmarked-cyclicity-2026-11-01.md)
+Noetherian rings. [Complement argument, Part A, Theorem A](unmarked-cyclicity-2026-11-01.md)
