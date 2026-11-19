@@ -2,8 +2,8 @@ schema_version: 1
 title: Generalized Stafford ladder and unrestricted frontier
 date: '2026-11-19'
 status_authority: ../PLAN.md
-baseline: e0190db97a0461eacf6693745e52cbf24dd6d609
-previous_baseline: 6b5cd97cac5b13f5c9f3171430bfe0c423186a02
+baseline: 61d3d2d8da953ee604ccdc71d81807ba70b6e700
+previous_baseline: e0190db97a0461eacf6693745e52cbf24dd6d609
 task_record: frontier-tasks.yaml
 idea_ledger: idea-ledger.md
 terminal_claim: unrestricted-S
@@ -279,7 +279,39 @@ nodes:
     source: ../PLAN.md
     location: Section 1 and packet P-G2
     depends_on: [unrestricted-S]
-    dependency_scope: S implies G2 (sufficient, not necessary); a direct unmarked route is lane L3.
+    dependency_scope: S implies G2 (sufficient, not necessary); exclusion of the universal cyclicity counterexample normal form is a separate direct route.
+  - id: universal-cyclicity-counterexample-normal-form
+    kind: written-reduction
+    rung: G2
+    statement: If G2 fails over a fixed simple right Noetherian ring, a least-dimensional noncyclic finite Goldie-torsion module M has every proper quotient cyclic, zero radical and socle, and mu(M^r)=2 for every positive integer r.
+    source: lane-RC6-B-universal-cyclicity.md
+    location: Counterexample normal form
+    depends_on: [goldie-ore]
+    additional_inputs: [Ordinal cyclic dimension drop, Jaikin-Zapirain--Lopez-Alvarez arXiv:2012.15844v1 Lemma 4.1 applied to the opposite ring]
+    review: Independent proof and separate reader audit PASS, RC6-RB at 6b9a270e7d54c0a496823e57b254fcd00e998d53.
+    reviewed_sha256: 0901a266b723b55bb83c4ba04f066edc3e211b670c898b71a52fa54c6f09d043
+    not_a_proof_of: torsion-cyclicity-G2
+  - id: universal-cyclicity-normal-form-exclusion
+    kind: open
+    rung: G2
+    statement: No module with all the properties of the universal cyclicity counterexample normal form exists over a nonzero simple unital right Noetherian ring.
+    source: ../PLAN.md
+    location: Section 4, packet P-G2
+    depends_on: []
+    alternative_sufficient_for: torsion-cyclicity-G2
+    conditional_route: Together with universal-cyclicity-counterexample-normal-form; no extraction from a numerical bound or compatible epimorphisms is assumed.
+  - id: torsion-endomorphism-uniform-dimension
+    kind: proved-method-obstruction
+    rung: G2
+    statement: For every nonzero Goldie-torsion module M over a simple right Goldie ring, no finitely generated left End_R(M)-submodule is essential and that left uniform dimension is infinite. If M^r has k generators, evaluation gives an injection End_R(M)^r into M^k.
+    source: lane-RC6-D-endomorphism-dimension.md
+    location: Lemma 1, Theorem 2 and Proposition 3
+    depends_on: []
+    additional_inputs: [Regular right Ore set in a semiprime right Goldie ring]
+    review: Independent proof and separate reader audit PASS, RC6-RD at ad9106d679f6a5f90769fcbe0429e612cdc1d8f9.
+    reviewed_sha256: 6a85ff891bc1f785f7ce6aacfb151fd7d087504d3fbe81b53d193887e8e5bc7d
+    not_a_proof_of: torsion-cyclicity-G2
+    excluded_inference: Contradict the bounded-power embeddings by assuming finite left endomorphism uniform dimension.
   - id: asymptotic-rank
     kind: supported-scope
     statement: For every simple right Noetherian R and finite M, lim mu(M^n)/n equals normalized Goldie rank; prescribed affine sources have zero asymptotic width.

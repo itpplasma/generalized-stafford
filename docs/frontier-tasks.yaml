@@ -5686,13 +5686,15 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: retired
     packet: docs/lane-W64-S-F-adnilpotent-charts.md#3-limits-on-the-charts
     inputs: [lane-W64-S-F-adnilpotent-charts.md, lane-W64-S-sibling-mechanisms.md, idea-ledger.md]
     allowed_files: [docs/lane-W64-S-T-*.md]
     mechanism: For a finite-centre simple Noetherian domain T outside the producers, decide whether some chart of T (x) L[u^±;sigma] at phi(u) falls under PR-139 or PR-140 while the ring does not; otherwise retire PR-142 for E1.
     accept: A ring where PR-142 gives a new case, or a proof that every chart producer already applies to the ring.
     budget: one wave
+    outcome: "Scheduling retired under the user's 19 November 2026 instruction to stop further special-case endpoints and work on universal theorems. The mathematical mechanism, evidence and history are preserved; no refutation of the route is claimed."
+
   - id: W64-F3
     lane: W64-F
     rung: G3
@@ -6203,3 +6205,209 @@ tasks:
     reviewed_sha256:
       docs/idea-ledger.md: 5661cdf77030990dd38480924e89eda94a0ed1f819cc88df80b44d4a14cb2694
     outcome: "PASS after the one-line repair. Nonzero two-sided Ore domain, right stable range, right modules and quotient-division-ring rank are explicit. The direct stable-range reference is rank-consequences Section 2; Corollaries 6 and 7 retain their source hypotheses. No general zero-divisor-ring conclusion or new proof audit is asserted."
+  - id: RC6-A
+    lane: RC6
+    rung: G1
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W32-G-ordinary-fullness.md
+    inputs: [lane-W32-G-ordinary-fullness.md, idea-ledger.md]
+    allowed_files: [docs/lane-RC6-A-universal-fullness.md, research/lane_RC6_A_fullness.py]
+    mechanism: Reduce a minimal ordinary fullness certificate to two terms by an actual algebraic exchange or a strictly monotone invariant, under the universal simple right Noetherian hypotheses.
+    accept: A universal theorem, terminal counterexample, or new general lemma that advances a universal proof; preserve zero divisors, singular tails and all terminal quantifiers at the appropriate rung.
+    constraint: User instruction of 19 November 2026 excludes further special-case endpoints; no duplicate gap-restatement notes or promotion of an equivalent goal to a premise.
+    outcome: "No two-term universal constructor obtained. The finite fullness certificate does not give a containment-preserving two-translate exchange; conjugate idealizer and denominator-clearing steps do not supply that implication. No new note or special-class endpoint."
+
+  - id: RC6-B
+    lane: RC6
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [unmarked-cyclicity-2026-11-01.md, lane-RC4-L-divisible-nilpotent-source.md, idea-ledger.md]
+    allowed_files: [docs/lane-RC6-B-universal-cyclicity.md, research/lane_RC6_B_cyclicity.py]
+    mechanism: Attack a minimal noncyclic Goldie-torsion quotient through its finite presentation and complete faithfulness, allowing both generators and annihilators to vary jointly.
+    accept: A universal theorem, terminal counterexample, or new general lemma that advances a universal proof; preserve zero divisors, singular tails and all terminal quantifiers at the appropriate rung.
+    constraint: User instruction of 19 November 2026 excludes further special-case endpoints; no duplicate gap-restatement notes or promotion of an equivalent goal to a premise.
+    local_reviewed_commit: 6b9a270e7d54c0a496823e57b254fcd00e998d53
+    reviewed_sha256:
+      docs/lane-RC6-B-universal-cyclicity.md: 0901a266b723b55bb83c4ba04f066edc3e211b670c898b71a52fa54c6f09d043
+    outcome: "UM-17: complete written universal counterexample normal form, independently audited by RC6-RB. Every proper quotient is cyclic, radical and socle vanish, and every positive direct power needs exactly two generators. The normal form is not excluded and G2 remains open. Extension-map continuation is RC6-E."
+
+  - id: RC6-C
+    lane: RC6
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: PLAN.md#4-frozen-frontier-packets
+    inputs: [lane-RC4-E-source-preimage-boundary.md, lane-RC2-A-adaptive-recovery.md, idea-ledger.md]
+    allowed_files: [docs/lane-RC6-C-universal-source.md, research/lane_RC6_C_source.py]
+    mechanism: Use the ring-wide multiplicative structure of all bad tails to construct one prescribed generator; test additive closure or a contradiction from a minimal bad fullness sum.
+    accept: A universal theorem, terminal counterexample, or new general lemma that advances a universal proof; preserve zero divisors, singular tails and all terminal quantifiers at the appropriate rung.
+    constraint: User instruction of 19 November 2026 excludes further special-case endpoints; no duplicate gap-restatement notes or promotion of an equivalent goal to a premise.
+    outcome: "No universal source constructed. Bad tails form a multiplicatively absorbing set, but additive closure is unproved. The critical injective hull has Hom(M/N,E)=0 for every nonzero N and therefore loses the lower strata needed for actual recovery. No duplicate gap note or special-class result."
+
+  - id: RC6-U
+    lane: RC6
+    rung: G3
+    mode: DISCOVER
+    role: controller
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [source-retaining-compression-2026-11-01.md, lane-W40-M-strategy.md, idea-ledger.md]
+    allowed_files: [PLAN.md, docs/frontier-tasks.yaml, docs/frontier-graph.yaml, docs/idea-ledger.md, README.md, docs/lane-RC6-U-universal-extraction.md]
+    mechanism: Coordinate universal-only discovery and cross-falsification; seek an exact extraction from amplified fullness using Noetherian presentation data and integrate only independently audited general results.
+    accept: A universal theorem, terminal counterexample, or new general lemma that advances a universal proof; preserve zero divisors, singular tails and all terminal quantifiers at the appropriate rung.
+    constraint: User instruction of 19 November 2026 excludes further special-case endpoints; no duplicate gap-restatement notes or promotion of an equivalent goal to a premise.
+    outcome: "Universal-only coordination produced the UM-17 normal form, not a terminal theorem. Actual presentation maps, bounded direct-power generators and rank functions did not yield one-generator extraction. Integration is RC6-I."
+
+  - id: RC6-A2
+    lane: RC6
+    rung: G2
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-RC6-B-universal-cyclicity.md
+    inputs: [lane-RC6-B-universal-cyclicity.md, source-retaining-compression-2026-11-01.md]
+    allowed_files: []
+    mechanism: Test whether bounded generator numbers for all finite direct powers force cyclicity under the full universal hypotheses, using exact general module results rather than a numerical limit or unproved cancellation.
+    accept: A valid universal extraction theorem or a precise obstruction to the proposed general bridge; no special-case endpoint.
+    constraint: Do not infer cyclicity from a zero asymptotic rank, bounded counts, or unproved matrix-unit lifting.
+    outcome: "No bounded-powers-to-cyclicity extraction established. The exact matrix condition is R^(2r)=F_r R^2+K^r; it does not yield a column c with R^2=cR+K. Even compatible epimorphisms with descending kernels do not contradict right Noetherianity. Exact idempotent lifting and a finite left-End dimension remain unproved inputs at this stage; the latter is checked separately in RC6-D. No special-case endpoint or new note."
+
+  - id: RC6-RB
+    lane: RC6
+    rung: G2
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC6-B-universal-cyclicity.md
+    inputs: [lane-RC6-B-universal-cyclicity.md, source-retaining-compression-2026-11-01.md]
+    allowed_files: []
+    mechanism: Independently audit the frozen universal counterexample normal form and its ordinal dimension-drop import, with separate sidedness, minimality, radical, socle, all-powers and reader scopes.
+    accept: Exact proof and reader verdict; distinguish the counterexample reduction from an exclusion of that counterexample.
+    local_reviewed_commit: 6b9a270e7d54c0a496823e57b254fcd00e998d53
+    reviewed_sha256:
+      docs/lane-RC6-B-universal-cyclicity.md: 0901a266b723b55bb83c4ba04f066edc3e211b670c898b71a52fa54c6f09d043
+    audit_kind: proof
+    verdict: PASS
+    reader_verdict: PASS
+    outcome: >-
+      Independently verified the frozen hash and primary arXiv:2012.15844v1
+      Lemma 4.1, printed p.17, applied to R^op. Right Ore common annihilators
+      and the regular self-embedding give the strict dimension inequality.
+      Ordinal minimality and ACC give the quotient; finite generation makes
+      its radical superfluous; the correctly ordered z b = s b recovers a
+      hypothetical simple submodule. Dimension drop in each finite power
+      gives mu <= 2 and projection onto M gives mu >= 2. Limit ordinals,
+      zero residual quotients and vacuous Artinian cases are covered. A
+      Weyl-action CAS spot check confirmed the ordered socle-recovery
+      identity only. No centre, domain or left Noetherian restriction,
+      compatible epimorphisms, idempotent lifts or terminal cyclicity is
+      asserted. No repair was required; separate reader pass passed.
+
+  - id: RC6-D
+    lane: RC6
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-RC6-B-universal-cyclicity.md
+    inputs: [lane-RC6-B-universal-cyclicity.md]
+    allowed_files: [docs/lane-RC6-D-endomorphism-dimension.md]
+    mechanism: Use actual direct-power presentations, critical filtrations and endomorphisms to exclude the universal counterexample normal form.
+    accept: A universal extraction or a substantial new general lemma; no special-case endpoint or unsupported density assumption.
+    local_reviewed_commit: ad9106d679f6a5f90769fcbe0429e612cdc1d8f9
+    reviewed_sha256:
+      docs/lane-RC6-D-endomorphism-dimension.md: 6a85ff891bc1f785f7ce6aacfb151fd7d087504d3fbe81b53d193887e8e5bc7d
+    outcome: "Universal obstruction independently audited PASS by RC6-RD: no finitely generated left End_R(M)-submodule of a nonzero Goldie-torsion module over a simple right Goldie ring is essential. In particular its left endomorphism uniform dimension is infinite. The finite-dimension contradiction cannot be a supplied input. Evaluation of generators gives S^r into M^k; no G2 conclusion."
+
+  - id: RC6-E
+    lane: RC6
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-RC6-B-universal-cyclicity.md
+    inputs: [lane-RC6-B-universal-cyclicity.md]
+    allowed_files: []
+    mechanism: Vary both the cyclic submodule and quotient generator in a two-generator extension; force an actual surjective recovery map from cyclicity of all proper quotients.
+    accept: An actual universal generator extraction; allow changed annihilators and do not assume source retention or monotonicity.
+    outcome: "No universal generator obtained. For varying quotient generators, the correct recovery ideal is J_a={r:ar in J}; quotient minimality supplies H_(a,c)+N=C for each nonzero N, not one H_(a,c)=C. At higher direct powers, a generating pair with its first vector generating the cyclic quotient is not supplied by the separate generator counts. The sound relative-presentation suffix remains conditional."
+
+  - id: RC6-I
+    lane: RC6
+    rung: G2
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [lane-RC6-B-universal-cyclicity.md, unmarked-cyclicity-2026-11-01.md, lane-W3-D-two-slot-absorption.md]
+    allowed_files: [PLAN.md, PLAN.history-through-2026-11-19-universal-reduction.md, README.md, docs/frontier-tasks.yaml, docs/frontier-graph.yaml, docs/idea-ledger.md]
+    mechanism: Integrate the independently audited universal normal form, repair the G2 versus G2-prime scope in the live plan, and synchronize actual GitHub main with an expected-head check.
+    accept: A consistent universal-only research state, unchanged audited proof hash and verified non-forced Git synchronization; no terminal claim without a terminal proof.
+    outcome: "UM-17 and UM-18 integrated after independent proof and reader audits. RC6-RI's single scheduling repair is applied; incoming PLAN bytes and frozen proof hashes are preserved. G2 and G2-prime thresholds are distinguished. Universal G1--G3 remain open. Actual GitHub main publication uses a checked tree, expected parent 61d3d2d and a non-forced update."
+
+  - id: RC6-RD
+    lane: RC6
+    rung: G2
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC6-D-endomorphism-dimension.md
+    inputs: [lane-RC6-D-endomorphism-dimension.md]
+    allowed_files: []
+    mechanism: Independently audit essential kernels, right Ore annihilators, infinite independent left endomorphism submodules, the evaluation injection, and the stated universal obstruction.
+    accept: Frozen proof and reader verdict with explicit sidedness, edge cases, index and ordered-identity checks; no terminal promotion.
+    local_reviewed_commit: ad9106d679f6a5f90769fcbe0429e612cdc1d8f9
+    reviewed_sha256:
+      docs/lane-RC6-D-endomorphism-dimension.md: 6a85ff891bc1f785f7ce6aacfb151fd7d087504d3fbe81b53d193887e8e5bc7d
+    audit_kind: proof
+    verdict: PASS
+    reader_verdict: PASS
+    outcome: >-
+      Independently matched the frozen proof hash. Right multiplication is
+      left S-linear for S=End_R(M) under ordinary composition. Essential
+      inverse images and finite intersections, together with the correctly
+      ordered full-ideal identity, exclude essential kernels for nonzero
+      coefficients. Common regular right annihilators kill any finite left
+      S-span; direct recursion gives infinitely many independent nonzero
+      cyclic submodules. The evaluation map S^r -> M^k is left S-linear and
+      injective because a right-module map killing the generators is zero.
+      All positive r,k, zero stages, noninjective inverse-image maps, and
+      vacuous Artinian torsion cases were checked. The regular right Ore
+      input was independently verified in Swan, Goldie's Theorem, Theorems
+      2.3 and 3.2 and Lemma 2.4, printed pp.2 and 5. Exact SymPy checks in
+      M_2(Q) confirmed the ordered fullness identity and a noncommuting
+      evaluation instance of Q-rank eight. No finite generation of M,
+      finite Krull dimension, centre or domain hypothesis is added.
+      Separate reader pass PASS; no repair and no universal cyclicity claim.
+
+  - id: RC6-RI
+    lane: RC6
+    rung: G2
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs: [lane-RC6-B-universal-cyclicity.md, lane-RC6-D-endomorphism-dimension.md, unmarked-cyclicity-2026-11-01.md, lane-W3-D-two-slot-absorption.md]
+    allowed_files: []
+    mechanism: Check frozen integration state against the independently reviewed statements, correct G2/G2-prime thresholds, exact archive bytes and universal-only priorities.
+    accept: State and claim faithfulness verdict only, without repeating the mathematical proof audits; keep G1--G3 open.
+    local_reviewed_commit: 332de2135fa978e80aa787d443cfaa2ff9fadd91
+    audit_scope: State and claim faithfulness only; mathematical proof audits were not repeated.
+    verdict: REPAIR
+    repair_applied: true
+    outcome: >-
+      All mathematical summaries and non-claims pass. The only repair was
+      to retire the W64-S-T scheduling entry, whose acceptance still allowed
+      a special-class endpoint. That repair is applied without refuting its
+      mathematics. The incoming PLAN archive is byte-for-byte exact, SHA256
+      75704fe95f66a8abe9472927edb39236f2e1b88e0d8fb710d026e23cc4399e2e.
+      B1 and UM-12 support the corrected G2/G2-prime thresholds. Both frozen
+      proof hashes are unchanged; the right Goldie, left endomorphism-action,
+      arbitrary dimension and counterexample quantifiers are retained.
+      G1--G3 remain open and no new class or formalization is promoted.

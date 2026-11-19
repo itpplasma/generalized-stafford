@@ -14,7 +14,23 @@ the next lanes are in the [task record](docs/frontier-tasks.yaml). The research
 workflow is math-frontier, wired in [AGENTS.md](AGENTS.md). The previous plans
 and dated audits are preserved verbatim as evidence.
 
-**19 November reviewed research.** The full affine identity is now proved for every input in the finite-centre two-copy ring R^(2), over every prime field. The proof strengthens the faithful lattice selector to retain simultaneous bounds in all coordinates, then patches four Laurent charts in two stages. One common multiplier works for every finite list of nonzero anchors and tails and arbitrary offsets. This closes FA-39 and gives cyclicity of every finitely generated Goldie-torsion right module and two-generated right ideals in this exact ring. Independent proof and reader audits passed. [Full proof](docs/lane-RC4-P-orthant-patching.md)
+**19 November: universal proof work.** New work is restricted to the universal
+theorems, as requested. An independently audited reduction shows that any
+failure of G2 over a fixed simple right Noetherian ring has a noncyclic finite
+Goldie-torsion module M of least counterexample dimension, with every proper
+quotient cyclic, zero radical and socle, and exactly two generators for every
+positive finite direct power M^r. The proof permits arbitrary ordinal dimension,
+finite centre and zero divisors. Excluding this normal form remains open; the
+reduction does not prove G2, G1 or G3. [Universal reduction](docs/lane-RC6-B-universal-cyclicity.md)
+
+A second audited universal theorem rules out a proposed extraction step:
+every nonzero Goldie-torsion module over a simple right Goldie ring has
+infinite uniform dimension as a left module over its endomorphism ring.
+No finite-generation assumption on the module is needed. Thus the direct-power
+embeddings cannot be contradicted by finiteness of that dimension.
+[Endomorphism theorem](docs/lane-RC6-D-endomorphism-dimension.md)
+
+**Earlier 19 November reviewed research.** The full affine identity is now proved for every input in the finite-centre two-copy ring R^(2), over every prime field. The proof strengthens the faithful lattice selector to retain simultaneous bounds in all coordinates, then patches four Laurent charts in two stages. One common multiplier works for every finite list of nonzero anchors and tails and arbitrary offsets. This closes FA-39 and gives cyclicity of every finitely generated Goldie-torsion right module and two-generated right ideals in this exact ring. Independent proof and reader audits passed. [Full proof](docs/lane-RC4-P-orthant-patching.md)
 
 A separate abstract theorem retains an additive source during a strict ascending chain of cyclic submodules. It proves prescribed affine generation from actual annihilator preimages, and removes critical-dimension and colength restrictions from the divisibility mechanism. Explicit interpolation also gives a new zero-colength construction in R_P outside both PR-145 conditions. The separate monic theorem in R^(2) retains the fixed multiplier X_1^N at every degree. [Source theorem](docs/lane-RC4-L-divisible-nilpotent-source.md) · [Explicit recovery](docs/lane-RC4-C-colength-bound.md) · [Monic rigidity](docs/lane-RC4-X-monic-reduction.md)
 

@@ -1,7 +1,7 @@
 # Generalized Stafford: live plan
 
 Updated: 19 November 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
-Baseline: `e0190db97a0461eacf6693745e52cbf24dd6d609` (actual GitHub main synchronized before RC4). Private research; work on `main`.
+Baseline: `61d3d2d8da953ee604ccdc71d81807ba70b6e700` (actual GitHub main synchronized before RC6). Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/proof-audit/SKILL.md),
 wired as described in [AGENTS.md](AGENTS.md).
@@ -121,6 +121,8 @@ The [subsequent colength-refinement plan](PLAN.history-through-2026-11-18-coleng
 The [concurrent vanishing-route plan](PLAN.history-through-2026-11-18-vanishing-concurrency.md) preserves its monic-input scope, obstructions and W64-X2 task before final integration.
 
 The [plan before the reviewed source and four-chart results](PLAN.history-through-2026-11-18-rc4-sources-and-charts.md) preserves the incoming main plan byte-for-byte. RC4 proves the full affine identity for the exact two-copy ring and adds an abstract source theorem, while universal G1--G3 remain open.
+
+The [plan before the universal counterexample reduction](PLAN.history-through-2026-11-19-universal-reduction.md) preserves the incoming main plan byte-for-byte. The user directed all new work to universal G1--G3 on 19 November; further special-case endpoints are not active tasks.
 
 ## 1. Goal ladder
 
@@ -460,136 +462,77 @@ Tails of Goldie rank >= k are settled below omega·k (UM-13). At a rank-one tail
 omega-critical module forces every nonzero submodule to have zero radical, and
 the exact missing statement is a submodule fixed before the source (DI-52).
 
-**P-G2 (unmarked).** G2 iff R/dR ⊕ R/J cyclic for regular d, critical R/J; exact
-gaps (O1) finite centre with 2-critical K and (O2) infinite centre with
-dim K >= omega·2, the same crux as P-C1 and P-Dω. Every finitely generated Goldie-torsion module over R_P and either shifted-block trace domain is cyclic by PR-71, PR-76 and PR-77. G2 and G1
-hold when the Goldie rank is at least Kdim R (finite, any centre) or at least k
-with Kdim R <= omega·k (infinite centre) (UM-13).
+**P-G2 (unmarked).** G2 is equivalent to cyclicity of R/dR ⊕ R/J for
+regular d and critical R/J with dR contained in J (UM-3). In this reduction one
+may restrict to Kdim(R/J) >= 1, or >= omega when the centre is infinite. The
+O1/O2 thresholds in UM-12 concern the weaker G2' assertion that torsion modules
+are **two-generated**; they do not settle the lower-dimensional cyclicity gaps
+of G2. Existing positive producers and the Goldie-rank bounds UM-13 keep their
+stated hypotheses.
+
+The universal [counterexample normal form](docs/lane-RC6-B-universal-cyclicity.md)
+(UM-17) gives a distinct direct route. If G2 fails over a fixed R, there is a
+noncyclic finite Goldie-torsion M of least counterexample dimension delta >= 1
+such that M/L is cyclic for every nonzero submodule L, rad M = Soc M = 0, and
+mu(M^r) = 2 for every positive integer r. This uses the ordinal cyclic
+dimension-drop lemma, without a condition on the centre, finite dimension,
+domain hypothesis or left Noetherianity. Independent proof and reader audit
+RC6-RB passed at 6b9a270e7d54c0a496823e57b254fcd00e998d53. **First gap:** exclude
+this normal form or extract an actual cyclic generator from it. Bounded
+generator counts, asymptotic rank zero and unrelated epimorphisms R^2 -> M^r
+do not supply that extraction.
+
+The endomorphism-dimension shortcut is now excluded by the universal
+[endomorphism theorem](docs/lane-RC6-D-endomorphism-dimension.md) (UM-18).
+For every nonzero Goldie-torsion M over a simple right Goldie ring, no finitely
+generated left End_R(M)-submodule is essential; in particular that left
+uniform dimension is infinite. The injections End_R(M)^r -> M^2 from UM-17
+cannot contradict a finite dimension on that side. Independent proof and
+reader audit RC6-RD passed at ad9106d679f6a5f90769fcbe0429e612cdc1d8f9.
 
 ## 5. Next work
 
-RC4 closes W64-F4 by an explicit source construction and W64-X3 by all-monic rigidity plus a separate all-input four-chart proof. The highest-information universal tasks remain the stable-deviation closing lemma W64-V and construction of a source outside the verified structural classes. DI-98 rules out supplying whole-source annihilator preimages universally; it does not rule out retaining only the selected vector. No coverage theorem for arbitrary simple right Noetherian rings is inferred.
+**Universal-only priority (user, 19 November 2026).** Complete G1--G3 with their
+full quantifiers. New ring classes, examples already covered by a producer,
+and another restatement of a known gap are not completion milestones. The
+previous catalogue and its evidence remain in the archived plan and idea
+ledger; no established theorem is weakened or removed.
 
-| Lane | Mode | Target |
+| Universal target | Current mechanism | Exact obligation |
 | --- | --- | --- |
-| Paper, formal | FROZEN | Chris, 10 November 2026: the paper and the formal repository stay pinned at their current freezes until new research results exist; no paper or formal development until then |
-| K_0 filter (W64-K0) | FALSIFY | In cell E1 or E2, a simple right Noetherian ring with a projective right ideal P such that 2[R]-[P] is not projective refutes G1--G3 (UM-15). The witness must be an actual positive-rank cone hole although all its sufficiently large multiples are projective; nonnegative real-valued additive invariants are only multiples of rank (RC3-K). [Filter](docs/lane-W64-K-k0-filter.md#1-necessary-conditions-on-k_0) |
-| Stable deviation at limit levels (W64-V) | DISCOVER | The merge residual Y is zero or satisfies Kdim_R(Y)+1 <= dev_phi(X), with ordinal successor (DI-91). Prove the closing lemma DI-92, a good second source with small phi-stable deviation, or refute it. Extracting a uniform fibre family from its failure is also unproved. [Bound and lemma](docs/lane-W64-K-k0-filter.md#2-a-bound-by-the-deviation-of-varphi-stable-submodules) |
-| Chart patching at finite centre (W64-S-T) | DISCOVER | Finite-centre charts exist (FA-38) but keep centre and dimension (CF-58, DI-93), and every known instance is already covered. Find a ring whose charts fall under PR-139 or PR-140 while the ring does not, or retire PR-142 for E1. [Construction and limits](docs/lane-W64-S-F-adnilpotent-charts.md) |
-| Two translates in a fixed domain | DISCOVER | For A=vRu and nonzero s, construct h with A=sA+hsA. At a positive-dimensional critical quotient, a method required to repair an arbitrary preassigned spanning pair cannot always remain in its fixed fibre (DI-86). Jointly choosing the initial source and annihilator remains open. For b'=br, preserving the quotient class requires ann(cb)+ann(yb+gR)=R; no general selection of c and r that also makes y+c generate is supplied. [Exact criterion](docs/lane-RC2-A-adaptive-recovery.md) |
-| Extraction from a projective trace ideal | DISCOVER | For A=dR over its full left idealizer T, use the simple right Noetherian endomorphism ring directly to prove mu_T(A)<=2, or exhibit a counterexample with that endomorphism ring. The basic full-idealizer failure is also recorded in DI-84; a selector requiring Noetherianity of T needs a separate proof in its proposed class. Noetherianity cannot be transferred to T or A_T: even inside a two-generated A, one fibre XA=U has unbounded finite generator numbers (DI-87). A continuation may select directly on the right R-ideals XA or add control of Hom_R(R/A,R/U); ACC on the cores alone does not control their fibres. [Exact obstruction](docs/lane-RC2-P-projective-extraction.md) |
-| Simple rings beyond idealizer extensions | FALSIFY | A new one-sided construction must destroy the proper inherited ideal by a mechanism outside the Ore-preservation hypotheses of DI-88. Adding differential variables cannot do this. A simple fractional enlargement containing the tested positive order's right ideal inherits G3; a counterexample must avoid those inclusions. [Preservation theorem](docs/lane-RC2-F-one-sided-orders.md) |
-| Comparison with a known positive order | DISCOVER | At a non-Artinian target outside the known classes, construct one positive order and rectangular matrices satisfying both inclusions of [the order transfer theorem](docs/lane-W45-F-fractional-inputs.md). Fractional-input factorization detects only the division ring, even in the four-unit examples (DI-64). |
-| Integral recovery outside graded orders | DISCOVER | Find a right-cofinal family of regular anchors in a general simple right Noetherian ring for which one prescribed rank-one tail produces the unit. The graded construction uses a faithful action on integral coefficients. DI-82 excludes that presentation in a positive ungraded example, where a specific order supplies cofinality. DI-83 excludes all scalar transfers from finite-central graded domain sources to the rational first Weyl algebra. |
-| Singular tails in locally finite gradings | DISCOVER | PR-90 removes the finite invariant extension hypothesis. Beyond the inputwise finite principal maximal-support bound, produce a selector at a fixed rank-one tail that does not depend on either a low-rank constant (PR-86) or finite central support dimension (PR-88). The circle grading is now a control for both mechanisms. |
-| Regular element requiring three terms | FALSIFY | Construct a unital simple right Noetherian subdomain containing \(d\) in the domain of FA-22, or exclude one using an additional property of such rings. A finite presentation over the prime field is excluded. Along prime sizes, every unit of the subdomain must be central. All nonzero scalar polynomials in the chosen element are full. The separate simple Ore construction FA-26 excludes every such subdomain by its amplified lower bound. For the independent-projector geometric route, FA-27 also excludes every bounded-block repair: detecting degree divided by rank defect must become unbounded. |
-| The distinguished element without its companion | FALSIFY | In the three-power example, construct or exclude a simple right Noetherian subdomain containing d whose witnesses recover every central coordinate of d. Every unit of the subdomain is central. Test auxiliary-dependent coefficients whose reduced norms have poles of order at least the matrix size in the radial valuations. Every noncommuting fraction must also satisfy the centralizer tensor test. In a commutative skew Laurent presentation the next unresolved polynomial case has a noncentral constant coefficient and at least two nonzero shift degrees. |
-| Unbounded witnesses on a fixed input space | FALSIFY | In an infinite-centre ring outside the three geometric classes, vary all inputs within a fixed finite-dimensional space and exclude all certificates in successively larger witness spaces. In the Nagata differential ring both the anchor and tail cannot be restricted to coefficients: one fixed derivative power covers those inputs after every field extension, with bounded cofactors on fixed rational slices. Divisors in the first Weyl algebra also admit bounded witnesses for every fixed input space and arbitrary operator tails. The genuinely mixed divisor (zᵢ−s)bx+z₁ and the families (2) and (11) now work over algebraic extensions of ℚ(s). At polynomial Euler divisors the affine identity now holds over arbitrary field extensions. All powers (zᵢ−s)ⁿbᵐx+z₁ and the lower terms allowed in (1) now admit every tail. The Hermite example with a missing lower coefficient factor rules out any uniform bound on the polynomial degree at the top. An ordinary-point estimate handles the fixed-height Hermite family even over arbitrary Nagata scalar fields. The divisor (7) has unbounded height in one ring. Extending this method requires control independent of that height or a different decomposition. [Ordinary-point estimate](docs/lane-W52-V-ordinary-point-bound.md) [Degree bound and obstruction](docs/lane-W51-J-triangular-weyl-divisors.md) [Polynomial Euler divisors](docs/lane-W50-D-differential-euler-divisors.md) [Mixed divisors](docs/lane-W49-W-mixed-weyl-boundary.md) [Finite-length tensor theorem](docs/lane-W48-T-tensor-tails.md) [Coefficient theorem](docs/lane-W47-J-coefficient-jets.md) A successful exclusion gives an eligible counterexample by [function-field specialization](docs/lane-W46-P-parametrized-inputs.md). |
-| Extraction from powers | DISCOVER | In a simple right Noetherian domain, test whether a full finite orbit of dR gives a single prescribed column, allowing arbitrary integral multipliers. It does at simple-module kernel dimension at most one. Polynomial extraction already fails in a simple Noetherian matrix ring. The simple Ore example admits common full orbits at every finite list but fails right Noetherianity. |
-| Common source on a critical quotient | DISCOVER | In a domain or at infinite total smaller multiplicity, construct one H such that I+HtR=R. In dimension one, a fixed nongenerator may have finite-length cokernel even though the two annihilator spaces needed for the next correction are infinite. A new mechanism must control the quotients on which the previous choice already succeeded. |
-| Counterexample outside the Frobenius model | FALSIFY | Supply a simple right Noetherian ring and a critical quotient whose nongenerators contain the entire image of a nonzero tail. The evaluations in the Frobenius covering model exclude every right Ore candidate containing its specified tail (BD-23). |
-| Bottom rung | DISCOVER | Winf at a cyclic 1-critical module (EQ-12). A failure at m means no product of elements outside m kills a nonzero element of N, forces unbounded multiplicities of R/m in the tops of cyclic submodules, and makes every annihilator maximal among right ideals avoiding those products (SJ-19); bounded tops cannot give the contradiction (SJ-20). The one-sided prime ideal principle adds nothing (SJ-21); a simple non-division subring with a simple submodule in N gives the rung (SJ-22). Next: in prime characteristic with finite centre, decide whether every 1-critical Goldie-torsion R/I has a simple non-Artinian subring A with A/(I ∩ A) of finite length, or find a ring where it fails |
-| Lang descent at finite endomorphism rings | DISCOVER | Compute the window groups (CF-32) at a 1-critical module whose endomorphism ring is F_p (CF-16 testbed, or a 1-critical subquotient at the CF-42 instance, End = F_p by CF-51): an open orbit meeting the geometric generators gives the generator over F_q by Lang's theorem |
-| Window count without endomorphisms | FALSIFY | First moment (SJ-18) and Lang window descent (CF-32) on windows of a 1-critical module with End_Q = F_p (SJ-24): first on the rigid testbed FA-20, where C is known, then on the maximal submodules of R/dR at the CF-42 instance that meet right windows |
-| Idealizer class | DISCOVER | An invariant of P_t-modules, analogous to an ideal class, whose vanishing is the cyclicity of R/I over P_t (EQ-13); test it on the model of BD-20 (where it must be nonzero) and on FA-20 (where it must vanish) |
-| Twin-rigid modules | DISCOVER | C at cyclic 1-critical twin-rigid modules (CF-55 first gap), using an input that twin-rigidity supplies and the model of BD-20 lacks; calibrate at FA-20 |
-| Crossed-product falsifier | FALSIFY | By FA-21 and PR-68, the only polycyclic-by-finite field crossed products that can still hold a counterexample have infinite kernel and no Frobenius element (class N), outside R_P and the other proved cases |
-| Multiplicative input | DISCOVER | An argument at a scalar-place 1-critical module that uses an input BD-20 does not cover (a non-full difference of tails, or ACC on right ideals of the ring), for instance a multiplicative covering lemma for the products Ra (CF-54) |
-| Transfinite descent beyond T | DISCOVER | At a cyclic omega-critical module without a differential slice, construct a finite starting bound valid for every tail, offset and finite integer-level test list. Finite tests alone cannot force the bound (DI-48). PR-64 supplies it for T |
-| Common source beyond crossed products | DISCOVER | At an ungraded critical quotient, construct H together with its right factor, allowing its order to depend on H. Bounding individual simple-image kernels fails (DI-55), and no fixed right-factor space certifies all successful H at zero offset (DI-56). The Nagata quotient has no homogeneous-unit presentation and its exact orders are known. |
-| Optional | DISCOVER | Residues of R_P (Riccati irreducibility, rate-mismatch finite length, rank-r orbit ideals); a transfinite testbed escaping all declared producers |
+| G1 directly | Ordinary two-term fullness (UM-14) | Compress a finite identity 1 = sum f_i d v_i to two terms for every regular d, using an actual exchange. Simplicity gives the finite sum; it does not give the compression. |
+| G2 directly | Exclusion of the UM-17 counterexample normal form | Turn the finite presentations of M^r and the cyclicity of every proper quotient of M into an actual cyclic generator. Do not assume compatible epimorphisms or lifted matrix units. |
+| G3 | Prescribed generation on arbitrary cyclic critical torsion quotients | For every nonzero tail t construct H with I + HtR = R, including singular t. An annihilator or coefficient may change, but the recovered vector and source condition must be proved for the final choice. |
 
-The source comparison and the resulting strategy decision are recorded in
-[Stafford, Tao and Gowers: applied strategy](docs/lane-W40-M-strategy.md).
-The new proof uses the algebraic selection theorem as an actual input;
-methodological analogies supply no additional ring-theoretic premises.
+For G2, the presentation and extension approaches are distinct. In an extension
+0 -> C -> M -> R/J -> 0 with M = C + yR, an arbitrary candidate z = ya+c
+uses J_a = {r : ar is in J}, not necessarily J. When aR+J=R, z generates M
+exactly when r -> y a r + c r maps J_a onto C. Cyclicity modulo every nonzero
+N in C only supplies a map whose image plus N is C; a single surjective map
+still has to be constructed. The direct-power route must work with actual
+presentation maps, not a numerical limit.
+UM-18 rules out finite left endomorphism uniform dimension as the missing
+input: that dimension is infinite for every nonzero torsion module here.
 
-Candidate filter for falsification: prove simplicity, right Noetherianity,
-regularity and the target cell first; rings covered by any audited producer are
-controls. Quantum tori and twisted group algebras over finite fields are never
-simple; skew polynomial rings over division rings are covered (FA-13).
-For simple right Noetherian division-coefficient crossed products, the
-locally finite kernel cases above are controls. So are outer-faithful actions
-on division rings of positive characteristic with a nontrivial real
-valuation, including finite coefficient centre and moved valuations.
+The RC6 source and fullness probes have not supplied a universal constructor.
+Bad tails are closed under left and right multiplication, but additive closure
+is unproved. The injective hull of a critical module loses the proper
+lower-dimensional quotients and therefore does not by itself provide integral
+recovery. These are scope checks on the attempted arguments, not a terminal
+refutation or a proof that the target is impossible.
 
-**Unrestricted critical source.** For a fixed offset, a single multiplier must
-generate in all simple quotients simultaneously. Every finite family of simple
-quotients admits a common choice. At unbounded semisimple quotient lengths,
-even at zero offset and for each nonzero tail, a nongenerator can pass any
-specified finite family of tests. Every finite list of multipliers fixed
-before the offset can fail, even at
-\(w-1\) in \(R_P\), where the identity holds (PR-74). Finite tests alone do
-not supply the required common choice. Over an infinite centre, two
-data-dependent coefficient spaces suffice under the separation and dimension
-conditions in PR-72. Simplicity supplies separation for a given right space.
-The simultaneous dimension bound on a general critical quotient is open.
-The differential argument supplies a different construction when corrections
-away from any prescribed finite set of degrees still generate (PR-73).
-[Multiplier bounds](docs/lane-W28-F-fixed-multipliers.md) ·
-[Coefficient spaces](docs/lane-W28-S-coefficient-windows.md) ·
-[Degree projections](docs/lane-W28-D-transverse-coefficients.md)
+**Checks for any candidate.** Keep right multiplication order, the exact
+regularity hypotheses, finite generation, arbitrary ordinal dimension and
+possibly singular tails. Verify simplicity and right Noetherianity before
+promoting a counterexample. Any new lemma or proof is frozen and independently
+audited before integration. Paper and formal repositories remain frozen; the
+new normal-form lemma is a research reduction, not a proved terminal theorem
+or a new formalization target.
 
-For nonzero right ideals \(I,J\), a unit \(1+X\) as in PR-75 suffices
-even when both semisimple quotient lengths are unbounded. Its inverse
-\(1-X\) lets one impose the interpolation conditions on the side of
-smaller multiplicity for each shared simple type. In a domain the only
-square-zero element is zero. In a matrix ring over a domain, padding the
-tail by zero preserves the single coefficient after projection, but
-introduces a whole simple module in the tail annihilator. The finite
-multiplicity condition then requires bounded semisimple quotients of
-\(R/I\) again. Padding with a second copy of the tail allows two
-coefficients after projection. [Separation proof](docs/lane-W29-U-common-simple-quotients.md) ·
-[Corner transfer, §§1, 4](docs/corner-transfer-torsion-absorption-2026-10-31.md)
-
-Simplicity, right Noetherianity and a trace do not supply the finite kernel
-bound used for the shifted-block trace domain. In a domain of centre F₅,
-a single simple image of a 1-critical module already has an infinite kernel
-over its endomorphism field, and all division subrings are algebraic over F₅.
-The affine identity holds in that domain by the faithful crossed-product
-theorem. [Critical quotient with infinite kernel](docs/lane-W30-I-infinite-kernel.md)
-
-The Nagata test ring T satisfies the
-full identity despite its infinite-dimensional principal quotient. Its
-project-specific inputs are the differential slice, simultaneous choice
-of rational parameters over the blocks, and a dimension bound for modules
-finite over the one-operator subring. The general transfinite problem
-(P-Dω) and the finite-centre problem (P-C1) remain open.
-
-**Recovery and extraction tests (RC1--RC2).** The finite-menu obstruction now extends to the entire fibre of a fixed recovery equation in an eligible critical module. Allowing adaptive choices or infinitely many cofactors inside that fibre cannot repair it. The prescribed generator exists elsewhere in the same module, so this is a method obstruction, not a counterexample to G3. Even accumulating failed cyclic submodules loses the selection problem: two distinct members already span K. Source preservation still requires `tq in Rt`, whereas annihilator preservation requires `qb in bR`. A changing-annihilator argument has the precise comaximality test above, but no universal successful selector. In the projective formulation the full idealizer itself can fail Noetherianity, with unbounded submodule generator numbers over a fixed core; the example nevertheless has mu_T(A)=2. The tested one-sided idealizer extensions remain nonsimple or inherit a positive order's G3 theorem. G1--G3 remain open.
-
-**Maximal idealizer test (RC2).** The largest idealizer of d=x_1^3+x_2^3+x_3^3 in A_3(C) is neither right nor left Noetherian. Smith--Stafford Proposition 1.6 identifies its quotient by dR with the differential-operator ring of the cubic cone; the original Bernstein--Gelfand--Gelfand proof gives an ascending chain of two-sided ideals there. The chain lifts to the idealizer. This refutes automatic transfer of Noetherianity from the ambient ring; the projective formulation and the Weyl positive theorem remain valid. [Proof and primary sources](docs/lane-RC2-N-maximal-idealizer.md)
-
-**Ore-domain reformulation (W63, W64-K).** G3 is equivalent to ordinary cyclicity of finitely generated torsion modules M with MJ=M over the auxiliary right Ore domains T with trace ideal J (EQ-17), and in a fixed R to prescribed pairs J=fT+cT for its trace ideals (EQ-18). The asymptotic generator number over those T is max(r, γ_{T/J}(M/MJ)) without assuming G3 (PR-141); the exact finite formula retains its G3 hypothesis. No right Noetherian ring lies between dR and the idealizer of dR in one length-two example (DI-89), and finite-central abelian-graded rings admit no order transfer to A_1(Q) (DI-90). A model literature pass found no published result settling G1--G3 in an open cell. It supplied the K_0 filter UM-15, the deviation bound DI-91 and four E1 discards (CF-56). The complete W63-C/D equivalences passed independent proof audit RC3-RCD at e3e7b59; W63-F/G, including their conditional finite counts and unconditional asymptotic count, passed RC3-RFG at the same freeze. W63-I/M retain their prior review status. W64-K Section 1 and the repaired ordinal-safe Lemma 3 passed RC3-RK at 7bf4d94; its historical discards and proposed closing lemma were not promoted. The previously asserted uniform fibre extraction is now explicitly unproved. The concurrent W64-S chart-patching note retains its separate prior review status.
-
-**W64 wave (18 November 2026).** Seven lanes ran, each by one model worker with controller checks of the load-bearing steps and no independent audit. New positive tools: the colength criterion EQ-19 (C at a 1-critical module iff the least colength is bounded along regular right multiples), its first proof of C under a two-sided unit condition (PR-145), transfer of the affine identity to finite extension domains (PR-146, covering simple K*G with G virtually free abelian), and a pencil-free Euler step from Stafford38 for generalized Weyl algebras (PR-143, PR-144). New limits: finite-centre charts exist but keep centre and dimension (FA-38, CF-58, DI-93); the Stafford38 route needs a monic normal form that automorphisms cannot supply at finite centre (CF-59, DI-95, DI-96); ACC on the natural chains does not bound the colength (SJ-27). Every finite-centre candidate built in this wave is a control or remains open (FA-39, FA-40). Among the crossed-product families examined in W64-F3, the remaining candidates are K*G with G not virtually abelian and division-coefficient crossed products outside the controls. This is not a classification of all finite-centre simple right Noetherian domains. Those W64 priorities are now resolved at their stated scopes by RC4-C, RC4-X and RC4-P. The original W64 proofs retain their prior review status except for the specific dependencies checked in the RC4 audits. Universal G1--G3 remain OPEN.
-
-**Projective classes and the remaining construction (RC3).** The new positive-multiple theorem and the rank-only real additive invariants passed independent proof audit at 7bf4d94. The K_0 counterexample route therefore needs a cone hole at the original class, despite positivity of every sufficiently large multiple. The three constructive tests of joint source/annihilator selection, extraction using saturated-ideal ACC, and ordinal source descent supplied no new selector: the missing step remains an actual single generator with the prescribed recovery. No new failed-route note was persisted for those tests. G1--G3 remain OPEN.
-
-A separate explicit simple right Euclidean domain satisfies the full affine identity but is neither left Ore nor left Noetherian, over any base field. Its principal right quotients have finite dimension over the coefficient division ring, so the finite-length argument applies. Thus left Ore and left Noetherianity cannot be inferred from G3 to produce a counterexample (DI-85). [Construction and ordered proof](docs/lane-RC2-C-one-sided-positive.md)
-
-The concurrent W62 theorem supplies all divisors in the finite-central abelian-graded class, superseding the earlier homogeneous-divisor boundary there. It does not supply a grading or a suitable order transfer for every simple right Noetherian ring. Finite critical filtration still consumes the prescribed-source condition in equation (E2). The adaptive annihilator attempt still requires a permitted correction w with q ann_R(wb)=Q and a suitable regular lift, where Q=K/gR and q=yb+gR. No general construction is established. G1--G3 remain open; the tested routes do not supply a terminal proof or refutation.
-
-**Reviewed universal boundary.** The finite-central-stage theorem is proved under its
-stated hypotheses, and Stafford's finite-length recovery transfers to the
-rank-one row module. The unrestricted input remains a construction of
-\(h\in A\) with \(A=sA+hsA\), or equivalently a source at a prescribed
-rank-one tail on a right-cofinal set of regular anchors (EQ-16). The
-finite-stage route cannot be universal as stated: its structural premise
-already fails for the fullness witnesses of a single Weyl generator (DI-61). All sufficiently large diagonal amplifications succeed universally, but a bounded column count of two at every size still permits scalar failure in a two-sided Ore domain (DI-62). A universal continuation
-therefore needs a replacement global selector or a new coverage theorem.
-For the Stafford route, equation (7) requires both spanning and
-\(\operatorname{ann}_R(y)+bR=R\); replacing the finite-length simple
-submodule by a positive-dimensional critical one does not supply it.
-
-Right Noetherianity and simplicity together are still needed to test unrestricted extraction from a full orbit in a domain. A single element covers any finite list in the simple Ore model, while the separate rank-two defect construction also passes the bounded-column and word-polynomial width tests. [Positive criterion and simple Ore obstruction](docs/lane-W42-H-one-multiplier.md) · [Combined tests](docs/lane-W42-F-three-powers.md)
-
-These are checked limits of the investigated mechanisms, not a refutation
-of G3. The backlog still contains discovery problems; no remaining step
-in this wave is merely verification of a supplied universal construction.
-G1–G3 remain open. The new results have written proofs and scoped independent
-model audits, with no new Lean formalization, human review or manuscript
-promotion. The concurrent W39 results are retained without scope changes.
+G1--G3 remain **OPEN**. The next mathematical step is the actual generator
+extraction from the universal normal form, while the direct G1 and G3 routes
+remain available independently. The universal result is not conditional on a
+classification of special rings.
 
 ## 6. Gates
 
