@@ -1,6 +1,6 @@
 schema_version: 1
 title: Generalized Stafford ladder and unrestricted frontier
-date: '2026-11-19'
+date: '2026-11-22'
 status_authority: ../PLAN.md
 baseline: 61d3d2d8da953ee604ccdc71d81807ba70b6e700
 previous_baseline: e0190db97a0461eacf6693745e52cbf24dd6d609
@@ -1536,4 +1536,28 @@ nodes:
     location: Theorem 1 and Lemma 2
     depends_on: []
     review: Independent proof and reader audit PASS, RC4-RE at 53214cac9026e16faab2023a90c3713364b2b831.
+    not_a_counterexample_to: unrestricted-S
+
+
+  - id: bounded-weyl-arithmetic-transfer
+    kind: supported-scope
+    statement: For fixed n,D,s,N with N>=8nD, an exact terminating search produces E and M!=0 so a fixed
+      integral coordinate menu and degree-E right cofactors solve every admissible input list in characteristic
+      zero and characteristic p not dividing M.
+    source: lane-20261122-arithmetic-transfer.md
+    location: Theorem 1 and Corollary 2
+    depends_on:
+    - simultaneous-weyl-power-bound
+    review: review-20261122-arithmetic-transfer.md
+    formalize: not-required
+    not_a_dependency_of: unrestricted-S
+  - id: prescribed-power-small-characteristic-obstruction
+    kind: proved-method-obstruction
+    statement: For every odd prime p<=N, every linear Weyl coordinate ell fails at d=t=x_1,f=0 with multiplier
+      ell^N; degree-p central anchors separately defeat unrestricted multipliers.
+    source: lane-20261122-arithmetic-transfer.md
+    location: Proposition 3 and equations (11)--(13)
+    depends_on: []
+    review: review-20261122-arithmetic-transfer.md
+    formalize: not-required
     not_a_counterexample_to: unrestricted-S

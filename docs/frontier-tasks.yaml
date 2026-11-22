@@ -6411,3 +6411,29 @@ tasks:
       proof hashes are unchanged; the right Goldie, left endomorphism-action,
       arbitrary dimension and counterexample quantifiers are retained.
       G1--G3 remain open and no new class or formalization is promoted.
+
+
+  - id: AT22-arithmetic-transfer
+    lane: AT22
+    rung: G0
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: docs/lane-20261122-arithmetic-transfer.md
+    inputs:
+    - lane-W46-W-common-weyl-direction.md
+    - review-20261122-arithmetic-transfer.md
+    allowed_files:
+    - docs/lane-20261122-arithmetic-transfer.md
+    - docs/review-20261122-arithmetic-transfer.md
+    - research/check_arithmetic_transfer_20261122.py
+    mechanism: 'User-directed application wave: retain a fixed integral Weyl direction menu, bound right
+      cofactors over all generic residue fields, and exclude bad characteristics with explicit integer unit-ideal
+      certificates.'
+    accept: Uniform fixed-parameter theorem with a terminating algorithm and exact prescribed-power characteristic
+      obstruction, independently audited.
+    outcome: PR-154 and DI-99; independent PASS at the frozen proof hash. Existing universal G1--G3 frontier
+      unchanged; no ambient inverse or arithmetic-support bound.
+    proof_sha256: 7daed66a391785a0e07cdd96731170e5f2e6607cb2b2b8a93820aaee837631be
+    local_reviewed_commit: c52cb4e907f2d34d2ff1835333da2dbb9192768a
+    verdict: PASS

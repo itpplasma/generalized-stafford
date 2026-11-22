@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 19 November 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
+Updated: 22 November 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
 Baseline: `61d3d2d8da953ee604ccdc71d81807ba70b6e700` (actual GitHub main synchronized before RC6). Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/proof-audit/SKILL.md),
@@ -123,6 +123,32 @@ The [concurrent vanishing-route plan](PLAN.history-through-2026-11-18-vanishing-
 The [plan before the reviewed source and four-chart results](PLAN.history-through-2026-11-18-rc4-sources-and-charts.md) preserves the incoming main plan byte-for-byte. RC4 proves the full affine identity for the exact two-copy ring and adds an abstract source theorem, while universal G1--G3 remain open.
 
 The [plan before the universal counterexample reduction](PLAN.history-through-2026-11-19-universal-reduction.md) preserves the incoming main plan byte-for-byte. The user directed all new work to universal G1--G3 on 19 November; further special-case endpoints are not active tasks.
+
+## 22 November: arithmetic transfer requested by the user
+
+The user requested a fresh on-paper investigation of Stafford applications to
+DC2 and HC4, with the results committed to their appropriate repositories.
+This scoped application wave leaves universal G1--G3 OPEN and does not restart
+the retired special-class search. The incoming dashboard is preserved
+[byte-for-byte](PLAN.history-through-2026-11-22-arithmetic-transfer.md).
+
+[The arithmetic transfer theorem](docs/lane-20261122-arithmetic-transfer.md)
+extends the fixed finite direction menu of PR-96. For fixed Weyl rank `n`,
+input bound `D`, list length `s` and exponent `N >= 8nD`, a halting exact
+algorithm produces a cofactor bound `E` and a nonzero integer `M`. The same
+integral menu works over every characteristic-zero field and every field of
+characteristic `p` not dividing `M`, uniformly in all input coefficients.
+The affine same-divisor form uses `N >= 16nD`. No numerical `E,M` or practical
+runtime is claimed. This is PR-154, with an
+[independent paper proof-audit](docs/review-20261122-arithmetic-transfer.md).
+
+The same packet proves DI-99: every odd prime `p <= N` must be exceptional
+for this pure-power menu, already at `d=t=x_1,f=0`; unrestricted multipliers
+also fail at the central degree-`p` anchor `x_1^p`. Thus fixed-degree transfer
+cannot be applied without further argument to parameters growing with `p`.
+The certificates are internal Weyl identities. They do not bound an ambient
+inverse, generate an ambient chart, or bound an arithmetic-support invariant.
+No DC2/JC2 or universal G1--G3 endpoint is promoted.
 
 ## 1. Goal ladder
 
