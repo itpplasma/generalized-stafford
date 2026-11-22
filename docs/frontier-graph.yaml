@@ -1574,3 +1574,69 @@ nodes:
     review: review-20261122-fixed-anchor-bw.md
     formalize: not-required
     not_a_counterexample_to: unrestricted-S
+
+  - id: sharpened-cyclicity-normal-form
+    kind: written-reduction
+    rung: G2
+    statement: "If G2 fails over a simple right Noetherian R, exact split-drop and additivity of top-stratum critical length l_delta yield a minimal (delta,m,alpha) counterexample M with small-kernel absorption up to alpha, Kdim L > alpha for all nonzero L <= M, and a non-split short exact sequence 0 -> C -> M -> K -> 0 with C cyclic essential and K alpha-critical (at delta=1: C cyclic essential 1-pure and K simple), plus the iterated-annihilator filtration of M^r/C_r."
+    source: lane-RC7-G2-sharpened-normal-form.md
+    location: Lemmas 1--2 and Theorem 3
+    depends_on: [universal-cyclicity-counterexample-normal-form]
+    review: Independent proof and separate reader audit PASS, RC7-RG2 at sha256 9c222c8e897ac9d6a0612d1348a928bb317e4bbb59095f96eaf0c556b9424e30.
+    formalize: not-required
+    not_a_proof_of: torsion-cyclicity-G2
+
+  - id: ry-deviation-structure
+    kind: supported-scope
+    rung: G3
+    statement: For k[y]-torsion-free f.g. X over a right Noetherian k-algebra R, max(alpha,beta*) <= dev_phi(X) <= beta*+alpha; when dim_k R <= aleph_0 < |k| and d < omega_1, fibre bounds on an uncountable set imply Kdim_{R(y)}(X(y)) <= d; at omega-critical R/I, proving DI-92 above any uniform integer N(I) >= 0 implies fixed-I down to e=-1; complete Nagata T/xT deviation classification.
+    source: lane-RC7-V-ry-deviation.md
+    location: Prop. 1.1 and Thms. 2.2, 4.1, 5.1
+    depends_on: [supported-fixed-ideal]
+    review: Independent proof and separate reader audit PASS, RC7-RV at sha256 d46e5e6b151260ce580a1337d37c66f892f0512805ec59d45170504ceef0ec6f.
+    formalize: not-required
+    not_a_dependency_of: unrestricted-S
+
+  - id: di92-e0-collapse
+    kind: proved-method-obstruction
+    rung: G3
+    statement: Whenever dim_k R < |k|, no nonzero f.g. right R-module X with t_{<=0}(X)=0 admits an injective endomorphism with dev_phi(X)=0; hence at e=0 the stable-deviation closing lemma collapses identically to Kdim_R(R/Q_inf(f,g)) <= 0 (sharpness control R=Q(t)[d;d/dt]).
+    source: lane-RC7-V-ry-deviation.md
+    location: Thm. 3.2, Cor. 3.3, and Ex. 3.4
+    depends_on: [ry-deviation-structure]
+    review: Independent proof and separate reader audit PASS, RC7-RV at sha256 d46e5e6b151260ce580a1337d37c66f892f0512805ec59d45170504ceef0ec6f.
+    formalize: not-required
+    not_a_counterexample_to: unrestricted-S
+
+  - id: w64-k0-ultraproduct-obstruction
+    kind: proved-method-obstruction
+    rung: G1
+    statement: For simple right Noetherian R, f.g. projective P with rho(P)<2, and unital embedding R -> S = prod_U M_{n_i}(C_i) with lim_U d_i/n_i < 2 - rho(P) (floor(d_i/2)/n_i for complex C(X_i)), 2[S]-[P tensor S] lies in K_0(S)^+.
+    source: lane-RC7-F-obstructions-and-testbeds.md
+    location: Proposition 1 and Theorem 1
+    depends_on: [positive-projective-multiples]
+    review: Independent proof and separate reader audit PASS, RC7-RF at sha256 44f3fe8494d4d39dc3461315e1b3a66128c07ae86b94c0a23bbf17aed6e18dfa.
+    formalize: not-required
+    not_a_counterexample_to: unrestricted-S
+
+  - id: differential-banach-nonembedding
+    kind: proved-method-obstruction
+    rung: G1
+    statement: No simple differential Ore extension A[theta;delta] (delta!=0) or simple D(A) over D(A)-simple commutative A admits a unital ring homomorphism into any nonzero Banach algebra (via Kleinecke--Shirokov); Nagata factor line bundles trivialize, D_fin(A) is non-Noetherian, and 2-torsion cannot obstruct 2[R]-[P].
+    source: lane-RC7-F-obstructions-and-testbeds.md
+    location: Theorem 2 and Proposition 3
+    depends_on: []
+    review: Independent proof and separate reader audit PASS, RC7-RF at sha256 44f3fe8494d4d39dc3461315e1b3a66128c07ae86b94c0a23bbf17aed6e18dfa.
+    formalize: not-required
+    not_a_counterexample_to: unrestricted-S
+
+  - id: hirsch3-crossed-product-coverage
+    kind: supported-scope
+    rung: G3
+    statement: Every simple crossed-product domain K*G with K a field and G polycyclic-by-finite of Hirsch length <= 3 satisfies G3 (hence G2 and G1); explicit uncovered finite-centre testbeds R_H (h=4) and R_2 (h=5, Kdim >= 2) have c(t)=0 on N_0 and N_v and two-term fullness at y-1.
+    source: lane-RC7-F-obstructions-and-testbeds.md
+    location: Theorems 4, 5, and 6
+    depends_on: [theorem-A, finite-kernel-corner, isotropic-coefficient-enlargement, finite-central-abelian-grading]
+    review: Independent proof and separate reader audit PASS, RC7-RF at sha256 44f3fe8494d4d39dc3461315e1b3a66128c07ae86b94c0a23bbf17aed6e18dfa (with W64-F3 Lemma 3 / PR-146 verified during RC7-RF).
+    formalize: not-required
+    not_a_dependency_of: unrestricted-S

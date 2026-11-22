@@ -182,6 +182,60 @@ lattice producer in HC4 also remain unproved; the follow-through found no new
 source-specific theorem for either. Those old boundaries are not repackaged
 as separate repository results. Universal G1--G3, DC2, and JC2 remain OPEN.
 
+## 22 November (Wave RC7): sharpened universal G2 normal form, $R[y]$-deviation structure, and $K_0$/polycyclic falsification boundaries
+
+Three orthogonal universal lanes passed independent proof-audits and separate
+reader passes (after applied repairs); the incoming dashboard is preserved
+[byte-for-byte](PLAN.history-through-2026-11-22-rc7-universal-wave.md).
+Universal G1--G3 remain OPEN, and the formal and paper repositories remain frozen.
+
+1. **Sharpened universal G2 normal form (UM-19).**
+   [The sharpened normal form](docs/lane-RC7-G2-sharpened-normal-form.md)
+   (RC7-RG2 PASS at `9c222c8e...4e30`) proves JZL-free Exact Split-Drop,
+   Schreier additivity of top-stratum critical length \(\ell_\delta\), and a
+   minimal-\((\delta,m,\alpha)\) sharpening of UM-17: small-kernel absorption
+   holds up to \(\operatorname{Kdim}\le\alpha\), every nonzero submodule of
+   \(M\) has \(\operatorname{Kdim}>\alpha\), and \(M\) fits into a non-split
+   short exact sequence \(0\to C\to M\to K\to0\) with \(C\) cyclic essential
+   and \(K\) \(\alpha\)-critical (plus the iterated-annihilator filtration of
+   \(M^{\oplus r}/C_r\) by \(M/c_k A_{k-1}\)). At \(\delta=1\) (which decides
+   G2 and G1 for all simple right Noetherian rings of \(\operatorname{Kdim}R\le2\),
+   arbitrary finite centre), \(\alpha=0\), \(C\) is cyclic essential
+   \(1\)-pure, and \(K=S\) is simple.
+2. **$R[y]$-deviation structure and $e=0$ collapse of DI-92 (DI-101, DI-102).**
+   [The $R[y]$-deviation note](docs/lane-RC7-V-ry-deviation.md) and
+   [symbolic checker](research/lane_RC7_V_dev_checks.py) (RC7-RV PASS at
+   `d46e5e6b...0ec6f` and `a67dd35b...a6f1`) prove the localization sandwich
+   \(\max(\alpha,\beta^*)\le\operatorname{dev}_\varphi(X)\le\beta^*+\alpha\),
+   a fibre-to-generic Krull-dimension bound when
+   \(\dim_k R\le\aleph_0<|k|\), exact characterization of \(\operatorname{dev}_\varphi=0\),
+   and complete Nagata \(T/xT\) classification (\(\operatorname{dev}_{b+c}=1\),
+   \(\operatorname{dev}_{z_2}=\omega\) even over \(\mathbb C\)). Crucially,
+   whenever \(\dim_k R<|k|\), DI-92 at \(e=0\) **collapses identically** to
+   \(\operatorname{Kdim}_R(R/Q_\infty(f,g))\le0\) (sharpness:
+   \(\mathbb Q(t)[\partial;d/dt]\)), whereas proving DI-92 only above any
+   single uniform integer threshold \(e>N(I)\ge0\) already implies the
+   fixed-\(I\) theorem down to \(e=-1\).
+3. **W64-K0 obstructions, Hirsch-length-3 coverage, and uncovered finite-centre testbeds (PR-155, FA-41, FA-42, FA-43).**
+   [The obstructions and testbeds note](docs/lane-RC7-F-obstructions-and-testbeds.md)
+   and [symbolic verifier](research/lane_RC7_F_verify.py) (RC7-RF PASS at
+   `44f3fe84...8dfa` and `37a2f10b...782a`) prove: (i) Villadsen perforation
+   is compatible with RC3-K, yet no unital embedding into a slow-growth
+   ultraproduct \(\prod_{\mathcal U} M_{n_i}(C_i)\) with
+   \(\lim_{\mathcal U} d_i/n_i < 2-\rho(P)\) can detect
+   \(2[R]-[P]\notin K_0(R)^+\) (FA-41); (ii) via Kleinecke--Shirokov, no
+   simple differential ring embeds unitally into any nonzero Banach algebra,
+   while characteristic-zero Nagata localizations trivialize factor line
+   bundles with non-Noetherian \(\mathcal D_{\mathrm{fin}}(A)\) and
+   \(2\)-torsion cannot obstruct \(2[R]-[P]\) (FA-42); (iii) every simple
+   polycyclic-by-finite field crossed-product domain of Hirsch length
+   \(\le 3\) (including \(K*H_3(\mathbb Z)\)) satisfies G3 (PR-155, using
+   W64-F3 Lemma 3 / PR-146); and (iv) two explicit simple Noetherian domains
+   with centre \(\mathbb F_p\), \(R_H\) (\(h=4\)) and \(R_2\) (\(h=5\),
+   \(\operatorname{Kdim}\ge2\)), lie outside existing producers in their
+   defining presentations and group-induced abelian gradings, with
+   two-term fullness at \(y-1\) and \(c(t)=0\) on \(N_0,N_v\) (FA-43).
+
 ## 1. Goal ladder
 
 All rings are nonzero, associative, unital, simple and right Noetherian unless
@@ -559,8 +613,9 @@ ledger; no established theorem is weakened or removed.
 | Universal target | Current mechanism | Exact obligation |
 | --- | --- | --- |
 | G1 directly | Ordinary two-term fullness (UM-14) | Compress a finite identity 1 = sum f_i d v_i to two terms for every regular d, using an actual exchange. Simplicity gives the finite sum; it does not give the compression. |
-| G2 directly | Exclusion of the UM-17 counterexample normal form | Turn the finite presentations of M^r and the cyclicity of every proper quotient of M into an actual cyclic generator. Do not assume compatible epimorphisms or lifted matrix units. |
-| G3 | Prescribed generation on arbitrary cyclic critical torsion quotients | For every nonzero tail t construct H with I + HtR = R, including singular t. An annihilator or coefficient may change, but the recovered vector and source condition must be proved for the final choice. |
+| G2 directly | Exclusion of the sharpened UM-19 / UM-17 normal form (`RC8-G2`) | Exclude non-split short exact sequences 0 -> C -> M -> K -> 0 (C cyclic essential, K alpha-critical, purity above alpha, mu(M^r)=2, iterated-annihilator filtration M/c_k A_{k-1}); at delta=1 (Kdim R <= 2, arbitrary finite centre), C is cyclic essential 1-pure and K=S is simple. Do not assume compatible epimorphisms or lifted matrix units. |
+| G3 (E2, infinite centre) | Uniform threshold e > N(I) >= 1 for DI-92 (`W64-V`, DI-101/102) | Skip the collapsed e=0 level (DI-102) and produce one uniform finite integer N(I) >= 1 such that every source of residual e > N(I) admits a good second source g with dev_{\overline\varphi_g}(X_g^{>e}) <= e. |
+| G3 / G1 falsification | Uncovered R_2 at W34-L boundary (`RC8-F`, FA-43) or odd-torsion / fast-growth `W64-K0` (FA-41/42) | Test R_2 on a cyclic 1-critical quotient finitely generated and faithful Goldie-torsion over S_2 for unbounded c(tb) (EQ-19), or exhibit odd K_0-torsion / non-differential fast-growth perforation keeping 2[R]-[P] outside K_0(R)^+. |
 
 For G2, the presentation and extension approaches are distinct. In an extension
 0 -> C -> M -> R/J -> 0 with M = C + yR, an arbitrary candidate z = ya+c

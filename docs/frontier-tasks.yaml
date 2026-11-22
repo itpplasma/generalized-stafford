@@ -6463,3 +6463,233 @@ tasks:
     proof_sha256: ac52ad4d0e216ad0f754ad4466763dad96a74824a4a4ad08fba718d8706e88ee
     local_reviewed_commit: 24580060ef9ca96b07d60850898a785381e16c71
     verdict: PASS
+
+  - id: RC7-G2
+    lane: RC7
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-RC6-B-universal-cyclicity.md
+    inputs:
+      - lane-RC6-B-universal-cyclicity.md
+      - lane-RC6-D-endomorphism-dimension.md
+      - lane-W32-G-ordinary-fullness.md
+      - lane-W37-D-simple-ore-domain.md
+      - unmarked-cyclicity-2026-11-01.md
+    allowed_files:
+      - docs/lane-RC7-G2-sharpened-normal-form.md
+    mechanism: Unpack UM-17's cyclic dimension-drop filtration in the top Gabriel stratum and test two-sided Noetherian symmetry on UM-17 and UM-14.
+    accept: A universal G2/G1 theorem, substantial new universal reduction lemma, or route-changing obstruction; no special-class endpoints.
+    reviewed_sha256:
+      docs/lane-RC7-G2-sharpened-normal-form.md: 9c222c8e897ac9d6a0612d1348a928bb317e4bbb59095f96eaf0c556b9424e30
+    verdict: PASS
+    reader_verdict: PASS
+    outcome: >-
+      UM-19: Proved JZL-free Exact Split-Drop, Schreier additivity of l_delta, and a sharpened
+      universal counterexample normal form reducing failure of G2 to a non-split short exact
+      sequence 0 -> C -> M -> K -> 0 (C cyclic essential, K alpha-critical, purity above alpha,
+      small-kernel absorption up to alpha, and iterated-annihilator filtration of M^r/C_r). At
+      delta=1 (Kdim R <= 2, arbitrary finite centre), this reduces G2/G1 to 0 -> C -> M -> S -> 0
+      with S simple and C cyclic 1-pure. Independent audit RC7-RG2 PASS after applied summary/reader repairs.
+
+  - id: RC7-RG2
+    lane: RC7
+    rung: G2
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC7-G2-sharpened-normal-form.md
+    inputs:
+      - lane-RC7-G2-sharpened-normal-form.md
+      - lane-RC6-B-universal-cyclicity.md
+      - unmarked-cyclicity-2026-11-01.md
+      - source-retaining-compression-2026-11-01.md
+    allowed_files: []
+    mechanism: Independent read-only proof-audit (Scopes 1--5) and separate reader pass (Scope 6) of the sharpened UM-17 normal form.
+    accept: Scoped mathematical and reader verdicts at frozen SHA-256 with exact first unsupported inference and minimal repair if needed.
+    reviewed_sha256:
+      docs/lane-RC7-G2-sharpened-normal-form.md: 9c222c8e897ac9d6a0612d1348a928bb317e4bbb59095f96eaf0c556b9424e30
+    verdict: PASS
+    reader_verdict: PASS
+    outcome: >-
+      Core proofs (Lemmas 1--2, Theorem 3, global Remark) passed on first audit; summary split-extension
+      hypotheses and reader-pass definitions/phrasing repaired and verified in delta recheck at
+      9c222c8e897ac9d6a0612d1348a928bb317e4bbb59095f96eaf0c556b9424e30. Both mathematical and reader verdicts PASS.
+
+  - id: RC7-V
+    lane: RC7
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W64-K-k0-filter.md#2-a-bound-by-the-deviation-of-varphi-stable-submodules
+    inputs:
+      - lane-W64-K-k0-filter.md
+      - bilateral-merge-2026-11-01.md
+      - colon-transversality-2026-11-01.md
+      - lane-L2d-dynamic-merge.md
+      - lane-W25-T-differential-jets.md
+    allowed_files:
+      - docs/lane-RC7-V-ry-deviation.md
+      - research/lane_RC7_V_dev_checks.py
+    mechanism: Analyze dev_phi(X) = Kdim_{R[y]}(X) using right Noetherianity of R[y], central localization R(y), cardinality bounds, and exact Nagata controls.
+    accept: A proved closing lemma, reusable universal R[y]-deviation theorem, or route-changing obstruction to DI-92.
+    reviewed_sha256:
+      docs/lane-RC7-V-ry-deviation.md: d46e5e6b151260ce580a1337d37c66f892f0512805ec59d45170504ceef0ec6f
+      research/lane_RC7_V_dev_checks.py: a67dd35b5a607572d75d0b42ca5e61259ef3989d79aacccb5eeb31fecd95a6f1
+    verdict: PASS
+    reader_verdict: PASS
+    outcome: >-
+      DI-101 & DI-102: Proved the R[y]-localization sandwich, fibre-to-generic Krull-dimension bound
+      when dim_k R <= aleph_0 < |k|, e=0 collapse of DI-92 to Kdim(R/Q_inf) <= 0 whenever dim_k R < |k|
+      (with Q(t)[d;d/dt] sharpness), uniform-threshold sufficiency e > N(I) >= 0, and complete Nagata
+      T/xT deviation classification (dev_{b+c}=1, dev_{z_2}=omega even over C). Independent audit RC7-RV
+      PASS after applied repairs (Thm. 5.1(3) ideal-lattice embedding, Prop. 1.1(3), Cor. 4.2, reader pass).
+
+  - id: RC7-RV
+    lane: RC7
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC7-V-ry-deviation.md
+    inputs:
+      - lane-RC7-V-ry-deviation.md
+      - lane-W64-K-k0-filter.md
+      - bilateral-merge-2026-11-01.md
+      - colon-transversality-2026-11-01.md
+      - lane-W25-T-differential-jets.md
+    allowed_files: []
+    mechanism: Independent read-only proof-audit (Scopes 1--7) and separate reader pass (Scope 8) of the R[y]-deviation theorems and symbolic checker.
+    accept: Scoped mathematical and reader verdicts at frozen SHA-256 with exact first unsupported inference and minimal repair if needed.
+    reviewed_sha256:
+      docs/lane-RC7-V-ry-deviation.md: d46e5e6b151260ce580a1337d37c66f892f0512805ec59d45170504ceef0ec6f
+      research/lane_RC7_V_dev_checks.py: a67dd35b5a607572d75d0b42ca5e61259ef3989d79aacccb5eeb31fecd95a6f1
+    verdict: PASS
+    reader_verdict: PASS
+    outcome: >-
+      Initial audit caught an invalid prime-chain deduction in Thm. 5.1(3) plus local gaps in
+      Prop. 1.1(3), Cor. 4.2, Thm. 5.1(5), and reader pass. All repairs applied and verified in delta
+      recheck at d46e5e6b...0ec6f and a67dd35b...a6f1; checker and independent SymPy checks pass.
+      Both mathematical and reader verdicts PASS.
+
+  - id: RC7-F
+    lane: RC7
+    rung: G1
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-W64-K-k0-filter.md#1-necessary-conditions-on-k_0
+    inputs:
+      - lane-W64-K-k0-filter.md
+      - lane-RC3-K-projective-positive-multiples.md
+      - lane-W64-F3-colength-sequence.md
+      - lane-W64-F-fable-attack.md
+      - lane-W32-F-fullness-rank.md
+    allowed_files:
+      - docs/lane-RC7-F-obstructions-and-testbeds.md
+      - research/lane_RC7_F_verify.py
+    mechanism: Test perforated K_0-cone embeddings R -> S for W64-K0 and construct/test non-virtually-abelian finite-centre polycyclic field crossed products for FA-40.
+    accept: A verified simple right Noetherian counterexample to G1--G3, or route-changing obstructions / uncovered testbeds with complete proofs.
+    reviewed_sha256:
+      docs/lane-RC7-F-obstructions-and-testbeds.md: 44f3fe8494d4d39dc3461315e1b3a66128c07ae86b94c0a23bbf17aed6e18dfa
+      research/lane_RC7_F_verify.py: 37a2f10b66c5bd8f8fac44076d8a8ce1ca76fe2854bc5e27384e96629e2d782a
+    verdict: PASS
+    reader_verdict: PASS
+    outcome: >-
+      PR-155, FA-41, FA-42, FA-43: No counterexample to G1--G3. Proved ultraproduct stability obstruction
+      for W64-K0 (Thm. 1), Banach/C*-algebra non-embedding of simple differential rings via
+      Kleinecke--Shirokov plus Nagata/D_fin(A)/Koszul/2-torsion obstructions (Thm. 2, Prop. 3),
+      complete Hirsch-length <= 3 coverage for simple polycyclic-by-finite field crossed-product domains
+      (Thm. 4, ruling out K*H_3(Z)), and constructed uncovered finite-centre testbeds R_H (h=4) and R_2
+      (h=5, Kdim >= 2) with c(t)=0 on N_0, N_v and two-term fullness at y-1 (Thms. 5--6). Independent
+      audit RC7-RF PASS after two repair rounds.
+
+  - id: RC7-RF
+    lane: RC7
+    rung: G1
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC7-F-obstructions-and-testbeds.md
+    inputs:
+      - lane-RC7-F-obstructions-and-testbeds.md
+      - lane-W64-K-k0-filter.md
+      - lane-RC3-K-projective-positive-multiples.md
+      - lane-W64-F3-colength-sequence.md
+      - lane-W62-A-finite-central-neutral.md
+      - lane-W24-D-finite-kernel.md
+    allowed_files: []
+    mechanism: Independent read-only proof-audit (Scopes 1--7) and separate reader pass (Scope 8) of the W64-K0 obstructions, Hirsch-length-3 theorem, testbeds R_H/R_2, and SymPy verifier.
+    accept: Scoped mathematical and reader verdicts at frozen SHA-256 with exact first unsupported inference and minimal repair if needed.
+    reviewed_sha256:
+      docs/lane-RC7-F-obstructions-and-testbeds.md: 44f3fe8494d4d39dc3461315e1b3a66128c07ae86b94c0a23bbf17aed6e18dfa
+      research/lane_RC7_F_verify.py: 37a2f10b66c5bd8f8fac44076d8a8ce1ca76fe2854bc5e27384e96629e2d782a
+    verdict: PASS
+    reader_verdict: PASS
+    outcome: >-
+      Caught and repaired Prop. 3(1) (prime vs maximal P_m, geometric integrality, finite-support
+      Der_k^fin(A) / D_fin(A) vs full Der_k(A)), Thm. 6(2) (twisted product separator replacing invalid
+      Vandermonde on N_v), Thm. 1(b) (Mardesic + functional calculus descent), Prop. 1, Prop. 3(2),
+      Thm. 5, citations, and verify-script checks; verified W64-F3 Lemma 3 (PR-146) line-by-line.
+      Final delta recheck PASS (both mathematical and reader verdicts) at 44f3fe84...8dfa and 37a2f10b...782a.
+
+  - id: RC7-I
+    lane: RC7
+    rung: G2
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: PLAN.md#5-next-work
+    inputs:
+      - lane-RC7-G2-sharpened-normal-form.md
+      - lane-RC7-V-ry-deviation.md
+      - lane-RC7-F-obstructions-and-testbeds.md
+    allowed_files:
+      - PLAN.md
+      - PLAN.history-through-2026-11-22-rc7-universal-wave.md
+      - docs/idea-ledger.md
+      - docs/frontier-tasks.yaml
+      - docs/frontier-graph.yaml
+    mechanism: Integrate the three independently audited RC7 packets, archive incoming PLAN byte-for-byte, verify state and checkers, and open Wave RC8 universal lanes.
+    accept: All three RC7 packets PASS independent proof and reader audits, state and diff checks pass, no unproved promotion of G1--G3.
+    outcome: >-
+      Integrated UM-19, DI-101, DI-102, PR-155, FA-41, FA-42, and FA-43 at their frozen audited hashes;
+      archived incoming PLAN.md byte-for-byte; queued RC8-G2 and RC8-F. Universal G1--G3 remain OPEN.
+
+  - id: RC8-G2
+    lane: RC8
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: docs/lane-RC7-G2-sharpened-normal-form.md
+    inputs:
+      - lane-RC7-G2-sharpened-normal-form.md
+      - lane-RC6-B-universal-cyclicity.md
+      - lane-RC6-D-endomorphism-dimension.md
+      - lane-W32-G-ordinary-fullness.md
+      - lane-W37-D-simple-ore-domain.md
+    allowed_files:
+      - docs/lane-RC8-G2-*.md
+      - research/lane_RC8_G2_*.py
+    mechanism: Exclude the delta=1 sharpened UM-19 normal form (non-split 0 -> C -> M -> S -> 0 with C cyclic essential 1-pure, S simple, rad M = Soc M = 0, mu(M^r) = 2 and iterated-annihilator filtration of M^r/C_r) to prove universal G2/G1 for all simple right (or two-sided) Noetherian rings of Kdim <= 2, arbitrary finite centre.
+    accept: Universal proof for Kdim <= 2 (right or two-sided Noetherian, arbitrary centre), or a counterexample / route-changing universal obstruction; no special-class endpoints.
+
+  - id: RC8-F
+    lane: RC8
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: ready
+    packet: docs/lane-RC7-F-obstructions-and-testbeds.md
+    inputs:
+      - lane-RC7-F-obstructions-and-testbeds.md
+      - lane-W64-F-fable-attack.md
+      - lane-W34-L-skew-laurent.md
+    allowed_files:
+      - docs/lane-RC8-F-*.md
+      - research/lane_RC8_F_*.py
+    mechanism: Test the uncovered finite-centre Hirsch-length-5 testbed R_2 (Kdim >= 2) at a cyclic 1-critical quotient R_2/I finitely generated and faithful Goldie-torsion over S_2 (the W34-L last-step boundary) for unbounded colength c(tb) (EQ-19) or ordinary two-term fullness failure.
+    accept: A verified counterexample to G3/G2/G1, or a route-changing obstruction / genuinely new noncommutative-coefficient mechanism.
