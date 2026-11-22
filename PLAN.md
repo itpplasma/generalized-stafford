@@ -150,6 +150,38 @@ The certificates are internal Weyl identities. They do not bound an ambient
 inverse, generate an ambient chart, or bound an arithmetic-support invariant.
 No DC2/JC2 or universal G1--G3 endpoint is promoted.
 
+## 22 November follow-through: fixed certificates do not bound modules
+
+The follow-through requested by the user proves a decisive obstruction to the
+direct arithmetic-support shortcut. The incoming dashboard is preserved
+[byte-for-byte](PLAN.history-through-2026-11-22-bw-obstruction.md).
+
+[The fixed-anchor theorem](docs/lane-20261122-fixed-anchor-bw.md), with
+[scoped model proof-audits](docs/review-20261122-fixed-anchor-bw.md), constructs
+two-generated, stably free rank-one projective generators
+\(I_p=A_1(\mathbb F_p)y^p+A_1(\mathbb F_p)(yx)\) with
+\(\nu(I_p)=p-1\). The anchor \(d=yx\), the identity
+\(1=d(1-xy)+xdy\), and the generator splitting are fixed across primes.
+For every fixed exponent \(N\), explicit fixed cofactors of degrees at most
+\(2N,N\) work for all \(p>N\). The same degree-bound obstruction also holds
+in characteristic zero.
+
+For every \(D<p\), the entire degree-\(D\) window of \(I_p\) equals the
+window of the principal ideal \(Ad\). The first extra generator has degree
+exactly \(p\) in this embedding. Thus the restricted ultraproduct in bounded
+ambient Bernstein degree is the free ideal \(A_1(K)d\), with invariant zero,
+although the full fiber invariants tend to infinity. This is DI-100.
+
+The inference from bounded scalar Stafford certificates, even together with
+stable freeness and a bounded generator split, to a uniform module-complexity
+bound is retired. This does not refute the bound for the actual graph modules:
+a reopening input must use their specified right action and center relations
+to construct bounded full presentations or otherwise exclude this family.
+The simultaneous ambient chart-lattice producer in DC2 and the actual spectral
+lattice producer in HC4 also remain unproved; the follow-through found no new
+source-specific theorem for either. Those old boundaries are not repackaged
+as separate repository results. Universal G1--G3, DC2, and JC2 remain OPEN.
+
 ## 1. Goal ladder
 
 All rings are nonzero, associative, unital, simple and right Noetherian unless

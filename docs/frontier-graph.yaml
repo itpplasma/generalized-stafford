@@ -1561,3 +1561,16 @@ nodes:
     review: review-20261122-arithmetic-transfer.md
     formalize: not-required
     not_a_counterexample_to: unrestricted-S
+
+  - id: fixed-stafford-certificates-unbounded-bw
+    kind: proved-method-obstruction
+    statement: 'Two-generated stably free rank-one projective Weyl generators can have the same
+      quadratic anchor, fixed bounded Stafford certificates and a bounded generator split, while
+      their BW invariants are p-1. Every fixed Bernstein window agrees eventually with a principal
+      ideal; the restricted ultraproduct is free with invariant zero.'
+    source: lane-20261122-fixed-anchor-bw.md
+    location: Theorem, arithmetic refinement, and Section 6
+    depends_on: []
+    review: review-20261122-fixed-anchor-bw.md
+    formalize: not-required
+    not_a_counterexample_to: unrestricted-S

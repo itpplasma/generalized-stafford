@@ -6437,3 +6437,29 @@ tasks:
     proof_sha256: 7daed66a391785a0e07cdd96731170e5f2e6607cb2b2b8a93820aaee837631be
     local_reviewed_commit: c52cb4e907f2d34d2ff1835333da2dbb9192768a
     verdict: PASS
+
+  - id: AT22-BW-fixed-anchor
+    lane: AT22-BW
+    rung: G0
+    mode: INTEGRATE
+    role: controller
+    status: done
+    packet: docs/lane-20261122-fixed-anchor-bw.md
+    inputs:
+    - lane-20261122-arithmetic-transfer.md
+    - review-20261122-fixed-anchor-bw.md
+    allowed_files:
+    - docs/lane-20261122-fixed-anchor-bw.md
+    - docs/review-20261122-fixed-anchor-bw.md
+    - research/check_fixed_anchor_bw.py
+    mechanism: 'Test whether bounded scalar Stafford certificates bound the complexity of projective
+      modules by an exact family with a fixed quadratic anchor, stable freeness, generator splittings,
+      and all fixed Bernstein windows controlled.'
+    accept: An independently audited counterexample to the proposed transfer, with its precise
+      characteristic, sidedness, filtration, and graph-specific scope.
+    outcome: 'DI-100. The full ideals have unbounded BW invariant although every bounded-degree
+      window and fixed Stafford certificate stabilizes. The restricted ultraproduct is a free
+      principal ideal. Actual graph-module boundedness and universal G1--G3 remain open.'
+    proof_sha256: ac52ad4d0e216ad0f754ad4466763dad96a74824a4a4ad08fba718d8706e88ee
+    local_reviewed_commit: 24580060ef9ca96b07d60850898a785381e16c71
+    verdict: PASS
