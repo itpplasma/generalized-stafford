@@ -6663,7 +6663,7 @@ tasks:
     rung: G2
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
     packet: docs/lane-RC7-G2-sharpened-normal-form.md
     inputs:
       - lane-RC7-G2-sharpened-normal-form.md
@@ -6676,13 +6676,17 @@ tasks:
       - research/lane_RC8_G2_*.py
     mechanism: Exclude the delta=1 sharpened UM-19 normal form (non-split 0 -> C -> M -> S -> 0 with C cyclic essential 1-pure, S simple, rad M = Soc M = 0, mu(M^r) = 2 and iterated-annihilator filtration of M^r/C_r) to prove universal G2/G1 for all simple right (or two-sided) Noetherian rings of Kdim <= 2, arbitrary finite centre.
     accept: Universal proof for Kdim <= 2 (right or two-sided Noetherian, arbitrary centre), or a counterexample / route-changing universal obstruction; no special-class endpoints.
+    outcome: >-
+      No proof and no counterexample. UM-20 to UM-23 record the audited presentation and recovery results;
+      UM-24 records activation, the comaximal-pair criterion and three excluded suppliers. First gap: an
+      element g outside N with ann(g)+ann(c)=R.
 
   - id: RC8-F
     lane: RC8
     rung: G3
     mode: FALSIFY
     role: falsifier
-    status: ready
+    status: done
     packet: docs/lane-RC7-F-obstructions-and-testbeds.md
     inputs:
       - lane-RC7-F-obstructions-and-testbeds.md
@@ -6693,3 +6697,57 @@ tasks:
       - research/lane_RC8_F_*.py
     mechanism: Test the uncovered finite-centre Hirsch-length-5 testbed R_2 (Kdim >= 2) at a cyclic 1-critical quotient R_2/I finitely generated and faithful Goldie-torsion over S_2 (the W34-L last-step boundary) for unbounded colength c(tb) (EQ-19) or ordinary two-term fullness failure.
     accept: A verified counterexample to G3/G2/G1, or a route-changing obstruction / genuinely new noncommutative-coefficient mechanism.
+    outcome: >-
+      No counterexample. The target module does not exist in R_2 (PR-156), which gives the affine identity
+      in R_2 conditional on Kdim S_L = 1 from the literature. Audit RC8-RF2 REPAIR applied.
+
+  - id: RC8-W
+    lane: RC8
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-W22-A-bottom-rung.md
+    inputs:
+      - lane-W21-F-weakest-toy.md
+      - lane-W22-A-bottom-rung.md
+      - lane-W22-E-monoid-avoidance.md
+    allowed_files:
+      - docs/lane-RC8-W-*.md
+    mechanism: Prove that the annihilators of nonzero elements of a cyclic 1-critical Goldie-torsion module sum to R, using maximality of annihilators, ACC and fullness.
+    accept: A proof, a counterexample, or a route-changing obstruction.
+    outcome: >-
+      No proof and no counterexample. The ingredients without a nonzero zero-divisor cannot suffice (UM-24);
+      the first gap is division n = n'r inside the module.
+
+  - id: RC9-S
+    lane: RC9
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: ready
+    packet: docs/lane-RC8-F-twist-invariance.md
+    inputs:
+      - lane-RC8-F-twist-invariance.md
+      - review-RC8-F-twist-invariance.md
+    allowed_files:
+      - docs/review-RC9-S-*.md
+    mechanism: Check the Krull dimension of the simple quantum 3-torus S_L over L = K(v) against McConnell--Pettit 1988 with item number, base-field hypotheses and sidedness.
+    accept: The cited item with its hypotheses verified for S_L, or the exact missing hypothesis.
+
+  - id: RC9-P
+    lane: RC9
+    rung: G2
+    mode: FALSIFY
+    role: falsifier
+    status: ready
+    packet: docs/lane-RC8-G2-comaximal-first-gap.md
+    inputs:
+      - lane-RC8-G2-comaximal-first-gap.md
+      - lane-RC2-A-adaptive-recovery.md
+      - lane-RC8-F-twist-invariance.md
+    allowed_files:
+      - docs/lane-RC9-P-*.md
+      - research/lane_RC9_P_*.py
+    mechanism: In the centre-F_p domain of DI-86 and in R_H, take one essential extension of a simple module by a cyclic 1-critical N with J+I=R and decide whether some g outside N and i in I satisfy gi=-g.
+    accept: A normal form without a comaximal pair in a simple right Noetherian ring, or a construction of the pair that does not use the ring's presentation.

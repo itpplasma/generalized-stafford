@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 22 November 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
+Updated: 2 December 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
 Baseline: `61d3d2d8da953ee604ccdc71d81807ba70b6e700` (actual GitHub main synchronized before RC6). Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/proof-audit/SKILL.md),
@@ -235,6 +235,32 @@ Universal G1--G3 remain OPEN, and the formal and paper repositories remain froze
    \(\operatorname{Kdim}\ge2\)), lie outside existing producers in their
    defining presentations and group-induced abelian gradings, with
    two-term fullness at \(y-1\) and \(c(t)=0\) on \(N_0,N_v\) (FA-43).
+
+## 2 December (Wave RC8): the dimension-one normal form, the bottom rung and the ring R_2
+
+The incoming dashboard is preserved
+[byte-for-byte](PLAN.history-through-2026-12-02-rc8-wave.md). Universal G1--G3
+remain OPEN; the formal and paper repositories remain frozen.
+
+1. **Earlier audited notes entered in the ledger (UM-20 to UM-23).**
+   [Compatible presentations](docs/lane-RC8-G2-compatible-presentations.md),
+   [affine recovery](docs/lane-20261123-affine-recovery-heads.md),
+   [joint eigenvalues](docs/lane-20261123-joint-eigenvalue-recovery.md) and the
+   [fixed-grid obstruction](docs/lane-20261123-spectral-quotient-obstruction.md).
+   A failure of prescribed generation forces residual head h(F) >= q^r for
+   every synchronized datum of rank r.
+2. **Comaximal pair after activation (UM-24, controller-checked).** In the
+   normal form 0 -> N=cR -> M -> S -> 0, simplicity gives J+I=R after
+   replacing y by yu, and an element g outside N with ann(g)+ann(c)=R makes
+   c+g a generator. The generator identity J^*J=R, central combinations of
+   tuples and annihilator maximality with ACC cannot supply g.
+   [Method boundaries](docs/lane-RC8-G2-comaximal-first-gap.md)
+3. **The ring R_2 (PR-156, conditional).** No finitely generated, faithful,
+   Goldie-torsion S_2-module carries the twist, so the last step of W34-L
+   closes and the affine identity holds for every input in R_2, conditional on
+   Kdim S_L = 1 from the literature. Audit RC8-RF2: REPAIR, applied.
+   [Twist invariance](docs/lane-RC8-F-twist-invariance.md) ·
+   [audit](docs/review-RC8-F-twist-invariance.md)
 
 ## 1. Goal ladder
 
@@ -615,7 +641,8 @@ ledger; no established theorem is weakened or removed.
 | G1 directly | Ordinary two-term fullness (UM-14) | Compress a finite identity 1 = sum f_i d v_i to two terms for every regular d, using an actual exchange. Simplicity gives the finite sum; it does not give the compression. |
 | G2 directly | Exclusion of the sharpened UM-19 / UM-17 normal form (`RC8-G2`) | Exclude non-split short exact sequences 0 -> C -> M -> K -> 0 (C cyclic essential, K alpha-critical, purity above alpha, mu(M^r)=2, iterated-annihilator filtration M/c_k A_{k-1}); at delta=1 (Kdim R <= 2, arbitrary finite centre), C is cyclic essential 1-pure and K=S is simple. Do not assume compatible epimorphisms or lifted matrix units. |
 | G3 (E2, infinite centre) | Uniform threshold e > N(I) >= 1 for DI-92 (`W64-V`, DI-101/102) | Skip the collapsed e=0 level (DI-102) and produce one uniform finite integer N(I) >= 1 such that every source of residual e > N(I) admits a good second source g with dev_{\overline\varphi_g}(X_g^{>e}) <= e. |
-| G3 / G1 falsification | Uncovered R_2 at W34-L boundary (`RC8-F`, FA-43) or odd-torsion / fast-growth `W64-K0` (FA-41/42) | Test R_2 on a cyclic 1-critical quotient finitely generated and faithful Goldie-torsion over S_2 for unbounded c(tb) (EQ-19), or exhibit odd K_0-torsion / non-differential fast-growth perforation keeping 2[R]-[P] outside K_0(R)^+. |
+| G2 directly, first gap | Comaximal pair in the normal form (`RC9-P`, UM-24) | Decide in the centre-F_p domain of DI-86 and in R_H whether some g outside N and i in ann(c) satisfy gi=-g; a proof must use a nonzero zero-divisor through RzR=R. |
+| G3 falsification | `W64-K0` (FA-41/42); R_2 is closed conditionally by PR-156 (`RC9-S` checks its literature premise) | Exhibit odd K_0-torsion or fast-growth perforation keeping 2[R]-[P] outside K_0(R)^+, or test R_H, where the plane bound of PR-156 has no analogue yet. |
 
 For G2, the presentation and extension approaches are distinct. In an extension
 0 -> C -> M -> R/J -> 0 with M = C + yR, an arbitrary candidate z = ya+c
