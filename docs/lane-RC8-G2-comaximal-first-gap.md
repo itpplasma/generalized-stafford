@@ -79,9 +79,43 @@ kills a nonzero element as soon as \(n\in Nr\). Simplicity gives
 \(1=\sum r_iz_i\) with \(z_i\in\operatorname{ann}(n)\). The missing step is
 the division \(n=n'r_i\) inside \(N\). It exists in the injective hull.
 
-## 3. Open
+## 3. The pair is cyclicity of a larger module
+
+**Lemma 3.** Let \(g\in M\setminus N\).
+
+1. \(\operatorname{ann}(g)+I=R\) if and only if \(g\in gI\), if and only if
+   \((c,g)R=cR\oplus gR\) in \(M\oplus M\).
+2. Some generator \(c'\) of \(N\) and some \(g'\notin N\) have
+   \(\operatorname{ann}(g')+\operatorname{ann}(c')=R\) if and only if
+   \(N\oplus G\) is cyclic for some cyclic submodule \(G\not\subseteq N\).
+3. In a commutative ring with \(N\) essential in \(M\) no \(g\notin N\) has
+   \(g\in gI\).
+
+*Proof.* (1) \(1-i\in\operatorname{ann}(g)\) with \(i\in I\) means \(g=gi\).
+The last form is the Chinese remainder theorem for the two annihilators.
+(2) A pair gives \((c',g')R=N\oplus g'R\). Conversely let \((n,m)\) generate
+\(N\oplus G\). Then \(nR=N\), \(mR=G\), so \(m\notin N\), and
+\((n,0)=(n,m)e\) gives \(e\in\operatorname{ann}(m)\) with
+\(e-1\in\operatorname{ann}(n)\). (3) If \(g=gi\) and \(0\ne gs=ct\) with
+\(s,t\in R\), then \(gs=gis=gsi=cti=cit=0\). \(\square\)
+
+By (2) a comaximal pair is cyclicity of a torsion module with two
+dimension-one critical factors more than \(N\). The minimality of the normal
+form says nothing about such modules, so the pair is a consequence of
+torsion cyclicity at the next length, not a reduction of it.
+
+In the domain of [the recovery note](lane-RC2-A-adaptive-recovery.md),
+\(R=T[w^{\pm1};\sigma]\), \(M=R/(w-1)R\), \(c=u_1-1\), \(g=1\), a pair
+exists: \(c(w-1)=u_1u_2^{-1}-u_1=:a\) and \(c=ar\) with
+\(r=w^{-1}(-u_1^{-1}u_2^{-1})+u_1^{-1}\), so \(e=(w-1)r\) has \(ge=0\) and
+\(ce=c\). The identity uses that the twist matrix minus the identity is
+unimodular.
+
+## 4. Open
 
 1. A pair \(g\in M\setminus N\), \(i\in I\) with \(gi=-g\) in the normal
    form, or a normal form in a simple right Noetherian ring without one.
 2. Division of \(n\) by \(r\) inside a 1-critical module for some \(r\) with
    \(r\operatorname{ann}(n)\) outside a prescribed maximal right ideal.
+3. A cyclic \(M\) of the normal-form shape in which no generator \(c'\) of
+   \(N\) admits a pair. This would separate the pair from cyclicity.
