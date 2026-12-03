@@ -14,3 +14,4 @@ __pycache__/
 /docs/manuscript/*.bbl
 /docs/manuscript/*.blg
 /docs/manuscript/*.out
+.sloptools/artifacts/
