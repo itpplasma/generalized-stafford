@@ -1,5 +1,7 @@
 # Generalized Stafford
 
+Programme status across all branches: [symplectic-rigidity-programme](https://gitlab.tugraz.at/plasma/proj/symplectic-rigidity-programme/-/blob/main/PLAN.md).
+
 Private research dossier on scalar compression, module generation, splitting and cancellation. [PLAN.md](PLAN.md) is the sole live status authority.
 
 **Goal ladder (see [PLAN.md](PLAN.md#1-goal-ladder)).** G0, Theorem A, is
