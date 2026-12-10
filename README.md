@@ -1,6 +1,6 @@
 # Generalized Stafford
 
-Programme status across all branches: [symplectic-rigidity-programme](https://gitlab.tugraz.at/plasma/proj/symplectic-rigidity-programme/-/blob/main/PLAN.md).
+Programme status across all branches: [symplectic-rigidity-programme](https://github.com/itpplasma/symplectic-rigidity-programme/blob/main/PLAN.md).
 
 Private research dossier on scalar compression, module generation, splitting and cancellation. [PLAN.md](PLAN.md) is the sole live status authority.
 
