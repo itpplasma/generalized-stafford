@@ -166,3 +166,24 @@ components, each a $K_H[z]$-submodule of the field $L_f$, and $x,y$ permute
 the components transitively. So $S_H/f(z)S_H$ is simple, every simple
 $C_z$-torsion module is of this form, and every finitely generated
 $C_z$-torsion $S_H$-module has finite length.
+
+## 6. Finite centre forces an expanding twist (roadmap C2)
+
+Let $K=\mathbb F_p(q_1,\dots,q_m)$ and let an automorphism $\tau$ act on
+$K$ by $\tau(q^v)=c_v\,q^{Nv}$, $c_v\in\mathbb F_p^\times$, with
+$N\in GL_m(\mathbb Z)$. If some eigenvalue of $N$ is a root of unity, then
+$N^kv=v$ for some $k\ge1$ and $0\ne v\in\mathbb Z^m$. The orbit
+$q^v,\tau(q^v),\dots,\tau^{k-1}(q^v)$ is permuted by $\tau$ up to
+scalars in $\mathbb F_p^\times$, so after raising to the power $p-1$ its
+elementary symmetric functions are nonconstant elements of $K^\tau$.
+Hence $K^\tau=\mathbb F_p$ forces $N$ to have no root of unity among its
+eigenvalues.
+
+For $R_H$ and $R_2$ the commutator relations force $N$ to be the twist
+matrix on supports ($M$ on $H_3(\mathbb Z)/\langle z\rangle$, $A^{-T}$ on
+$\mathbb Z^3$). So in these families finite centre is equivalent to a twist
+without root-of-unity eigenvalues, which is what the separation of
+supports in Section 3 and the dynamics of PR-156 Lemma 5 use. A parabolic or
+elliptic twist, where separation fails, always comes with an infinite
+centre, where G0 already applies at finite dimension. This closes roadmap
+C2 for these families: their finite-centre members offer no near-miss twist.
