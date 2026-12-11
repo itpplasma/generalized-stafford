@@ -6763,7 +6763,7 @@ tasks:
     rung: G2
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
     packet: docs/lane-RC8-G2-comaximal-first-gap.md
     inputs:
       - lane-RC8-G2-comaximal-first-gap.md
@@ -6774,3 +6774,39 @@ tasks:
       - research/lane_RC10_N_*.py
     mechanism: Induct on the critical length m instead of fixing it. Use Lemma 3 to turn cyclicity of N plus G at length 2m into a generator of M at length m, and the exponential lower bound h(F) >= q^r of UM-22 against an upper bound on the residual head obtained from the compatible presentations of UM-20.
     accept: A proof of torsion cyclicity at dimension one for all m, or the exact step where the induction on m needs an input not implied by simplicity.
+    outcome: >-
+      UM-25. At all critical lengths in dimension one over a finite centre the minimum head length grows at least
+      exponentially along the specified lists in any failure. The two-loss test also applies
+      at a first failure of G3 in arbitrary dimension. No upper estimate or terminal proof.
+
+  - id: RC10-N-R
+    lane: RC10
+    rung: G3
+    mode: REVIEW
+    role: reviewer
+    status: done
+    packet: docs/lane-RC10-N-residual-growth.md
+    inputs: [lane-RC7-G2-sharpened-normal-form.md, lane-RC8-G2-compatible-presentations.md, cyclic-critical-reduction-2026-10-31.md]
+    allowed_files: []
+    mechanism: Independent proof and reader review of (1)-(12), including the ordinal bounds and the supply of directions.
+    accept: Check sidedness, monomial filtration, diagonal maps, indices and applicability to a minimal failure.
+    outcome: PASS at c84fd17 and 5507ec6. Reader clarifications applied. The upper bounds on the two losses remain open.
+
+  - id: RC11-L
+    lane: RC11
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: docs/lane-RC10-N-residual-growth.md#four-quotients-from-two-corrections
+    inputs: [lane-RC10-N-residual-growth.md, lane-RC8-G2-comaximal-first-gap.md]
+    allowed_files: [docs/lane-RC11-L-*.md]
+    mechanism: >-
+      At step i set K=A_(i-1), L=K intersect ann(z), T=Z intersect the earlier W_j.
+      Start with xL+T=M. On H={a in K with xa in T} one has zH=zK by subtracting an
+      element of L. Seek a right ideal B inside H on which a -> xa extends to R -> T.
+      Subtracting the value at 1 from x keeps (9) and puts zB inside zA_i.
+    accept: >-
+      Keep dim(zK/zB) at most e at both steps with total e-length below 3c(A),
+      or isolate an obstruction to this restriction of the map. The two bounds
+      together contradict (11) in a first failure. Zero loss is not required.

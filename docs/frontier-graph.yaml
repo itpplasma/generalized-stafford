@@ -1,6 +1,6 @@
 schema_version: 1
 title: Generalized Stafford ladder and unrestricted frontier
-date: '2026-11-22'
+date: '2026-12-11'
 status_authority: ../PLAN.md
 baseline: 61d3d2d8da953ee604ccdc71d81807ba70b6e700
 previous_baseline: e0190db97a0461eacf6693745e52cbf24dd6d609
@@ -1640,3 +1640,25 @@ nodes:
     review: Independent proof and separate reader audit PASS, RC7-RF at sha256 44f3fe8494d4d39dc3461315e1b3a66128c07ae86b94c0a23bbf17aed6e18dfa (with W64-F3 Lemma 3 / PR-146 verified during RC7-RF).
     formalize: not-required
     not_a_dependency_of: unrestricted-S
+
+  - id: residual-growth
+    kind: written-reduction
+    rung: G3
+    statement: >-
+      A first critical failure forces (2) along every list with the diagonal condition.
+      With the minimizing vector first, two successive common quotients must cover
+      three candidate cokernels. This also applies to ordinary cyclicity in dimension one.
+    source: lane-RC10-N-residual-growth.md
+    location: Equations (1)-(12)
+    depends_on: [critical-equivalence]
+    review: Independent proof and reader audit PASS at c84fd17 and 5507ec6.
+    formalize: not-required
+    not_a_dependency_of: unrestricted-S
+
+  - id: two-loss-selection
+    kind: open
+    rung: G3
+    statement: At a first failure, supply (9) with both losses of dimension at most e and total e-length below 3c(A).
+    source: lane-RC10-N-residual-growth.md
+    location: Four quotients from two corrections
+    depends_on: [residual-growth]

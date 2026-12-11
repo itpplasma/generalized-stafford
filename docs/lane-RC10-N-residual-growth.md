@@ -210,4 +210,6 @@ has dimension at most \(e\) and \(\ell_e(D_i)\le c(A)\). This would
 contradict (11) in every characteristic. It allows both losses to be
 nonzero. For the [dimension-one normal form](lane-RC7-G2-sharpened-normal-form.md#sharpened-counterexample-normal-form)
 with \(A=R\) and \(Z\) cyclic maximal, the target allows one simple
-factor at each step. The construction of (9) bounds neither loss.
+factor at each step. By (10), \(D_i\) embeds in \(M/W_i\), giving
+\(\dim D_i<\delta\) in the critical case. In dimension one this gives
+finite length without the required bound of one.

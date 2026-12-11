@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 2 December 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
+Updated: 11 December 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
 Baseline: `61d3d2d8da953ee604ccdc71d81807ba70b6e700` (actual GitHub main synchronized before RC6). Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/proof-audit/SKILL.md),
@@ -261,6 +261,27 @@ remain OPEN; the formal and paper repositories remain frozen.
    Kdim S_L = 1 from the literature. Audit RC8-RF2: REPAIR, applied.
    [Twist invariance](docs/lane-RC8-F-twist-invariance.md) ·
    [audit](docs/review-RC8-F-twist-invariance.md)
+
+## 11 December · Residual growth and four quotients
+
+[Previous plan](PLAN.history-through-2026-12-11-residual-growth.md) ·
+[Growth bounds and local test](docs/lane-RC10-N-residual-growth.md)
+
+At a least-dimensional failure of the critical test, start with the
+right ideal \(A=tR\). Minimize the dimension \(e\) of \(M/zA\), then its
+critical length \(c\) in dimension \(e\). After intersecting \(A\) with
+\(r\) successive annihilators satisfying (1) and the diagonal condition,
+the new minimum over **all** final vectors obeys (2).
+
+| Centre | Necessary growth |
+| --- | --- |
+| Finite of size \(q\) | Dimension increases or length reaches at least \(q^{r-1}c\) |
+| Infinite | Dimension reaches at least \(e+(r-1)\) |
+
+Such lists exist for every \(r\). The [two-correction test](docs/lane-RC10-N-residual-growth.md#four-quotients-from-two-corrections)
+uses only four vectors. Two successive quotients of \(zA\) must cover
+three failures. At dimension one this also applies to ordinary cyclicity
+at every critical length. The missing upper bound is in Section 5.
 
 ## 1. Goal ladder
 
@@ -641,7 +662,7 @@ ledger; no established theorem is weakened or removed.
 | G1 directly | Ordinary two-term fullness (UM-14) | Compress a finite identity 1 = sum f_i d v_i to two terms for every regular d, using an actual exchange. Simplicity gives the finite sum; it does not give the compression. |
 | G2 directly | Exclusion of the sharpened UM-19 / UM-17 normal form (`RC8-G2`) | Exclude non-split short exact sequences 0 -> C -> M -> K -> 0 (C cyclic essential, K alpha-critical, purity above alpha, mu(M^r)=2, iterated-annihilator filtration M/c_k A_{k-1}); at delta=1 (Kdim R <= 2, arbitrary finite centre), C is cyclic essential 1-pure and K=S is simple. Do not assume compatible epimorphisms or lifted matrix units. |
 | G3 (E2, infinite centre) | Uniform threshold e > N(I) >= 1 for DI-92 (`W64-V`, DI-101/102) | Skip the collapsed e=0 level (DI-102) and produce one uniform finite integer N(I) >= 1 such that every source of residual e > N(I) admits a good second source g with dev_{\overline\varphi_g}(X_g^{>e}) <= e. |
-| G2 directly, first gap | Induction on critical length (`RC10-N`, UM-24, UM-20, UM-22) | A comaximal pair in the normal form is equivalent to cyclicity of N plus G for a cyclic G outside N, so it cannot be obtained at fixed length. Combine cyclicity at all lengths in one induction, or bound the residual head below q^r. |
+| G3 and dimension-one G2 | [Four quotients](docs/lane-RC10-N-residual-growth.md#four-quotients-from-two-corrections) (RC11-L, UM-25) | Choose corrections satisfying (9) with both losses (10) of dimension at most \(e\) and total top length below \(3c\). In the cyclic maximal submodule case it suffices to allow one simple factor per loss. |
 | G3 falsification | `W64-K0` (FA-41/42); R_2 is closed conditionally by PR-156 (its literature premise is unread at the source, `RC9-S` needs the paper) | Exhibit odd K_0-torsion or fast-growth perforation keeping 2[R]-[P] outside K_0(R)^+, or test R_H, where the plane bound of PR-156 has no analogue yet. |
 
 For G2, the presentation and extension approaches are distinct. In an extension
@@ -669,10 +690,8 @@ audited before integration. Paper and formal repositories remain frozen; the
 new normal-form lemma is a research reduction, not a proved terminal theorem
 or a new formalization target.
 
-G1--G3 remain **OPEN**. The next mathematical step is the actual generator
-extraction from the universal normal form, while the direct G1 and G3 routes
-remain available independently. The universal result is not conditional on a
-classification of special rings.
+G1--G3 remain **OPEN**. RC11-L targets the two losses while allowing the
+annihilator to change. The construction of (9) alone leaves their top lengths uncontrolled.
 
 ## 6. Gates
 
