@@ -71,9 +71,52 @@ $$
 This removes the non-claim of RC7-F Section 5 that
 $\operatorname{Kdim}R_H\ge2$ was unproved.
 
-## 3. Open
+## 3. The affine identity at the anchor $z-1$
 
-The critical test on $X$: for $t\ne0$, some $h\in X$ with
-$(x+ht)R_H=X$, equivalently $U_{x+ht}T'=V$. Density allows $U$ of any
-finite dimension, which gives rank room inside $T'$. Control of $U_{ht}$
-for a fixed $t$ outside $S_H$ is missing.
+**Theorem.** For every $x\in R_H$ and every $t\ne0$ there is $H\in R_H$ with
+$$
+ (z-1)R_H+(x+Ht)R_H=R_H .
+$$
+Hence for $d=z-1$, every $a\ne0$ and every $B$ some $H,U,V$ satisfy
+$1=dU+(B+Ha)dV$ (take $x=Bd$, $t=ad$).
+
+*Proof.* Work in $X\cong N\otimes_{K_H}V$ of Section 2 and write
+$e_v=e\,y^jx^i$ for $v=(i,j)\in\mathbb Z^2$.
+
+1. **Monomial action.** For $s=\sum c_{m,a,b}z^my^bx^a\in S_H$,
+   $e_v s=\sum_{(a,b)}p_{a,b}(v)\,e_{v+(a,b)}$, where $p_{a,b}(v)$ is a
+   nonzero polynomial in $z$ evaluated at a $v$-dependent eigenvalue, up to a
+   unit. The eigenvalues $q_1^iq_2^j$ are pairwise distinct, so for all but
+   finitely many $v$ the support of $e_vs$ is $v+\operatorname{supp}_{x,y}(s)$.
+2. **Twist.** $\varphi_0(e_v\lambda)\in K_H^\times e_{A(v)}$ with
+   $A(v)=Lv+c$. Here $L\in GL_2(\mathbb Z)$ is induced by $\tau_H^{-1}$
+   on $H_3(\mathbb Z)/\langle z\rangle$ and is conjugate to $M^{-1}$,
+   with eigenvalues $(3\pm\sqrt5)/2$. So $L^k-L^l$ is invertible over
+   $\mathbb Q$ for $k\ne l$.
+3. **Product.** Write $t=\sum_{k\in F}s_kw^k$ with $s_k\in S_H\setminus0$
+   and put $h=e_v\otimes f_0\in X$. Then
+   $(n\otimes f)s_kw^k=\varphi_0^k(ns_k)\otimes\psi^k(f)$ gives
+   $$
+    ht=\sum_{k\in F}a_k\otimes\psi^k(f_0),\qquad a_k=\varphi_0^k(e_vs_k).
+   $$
+   By 1–2, $\operatorname{supp}a_k=A^k(v+\operatorname{supp}s_k)$ for
+   generic $v$.
+4. **Separation.** Write $\bar x=\sum_ib_i\otimes\beta_i$ with $b_i$
+   supported in a finite set $B\subset\mathbb Z^2$. Since
+   $A^k(v)-A^l(v)=(L^k-L^l)v+\text{const}$, a generic $v$ of large norm
+   makes the finitely many supports of the $a_k$ pairwise disjoint and
+   disjoint from $B$, with every $a_k\ne0$. The $e_v$ form a $K_H$-basis,
+   so $\{b_i\}\cup\{a_k\}$ is linearly independent over $K_H$.
+5. **Generation.** By density
+   $(\bar x+ht)S_H=N\otimes U$ with
+   $U=\operatorname{span}\{\beta_i,\psi^k(f_0)\}\ni f_0s^k$. As $s$ is a
+   unit of $T'$ and $f_0T'=V$, $UT'=V$, so $(\bar x+ht)R_H=X$. Lifting
+   $h=e_v$ to $H=y^jx^i$ gives the theorem. $\square$
+
+## 4. Open
+
+The argument uses that $X$ is semisimple over $S_H$ with simple factors
+of infinite dimension over their endomorphism field. Other anchors
+$d\notin K_H[z^{\pm1}]$, and the residual modules of
+[W34-L](lane-W34-L-skew-laurent.md) (finitely generated over $S_H$), remain
+open. G3 for $R_H$ is not claimed.
