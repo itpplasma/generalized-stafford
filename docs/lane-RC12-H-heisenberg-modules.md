@@ -120,3 +120,49 @@ of infinite dimension over their endomorphism field. Other anchors
 $d\notin K_H[z^{\pm1}]$, and the residual modules of
 [W34-L](lane-W34-L-skew-laurent.md) (finitely generated over $S_H$), remain
 open. G3 for $R_H$ is not claimed.
+
+## 5. Dimension of the coefficient ring (roadmap A1)
+
+Put $C_z=K_H[z^{\pm1}]\setminus0$, $D=K_H(z)$, $E=S_H[C_z^{-1}]$,
+$A=K_H[z^{\pm1}][y^{\pm1}]$ and $B=K_H[z^{\pm1}][x^{\pm1}]$. Conjugation by
+$x,y$ maps $K_H[z^{\pm1}]$, $A$ and $B$ into themselves up to
+$x\,y\,x^{-1}=zy$ and $y\,x\,y^{-1}=z^{-1}x$, so $C_z$, $A\setminus0$ and
+$B\setminus0$ are Ore sets ($S_H=A[x^{\pm1};\beta]=B[y^{\pm1};\alpha]$).
+$E=D*\mathbb Z^2$, with $x,y$ acting on $D$ by $z\mapsto q_1z$, $z\mapsto q_2z$.
+
+**A1a. $\operatorname{Kdim}E=1$.** $E$ is a domain but not a division ring,
+so $\operatorname{Kdim}E\ge1$. The localizations $E_A=Q(A)[x^{\pm1};\beta]$
+and $E_B=Q(B)[y^{\pm1};\alpha]$ are skew Laurent rings over division rings,
+hence principal right ideal domains of Krull dimension one.
+
+1. For a right ideal $I$ of $E$, $IE_A=E_A$ iff $I\cap A\ne0$. If $I$ meets
+   both $A$ and $B$, right multiples of a nonzero $p\in I\cap A$ reduce the
+   $y$-degree of every monomial $y^bx^a$ to a window of width
+   $\deg_yp$, since leading coefficients lie in $D^\times$, and
+   $q\in I\cap B$ does the same for the $x$-degree. So $E/I$ is
+   finite-dimensional over $D$.
+2. No nonzero $E$-module $P$ has $\dim_DP=s<\infty$. In a $D$-basis, $x$
+   and $y$ act by invertible matrices $M_x,M_y$, semilinear for
+   $z\mapsto q_1^{\pm1}z$ and $z\mapsto q_2^{\pm1}z$. The relation
+   $xy=zyx$ and determinants in the field $D$ give
+   $\det M_x\,\sigma(\det M_y)=c\,z^{s}\det M_y\,\sigma'(\det M_x)$ with
+   $c\in K_H^\times$. The $z$-degree (numerator minus denominator) is
+   additive and invariant under $z\mapsto qz$, so $0=s$.
+3. By 1 and 2, every nonzero module survives in $E_A$ or $E_B$, so
+   $I\mapsto(IE_A,IE_B)$ preserves proper inclusion and
+   McConnell–Robson 6.5.3(i) gives
+   $\operatorname{Kdim}E\le\max(\operatorname{Kdim}E_A,\operatorname{Kdim}E_B)=1$.
+   This is McConnell–Pettit 3.6–3.7 for this crossed product.
+
+**A1b. $C_z$-torsion modules.** For irreducible $f\in K_H[z]$ with
+$f(0)\ne0$, $f(z)S_H=\bigoplus_{(a,b)}f(z)K_H[z^{\pm1}]\,y^bx^a$, so
+$S_H/f(z)S_H=\bigoplus_{(a,b)}L_f\,y^bx^a$ with $L_f=K_H[z]/(f)$. Right
+multiplication by $z$ acts on the $(a,b)$-component as multiplication by
+$c_{a,b}z$ with $c_{a,b}=q_1^aq_2^b$. Two components have no common
+eigenvalue: $c\theta=\theta'$ for roots $\theta,\theta'$ of $f$ and
+$1\ne c\in\langle q_1,q_2\rangle$ would make the Galois orbit of $\theta$
+infinite, as $c$ has infinite order. Hence a submodule is the sum of its
+components, each a $K_H[z]$-submodule of the field $L_f$, and $x,y$ permute
+the components transitively. So $S_H/f(z)S_H$ is simple, every simple
+$C_z$-torsion module is of this form, and every finitely generated
+$C_z$-torsion $S_H$-module has finite length.
