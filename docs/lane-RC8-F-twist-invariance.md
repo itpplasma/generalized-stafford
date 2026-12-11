@@ -244,5 +244,5 @@ a right ideal $I\ni d$ with $d$ regular, take $f=0$. $\square$
   whose matrix has a real eigenvalue of modulus one or three real
   eigenvalues.
 - Imported premises: the first two steps of W34-L and McConnell–Pettit
-  (Lemma 6). The Krull dimension statement of McConnell–Pettit has not been
-  checked against the source for the base field $L=K(v)$.
+  (Lemma 6, Corollary 3.10 of McConnell–Pettit, checked at source for an
+  arbitrary base field in RC9-S).

@@ -1,22 +1,26 @@
 # Review RC9-S: source of $\operatorname{Kdim}S_L=1$ (Lemma 6 of RC8-F)
 
-TASK / MODE / RESULT: RC9-S / REVIEW / UNVERIFIED AT PRIMARY SOURCE.
-Secondary source names the item and its hypotheses hold for $S_L$.
+TASK / MODE / RESULT: RC9-S / REVIEW / VERIFIED AT PRIMARY SOURCE.
 
 ## Verdict
 
-The premise $\operatorname{Kdim}S_L=1$ of
-[RC8-F Lemma 6](lane-RC8-F-twist-invariance.md) is not verified at source.
-The primary paper was not read: it is not in `literature/`, not on the
-storage mirror, not in the local Zotero database, and the publisher pages
-(`doi.org/10.1112/jlms/s2-38.1.47`, Wiley) returned HTTP 403. No independent
-proof was found.
+$\operatorname{Kdim}S_L=1$ holds. J. C. McConnell and J. J. Pettit,
+*Crossed products and multiplicative analogues of Weyl algebras*,
+J. London Math. Soc. (2) 38 (1988) 47-55, read on the page image:
 
-Missing piece: the text of McConnell-Pettit 1988, Corollary 3.10 (or its
-proof), to confirm (i) no restriction on the base field (characteristic,
-cardinality) and (ii) which Krull dimension is meant. Equivalent
-replacement: Brookes, "Crossed products and finitely presented groups",
-J. Group Theory 3 (2000) 433-444, Theorem A, read at source.
+- Introduction (p. 47): "Let $k$ be a field." $P(\lambda)=k[x_1^{\pm1},\dots,x_n^{\pm1}]$
+  with $x_ix_j=\lambda_{ij}x_jx_i$, and the $\lambda$-group is
+  $\langle\lambda_{ij}\rangle\subseteq k^\times$. No hypothesis on
+  characteristic or cardinality.
+- 3.1 (p. 49): "dim" stands for either the Krull or the global dimension,
+  with McConnell-Robson [10] as reference for both.
+- **Corollary 3.10** (p. 51): "If the $\lambda$-group has rank
+  $\frac12n(n-1)$ then $P(\lambda)$ has dimension one."
+
+For $S_L$, $n=3$, $k=L$ and the $\lambda$-group is
+$\langle q_3,q_2^{-1},q_1\rangle$ of rank $3=\frac12\cdot3\cdot2$ (item 1
+below). Item 4 below covers the side. Lemma 6 of RC8-F, and with it RC8-F
+Theorem 1 and Corollary 2 (G3 for $R_2$), no longer rest on an unread premise.
 
 ## Locator from a secondary source
 
@@ -71,23 +75,5 @@ $$
    hence of finite length, and a finitely generated Goldie-torsion module is
    a quotient of a finite sum of such.
 
-## Independent proof
-
-Not found. Known routes need Brookes-Groves GK-dimension theory for
-crossed products $D*\mathbb Z^n$ (Gupta Proposition 3.1, Theorem 5.4) or
-the MP partial-localization criterion (MP Corollary 3.8 per Gupta). The
-Bernstein/Joseph injectivity trick does not transfer: removing one monomial
-of $a\in F_k$ via $u_i a u_i^{-1}-\chi(e_i,b)a$ costs one filtration step
-per support element, i.e. order $k^3$ steps.
-
-## Remains unverified
-
-- MP 1988 Corollary 3.10: wording, base-field hypothesis, Krull-dimension
-  side. Page within pp. 47-55 unknown.
-- Brookes 2000 Theorem A as an alternative source.
-
-FIRST GAP: MP Corollary 3.10 not read, so Lemma 6 rests on a secondary
-attribution. SURVIVING CONDITIONAL SUFFIX: RC8-F Theorem 1 and Corollary 2,
-given $\operatorname{Kdim}S_L=1$. NON-CLAIMS: no claim about the content of
-MP or Brookes beyond Gupta's quotes. NEXT DISTINCT ACTION: obtain the MP
-PDF (library access) and check Corollary 3.10 and its field hypothesis.
+FIRST GAP: none for this premise. NON-CLAIMS: Brookes 2000 not read.
+NEXT DISTINCT ACTION: test $R_H$.

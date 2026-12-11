@@ -6725,7 +6725,7 @@ tasks:
     rung: G3
     mode: REVIEW
     role: reviewer
-    status: ready
+    status: done
     packet: docs/lane-RC8-F-twist-invariance.md
     inputs:
       - lane-RC8-F-twist-invariance.md
@@ -6735,8 +6735,8 @@ tasks:
     mechanism: Check the Krull dimension of the simple quantum 3-torus S_L over L = K(v) against McConnell--Pettit 1988 with item number, base-field hypotheses and sidedness.
     accept: The cited item with its hypotheses verified for S_L, or the exact missing hypothesis.
     outcome: >-
-      UNVERIFIED. Publisher access refused; a secondary source gives Corollary 3.10 for an arbitrary field.
-      The hypotheses hold for S_L. See docs/review-RC9-S-krull-dimension-source.md.
+      VERIFIED. McConnell--Pettit 1988, Corollary 3.10 (p. 51), for an arbitrary field; the lambda-group
+      of S_L has rank 3. See docs/review-RC9-S-krull-dimension-source.md.
 
   - id: RC9-P
     lane: RC9
