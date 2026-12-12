@@ -211,21 +211,134 @@ Summing (4) over \(i=1,\dots,r\) gives
  \ge c(A)+\sum_{i=1}^r(q-1)q^{i-1}c(A)=q^r c(A). \quad\square
 \]
 
-## 3. Remarks on the lower bound
+## 3. Explicit scalar-extension bound
 
-- At \(i=1\) and \(A=R\) in the dimension-one normal form
-  (\(N=zR\) cyclic essential maximal, \(I=\operatorname{ann}_R(z)\),
-  \(e=0\), \(c(R)=1\)), condition (2) is simply \(x_1 I+N=M\). Theorem 1(1)
-  gives \(\ell_0(R/(\operatorname{ann}_R(x_1)+I))\ge q-1\) and
-  \(h(R/(\operatorname{ann}_R(x_1)+I))\ge q-1\) for every \(x_1\in M\) with
-  \(x_1 I+N=M\). Over \(\mathbb{F}_3\) or larger, \(\operatorname{ann}_R(x_1)+I\)
-  cannot even be a maximal right ideal.
+When \(e=0\), Theorem 1(1) gives an explicit finite-field extension degree at
+which a single linear pencil already generates the extended module.
+
+**Corollary 3 (Degree bound for scalar extension).** Let \(R\) be a nonzero
+unital ring with a central finite field \(k_0=\mathbb{F}_q\subseteq Z(R)\),
+let \(M\) be a right \(R\)-module, let \(A\subseteq R\) be a right ideal, and
+let \(z,x_1,\dots,x_i\in M\) satisfy (1) and (2). Suppose \(D_i\) has finite
+composition length \(L_i=\ell_R(D_i)<\infty\). For every integer \(d\ge1\),
+put \(R_d=R\otimes_{\mathbb{F}_q}\mathbb{F}_{q^d}\),
+\(M_d=M\otimes_{\mathbb{F}_q}\mathbb{F}_{q^d}\) and
+\(A_d=A\otimes_{\mathbb{F}_q}\mathbb{F}_{q^d}\). Then the number of tuples
+\((\lambda_0,\lambda_1,\dots,\lambda_{i-1})\in\mathbb{F}_{q^d}^\times\times
+\mathbb{F}_{q^d}^{i-1}\) for which
+\[
+ \Big(x_i\otimes1+\lambda_0(z\otimes1)+\sum_{j=1}^{i-1}\lambda_j(x_j\otimes1)\Big)A_d
+ \ \ne\ M_d
+\]
+is at most \(d L_i\). In particular, whenever \((q^d-1)q^{d(i-1)}>d L_i\)
+(and at \(i=1\), whenever \(q^d-1>d L_1\)), at least
+\((q^d-1)q^{d(i-1)}-d L_i\) such tuples generate \(M_d\) over \(A_d\).
+
+**Proof.** The proof transfers (1) and (2) by flatness of
+\(\mathbb{F}_{q^d}\) over \(\mathbb{F}_q\) and compares \(R_d\)-length with
+\(R\)-length.
+
+Since \(\mathbb{F}_{q^d}\) is free of rank \(d\) over \(\mathbb{F}_q\),
+tensoring with \(\mathbb{F}_{q^d}\) commutes with finite intersections,
+annihilators and quotients. Thus the images of \(z,x_1,\dots,x_i\) in \(M_d\)
+satisfy (1) and (2) over \(R_d\) with loss
+\(D_{i,d}\cong D_i\otimes_{\mathbb{F}_q}\mathbb{F}_{q^d}\). As an
+\(R\)-module, \(D_{i,d}\cong D_i^{\oplus d}\) has composition length
+\(d L_i\). Every \(R_d\)-submodule of \(D_{i,d}\) is an \(R\)-submodule, so
+\(\ell_{R_d}(D_{i,d})\le d L_i\). By Theorem 1(1) applied over \(R_d\) with
+central subfield \(\mathbb{F}_{q^d}\), \(D_{i,d}\) surjects onto the direct
+sum of the \((q^d-1)q^{d(i-1)}\) quotients
+\(M_d/(x_i\otimes1+\lambda_0(z\otimes1)+\sum_{j=1}^{i-1}\lambda_j(x_j\otimes1))A_d\).
+Each nonzero summand has \(R_d\)-length at least one, so at most \(d L_i\)
+summands are nonzero. \(\square\)
+
+## 4. Analysis of the RC11-L extension mechanism and exact wall
+
+Consider the extension step of RC11-L at step \(i\) in the dimension-one
+normal form (\(A=R\), \(N=zR\) cyclic essential maximal in \(M\),
+\(I=\operatorname{ann}_R(z)\), \(e=0\), \(c(R)=1\)). Set \(K=A_{i-1}\),
+\(L=K\cap I\) and \(T=zK\cap\bigcap_{j<i}W_j\subseteq zK\). Starting from
+\(x\in M\) with \(xL+T=M\), set \(H=\{a\in K:xa\in T\}\). For every
+\(a\in K\), writing \(xa=x\ell+t\) with \(\ell\in L\) and \(t\in T\) gives
+\(a-\ell\in H\) and \(z(a-\ell)=za\), so \(zH=zK\). Define
+\(\theta:H\to T\) by \(\theta(a)=xa\).
+
+**Proposition 4 (Structure of extensions on \(H\)).** In the setting above:
+
+1. A right ideal \(B\subseteq H\) admits an extension \(\tilde\theta:R\to T\)
+   of \(\theta|_B\) with \(\tilde\theta(1)=t_0\in T\) if and only if
+   \(B\subseteq H\cap\operatorname{ann}_R(x-t_0)=K\cap\operatorname{ann}_R(x-t_0)\).
+   For \(x'=x-t_0\), condition (2) is preserved and \(zH/zB\) surjects onto
+   \[
+    D_i(x')=\frac{zK}{z(K\cap\operatorname{ann}_R(x'))}
+    \ \cong\ \frac{zK\oplus x'K}{(z,x')K}
+    \ \cong\ \frac{x'K}{x'L}. \tag{9}
+   \]
+2. If \(x\notin T\) and \(\theta|_B\) extends to \(\tilde\theta:R\to T\),
+   then \(H/B\) cannot have finite length. More precisely,
+   \(H/B\cong(x-t_0)H\subseteq T\) is \(1\)-critical whenever
+   \(B=H\cap\operatorname{ann}_R(x-t_0)\), and \(zH/zB\) is the finite-length
+   quotient \((x-t_0)H/(x-t_0)(H\cap I)\).
+3. At \(i=1\) (\(K=R\), \(L=I\), \(T=N\)), \(D_1(x')=0\) holds if and only if
+   \(\operatorname{ann}_R(x')+I=R\), the comaximal pair of
+   [UM-24](lane-RC8-G2-comaximal-first-gap.md).
+
+**Proof.** For (1), an extension \(\tilde\theta:R\to T\) is determined by
+\(t_0=\tilde\theta(1)\in T\) via \(\tilde\theta(r)=t_0 r\), so
+\(\theta|_B=\tilde\theta|_B\) means \((x-t_0)B=0\), i.e.
+\(B\subseteq H\cap\operatorname{ann}_R(x-t_0)\). If
+\(a\in K\cap\operatorname{ann}_R(x-t_0)\) then \(xa=t_0 a\in T\), so
+\(a\in H\). Since \(t_0 L\subseteq T\), we have \((x-t_0)L+T=xL+T=M\). For
+the first isomorphism in (9), map \(zK\to(zK\oplus x'K)/(z,x')K\) by
+\(za\mapsto(za,0)+(z,x')K\). This is surjective because
+\((za,x'b)-(z,x')b=(z(a-b),0)\) for \(a,b\in K\), and its kernel is
+\(\{za:a\in K,\ \exists b\in K\text{ with }zb=za\text{ and }x'b=0\}
+=z(K\cap\operatorname{ann}_R(x'))\). The second isomorphism is
+[equation (10) of RC10-N](lane-RC10-N-residual-growth.md#four-quotients-from-two-corrections).
+
+For (2), applying \(\operatorname{Hom}_R(-,T)\) to
+\(0\to H/B\to R/B\to R/H\to0\) shows that \([\theta]\in\operatorname{Ext}^1_R(R/H,T)\)
+vanishes in \(\operatorname{Ext}^1_R(R/B,T)\) if and only if \([\theta]\)
+lies in the image of \(\operatorname{Hom}_R(H/B,T)\to\operatorname{Ext}^1_R(R/H,T)\).
+Since \(T\subseteq N\) is \(1\)-critical, \(\operatorname{Hom}_R(F,T)=0\) for
+every finite-length module \(F\). Because \(x\notin T\), we have \(T\ne M\) and \(x'L+T=M\), so \(x'L\ne0\).
+Since \(T\subseteq N\) is nonzero in the \(1\)-critical module \(N\) and
+\(N\) is essential in \(M\), \(T\) is essential in \(M\), hence
+\(x'(H\cap L)=x'L\cap T\ne0\). Thus \(x-t_0\) cannot kill \(H\), so
+\([\theta]\ne0\) and \(H/B\) cannot have finite length. When \(B=H\cap\operatorname{ann}_R(x-t_0)\), multiplication by
+\(x-t_0\) embeds \(H/B\) as the nonzero submodule \((x-t_0)H\) of the
+\(1\)-critical module \(T\).
+
+For (3), at \(K=R\) we have
+\(D_1(x')=zR/z\operatorname{ann}_R(x')\cong R/(\operatorname{ann}_R(x')+I)\).
+\(\square\)
+
+## 5. Summary of the remaining wall
+
+- At \(i=1\) and \(A=R\) in the dimension-one normal form, condition (2) is
+  \(x_1 I+N=M\). Theorem 1(1) forces
+  \(\ell_0(R/(\operatorname{ann}_R(x_1)+I))\ge q-1\) and
+  \(h(R/(\operatorname{ann}_R(x_1)+I))\ge q-1\) for every such \(x_1\). Over
+  \(\mathbb{F}_3\) or larger, \(\operatorname{ann}_R(x_1)+I\) cannot even be
+  a maximal right ideal.
 - Over an infinite centre, Theorem 1(2) at \(i=1\) gives
-  \(\dim_R(M/W_1)\ge\dim_R(D_1)\ge e+1\), which immediately excludes any
-  successor-ordinal minimal counterexample \(\delta=e+1\).
+  \(\dim_R(M/W_1)\ge\dim_R(D_1)\ge e+1\), immediately excluding any
+  successor-ordinal minimal counterexample \(\delta=e+1\). At a limit ordinal
+  \(\delta=\omega\), it replaces the uniform bound at \(i=1\) by any
+  sublinear dimension bound \(\dim_R(D_i)<e+i\) at any step \(i\ge1\).
 - Comparing with the
   [four-quotient bound](lane-RC10-N-residual-growth.md#four-quotients-from-two-corrections),
   Theorem 1(1) replaces the tight threshold \(\ell_e(D_1)+\ell_e(D_2)<3c(A)\)
   by any subexponential upper bound \(\ell_e(D_i)<(q-1)q^{i-1}c(A)\) at any
-  single step \(i\ge1\) (in particular any uniform bound independent of
-  \(i\)).
+  single step \(i\ge1\).
+- **Exact wall:** Theorem 1(1) uses only a central finite subfield
+  \(\mathbb{F}_q\subseteq Z(R)\) and neither simplicity nor right
+  Noetherianity of \(R\). Simplicity enters only in Proposition 2(1) to supply
+  directions satisfying (2), and exact split-drop bounds only \(\dim(D_i)=0\)
+  without controlling \(\ell_0(D_i)\) or \(h(D_i)\). Proposition 4(2) shows
+  that the RC11-L extension mechanism cannot use a finite-colength restriction
+  \(B\subseteq H\), and instead must bound the length of
+  \((x-t_0)H/(x-t_0)(H\cap I)\) below \((q-1)q^{i-1}\) for some \(i\ge1\).
+  No ring-theoretic mechanism is yet known to produce such a subexponential
+  length bound (finite centre) or sublinear dimension bound (infinite centre at
+  \(\delta=\omega\)).
