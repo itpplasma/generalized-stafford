@@ -213,27 +213,27 @@ $e(x+y^Nt)=e\,b_N$.
    $\varphi$. By Lemma 5, $e(x+y^Nt)$ generates $P$, that is,
    $(w-1)R+(x+y^Nt)R=R$. $\square$
 
-Let $E=S[C_z^{-1}]$ with $C_z=K[z^{\pm1}]\setminus0$, a domain of Krull
-dimension 1 ([RC12-H §5, A1a](lane-RC12-H-heisenberg-modules.md#5-dimension-of-the-coefficient-ring-roadmap-a1)).
-$\tau$ preserves $C_z$ and extends to $E$. For an $E$-module $W$, let
-$W^{\tau}$ be $W$ with $s$ acting as $\tau(s)$.
+Let $E=S[C_z^{-1}]$ with $C_z=K[z^{\pm1}]\setminus0$, a right Ore set
+([RC12-H §5](lane-RC12-H-heisenberg-modules.md#5-dimension-of-the-coefficient-ring-roadmap-a1)).
+Then $E=D*\mathbb Z^2$ with $D=K(z)$, and $m_a=y^jx^i$ for $a=(i,j)$. $\tau$ preserves $C_z$, extends to $E$ and maps $D\,m_a$ to $D\,m_{Ma}$.
+For an $E$-module $V$, $V^{\tau}$ is $V$ with $s$ acting as $\tau(s)$. The one
+input from RC12-H is step 2 of A1a: no nonzero $E$-module is
+finite-dimensional over $D$.
 
-> (NP) No simple $E$-module $W$ satisfies $W\cong W^{\tau^n}$ for some $n\ge1$.
+> (NP) No module $V\cong E/J\ne0$ with $J\ne0$ a right ideal satisfies
+> $V\cong V^{\tau^n}$ for some $n\ge1$.
 
 **Proposition 7.** (NP) implies (Q).
 
 *Proof.* Let $N\subsetneq P$ be maximal, $N=eI$ with $I$ a $\tau$-stable
-right ideal. $I\ne0$ because $P$ is not simple. Suppose $S/I$ is not
-$z$-torsion. Then $E/IE\ne0$, since the kernel of $S/I\to E/IE$ is the
-$C_z$-torsion. $IE$ is an essential right ideal of the prime Noetherian ring
-$E$, so $\operatorname{Kdim}E/IE<1$ ([MR] 6.3.10) and $E/IE$ has finite
-length. $\bar s\mapsto\overline{\tau(s)}$ makes $E/IE\cong(E/IE)^{\tau}$, so
-$\tau$ permutes the finitely many isomorphism classes of composition factors,
-and one of them satisfies $W\cong W^{\tau^n}$, which contradicts (NP). Hence
-$S/I$ is $z$-torsion and $J=I\cap K[z^{\pm1}]\ne0$. $J$ is a $\tau$-stable
-ideal, so its monic generator $D$ with $D(0)\ne0$ satisfies
-$\tau(D)=\lambda z^mD$, and $m=0$ because $\tau(D)=D^\tau(q_1q_2z)$ has the
-same degree and a nonzero constant term. Writing $D(z)=\kappa\Psi(T)$ with $\Psi$ monic gives
+right ideal. $I\ne0$ because $P$ is not simple. The map
+$\bar s\mapsto\overline{\tau(s)}$ makes $E/IE\cong(E/IE)^{\tau}$, and $E/IE$
+is cyclic with annihilator of its generator $IE\ne0$. By (NP), $E/IE=0$. The
+kernel of $S/I\to E/IE$ is the $C_z$-torsion, so $S/I$ is $z$-torsion and
+$J=I\cap K[z^{\pm1}]\ne0$. $J$ is a $\tau$-stable
+ideal, so its monic generator $D_J$ with $D_J(0)\ne0$ satisfies
+$\tau(D_J)=\lambda z^mD_J$, and $m=0$ because $\tau(D_J)=D_J^\tau(q_1q_2z)$ has the
+same degree and a nonzero constant term. Writing $D_J(z)=\kappa\Psi(T)$ with $\Psi$ monic gives
 $\Psi^\tau=\Psi$, so $\Psi\in\mathbb F_p[T]$ by (F3), and $\Psi(0)\ne0$. Then
 $I\supseteq\Psi(T)S$ and $P/N$ is a simple quotient of $P/e\Psi(T)R$. Write
 $\Psi=\varphi_1\cdots\varphi_r$ and $\psi_i=\varphi_1\cdots\varphi_{i-1}$. The
@@ -242,55 +242,54 @@ isomorphism $P\to e\psi_i(T)R$, $e\mapsto e\psi_i(T)$ (well defined by
 $e\psi_iR/e\psi_{i+1}R\cong\Sigma_{\varphi_i}$, so $P/N\cong\Sigma_{\varphi_i}$
 for some $i$ by Jordan–Hölder. $\square$
 
-For primitive $u\in\mathbb Z^2$ let $E_u=D[m_u^{\pm1};\sigma_u]\subset E$,
-$D=K(z)$, be the subring of the monomials in direction $u$.
+**Theorem 8 (Codex, gpt-6.2-astra).** (NP) holds.
 
-**Lemma 8.** A nonzero $E$-module is $(E_u\setminus0)$-torsion for at most
-one line $\mathbb Qu$. Hence a simple $E$-module $W$ with
-$W\cong W^{\tau^n}$, $n\ge1$, is torsion over no $E_u$.
+*Proof.* For a nonzero linear form $h:\mathbb R^2\to\mathbb R$ let
+$A_h=\bigoplus_{h(a)\le0}D\,m_a$, a subring. Call the ray $\mathbb R_{>0}h$
+*exceptional* for $V$ if $V$ is not finitely generated over $A_h$. This
+depends only on the isomorphism class of $V$. Since
+$\tau^n(A_h)=A_{h\circ M^{-n}}$, the exceptional rays of $V^{\tau^n}$ are
+those of $V$ moved by $h\mapsto h\circ M^{\pm n}$. Let $V=\nu E\ne0$ and
+$0\ne f\in\operatorname{ann}(\nu)$.
 
-*Proof.* Let $u,u'$ be independent and $0\ne m\in V$ with
-$m\,a=m\,a'=0$, $0\ne a\in E_u$, $0\ne a'\in E_{u'}$. Put
-$\Lambda=\mathbb Zu+\mathbb Zu'$ and $I=\operatorname{ann}(m)$. In
-$E_\Lambda=D*\Lambda$, which has the same shape as $E$ in the basis
-$(u,u')$, the right ideal $I\cap E_\Lambda$ meets $E_u$ and $E_{u'}$, so
-$E_\Lambda/(I\cap E_\Lambda)$ is finite-dimensional over $D$ by step 1 of
-RC12-H A1a. $E$ is a free left $E_\Lambda$-module of rank
-$[\mathbb Z^2:\Lambda]$, so $mE\cong E/I$ is finite-dimensional over $D$.
-By step 2 of RC12-H A1a, $mE=0$, a contradiction. If $W\cong W^{\tau^n}$ is
-$E_u$-torsion, it is also $E_{M^{\pm n}u}$-torsion, and $M^n$ fixes no
-rational line. $\square$
+1. *Finitely many.* Let $h$ have a unique maximum on $\operatorname{supp}f$.
+   Multiplying $f$ on the right by an element of $D$ and a monomial gives
+   $f'=1+\sum_bm_bd_b\in\operatorname{ann}(\nu)$ with $h(b)\le-\delta<0$. So
+   $\nu\,m_a=-\sum_b\nu\,m_bd_bm_a\in\sum_b \nu\,m_{a+b}D$ has height at most
+   $h(a)-\delta$, and iteration gives $V=\sum_a\nu\,m_aD=wA_h$. So every
+   exceptional ray is an outer normal ray of an edge of the Newton polygon
+   of $f$.
+2. *Nonempty.* Suppose $V$ is finitely generated over every $A_h$. For a
+   unit vector $h$ the generators are finite sums of terms $\nu\,m_bd$, so
+   every element of $V$ is a $D$-combination of $\nu\,m_b$ with
+   $h(b)\le C_h$. Expanding $\nu\,m_a$ with $h(a)>C_h$ and multiplying by
+   $m_a^{-1}$ gives a relation $w=\sum_b\nu\,m_bd_b$ with all $h(b)<0$. The
+   inequalities persist near $h$, so by compactness of the unit circle there
+   are finitely many relations with shift sets $B_j$. Then
+   $h\mapsto\min_j\max_{b\in B_j}h(b)$ is continuous and negative on the
+   circle, hence at most $-\varepsilon<0$, and $L=\max_j\max_{B_j}|b|$. For $|a|>L^2/2\varepsilon$, apply the relation for $h=a/|a|$ and
+   multiply by $m_a$. Every resulting exponent has
+   $|a+b|^2\le|a|^2-2\varepsilon|a|+L^2<|a|^2$. Induction on $|a|^2$ shows
+   that the finitely many $\nu\,m_a$ with $|a|\le L^2/2\varepsilon$ span $V$
+   over $D$, which contradicts A1a step 2.
+3. *No periodic twist.* If $V\cong V^{\tau^n}$, the finite nonempty set of
+   exceptional rays is permuted by $h\mapsto h\circ M^{n}$, so a power of
+   $M^{T}=M$ fixes a rational ray. The eigenvalues of $M$ are
+   $(3\pm\sqrt5)/2$, so this is impossible. $\square$
 
-So (NP) reduces to simple $E$-modules that are torsion-free over every
-$E_u$. For these, assuming $E_u\setminus0$ is right Ore as for
-$u=e_1,e_2$ in RC12-H (unchecked for other $u$),
-$\ell_u(W)=\dim_{Q(E_u)}W\otimes_EE_{(u)}\ge1$ is finite, additive and an
-isomorphism invariant, and $W\cong W^{\tau^n}$ gives
-$\ell_{M^nu}(W)=\ell_u(W)$. On $E/fE$, $\ell_u$ is the width of the Newton
-polygon of $f$ along $v\mapsto\det(u,v)$, a seminorm in $u$. An
-$M^n$-invariant seminorm on $\mathbb R^2$ vanishes on both eigenlines of $M$
-and hence everywhere. So (NP) follows once $u\mapsto\ell_u(W)$ is shown to be
-subadditive and positively homogeneous for every simple $W$.
+Hence (Q) and (AI$_{w-1}$) hold, by Proposition 7 and Theorem 6.
 
-Hence (NP) ⇒ (Q) ⇒ (AI$_{w-1}$) ⇒ every module containing $P$ with cyclic
-torsion quotient is cyclic.
+**Corollary 9.** Every $R_H$-module containing $P=R_H/(w-1)R_H$ with cyclic
+torsion quotient is cyclic. In particular every extension of a simple
+$R_H$-module by $P$ is cyclic.
 
 ## 6. Status and open
 
-- Proved, one fresh-context check each after repairs: Lemma 1, Theorem 2
-  with Lemma 2′, Propositions 3 and 4, Lemma 5, Theorem 6 and
-  Proposition 7. Unchecked: Lemma 8. Proposition 7 and Lemma 8 use
-  RC12-H §5 A1a ($\operatorname{Kdim}E=1$, no finite-$D$-dimensional
-  $E$-module), a controller calculation without independent audit.
-- Unconditional: every extension of $\Sigma_\varphi$ by $P$, and every split
-  extension of a simple module by $P$, is cyclic.
-- **Open (first gap):** (NP) for simple $E$-modules that are torsion-free
-  over every $E_u$ (Lemma 8 settles the rest). This is a statement about the
-  crossed product $E=K(z)*\mathbb Z^2$ of Krull dimension one alone. A
-  sufficient condition is that $u\mapsto\ell_u(W)$ is a seminorm. This
-  holds for $E/fE$ and is open for simple quotients of $E/fE$. (Q) itself is
-  equivalent to: every maximal proper $\tau$-stable right ideal of $S$ meets
-  $K[z^{\pm1}]$. A test case is $\sum_k\tau^k(x-1)S$, which (Q)
-  forces to be $S$.
-- Not claimed: $P$ 1-critical, the change-of-rings sequence of Controller 3
-  step 5 (no longer needed), and G2 for $R_H$.
+- Proved, with one fresh-context check each after repairs: everything in
+  this note. Theorem 8 uses RC12-H §5 A1a step 2 and the Ore property of
+  $C_z$, which are controller calculations without independent audit.
+- Corollary 9 settles Controller 3 for $N=P$, conditional on these two
+  RC12-H inputs. The question remains open for
+  other cyclic critical modules of $R_H$, and so does G2 for $R_H$.
+- Not claimed: that $P$ is 1-critical, and the change-of-rings sequence of
+  Controller 3 step 5, which is no longer needed.
