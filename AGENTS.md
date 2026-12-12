@@ -52,6 +52,13 @@ the conjecture (FA-12/PR-71, PR-156, PR-64, PR-7 for the double shift ring),
 so they can refute a mechanism but cannot show that it does more than known
 producers. For that, use the DI-86 domain.
 
+Computations on these test rings go through the Singular library
+`research/singular/stafford.lib` (rings with certificates, skew Euclid,
+windows, generation tests, kernels, top counts), not through new scratch
+scripts. A procedure that will be reused is added to the library together
+with a check in `research/singular/test_stafford.sing`, and the tests pass
+before the commit.
+
 Commit with explicit paths, `git pull --rebase` before pushing, never rewrite
 history. Other sessions commit to the same checkout.
 

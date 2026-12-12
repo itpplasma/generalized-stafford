@@ -1,0 +1,1322 @@
+////////////////////////////////////////////////////////////////////////
+version="stafford.lib 0.1 (generalized-stafford research toolkit)";
+category="Noncommutative";
+info="
+LIBRARY:  stafford.lib   Test rings of the Generalized Stafford project
+OVERVIEW:
+  Exact computations in the simple right Noetherian test rings with finite
+  centre F_p used in the research notes:
+  - ring (ii): R = K[u^+-1,v^+-1;sigma,tau], K = F_p(t_i,s_i), sigma shifts
+    the t_i, tau shifts the s_i, N = R/(u-1)R = K[v^+-1;tau] (DI-109/112/113);
+  - the DI-86 domain and R_P (FA-12): k0 = F_p(mu1,mu2), C = k0[u1^+-1,u2^+-1],
+    alpha(mu^m) = mu^(Pm), alpha(u^m) = u^(Pm), P = [[2,1],[1,1]],
+    K = R/(w-1)R = T with h.w = sigma^(-1)(h).
+  Conventions: right modules; skew polynomials sum a_i x^i carry their
+  coefficients on the LEFT, x a = sigma(a) x. Elements of the coefficient
+  field are kept fraction-free (polynomials) wherever the ideal in question
+  allows it: right ideals are invariant under right multiplication by
+  nonzero scalars, left ideals under left multiplication.
+  Families t_i, s_i are truncated to finitely many ring variables; every
+  automorphism image leaving the truncation hits the variable `ovf' and
+  raises an ERROR instead of silently returning a wrong answer.
+
+PROCEDURES:
+  stFirstIrreducible(p,d)      first monic irreducible of degree d over F_p
+  stSkewDatum(x,sp,sm,o)       descriptor of a skew variable and its automorphism
+  stAut(c,n,D)                 sigma^n of a coefficient
+  stSkMul(a,b,D)               product in K[x;sigma]
+  stRightPseudoDiv(a,b,D)      a*c = b*q + r, deg r < deg b
+  stLeftPseudoDiv(a,b,D)       c*a = q*b + r, deg r < deg b
+  stLaurentNormal(a,D)         strip the x-adic valuation (unit on the right)
+  stRightPrimitive(a,D)        a*c^(-1) with right content c removed
+  stGcld(G,D)                  generator of the right ideal sum g_i K[x^+-1;sigma]
+  stGcrd(G,D)                  generator of the left ideal sum K[x^+-1;sigma] g_i
+  stInRightIdeal(a,b,D)        is a in b*K[x^+-1;sigma] ?
+  stInLeftIdeal(a,b,D)         is a in K[x^+-1;sigma]*b ?
+  stDoubleShiftRing(p,nt,ns,o) ring (ii) with truncation and certificate
+  stShiftLaurentRing(p,nt,o)   K[u^+-1;sigma] over F_p(t_i) with certificate
+  stT(i), stS(i)               the variables t_i, s_i of a shift ring
+  stN2Act(y,e)                 y.(sum u^i e_i) on N = R/(u-1)R
+  stN2Generates(y,I)           does y generate N (certified both ways)
+  stShiftWindow(basis,f)       Moore/companion window: z and an annihilator e
+  stN2WindowCount(g,basis)     bad candidates g + w, w in the F_p-span of basis
+  stDI86Init(p,variant)        rings for the DI-86 domain / R_P
+  stDI86Certificate(variant)   simplicity / centre / coverage text
+  stDI86Sigma(h,n)             sigma^n on C (alpha on k0, P on exponents)
+  stDI86AlphaNum(c,n)          alpha^n on k0
+  stDI86LNorm(h)               h times a Laurent monomial, as a polynomial
+  stDI86WindowBasis(d,which)   window bases 'gen' and 'adv' of lane RC13-G
+  stDI86Zeta(basis,f)          zeta = sum a_i w^i with the companion action
+  stDI86FZeta(a,f)             f(zeta) in k0[w;alpha], left coefficients
+  stDI86X(fz,c)                sigma^c(g.f(zeta)) for g = u1-1
+  stDI86XFF(a,f,c)             the same x, factored denominators (fast, d >= 3)
+  stDI86Closure(x,lo,hi)       alpha-closure I_x of x C, certified alpha-stable
+  stDI86Top(I)                 maximal ideals over I_x and the top count
+  stDI86RationalTypes(p,d,w,bm) monomials mu^m in ker f(zeta): rational types
+  stDI86MonomialScan(p,d,w,B,n,k) the same by evaluation at points of F_(p^k)
+  stDI86TypeCount(p,d,which,c) the whole lane RC13-G computation
+  stDI86SigmaIdeal(I,n)        sigma^n of an ideal of C
+  stDI86Kernel(beta,bm,bu)     F_p-kernel of h -> sum sigma^-i(h) beta_i on C
+  stTorusWitness(P,Pi,q)       alpha-stable ideal of F_q[u^+-1] (non-simplicity)
+";
+
+LIB "primdec.lib";
+LIB "general.lib";
+
+////////////////////////////////////////////////////////////////////////
+// A. Utilities
+////////////////////////////////////////////////////////////////////////
+
+proc stFirstIrreducible(int p, int d)
+"USAGE:   stFirstIrreducible(p,d); p prime, d >= 1
+RETURN:  intvec c of length d+1, c[i+1] the coefficient of t^i of the first
+         monic irreducible f of degree d over F_p, ordering the candidates
+         by the integer sum c_i p^i (the order of Sage's polynomials(d))
+EXAMPLE: example stFirstIrreducible;"
+{
+  def br = basering;
+  ring stTmpF = p,(t),dp;
+  int n, i, r; poly f; list L; intvec c;
+  for (n = 0; n < p^d; n++)
+  {
+    f = t^d; c = 0; c[d+1] = 1; r = n;
+    for (i = 0; i < d; i++) { c[i+1] = r mod p; f = f + c[i+1]*t^i; r = r div p; }
+    L = factorize(f, 2);
+    if (size(L[1]) == 1 and L[2][1] == 1 and deg(L[1][1]) == d) { setring br; return(c); }
+  }
+  ERROR("no irreducible polynomial found");
+}
+example
+{ "EXAMPLE:"; echo = 2;
+  stFirstIrreducible(2,3);   // t^3+t+1
+}
+
+static proc stIntPow(intmat Q, int n)
+{
+  intmat R[nrows(Q)][ncols(Q)]; int i;
+  for (i = 1; i <= nrows(Q); i++) { R[i,i] = 1; }
+  for (i = 1; i <= n; i++) { R = R*Q; }
+  return(R);
+}
+
+static proc stPPow(int n)
+"P^n for P = [[2,1],[1,1]]"
+{
+  intmat P[2][2] = 2,1,1,1; intmat Pi[2][2] = 1,-1,-1,2;
+  if (n >= 0) { return(stIntPow(P, n)); }
+  return(stIntPow(Pi, -n));
+}
+
+////////////////////////////////////////////////////////////////////////
+// B. One-variable skew (Laurent) polynomials K[x;sigma], fraction-free
+////////////////////////////////////////////////////////////////////////
+
+proc stSkewDatum(int xi, ideal sp, ideal sm, int ovf)
+"USAGE:   stSkewDatum(xi,sp,sm,ovf); xi index of the skew variable x,
+         sp (sm) the images of all ring variables under sigma (sigma^-1),
+         ovf the index of the overflow variable (0: none)
+RETURN:  list D describing K[x;sigma] inside the basering. Coefficients
+         are the polynomials free of x; sigma must fix x."
+{
+  return(list(xi, sp, sm, ovf));
+}
+
+proc stAut(poly c, int n, list D)
+"USAGE:   stAut(c,n,D); c a polynomial, n an integer, D a skew datum
+RETURN:  sigma^n(c), coefficientwise on x-polynomials. ERROR if the result
+         leaves the truncation (contains the overflow variable)."
+{
+  ideal im; int i;
+  if (n >= 0) { im = D[2]; } else { im = D[3]; n = -n; }
+  map phi = basering, im;
+  for (i = 1; i <= n; i++) { c = phi(c); }
+  if (D[4] > 0) {
+    if (c != subst(c, var(D[4]), 0)) { ERROR("stAut: truncation of the variable family exceeded; enlarge the ring"); }
+  }
+  return(c);
+}
+
+static proc stXcoef(poly a, list D)
+"list of the x-coefficients a_0..a_n"
+{
+  list L; int i;
+  if (a == 0) { return(L); }
+  matrix M = coeffs(a, var(D[1]));
+  for (i = 1; i <= nrows(M); i++) { L[i] = M[i,1]; }
+  return(L);
+}
+
+static proc stXdeg(poly a, list D)
+{
+  if (a == 0) { return(-1); }
+  intvec w = 0:nvars(basering); w[D[1]] = 1;
+  return(deg(a, w));
+}
+
+proc stSkMul(poly a, poly b, list D)
+"USAGE:   stSkMul(a,b,D)
+RETURN:  the product a*b in K[x;sigma] (x c = sigma(c) x)"
+{
+  list A = stXcoef(a, D); int i; poly r = 0;
+  for (i = 1; i <= size(A); i++) {
+    if (A[i] != 0) { r = r + A[i]*stAut(b, i-1, D)*var(D[1])^(i-1); }
+  }
+  return(r);
+}
+
+proc stLaurentNormal(poly a, list D)
+"USAGE:   stLaurentNormal(a,D)
+RETURN:  a*x^(-k) where x^k is the largest power of x dividing a on the
+         right; it generates the same right ideal of K[x^+-1;sigma]."
+{
+  if (a == 0) { return(a); }
+  list A = stXcoef(a, D); int k = 0; int i; poly r = 0;
+  while (A[k+1] == 0) { k++; }
+  for (i = k+1; i <= size(A); i++) { r = r + A[i]*var(D[1])^(i-1-k); }
+  return(r);
+}
+
+static proc stLaurentNormalLeft(poly a, list D)
+"x^(-k)*a, same left ideal of K[x^+-1;sigma]"
+{
+  if (a == 0) { return(a); }
+  list A = stXcoef(a, D); int k = 0; int i; poly r = 0;
+  while (A[k+1] == 0) { k++; }
+  for (i = k+1; i <= size(A); i++) { r = r + stAut(A[i], -k, D)*var(D[1])^(i-1-k); }
+  return(r);
+}
+
+proc stRightPseudoDiv(poly a, poly b, list D)
+"USAGE:   stRightPseudoDiv(a,b,D); b != 0
+RETURN:  list(q, r, c) with a*c = b*q + r, deg_x r < deg_x b and c a nonzero
+         coefficient (right scalar). Over K this is right division with
+         remainder: a = b*(q c^-1) + r c^-1; in particular a is in bK[x;sigma]
+         iff r = 0."
+{
+  int m = stXdeg(b, D); poly bm = stXcoef(b, D)[m+1];
+  poly q = 0; poly c = 1; int n; poly an; poly cs; poly qs;
+  while (stXdeg(a, D) >= m and a != 0) {
+    n = stXdeg(a, D); an = stXcoef(a, D)[n+1];
+    cs = stAut(bm, -n, D); qs = stAut(an, -m, D) * var(D[1])^(n-m);
+    a = stSkMul(a, cs, D) - stSkMul(b, qs, D);
+    q = stSkMul(q, cs, D) + qs; c = c*cs;
+  }
+  return(list(q, a, c));
+}
+
+proc stLeftPseudoDiv(poly a, poly b, list D)
+"USAGE:   stLeftPseudoDiv(a,b,D); b != 0
+RETURN:  list(q, r, c) with c*a = q*b + r, deg_x r < deg_x b, c a nonzero
+         coefficient (left scalar); a is in K[x;sigma]b iff r = 0."
+{
+  int m = stXdeg(b, D); poly bm = stXcoef(b, D)[m+1];
+  poly q = 0; poly c = 1; int n, k; poly an; poly cs; poly qs;
+  while (stXdeg(a, D) >= m and a != 0) {
+    n = stXdeg(a, D); an = stXcoef(a, D)[n+1]; k = n - m;
+    cs = stAut(bm, k, D); qs = an * var(D[1])^k;
+    a = cs*a - stSkMul(qs, b, D);
+    q = cs*q + qs; c = cs*c;
+  }
+  return(list(q, a, c));
+}
+
+proc stRightPrimitive(poly a, list D)
+"USAGE:   stRightPrimitive(a,D)
+RETURN:  a*c^(-1) for the right content c = gcd_i sigma^(-i)(a_i); same right
+         ideal, smaller coefficients."
+{
+  if (a == 0) { return(a); }
+  list A = stXcoef(a, D); int i; poly c = 0;
+  for (i = 1; i <= size(A); i++) { if (A[i] != 0) { c = gcd(c, stAut(A[i], -(i-1), D)); } }
+  if (deg(c) <= 0) { return(a); }
+  poly r = 0;
+  for (i = 1; i <= size(A); i++) { if (A[i] != 0) { r = r + (A[i]/stAut(c, i-1, D))*var(D[1])^(i-1); } }
+  return(r);
+}
+
+static proc stLeftPrimitive(poly a, list D)
+{
+  if (a == 0) { return(a); }
+  list A = stXcoef(a, D); int i; poly c = 0;
+  for (i = 1; i <= size(A); i++) { if (A[i] != 0) { c = gcd(c, A[i]); } }
+  if (deg(c) <= 0) { return(a); }
+  return(a/c);
+}
+
+proc stGcld(ideal G, list D)
+"USAGE:   stGcld(G,D); G nonzero generators
+RETURN:  h with h*K[x^+-1;sigma] = sum_i g_i*K[x^+-1;sigma] (right ideal),
+         Laurent-normalized and right-primitive. deg_x h = 0 iff the g_i
+         generate the unit ideal."
+{
+  int i; poly h = 0; poly a; poly r;
+  for (i = 1; i <= ncols(G); i++) {
+    if (G[i] == 0) { i++; continue; }
+    a = stRightPrimitive(stLaurentNormal(G[i], D), D);
+    if (h == 0) { h = a; continue; }
+    while (a != 0) {
+      if (stXdeg(a, D) < stXdeg(h, D)) { r = h; h = a; a = r; }
+      r = stRightPseudoDiv(a, h, D)[2];
+      a = stRightPrimitive(stLaurentNormal(r, D), D);
+    }
+  }
+  return(h);
+}
+
+proc stGcrd(ideal G, list D)
+"USAGE:   stGcrd(G,D)
+RETURN:  h with K[x^+-1;sigma]h = sum_i K[x^+-1;sigma]g_i (left ideal),
+         normalized; deg_x h = 0 iff the unit ideal."
+{
+  int i; poly h = 0; poly a; poly r;
+  for (i = 1; i <= ncols(G); i++) {
+    if (G[i] == 0) { i++; continue; }
+    a = stLeftPrimitive(stLaurentNormalLeft(G[i], D), D);
+    if (h == 0) { h = a; continue; }
+    while (a != 0) {
+      if (stXdeg(a, D) < stXdeg(h, D)) { r = h; h = a; a = r; }
+      r = stLeftPseudoDiv(a, h, D)[2];
+      a = stLeftPrimitive(stLaurentNormalLeft(r, D), D);
+    }
+  }
+  return(h);
+}
+
+proc stInRightIdeal(poly a, poly b, list D)
+"USAGE:   stInRightIdeal(a,b,D); b != 0
+RETURN:  1 if a lies in the principal right ideal b*K[x^+-1;sigma], else 0"
+{
+  if (a == 0) { return(1); }
+  return(stRightPseudoDiv(stLaurentNormal(a, D), stLaurentNormal(b, D), D)[2] == 0);
+}
+
+proc stInLeftIdeal(poly a, poly b, list D)
+"USAGE:   stInLeftIdeal(a,b,D); b != 0
+RETURN:  1 if a lies in the principal left ideal K[x^+-1;sigma]*b, else 0"
+{
+  if (a == 0) { return(1); }
+  return(stLeftPseudoDiv(stLaurentNormalLeft(a, D), stLaurentNormalLeft(b, D), D)[2] == 0);
+}
+
+////////////////////////////////////////////////////////////////////////
+// C. Shift rings: K[u^+-1;sigma] and ring (ii) K[u^+-1,v^+-1;sigma,tau]
+////////////////////////////////////////////////////////////////////////
+
+proc stT(int i)
+"USAGE:   stT(i) in a shift ring
+RETURN:  the variable t_i (index offset stOff, so negative i are allowed)"
+{
+  if (i + stOff < 0 or i + stOff >= stNt) { ERROR("stT: index outside the truncation"); }
+  return(var(stT0 + i + stOff));
+}
+
+proc stS(int i)
+"USAGE:   stS(i) in ring (ii)
+RETURN:  the variable s_i (index offset stOff)"
+{
+  if (i + stOff < 0 or i + stOff >= stNs) { ERROR("stS: index outside the truncation"); }
+  return(var(stS0 + i + stOff));
+}
+
+static proc stShiftImages(int first, int len, int dir, int ovf)
+"images of all variables: var(first+j) -> var(first+j+dir), overflow at the ends"
+{
+  ideal im = maxideal(1); int j;
+  for (j = 0; j < len; j++) {
+    if (j + dir >= 0 and j + dir < len) { im[first+j] = var(first+j+dir); }
+    else { im[first+j] = var(ovf); }
+  }
+  return(im);
+}
+
+proc stDoubleShiftRing(int p, int nt, int ns, int off)
+"USAGE:   stDoubleShiftRing(p,nt,ns,off); keep t_i, s_i for -off <= i < n-off
+RETURN:  ring with variables v,u,t(0..nt-1),s(0..ns-1),ovf (t(j) = t_(j-off)).
+         Exported: Dsig (skew datum of u: sigma(t_i) = t_(i-1)), Dtau (of v:
+         tau(s_i) = s_(i+1)), stCert (certificate), stOff, stNt, stNs.
+NOTE:    R = K[u^+-1;sigma][v^+-1;tau], u v = v u, K = F_p(t_i,s_i : i in Z).
+         N = R/(u-1)R = K[v^+-1;tau] with (c v^j).u = sigma^-1(c) v^j."
+{
+  ring Rii = p,(v,u,t(0..nt-1),s(0..ns-1),ovf),dp;
+  int o = nvars(Rii);
+  list Dsig = stSkewDatum(2, stShiftImages(3, nt, -1, o), stShiftImages(3, nt, 1, o), o);
+  list Dtau = stSkewDatum(1, stShiftImages(3+nt, ns, 1, o), stShiftImages(3+nt, ns, -1, o), o);
+  int stOff = off; int stNt = nt; int stNs = ns; int stT0 = 3; int stS0 = 3 + nt;
+  string stCert =
+    "ring (ii) R = K[u^+-1,v^+-1;sigma,tau], K = F_p(t_i,s_i), p = " + string(p) + newline +
+    "  simple: sigma^a tau^b != id on K for (a,b) != 0; minimal-support argument (lane RC13-H s.2)" + newline +
+    "  Noetherian domain: iterated skew Laurent ring over a field" + newline +
+    "  centre: K^<sigma,tau> = F_p" + newline +
+    "  N = R/(u-1)R = K[v^+-1;tau] cyclic, 1-critical (lane RC13-H s.2)" + newline +
+    "  KNOWN POSITIVE: faithful field crossed product K*Z^2, PR-7 (every finite torsion module cyclic)" + newline +
+    "  truncation: t_i, s_i with " + string(-off) + " <= i < " + string(nt-off) + "/" + string(ns-off);
+  export(Dsig); export(Dtau); export(stCert); export(stOff); export(stNt); export(stNs);
+  export(stT0); export(stS0);
+  return(Rii);
+}
+example
+{ "EXAMPLE:"; echo = 2;
+  def R = stDoubleShiftRing(2, 6, 6, 0); setring R;
+  stCert;
+  stSkMul(v, stT(0), Dtau);   // tau fixes t_0
+  stSkMul(v, stS(0), Dtau);   // s_1 v
+}
+
+proc stShiftLaurentRing(int p, int nt, int off)
+"USAGE:   stShiftLaurentRing(p,nt,off)
+RETURN:  ring with variables u,t(0..nt-1),ovf for K[u^+-1;sigma], K = F_p(t_i),
+         sigma(t_i) = t_(i+1). Exported: Dsig, stCert, stOff, stNt."
+{
+  ring Rs = p,(u,t(0..nt-1),ovf),dp;
+  int o = nvars(Rs);
+  list Dsig = stSkewDatum(1, stShiftImages(2, nt, 1, o), stShiftImages(2, nt, -1, o), o);
+  int stOff = off; int stNt = nt; int stT0 = 2; int stNs = 0; int stS0 = 0;
+  string stCert =
+    "K[u^+-1;sigma], K = F_p(t_i : i in Z), sigma(t_i) = t_(i+1), p = " + string(p) + newline +
+    "  simple: sigma has infinite order on the field K (no power is inner)" + newline +
+    "  right and left PID, centre K^sigma = F_p" + newline +
+    "  KNOWN POSITIVE: every R/dR has finite length <= deg d (lane L4 s.1.1, catalogue K1), semilocal-head producer PR-9" + newline +
+    "  truncation: t_i with " + string(-off) + " <= i < " + string(nt-off);
+  export(Dsig); export(stCert); export(stOff); export(stNt); export(stT0); export(stNs); export(stS0);
+  return(Rs);
+}
+
+proc stN2Act(poly y, list e)
+"USAGE:   stN2Act(y,e) in ring (ii); y in N = K[v^+-1;tau] (left coefficients),
+         e = list(e_0,...,e_r) of elements of K[v;tau]
+RETURN:  y.(sum_i u^i e_i) = sum_i sigma^-i(y)*e_i"
+{
+  poly r = 0; int i;
+  for (i = 1; i <= size(e); i++) {
+    if (e[i] != 0) { r = r + stSkMul(stAut(y, -(i-1), Dsig), e[i], Dtau); }
+  }
+  return(r);
+}
+
+proc stN2Generates(poly y, list #)
+"USAGE:   stN2Generates(y[,Imax]) in ring (ii)
+RETURN:  list(verdict, h, I): yR = hB with B = K[v^+-1;tau] and h the gcld of
+         sigma^-i(y), 0 <= i <= I. verdict 1: y generates N (deg h = 0);
+         verdict 0: y does not generate N, certified by sigma(h), sigma^-1(h)
+         in hB (then yR = hB is proper); -1: undecided up to Imax (default 8)."
+{
+  int Imax = 8; if (size(#) > 0) { Imax = #[1]; }
+  if (y == 0) { return(list(0, poly(0), 0)); }
+  ideal G = y; poly h = stGcld(G, Dtau); int i = 0;
+  while (1) {
+    if (stXdeg(h, Dtau) == 0) { return(list(1, h, i)); }
+    if (stInRightIdeal(stAut(h, 1, Dsig), h, Dtau) and stInRightIdeal(stAut(h, -1, Dsig), h, Dtau)) {
+      return(list(0, h, i));
+    }
+    i++;
+    if (i > Imax) { return(list(-1, h, i-1)); }
+    G = h, stAut(y, -i, Dsig);
+    h = stGcld(G, Dtau);
+  }
+}
+
+static proc stCramer(matrix A, matrix r, int i)
+{
+  matrix Ai = A; int k;
+  for (k = 1; k <= nrows(A); k++) { Ai[k,i] = r[k,1]; }
+  return(det(Ai));
+}
+
+proc stShiftWindow(list basis, intvec f, list D)
+"USAGE:   stShiftWindow(basis,f,D); basis = v_1..v_d in K, independent over
+         the fixed field K^sigma; f = coefficients of a monic irreducible of
+         degree d (stFirstIrreducible); D the skew datum of the window
+         variable x acting by c.(x^i a) = sigma^-i(c) a
+RETURN:  list(znum, zden, e, Mdet):
+         z = sum_i x^i znum[i+1]/zden (right coefficients) acts on the window
+         V = F_p-span(basis) by the companion matrix of f (v_j.z = v_(j+1),
+         v_d.z = -sum f_j v_(j+1)), so v_1 f(z) = 0 and P = v_1 F_p[z] = V;
+         e = list(e_0..e_d) with sum_i sigma^-i(c) e_i = 0 for all c in V
+         (an annihilator of the window, fraction-free); Mdet = det of the
+         Casoratian sigma^-i(v_j) (nonzero iff the window is admissible)."
+{
+  int d = size(basis); int i, j;
+  matrix A[d][d]; matrix rz[d][1]; matrix rd[d][1];
+  for (j = 1; j <= d; j++) {
+    for (i = 1; i <= d; i++) { A[j,i] = stAut(basis[j], -(i-1), D); }
+    rd[j,1] = stAut(basis[j], -d, D);
+    if (j < d) { rz[j,1] = basis[j+1]; }
+  }
+  poly last = 0; for (j = 1; j <= d; j++) { last = last - f[j]*basis[j]; } rz[d,1] = last;
+  poly Md = det(A);
+  if (Md == 0) { ERROR("stShiftWindow: Casoratian vanishes; basis dependent over the fixed field"); }
+  list znum, e;
+  for (i = 1; i <= d; i++) { znum[i] = stCramer(A, rz, i); e[i] = -stCramer(A, rd, i); }
+  e[d+1] = Md;
+  // check: the companion action and the annihilator, exactly
+  poly ch;
+  for (j = 1; j <= d; j++) {
+    ch = 0; for (i = 1; i <= d; i++) { ch = ch + A[j,i]*znum[i]; }
+    if (ch != rz[j,1]*Md) { ERROR("stShiftWindow: companion check failed"); }
+    ch = rd[j,1]*e[d+1]; for (i = 1; i <= d; i++) { ch = ch + A[j,i]*e[i]; }
+    if (ch != 0) { ERROR("stShiftWindow: annihilator check failed"); }
+  }
+  return(list(znum, Md, e, Md));
+}
+
+proc stN2WindowCount(poly g, list basis, list #)
+"USAGE:   stN2WindowCount(g,basis[,Imax]) in ring (ii), p = char
+RETURN:  list(nbad, total, bad): candidates g + w, w = sum c_j v_j over all
+         c in F_p^d (w placed in v-degree 0); nbad of the p^d fail to
+         generate N (each failure certified, see stN2Generates); bad lists
+         (c, deg h). ERROR if some candidate stays undecided."
+{
+  int Imax = 8; if (size(#) > 0) { Imax = #[1]; }
+  int p = char(basering); int d = size(basis); int n, j, r; intvec c;
+  list bad; list res; poly y; int total = p^d;
+  for (n = 0; n < total; n++) {
+    r = n; y = g;
+    for (j = 1; j <= d; j++) { c[j] = r mod p; y = y + c[j]*basis[j]; r = r div p; }
+    res = stN2Generates(y, Imax);
+    if (res[1] == -1) { ERROR("stN2WindowCount: undecided candidate; raise Imax"); }
+    if (res[1] == 0) { bad[size(bad)+1] = list(c, stXdeg(res[2], Dtau)); }
+  }
+  return(list(size(bad), total, bad));
+}
+
+////////////////////////////////////////////////////////////////////////
+// D. The DI-86 domain and R_P
+////////////////////////////////////////////////////////////////////////
+
+proc stDI86Init(int p, string variant)
+"USAGE:   stDI86Init(p,variant); variant \"DI86\" or \"RP\"
+RETURN:  nothing. Creates in Top the rings
+           stB = (p,m1,m2),(u1,u2,s),dp   C = k0[u1^+-1,u2^+-1], s = (u1u2)^-1,
+                                          coefficients exact in k0 = F_p(mu1,mu2)
+           stL = p,(m1,m2,mb,u1,u2,s),dp  polynomial ring for the monomial maps,
+                                          mb = (m1m2)^-1
+         and makes stB the basering. stB holds stUnit = u1u2s-1, stVariant."
+{
+  ring stL = p,(m1,m2,mb,u1,u2,s),(dp(6),L(2147483647));
+  ideal stL0 = std(ideal(m1*m2*mb-1, u1*u2*s-1));
+  export(stL0);
+  exportto(Top, stL);
+  ring stB = (p,m1,m2),(u1,u2,s),(dp(3),L(2147483647));
+  poly stUnit = u1*u2*s-1; string stVariant = variant;
+  export(stUnit); export(stVariant);
+  exportto(Top, stB);
+  setring stB;
+  keepring stB;
+}
+
+proc stDI86Certificate(string variant)
+"USAGE:   stDI86Certificate(variant), variant \"DI86\" or \"RP\"
+RETURN:  certificate text (simplicity, centre, coverage)"
+{
+  string c = "k0 = F_p(mu1,mu2), C = k0[u1^+-1,u2^+-1], P = [[2,1],[1,1]], alpha(mu^m) = mu^(Pm), alpha(u^m) = u^(Pm)" + newline +
+    "  T = C[z^+-1;theta], theta(u_i) = mu_i u_i, R = T[w^+-1;sigma], sigma|C = alpha" + newline;
+  if (variant == "DI86") {
+    c = c + "  DI-86 domain: sigma(z) = (1+mu1) z" + newline +
+      "  simple, two-sided Noetherian domain, centre F_p: lane W23-C Theorem 3(a)-(c)" + newline +
+      "  K = R/(w-1)R = T: cyclic, 1-critical, Goldie torsion, rad K = 0 (lane RC2-A s.3)" + newline +
+      "  kernel bound: dim_Fp K[b] <= w-width of b (lane RC2-A Lemma 4)" + newline +
+      "  NOT KNOWN POSITIVE: the only test ring outside every recorded producer";
+  } else {
+    c = c + "  R_P: sigma(z) = z (lane L4 s.2, FA-12)" + newline +
+      "  simple Noetherian domain, centre F_p, Kdim <= 4: lane L4 (P1)-(P4)" + newline +
+      "  KNOWN POSITIVE: PR-71 proves G3 at every nonzero anchor";
+  }
+  return(c);
+}
+
+static proc stLaurentImages(int n)
+"images in stL of m1,m2,mb,u1,u2,s under sigma^n (alpha on mu and on u)"
+{
+  intmat Q = stPPow(n); ideal im; int j, a, b, k;
+  for (j = 1; j <= 2; j++) {
+    a = Q[1,j]; b = Q[2,j]; k = 0; if (-a > k) { k = -a; } if (-b > k) { k = -b; }
+    im[j] = var(1)^(a+k)*var(2)^(b+k)*var(3)^k;
+    im[3+j] = var(4)^(a+k)*var(5)^(b+k)*var(6)^k;
+  }
+  // (m1 m2)^-1 -> (alpha(m1) alpha(m2))^-1 = mu^-(Q e1 + Q e2)
+  a = -(Q[1,1]+Q[1,2]); b = -(Q[2,1]+Q[2,2]); k = 0; if (-a > k) { k = -a; } if (-b > k) { k = -b; }
+  im[3] = var(1)^(a+k)*var(2)^(b+k)*var(3)^k;
+  im[6] = var(4)^(a+k)*var(5)^(b+k)*var(6)^k;
+  return(im);
+}
+
+static proc stLmap(ideal F, int n)
+"in stL: list(G, E) with sigma^n(F_i) = G_i (m1 m2)^-E, G mb-free, u-part canonical"
+{
+  map phi = basering, stLaurentImages(n);
+  ideal G = phi(F); int E = 0; int i;
+  intvec w = 0,0,1,0,0,0;
+  for (i = 1; i <= ncols(G); i++) { if (G[i] != 0 and deg(G[i], w) > E) { E = deg(G[i], w); } }
+  // clear mb = (m1 m2)^-1: sum_z G_z mb^z -> sum_z G_z (m1 m2)^(E-z); then put the
+  // few u-monomials into canonical form (kernel operations, no long reductions)
+  matrix M; int z; poly r; poly mm = var(1)*var(2); matrix U; ideal L0u = std(var(4)*var(5)*var(6)-1);
+  for (i = 1; i <= ncols(G); i++) {
+    if (G[i] == 0) { i++; continue; }
+    M = coeffs(G[i], var(3)); r = 0;
+    for (z = 1; z <= nrows(M); z++) { if (M[z,1] != 0) { r = r + M[z,1]*mm^(E-z+1); } }
+    U = coef(r, var(4)*var(5)*var(6)); r = 0;
+    for (z = 1; z <= ncols(U); z++) { r = r + U[2,z]*reduce(U[1,z], L0u); }
+    G[i] = r;
+  }
+  return(list(G, E));
+}
+
+proc stDI86AlphaNum(number c, int n)
+"USAGE:   stDI86AlphaNum(c,n) in stB
+RETURN:  alpha^n(c) for c in k0 = F_p(mu1,mu2)"
+{
+  if (c == 0) { return(c); }
+  poly a = numerator(c); poly b = denominator(c);
+  setring stL; ideal F = imap(stB, a), imap(stB, b);
+  list GE = stLmap(F, n); ideal G = GE[1];
+  setring stB; ideal G = imap(stL, G);
+  return(leadcoef(G[1])/leadcoef(G[2]));
+}
+
+proc stDI86Sigma(poly h, int n)
+"USAGE:   stDI86Sigma(h,n) in stB, h in C = k0[u1^+-1,u2^+-1]
+RETURN:  sigma^n(h) = alpha^n applied to coefficients and exponents, reduced
+         modulo u1u2s = 1"
+{
+  if (h == 0) { return(h); }
+  poly H = cleardenom(h); number c = leadcoef(H)/leadcoef(h);
+  setring stL; ideal F = imap(stB, H);
+  list GE = stLmap(F, n); ideal G = GE[1]; int E = GE[2];
+  setring stB; ideal G = imap(stL, G);
+  number den = stDI86AlphaNum(c, n) * (par(1)*par(2))^E;
+  return(G[1]/den);
+}
+
+proc stDI86LNorm(poly h)
+"USAGE:   stDI86LNorm(h) in stB, h in C
+RETURN:  cleardenom(h*u^(-e)) for the componentwise minimal exponent e of h:
+         a polynomial in u1,u2 without monomial factor (same ideal of C)"
+{
+  if (h == 0) { return(h); }
+  int i, e1, e2; intvec ex; int m1 = 0; int m2 = 0; int first = 1;
+  for (i = 1; i <= size(h); i++) {
+    ex = leadexp(h[i]); e1 = ex[1] - ex[3]; e2 = ex[2] - ex[3];
+    if (first or e1 < m1) { m1 = e1; } if (first or e2 < m2) { m2 = e2; } first = 0;
+  }
+  poly mo = 1;
+  if (m1 > 0) { mo = mo*s^m1*u2^m1; } else { mo = mo*u1^(-m1); }
+  if (m2 > 0) { mo = mo*s^m2*u1^m2; } else { mo = mo*u2^(-m2); }
+  return(cleardenom(reduce(h*mo, std(stUnit))));
+}
+
+proc stDI86WindowBasis(int d, string which)
+"USAGE:   stDI86WindowBasis(d,which) in stB
+RETURN:  list of d elements of k0 (as constants of stB): 'gen' is
+         1, (1+mu1+mu2^2)^j + mu1 mu2^(j+1); 'adv' is 1, mu1^j (lane RC13-G s.3)"
+{
+  list v = poly(1); int j;
+  for (j = 1; j < d; j++) {
+    if (which == "gen") { v[j+1] = poly((1+par(1)+par(2)^2)^j + par(1)*par(2)^(j+1)); }
+    else { v[j+1] = poly(par(1)^j); }
+  }
+  return(v);
+}
+
+proc stDI86Zeta(list v, intvec f)
+"USAGE:   stDI86Zeta(v,f) in stB; v window basis in k0 (F_p-independent), f
+         monic irreducible of degree d = size(v)
+RETURN:  list a = (a_0..a_(d-1)) in k0 with zeta = sum a_i w^i (left
+         coefficients), h.zeta = sum_i alpha^-i(h a_i), acting on
+         V = F_p-span(v) by the companion matrix of f (checked exactly)."
+{
+  int d = size(v); int i, j;
+  matrix M[d][d]; matrix Z[d][1];
+  for (j = 1; j <= d; j++) {
+    for (i = 1; i <= d; i++) { M[j,i] = stDI86AlphaNum(leadcoef(v[j]), -(i-1)); }
+    if (j < d) { Z[j,1] = v[j+1]; }
+  }
+  poly last = 0; for (j = 1; j <= d; j++) { last = last - f[j]*v[j]; } Z[d,1] = last;
+  list LU = ludecomp(M); list SL = lusolve(LU[1], LU[2], LU[3], Z);
+  if (SL[1] == 0) { ERROR("stDI86Zeta: Moore matrix singular (basis dependent over F_p)"); }
+  matrix b = SL[2]; list a; poly ch;
+  for (i = 1; i <= d; i++) { a[i] = poly(stDI86AlphaNum(leadcoef(b[i,1]), i-1)); }
+  for (j = 1; j <= d; j++) {
+    ch = 0; for (i = 1; i <= d; i++) { ch = ch + M[j,i]*b[i,1]; }
+    if (ch != Z[j,1]) { ERROR("stDI86Zeta: companion check failed"); }
+  }
+  return(a);
+}
+
+static proc stK0Mul(list a, list b)
+"product in k0[w;alpha], left coefficients"
+{
+  list r; int i, j;
+  for (i = 1; i <= size(a) + size(b) - 1; i++) { r[i] = number(0); }
+  for (i = 1; i <= size(a); i++) {
+    if (a[i] == 0) { i++; continue; }
+    for (j = 1; j <= size(b); j++) {
+      if (b[j] != 0) { r[i+j-1] = r[i+j-1] + a[i]*stDI86AlphaNum(b[j], i-1); }
+    }
+  }
+  return(r);
+}
+
+proc stDI86FZeta(list a, intvec f)
+"USAGE:   stDI86FZeta(a,f) in stB; a from stDI86Zeta
+RETURN:  list fz of numbers, f(zeta) = sum_j fz[j+1] w^j (Horner in k0[w;alpha])"
+{
+  int d = size(f) - 1; int i, k; list z, r;
+  for (i = 1; i <= size(a); i++) { z[i] = leadcoef(a[i]); }
+  r = list(number(f[d+1]));
+  for (k = d; k >= 1; k--) {
+    r = stK0Mul(r, z);
+    r[1] = r[1] + f[k];
+  }
+  return(r);
+}
+
+proc stDI86X(list fz, int c)
+"USAGE:   stDI86X(fz,c) in stB
+RETURN:  x' = sigma^c(g.f(zeta)) for g = u1-1, i.e. sum_j alpha^(c-j)(fz_j)
+         (u^(P^(c-j) e1) - 1); x'C and xC have the same alpha-closure, and
+         x'R = xR. ERROR if 1.f(zeta) != 0 (the window is not in the kernel)."
+{
+  poly x = 0; number cst = 0; int j; poly g = u1 - 1; number aj;
+  for (j = 1; j <= size(fz); j++) {
+    if (fz[j] == 0) { j++; continue; }
+    aj = stDI86AlphaNum(fz[j], c-(j-1));
+    x = x + aj*stDI86Sigma(g, c-(j-1)); cst = cst + stDI86AlphaNum(fz[j], -(j-1));
+  }
+  if (cst != 0) { ERROR("stDI86X: 1.f(zeta) != 0"); }
+  return(stDI86LNorm(reduce(x, std(stUnit))));
+}
+
+////////////////////////////////////////////////////////////////////////
+// Factored-denominator arithmetic in k0 (ring stL, variables m1,m2).
+// An element is list(N, e): N / prod_i stFB[i]^e[i], N a polynomial,
+// stFB a factor base of polynomials (stFB[1] = m1, stFB[2] = m2) closed
+// under the alpha-shifts met so far. Sums use the exponent maximum, so no
+// gcd of large polynomials is ever taken; cancellation is by exact trial
+// division by the (small) base factors.
+////////////////////////////////////////////////////////////////////////
+
+static proc stFBfind(poly F)
+"index of F in the factor base (appended if new)"
+{
+  int i;
+  for (i = 1; i <= size(stFB); i++) { if (stFB[i] == F) { return(i); } }
+  stFB[size(stFB)+1] = F;
+  return(size(stFB));
+}
+
+static proc stFFpad(intvec e)
+{
+  intvec r = e; int i;
+  for (i = size(e)+1; i <= size(stFB); i++) { r[i] = 0; }
+  return(r);
+}
+
+static proc stFFsplitMono(poly G)
+"list(G', a, b, c) with G = c m1^a m2^b G', G' not divisible by m1, m2, monic"
+{
+  int a = 0; int b = 0;
+  while (subst(G, m1, 0) == 0) { G = G/m1; a++; }
+  while (subst(G, m2, 0) == 0) { G = G/m2; b++; }
+  number c = leadcoef(G); G = G/c;
+  return(list(G, a, b, c));
+}
+
+static proc stFFalphaFactor(int i, int k)
+"alpha^k(stFB[i]) = c m^(a,b) stFB[j]: returns intvec(j,a,b) and number c (cached)"
+{
+  string key = string(i) + "_" + string(k);
+  int t;
+  for (t = 1; t <= size(stFBcache); t++) { if (stFBcache[t][1] == key) { return(list(stFBcache[t][2], stFBcache[t][3])); } }
+  list GE = stLmap(ideal(stFB[i]), k); poly G = GE[1][1]; int E = GE[2];
+  list S = stFFsplitMono(G);
+  intvec r = stFBfind(S[1]), S[2] - E, S[3] - E;
+  stFBcache[size(stFBcache)+1] = list(key, r, S[4]);
+  return(list(r, S[4]));
+}
+
+static proc stFFnorm(list A, list #)
+"cancel base factors by exact trial division (only m1, m2 if an extra argument is given)"
+{
+  poly N = A[1]; intvec e = stFFpad(A[2]); int i; poly q;
+  if (N == 0) { return(list(N, 0:size(stFB))); }
+  int last = size(e); if (size(#) > 0) { last = 2; }
+  for (i = 1; i <= last; i++) {
+    while (e[i] > 0) {
+      if (i <= 2) { if (subst(N, stFB[i], 0) != 0) { break; } }
+      q = N/stFB[i];
+      if (q*stFB[i] != N) { break; }
+      N = q; e[i] = e[i] - 1;
+    }
+  }
+  return(list(N, e));
+}
+
+static proc stFFalpha(list A, int k)
+"alpha^k of a factored element"
+{
+  if (A[1] == 0) { return(A); }
+  int tq = rtimer;
+  list GE = stLmap(ideal(A[1]), k); poly N = GE[1][1]; int E = GE[2];
+  dbprint(printlevel-2, "        map " + string(rtimer-tq) + " s, terms " + string(size(A[1])) + " -> " + string(size(N)) + ", E " + string(E));
+  intvec e = stFFpad(A[2]); intvec ne = 0:size(stFB); int i; list R; intvec r;
+  // numerator: N (m1 m2)^-E ; denominator factors alpha^k(F_i)^e_i = (c m^(a,b) F_j)^e_i
+  int ma = -E; int mb2 = -E;   // net monomial exponent in the numerator
+  for (i = 1; i <= size(e); i++) {
+    if (e[i] == 0) { i++; continue; }
+    R = stFFalphaFactor(i, k); r = R[1];
+    ne = stFFpad(ne); ne[r[1]] = ne[r[1]] + e[i];
+    ma = ma - r[2]*e[i]; mb2 = mb2 - r[3]*e[i];
+    N = N / (R[2]^e[i]);
+  }
+  dbprint(printlevel-2, "        factors " + string(rtimer-tq) + " s, exponents " + string(e));
+  ne = stFFpad(ne);
+  if (ma >= 0) { N = N*m1^ma; } else { ne[1] = ne[1] - ma; }
+  if (mb2 >= 0) { N = N*m2^mb2; } else { ne[2] = ne[2] - mb2; }
+  return(stFFnorm(list(N, ne), "monomials only"));
+}
+
+static proc stFFmaxTerms(list L)
+{
+  int i, m; for (i = 1; i <= size(L); i++) { if (size(L[i][1]) > m) { m = size(L[i][1]); } }
+  return(m);
+}
+
+static proc stFFmul(list A, list B)
+{
+  return(list(A[1]*B[1], stFFpad(A[2]) + stFFpad(B[2])));
+}
+
+static proc stFFadd(list A, list B)
+{
+  if (A[1] == 0) { return(B); } if (B[1] == 0) { return(A); }
+  intvec a = stFFpad(A[2]); intvec b = stFFpad(B[2]); intvec L = a; int i;
+  poly NA = A[1]; poly NB = B[1];
+  for (i = 1; i <= size(L); i++) {
+    if (b[i] > L[i]) { NA = NA*stFB[i]^(b[i]-a[i]); L[i] = b[i]; }
+    else { if (a[i] > b[i]) { NB = NB*stFB[i]^(a[i]-b[i]); } }
+  }
+  return(list(NA + NB, L));
+}
+
+proc stDI86XFF(list a, intvec f, int c, list #)
+"USAGE:   stDI86XFF(a,f,c) in stB; a from stDI86Zeta, f monic of degree d
+RETURN:  the same x' = sigma^c(g.f(zeta)), g = u1-1, as stDI86X(stDI86FZeta(a,f),c)
+         up to a nonzero factor in k0, computed with factored denominators
+         (no large gcds); faster for d >= 3.
+         stDI86XFF(a,f,c,bm) returns list(x', M): M lists the exponents m,
+         |m_i| <= bm, of the monomials mu^m in the kernel V' of
+         f(zeta) on k0 (each gives a rational type S_c of K/xR, lane RC13-G s.3)."
+{
+  int d = size(f) - 1; int i, j, k;
+  ideal NUM, DEN;
+  for (i = 1; i <= size(a); i++) { NUM[i] = numerator(leadcoef(a[i])); DEN[i] = denominator(leadcoef(a[i])); }
+  int tz = rtimer;
+  setring stL;
+  list stFB = list(m1, m2); list stFBcache; export(stFB); export(stFBcache);
+  ideal NUM = imap(stB, NUM); ideal DEN = imap(stB, DEN);
+  // z_i as factored elements: factorize the denominators
+  list z, Fa, S; intvec e;
+  for (i = 1; i <= ncols(NUM); i++) {
+    Fa = factorize(DEN[i]); poly Nz = NUM[i] / Fa[1][1]; e = 0:size(stFB);
+    for (j = 2; j <= size(Fa[1]); j++) {
+      S = stFFsplitMono(Fa[1][j]); Nz = Nz / S[4]^Fa[2][j];
+      if (deg(S[1]) > 0) { k = stFBfind(S[1]); e = stFFpad(e); e[k] = e[k] + Fa[2][j]; }
+      e = stFFpad(e); e[1] = e[1] + S[2]*Fa[2][j]; e[2] = e[2] + S[3]*Fa[2][j];
+    }
+    z[i] = stFFnorm(list(Nz, e)); kill Nz;
+  }
+  // Horner: r <- r*zeta + f_k in k0[w;alpha], left coefficients
+  list r = list(list(poly(f[d+1]), intvec(0))); list nr;
+  for (k = d; k >= 1; k--) {
+    nr = list(); for (i = 1; i <= size(r) + size(z) - 1; i++) { nr[i] = list(poly(0), intvec(0)); }
+    for (i = 1; i <= size(r); i++) {
+      if (r[i][1] == 0) { i++; continue; }
+      for (j = 1; j <= size(z); j++) {
+        nr[i+j-1] = stFFadd(nr[i+j-1], stFFmul(r[i], stFFalpha(z[j], i-1)));
+      }
+    }
+    nr[1] = stFFadd(nr[1], list(poly(f[k]), intvec(0)));
+    dbprint(printlevel-1, "      Horner step " + string(d-k+1) + "/" + string(d) + " products " + string(rtimer-tz) + " s, max terms " + string(stFFmaxTerms(nr)));
+    for (i = 1; i <= size(nr); i++) { nr[i] = stFFnorm(nr[i]); }
+    dbprint(printlevel-1, "      Horner step " + string(d-k+1) + "/" + string(d) + " cancelled " + string(rtimer-tz) + " s, max terms " + string(stFFmaxTerms(nr)) + ", base size " + string(size(stFB)));
+    r = nr;
+  }
+  dbprint(printlevel, "    f(zeta) with factored denominators " + string(rtimer-tz) + " s, base size " + string(size(stFB)));
+  // x' = sum_j alpha^(c-j)(fz_j) sigma^(c-j)(u1-1), over a common denominator
+  list X; list cs = list(poly(0), intvec(0));
+  for (j = 1; j <= size(r); j++) {
+    X[j] = stFFalpha(r[j], c-(j-1));
+    dbprint(printlevel-1, "      alpha^" + string(c-j+1) + "(fz_" + string(j-1) + "): " + string(rtimer-tz) + " s, terms " + string(size(X[j][1])) + ", degree " + string(deg(X[j][1])));
+    cs = stFFadd(cs, X[j]);
+  }
+  // sum_j alpha^(c-j)(fz_j) = alpha^c(1.f(zeta)) must vanish
+  if (stFFnorm(cs)[1] != 0) { ERROR("stDI86XFF: 1.f(zeta) != 0"); }
+  dbprint(printlevel, "    shifted coefficients " + string(rtimer-tz) + " s");
+  intvec L = 0:size(stFB);
+  for (j = 1; j <= size(X); j++) { e = stFFpad(X[j][2]); for (i = 1; i <= size(L); i++) { if (e[i] > L[i]) { L[i] = e[i]; } } }
+  ideal Cx; poly nn;
+  for (j = 1; j <= size(X); j++) {
+    nn = X[j][1]; e = stFFpad(X[j][2]);
+    for (i = 1; i <= size(L); i++) { if (L[i] > e[i]) { nn = nn*stFB[i]^(L[i]-e[i]); } }
+    Cx[j] = nn;
+  }
+  dbprint(printlevel, "    common denominator " + string(rtimer-tz) + " s, terms " + string(size(Cx)) + ", mu-degree " + string(deg(Cx)));
+  // content: gcd of the two shortest coefficients, then only cheap gcds with it
+  intvec srt = 1..ncols(Cx); int jj, tmp; poly ct = 0; poly qq;
+  for (j = 1; j <= ncols(Cx); j++) { for (jj = j+1; jj <= ncols(Cx); jj++) {
+    if (size(Cx[srt[jj]]) < size(Cx[srt[j]])) { tmp = srt[j]; srt[j] = srt[jj]; srt[jj] = tmp; } } }
+  for (j = 1; j <= ncols(Cx); j++) {
+    if (Cx[srt[j]] == 0) { j++; continue; }
+    if (ct == 0) { ct = Cx[srt[j]]; j++; continue; }
+    if (deg(ct) <= 0) { break; }
+    qq = Cx[srt[j]]/ct; if (qq*ct != Cx[srt[j]]) { ct = gcd(ct, Cx[srt[j]]); }
+  }
+  dbprint(printlevel, "    content " + string(rtimer-tz) + " s, degree " + string(deg(ct)));
+  for (j = 1; j <= ncols(Cx); j++) { Cx[j] = Cx[j]/ct; }
+  // x' = sum_j Cx_j (u^(a_j) - 1), a_j = P^(c-j) e1, and sum_j Cx_j = 0, so
+  // x' = sum_j Cx_j u^(a_j); shift by the minimal exponent (a unit of C)
+  intmat Q; intvec A1 = 0:ncols(Cx); intvec A2 = 0:ncols(Cx); int mn1, mn2;
+  for (j = 1; j <= ncols(Cx); j++) {
+    Q = stPPow(c-(j-1)); A1[j] = Q[1,1]; A2[j] = Q[2,1];
+    if (j == 1 or A1[j] < mn1) { mn1 = A1[j]; } if (j == 1 or A2[j] < mn2) { mn2 = A2[j]; }
+  }
+  poly xl = 0;
+  for (j = 1; j <= ncols(Cx); j++) { xl = xl + Cx[j]*u1^(A1[j]-mn1)*u2^(A2[j]-mn2); }
+  if (size(#) > 0) {
+    // monomials mu^m, |m_i| <= bm, with mu^m.f(zeta) = sum_j alpha^-j(mu^m) phi_j = 0,
+    // phi_j = alpha^-j(fz_j); apply alpha^c: sum_j mu^(P^(c-j) m) Cx_j = 0,
+    // since Cx_j is alpha^c(phi_j) up to a common factor
+    int bm = #[1]; int a1, a2, i1; list mons; poly img; ideal im; intvec ee;
+    for (a1 = -bm; a1 <= bm; a1++) { for (a2 = -bm; a2 <= bm; a2++) {
+      img = 0; list EE; i1 = 0;
+      for (j = 1; j <= ncols(Cx); j++) {
+        Q = stPPow(c-(j-1)); ee = Q*intvec(a1, a2); EE[j] = ee;
+        if (-ee[1] > i1) { i1 = -ee[1]; } if (-ee[2] > i1) { i1 = -ee[2]; }
+      }
+      for (j = 1; j <= ncols(Cx); j++) { img = img + Cx[j]*m1^(EE[j][1]+i1)*m2^(EE[j][2]+i1); }
+      kill EE;
+      if (img == 0) { mons[size(mons)+1] = intvec(a1, a2); }
+    } }
+    kill stFB, stFBcache;
+    setring stB;
+    poly x = imap(stL, xl);
+    return(list(x, mons));
+  }
+  kill stFB, stFBcache;
+  setring stB;
+  poly x = imap(stL, xl);
+  return(x);
+}
+
+static proc stDI86ShiftsL(poly x, int lo, int hi)
+"in stB, x with polynomial coefficients: the shifts sigma^i(x), lo <= i <= hi,
+ each times a unit of C (monomial in mu and u), as polynomials in u1,u2;
+ computed in the polynomial ring stL (no rational-function arithmetic)"
+{
+  poly xc = cleardenom(x);
+  setring stL;
+  poly xl = imap(stB, xc); ideal Y; int i, j, e1, e2, mn1, mn2; intvec ex; list GE; poly y;
+  for (i = lo; i <= hi; i++) {
+    GE = stLmap(ideal(xl), i); y = GE[1][1];
+    // u-exponents (canonical form: u1^a u2^b s^k means u^(a-k,b-k)); shift to >= 0, drop s
+    matrix U = coef(y, u1*u2*s); mn1 = 0; mn2 = 0;
+    for (j = 1; j <= ncols(U); j++) {
+      ex = leadexp(U[1,j]); e1 = ex[4] - ex[6]; e2 = ex[5] - ex[6];
+      if (j == 1 or e1 < mn1) { mn1 = e1; } if (j == 1 or e2 < mn2) { mn2 = e2; }
+    }
+    y = 0;
+    for (j = 1; j <= ncols(U); j++) {
+      ex = leadexp(U[1,j]); y = y + U[2,j]*u1^(ex[4]-ex[6]-mn1)*u2^(ex[5]-ex[6]-mn2);
+    }
+    kill U;
+    // remove the monomial content in mu (a unit)
+    while (subst(y, m1, 0) == 0) { y = y/m1; }
+    while (subst(y, m2, 0) == 0) { y = y/m2; }
+    Y[i-lo+1] = y;
+  }
+  setring stB;
+  ideal Y = imap(stL, Y);
+  return(Y);
+}
+
+static proc stElim(ideal F, int keep, int npairs)
+"in stR = p,(m1,m2,u1,u2): generator over k0 of a nonzero element of
+ (F) cap k0[u_keep], as gcd of resultants, u-power factors and m-content removed"
+{
+  int other = 7 - keep; int k, l, j, n; poly h = 0; poly r;
+  // pairs in increasing order of the Bezout bound; at most npairs of them
+  list pr; intvec cost;
+  for (k = 1; k <= ncols(F); k++) { for (l = k+1; l <= ncols(F); l++) {
+    pr[size(pr)+1] = intvec(k, l); cost[size(pr)] = deg(F[k])*deg(F[l]); } }
+  intvec used = 0:size(pr); n = 0;
+  while (n < npairs and n < size(pr)) {
+    j = 0; for (k = 1; k <= size(pr); k++) { if (!used[k]) { if (j == 0) { j = k; } else { if (cost[k] < cost[j]) { j = k; } } } }
+    used[j] = 1; n++;
+    dbprint(printlevel-1, "      resultant of shifts " + string(pr[j]) + " in " + string(var(other)) + ": u-degrees " + string(deg(F[pr[j][1]], intvec(0,0,1,1))) + "," + string(deg(F[pr[j][2]], intvec(0,0,1,1))) + ", mu-degrees " + string(deg(F[pr[j][1]], intvec(1,1,0,0))) + "," + string(deg(F[pr[j][2]], intvec(1,1,0,0))) + ", terms " + string(size(F[pr[j][1]])) + "," + string(size(F[pr[j][2]])));
+    int tr = rtimer;
+    r = resultant(F[pr[j][1]], F[pr[j][2]], var(other));
+    dbprint(printlevel-1, "      -> " + string(rtimer-tr) + " s, degree " + string(deg(r)) + ", terms " + string(size(r))); kill tr;
+    if (r != 0) { h = gcd(h, r); } else { n--; }
+  }
+  if (h == 0) { return(h); }
+  while (subst(h, var(keep), 0) == 0) { h = h/var(keep); }
+  // primitive part over F_p[m1,m2]: divide by the gcd of the u-coefficients
+  matrix M = coeffs(h, var(keep)); poly c = 0;
+  for (k = 1; k <= nrows(M); k++) { if (M[k,1] != 0) { c = gcd(c, M[k,1]); } }
+  return(h/c);
+}
+
+proc stDI86Closure(poly x, int lo, int hi, list #)
+"USAGE:   stDI86Closure(x,lo,hi[,maxhi]) in stB
+RETURN:  list(G, lo, hi, h1, h2): G a standard basis over k0 of
+         J = (alpha^i(x) : lo <= i <= hi) + (u1u2s-1) such that J and
+         J' = (alpha^i(x) : lo-1 <= i <= hi+1) have the same finite vdim;
+         then J = J', so alpha(J) = J and J = I_x is the alpha-closure of xC. h1 in k0[u1], h2 in k0[u2] are elements of J
+         (gcds of resultants of the shifts; in a PID the gcd stays in J);
+         adding them first keeps the Groebner computation in a quotient of
+         dimension <= deg h1 * deg h2. The range is widened up to maxhi
+         (default 6) until J is alpha-stable."
+{
+  int maxhi = 6; if (size(#) > 0) { maxhi = #[1]; }
+  intvec opt = option(get); option(redSB);
+  int i, k; ideal X; ideal G; ideal H; ideal Gprev; int vprev = -1;
+  def br = basering;
+  ring stR = char(br),(m1,m2,u1,u2),(dp(4),L(2147483647));
+  setring br;
+  int tc;
+  while (1) {
+    tc = rtimer;
+    X = stDI86ShiftsL(x, lo, hi);
+    setring stR; ideal F = imap(br, X);
+    poly h1 = stElim(F, 3, 3); poly h2 = stElim(F, 4, 3);
+    setring br; poly h1 = imap(stR, h1); poly h2 = imap(stR, h2);
+    setring stR; kill F, h1, h2; setring br;
+    if (h1 == 0 or h2 == 0) { ERROR("stDI86Closure: resultants vanish (common factor); not zero-dimensional"); }
+    dbprint(printlevel, "    [" + string(lo) + "," + string(hi) + "] shifts+resultants " + string(rtimer-tc) + " s, deg h1 " + string(deg(h1)) + ", deg h2 " + string(deg(h2)));
+    H = std(ideal(h1, h2));
+    G = std(H + reduce(X, H) + ideal(stUnit));
+    dbprint(printlevel, "    std " + string(rtimer-tc) + " s, vdim " + string(vdim(G)));
+    // J_[lo,hi] inside J_[lo-1,hi+1] with equal finite vdim: equal ideals, so
+    // sigma^(hi+1) x and sigma^(lo-1) x lie in J and J is alpha-stable
+    if (dim(G) == 0) {
+      if (vprev >= 0 and vdim(G) == vprev) { option(set, opt); return(list(G, lo+1, hi-1, h1, h2, Gprev)); }
+      vprev = vdim(G); Gprev = G;
+    }
+    if (hi - lo >= 2*maxhi) { ERROR("stDI86Closure: no alpha-stable ideal within the range"); }
+    lo--; hi++; kill h1, h2;
+  }
+}
+
+proc stDI86Top(ideal G)
+"USAGE:   stDI86Top(G) in stB; G from stDI86Closure (zero-dimensional)
+RETURN:  list(count, exact, vdimI, points):
+         points = list of (prime ideal, vdim, alpha-fixed, A) with A = (a,b) if
+         the point is c = mu^A, A in Z[P] (c1 = mu1^a mu2^b, c2 = mu1^b mu2^(a-b)).
+         exact = 1 iff I is radical and every point is such a rational
+         alpha-fixed point mu^A; then K/xR = T/IT is the direct sum of the
+         pairwise non-isomorphic simple S_c with Hom(K,S_c) = F_p (lane RC13-G
+         s.3), and count = number of maximal submodules = number of points.
+         Otherwise count is the number of alpha-orbits of points (a lower bound)."
+{
+  if (dim(G) != 0) { ERROR("stDI86Top: ideal is not zero-dimensional"); }
+  intvec opt = option(get); option(redSB); option(redTail);
+  int vI = vdim(G);
+  list P = minAssGTZ(G); int i, a, b, vs; int total = 0; int exact = 1; list pts;
+  ideal Pi; number c1, c2; intvec A; int fixed, rat;
+  for (i = 1; i <= size(P); i++) {
+    Pi = std(P[i]); vs = vdim(Pi); total = total + vs;
+    fixed = (size(reduce(stDI86SigmaIdeal(Pi, 1), Pi)) == 0) and (size(reduce(stDI86SigmaIdeal(Pi, -1), Pi)) == 0);
+    A = 0, 0; rat = 0;
+    if (vs == 1) {
+      c1 = leadcoef(reduce(u1, Pi)); c2 = leadcoef(reduce(u2, Pi));
+      rat = stIsMuA(c1, c2);
+      if (rat) { A = stMuExp(c1); }
+    }
+    if (!(rat and fixed)) { exact = 0; }
+    pts[i] = list(P[i], vs, fixed, A, rat);
+  }
+  if (total != vI) { exact = 0; }
+  int count = 0;
+  if (exact) { count = size(P); }
+  else { count = stOrbitCount(P); }
+  option(set, opt);
+  return(list(count, exact, vI, pts));
+}
+
+static proc stMuExp(number c)
+"exponent vector of a Laurent monomial c = mu1^a mu2^b (c != 0)"
+{
+  poly n = numerator(c); poly dd = denominator(c);
+  setring stL; poly nn = imap(stB, n); poly ddd = imap(stB, dd);
+  intvec e = leadexp(nn) - leadexp(ddd);
+  setring stB;
+  return(intvec(e[1], e[2]));
+}
+
+static proc stIsMuA(number c1, number c2)
+"1 iff c1 = mu^(a,b), c2 = mu^(b,a-b) (i.e. (c1,c2) = mu^A, A in Z[P])"
+{
+  poly n = numerator(c1); poly dd = denominator(c1);
+  setring stL; poly nn = imap(stB, n); poly ddd = imap(stB, dd);
+  if (nn != leadmonom(nn) or ddd != leadmonom(ddd)) { setring stB; return(0); }
+  setring stB;
+  intvec e = stMuExp(c1); int a = e[1]; int b = e[2];
+  number want = 1;
+  if (b >= 0) { want = want*par(1)^b; } else { want = want/par(1)^(-b); }
+  if (a-b >= 0) { want = want*par(2)^(a-b); } else { want = want/par(2)^(b-a); }
+  return(c2 == want);
+}
+
+proc stDI86SigmaIdeal(ideal I, int n)
+"USAGE:   stDI86SigmaIdeal(I,n) in stB
+RETURN:  sigma^n(I) (generators mapped, plus u1u2s-1)"
+{
+  ideal J = stUnit; int i;
+  for (i = 1; i <= ncols(I); i++) { if (I[i] != 0 and I[i] != stUnit) { J = J, stDI86Sigma(I[i], n); } }
+  return(J);
+}
+
+static proc stOrbitCount(list P)
+"number of alpha-orbits among the maximal ideals P (orbits closed within P)"
+{
+  int n = size(P); intvec seen = 0:n; int i, j, k, orbits; ideal Q; list S;
+  for (i = 1; i <= n; i++) { S[i] = std(P[i]); }
+  for (i = 1; i <= n; i++) {
+    if (seen[i]) { i++; continue; }
+    orbits++; seen[i] = 1; Q = S[i];
+    for (k = 1; k <= n; k++) {
+      Q = std(stDI86SigmaIdeal(Q, 1));
+      for (j = 1; j <= n; j++) {
+        if (!seen[j]) { if (size(reduce(Q, S[j])) == 0 and size(reduce(S[j], Q)) == 0) { seen[j] = 1; } }
+      }
+    }
+  }
+  return(orbits);
+}
+
+proc stDI86RationalTypes(int p, int d, string which, int bm)
+"USAGE:   stDI86RationalTypes(p,d,which,bm) after stDI86Init
+RETURN:  list of the exponents m, |m_i| <= bm, of the monomials mu^m in the
+         kernel V' of f(zeta) on k0 for the lane RC13-G datum. Each gives a
+         rational point mu^A (A e1 = m) of V(I_x) and a simple quotient S_c of
+         K/xR, pairwise distinct with multiplicity one (lane RC13-G s.3), so
+         the number of maximal submodules of K/xR is at least the length of
+         the list; rational types are at most d(d-1) in all."
+{
+  intvec f = stFirstIrreducible(p, d);
+  list a = stDI86Zeta(stDI86WindowBasis(d, which), f);
+  return(stDI86XFF(a, f, (d*(d-1)) div 2, bm)[2]);
+}
+
+static proc stPowF(number x, int e)
+{
+  if (e >= 0) { return(x^e); }
+  return(1/(x^(-e)));
+}
+
+proc stDI86MonomialScan(int p, int d, string which, int B, int npts, int k)
+"USAGE:   stDI86MonomialScan(p,d,which,B,npts,k) after stDI86Init
+RETURN:  list(cand, inV): exponents m, |m_i| <= B, of the monomials mu^m that
+         may lie in V' = ker f(zeta) on k0 (lane RC13-G datum), and the
+         exponents of the monomials in the window V (exact).
+NOTE:    mu^m.f(zeta) = sum_k f_k H_k(0), H_0(s) = mu^m at P(s), H_k(s) =
+         sum_i H_(k-1)(s+i) beta_i(P(s)), with P(s) = pt^(P^-s) for npts random
+         points pt of F_(p^k)^2 and beta(P(s)) the Moore solution there. A
+         nonzero value proves mu^m outside V' (exact); m in inV is in V'
+         (exact); other candidates are only probable."
+{
+  intvec f = stFirstIrreducible(p, d);
+  list v = stDI86WindowBasis(d, which);
+  int i, j, s, kk, a1, a2, t, n; int W = d*(d-1); intvec c;
+  ideal vv; for (j = 1; j <= d; j++) { vv[j] = v[j]; }
+  ring stA2 = p,(m1,m2),dp;
+  ideal vv = imap(stB, vv);
+  // exact: monomials in V
+  list inV; poly w;
+  for (n = 1; n < p^d; n++) {
+    t = n; w = 0; for (j = 1; j <= d; j++) { c[j] = t mod p; w = w + c[j]*vv[j]; t = t div p; }
+    if (size(w) == 1) { inV[size(inV)+1] = leadexp(w); }
+  }
+  intvec fk = stFirstIrreducible(p, k);
+  ring stFq = (p,a),(dummy),dp;
+  poly mp = 0; for (j = 1; j <= k+1; j++) { mp = mp + fk[j]*dummy^(j-1); }
+  execute("minpoly = " + string(subst(mp, dummy, par(1))) + ";");
+  int nm = (2*B+1)^2; intvec alive = 1:nm;
+  list P1, P2, beta, H, H2; number x1, x2, r; matrix Mo[d][d]; matrix Zo[d][1]; intmat Q; list LU, SL;
+  for (t = 1; t <= npts; t++) {
+    x1 = 0; while (x1 == 0) { for (j = 0; j < k; j++) { x1 = x1 + random(0, p-1)*par(1)^j; } }
+    x2 = 0; while (x2 == 0) { for (j = 0; j < k; j++) { x2 = x2 + random(0, p-1)*par(1)^j; } }
+    for (s = 0; s <= W; s++) {
+      Q = stPPow(-s);
+      P1[s+1] = stPowF(x1, Q[1,1])*stPowF(x2, Q[2,1]);
+      P2[s+1] = stPowF(x1, Q[1,2])*stPowF(x2, Q[2,2]);
+    }
+    // window basis at all points
+    list VV;
+    for (s = 0; s <= W; s++) {
+      map ev = stA2, poly(P1[s+1]), poly(P2[s+1]);
+      VV[s+1] = ev(vv); kill ev;
+    }
+    for (s = 0; s <= W - (d-1); s++) {
+      for (j = 1; j <= d; j++) { for (i = 1; i <= d; i++) { Mo[j,i] = VV[s+i][j]; } }
+      for (j = 1; j < d; j++) { Zo[j,1] = VV[s+1][j+1]; }
+      r = 0; for (j = 1; j <= d; j++) { r = r - f[j]*leadcoef(VV[s+1][j]); } Zo[d,1] = r;
+      LU = ludecomp(Mo); SL = lusolve(LU[1], LU[2], LU[3], Zo);
+      if (SL[1] == 0) { ERROR("stDI86MonomialScan: singular Moore matrix at a random point; retry"); }
+      beta[s+1] = SL[2];
+    }
+    kill VV;
+    n = 0;
+    for (a1 = -B; a1 <= B; a1++) { for (a2 = -B; a2 <= B; a2++) {
+      n++;
+      if (alive[n]) {
+        H = list(); for (s = 0; s <= W; s++) { H[s+1] = stPowF(P1[s+1], a1)*stPowF(P2[s+1], a2); }
+        r = f[1]*H[1];
+        for (kk = 1; kk <= d; kk++) {
+          H2 = list();
+          for (s = 0; s <= W - kk*(d-1); s++) {
+            H2[s+1] = number(0);
+            for (i = 1; i <= d; i++) { H2[s+1] = H2[s+1] + H[s+i]*leadcoef(beta[s+1][i,1]); }
+          }
+          H = H2; r = r + f[kk+1]*H[1];
+        }
+        if (r != 0) { alive[n] = 0; }
+      }
+    } }
+  }
+  list cand; n = 0;
+  for (a1 = -B; a1 <= B; a1++) { for (a2 = -B; a2 <= B; a2++) { n++; if (alive[n]) { cand[size(cand)+1] = intvec(a1, a2); } } }
+  setring stB;
+  return(list(cand, inV));
+}
+
+static proc stMuDeg(poly x)
+{
+  int i, m, e; poly n;
+  for (i = 1; i <= size(x); i++) {
+    n = numerator(leadcoef(x[i]));
+    setring stL; poly nl = imap(stB, n); e = deg(nl); kill nl; setring stB;
+    if (e > m) { m = e; }
+  }
+  return(m);
+}
+
+proc stDI86TypeCount(int p, int d, string which, int c, list #)
+"USAGE:   stDI86TypeCount(p,d,which,c[,lo,hi]) after stDI86Init
+RETURN:  list(count, exact, vdim, points, info) for the lane RC13-G datum
+         n = 1, g = u1-1, window 'gen' or 'adv', f = stFirstIrreducible(p,d),
+         x' = sigma^c(g f(zeta)); count = number of maximal submodules of
+         K/xR (exact = 1) or a lower bound (exact = 0). Prints timings."
+{
+  int lo = -1; int hi = 1; if (size(#) > 1) { lo = #[1]; hi = #[2]; }
+  int t0 = rtimer; intvec f = stFirstIrreducible(p, d);
+  list v = stDI86WindowBasis(d, which);
+  list a = stDI86Zeta(v, f); int t1 = rtimer;
+  int t2 = rtimer;
+  poly x = stDI86XFF(a, f, c); int t3 = rtimer;
+  dbprint(1, "  window+zeta " + string(t1-t0) + " s, x = sigma^c(g f(zeta)) " + string(t3-t2) + " s, u-terms " + string(size(x)) + ", u-degree " + string(deg(x)) + ", max mu-degree " + string(stMuDeg(x)));
+  list Cl = stDI86Closure(x, lo, hi); int t4 = rtimer;
+  dbprint(1, "  closure range [" + string(Cl[2]) + "," + string(Cl[3]) + "] " + string(t4-t3) + " s, vdim " + string(vdim(Cl[1])));
+  list T = stDI86Top(Cl[1]); int t5 = rtimer;
+  dbprint(1, "  top " + string(t5-t4) + " s");
+  T[5] = list(f, Cl[2], Cl[3]);
+  return(T);
+}
+
+proc stDI86Kernel(list beta, int bm, int bu)
+"USAGE:   stDI86Kernel(beta,bm,bu) in stB; beta = list of beta_0..beta_r in C
+RETURN:  list(dim, basis, width): the F_p-subspace of the ansatz span
+         {mu^a u^e : |a_i| <= bm, |e_i| <= bu} killed by h -> sum_i
+         sigma^-i(h) beta_i (the right action of sum_i w^i beta_i on C in K).
+         width = highest minus lowest index with beta_i != 0. Lemma 4 of lane
+         RC2-A gives dim K[b] <= width on all of K = T, so dim = width proves
+         that the computed basis spans K[b]; dim > width signals an error."
+{
+  int r = size(beta); int i, j, k, l; int lo = -1;
+  for (i = 1; i <= r; i++) { if (beta[i] != 0) { if (lo < 0) { lo = i; } } }
+  int hiI = 0; for (i = 1; i <= r; i++) { if (beta[i] != 0) { hiI = i; } }
+  int width = hiI - lo;
+  // common denominator: beta_i = B_i / den
+  number den = 1; number dt;
+  for (i = 1; i <= r; i++) { for (j = 1; j <= size(beta[i]); j++) {
+    dt = denominator(leadcoef(beta[i][j])); if (dt != 1) { den = den*dt; } } }
+  ideal Bc; for (i = 1; i <= r; i++) { Bc[i] = beta[i]*den; }
+  setring stL;
+  ideal Mon; ideal Bl = imap(stB, Bc);
+  // ansatz monomials (Laurent, canonical form)
+  int a1, a2, e1, e2; poly mm;
+  for (a1 = -bm; a1 <= bm; a1++) { for (a2 = -bm; a2 <= bm; a2++) {
+    for (e1 = -bu; e1 <= bu; e1++) { for (e2 = -bu; e2 <= bu; e2++) {
+      mm = 1;
+      if (a1 >= 0) { mm = mm*m1^a1; } else { mm = mm*m2^(-a1)*mb^(-a1); }
+      if (a2 >= 0) { mm = mm*m2^a2; } else { mm = mm*m1^(-a2)*mb^(-a2); }
+      if (e1 >= 0) { mm = mm*u1^e1; } else { mm = mm*u2^(-e1)*s^(-e1); }
+      if (e2 >= 0) { mm = mm*u2^e2; } else { mm = mm*u1^(-e2)*s^(-e2); }
+      Mon[size(Mon)+1] = reduce(mm, stL0);
+    } }
+  } }
+  int nM = ncols(Mon);
+  matrix ImgM[1][nM];
+  for (i = 1; i <= r; i++) {
+    if (Bl[i] == 0) { i++; continue; }
+    map phi = basering, stLaurentImages(-(i-1));
+    ImgM = ImgM + matrix(phi(Mon))*Bl[i];
+    kill phi;
+  }
+  ideal Img = reduce(ideal(ImgM), stL0);
+  // F_p-linear algebra on the coefficient vectors
+  ideal mons;
+  for (k = 1; k <= nM; k++) { for (l = 1; l <= size(Img[k]); l++) { mons[size(mons)+1] = leadmonom(Img[k][l]); } }
+  mons = simplify(mons, 4+2);
+  matrix CM = coeffs(Img, mons, m1*m2*mb*u1*u2*s);
+  ring stR0 = char(stL),(dummy),dp;
+  matrix CM = imap(stL, CM);
+  module K = syz(module(CM));
+  setring stL;
+  module K = imap(stR0, K);
+  ideal basisL;
+  for (k = 1; k <= ncols(K); k++) {
+    mm = 0; for (l = 1; l <= nM; l++) { mm = mm + K[l,k]*Mon[l]; }
+    if (mm != 0) { basisL[size(basisL)+1] = mm; }
+  }
+  setring stB;
+  map psi = stL, par(1), par(2), 1/(par(1)*par(2)), u1, u2, s;
+  ideal basis = psi(basisL);
+  if (size(basis) > width) { ERROR("stDI86Kernel: kernel larger than the width bound"); }
+  return(list(size(basis), basis, width));
+}
+
+proc stTorusWitness(intmat P, intmat Pinv, int q)
+"USAGE:   stTorusWitness(P,Pinv,q); P in GL_n(Z) with inverse Pinv, q a power
+         of p = char(basering); basering F_p[u_1..u_n,s], s = (u_1...u_n)^-1 last
+RETURN:  list(G, proper, stable): G a standard basis of I = (u_i^(q-1) - 1,
+         u_1...u_n s - 1), the ideal of the F_q-points of the torus;
+         proper = 1 iff 1 is not in I; stable = 1 iff alpha(I) and
+         alpha^-1(I) lie in I, alpha(u^m) = u^(Pm). proper and stable make
+         I[w^+-1] a nonzero proper two-sided ideal, so F_p[u^+-1][w^+-1;alpha]
+         is NOT simple (lane L4 s.1.3)."
+{
+  int n = nrows(P); int i, j, k, mn; poly mo;
+  poly U = var(n+1); for (i = 1; i <= n; i++) { U = U*var(i); } U = U - 1;
+  ideal I = U; for (i = 1; i <= n; i++) { I = I, var(i)^(q-1) - 1; }
+  ideal G = std(I);
+  int proper = (reduce(1, G) != 0);
+  int stable = 1; ideal im; intmat Q[n][n]; intvec col;
+  for (k = 1; k <= 2; k++) {
+    if (k == 1) { Q = P; } else { Q = Pinv; }
+    im = maxideal(1);
+    for (j = 1; j <= n+1; j++) {
+      col = 0:n;
+      if (j <= n) { for (i = 1; i <= n; i++) { col[i] = Q[i,j]; } }
+      else { for (i = 1; i <= n; i++) { for (mn = 1; mn <= n; mn++) { col[i] = col[i] - Q[i,mn]; } } }
+      mn = 0; for (i = 1; i <= n; i++) { if (-col[i] > mn) { mn = -col[i]; } }
+      // u^col = prod u_i^(col_i+mn) * s^mn
+      mo = var(n+1)^mn; for (i = 1; i <= n; i++) { mo = mo*var(i)^(col[i]+mn); }
+      im[j] = mo;
+    }
+    map phi = basering, im;
+    if (size(reduce(phi(G), G)) != 0) { stable = 0; }
+    kill phi;
+  }
+  return(list(G, proper, stable));
+}

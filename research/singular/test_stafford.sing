@@ -1,0 +1,95 @@
+// Checks of stafford.lib against recorded results. Run from the repository root:
+//   Singular -q research/singular/test_stafford.sing
+// Every check recomputes its number and compares it with the recorded value.
+LIB "stafford.lib";
+option(noredefine);
+int stFails = 0;
+proc check(string name, def got, def want)
+{
+  if (string(got) == string(want)) { "PASS  " + name + ": " + string(got); return(0); }
+  "FAIL  " + name + ": got " + string(got) + ", recorded " + string(want); return(1);
+}
+int tstart = rtimer;
+
+// 1. Simplicity sanity check (AGENTS.md test-ring paragraph, lane L4 s.1.3):
+// F_2[u1^+-1,u2^+-1][w^+-1;alpha], alpha(u^m) = u^(Pm), has the alpha-stable
+// proper ideal of the F_q-points of the torus, so it is NOT simple.
+ring Rt = 2,(u1,u2,s),dp;
+intmat P[2][2] = 2,1,1,1; intmat Pinv[2][2] = 1,-1,-1,2;
+list W = stTorusWitness(P, Pinv, 2);
+stFails = stFails + check("monomial skew Laurent ring over F_2[u^+-1] flagged NOT simple (q=2)", W[2]*W[3], 1);
+W = stTorusWitness(P, Pinv, 4);
+stFails = stFails + check("monomial skew Laurent ring over F_2[u^+-1] flagged NOT simple (q=4)", W[2]*W[3], 1);
+
+// 2. Skew Euclid in K[u^+-1;sigma], K = F_2(t_i): division identities and gcld
+def Rs = stShiftLaurentRing(2, 12, 4); setring Rs;
+poly a = stSkMul(u + stT(0), u^2 + stT(1)*u + stT(2)^2, Dsig);
+poly b = stSkMul(u + stT(0), u + stT(-1), Dsig);
+list qr = stRightPseudoDiv(a, b, Dsig);
+stFails = stFails + check("right pseudo-division a*c = b*q + r", stSkMul(a, qr[3], Dsig) - stSkMul(b, qr[1], Dsig) - qr[2], 0);
+list ql = stLeftPseudoDiv(a, b, Dsig);
+stFails = stFails + check("left pseudo-division c*a = q*b + r", ql[3]*a - stSkMul(ql[1], b, Dsig) - ql[2], 0);
+poly h = stGcld(ideal(a, b), Dsig);
+stFails = stFails + check("gcld(a,b) generates (u+t_0)R", stInRightIdeal(h, u + stT(0), Dsig) * stInRightIdeal(u + stT(0), h, Dsig), 1);
+poly a2 = stSkMul(u^2 + stT(1)*u + 1, u + stT(0), Dsig);
+poly b2 = stSkMul(u + stT(2), u + stT(0), Dsig);
+poly h2 = stGcrd(ideal(a2, b2), Dsig);
+stFails = stFails + check("gcrd(a,b) generates R(u+t_0)", stInLeftIdeal(h2, u + stT(0), Dsig) * stInLeftIdeal(u + stT(0), h2, Dsig), 1);
+stFails = stFails + check("u - 1 not in (u + t_0)R", stInRightIdeal(u - 1, u + stT(0), Dsig), 0);
+
+// 3. Fable 2 table (lane RC13-I s.2 claims (d),(e)): ring (ii), p = 2, N = R/(u-1)R,
+// window basis 1, t_0 + s_4, t_0^2, ..., t_0^(d-1); recorded: one bad candidate
+// of 2^d for each of the three g and d = 2,3,4, and ge = 0 for 5 of the 9 pairs.
+kill Rs; def R2 = stDoubleShiftRing(2, 14, 14, 3); setring R2;
+poly t0 = stT(0); poly t1 = stT(1); poly s4 = stS(4); poly s5 = stS(5);
+list G = stSkMul(v + s4, t0*v + t1, Dtau),
+         stSkMul(stSkMul(v + s4, v + s5, Dtau), t0, Dtau) + 1,
+         stSkMul(v + s4, v + s5, Dtau) + stSkMul(v + s4, t0^2, Dtau);
+int d, k, j; int nzero = 0; string tabl = ""; list B, Wn, C;
+for (d = 2; d <= 4; d++) {
+  B = list(poly(1)); for (j = 1; j < d; j++) { B[j+1] = t0^j; } B[2] = B[2] + s4;
+  Wn = stShiftWindow(B, stFirstIrreducible(2, d), Dsig);
+  for (k = 1; k <= 3; k++) {
+    if (stN2Act(G[k], Wn[3]) == 0) { nzero++; }
+    C = stN2WindowCount(G[k], B);
+    tabl = tabl + string(C[1]) + "/" + string(C[2]) + " ";
+  }
+}
+stFails = stFails + check("Fable 2 bad candidates (d=2,3,4 x 3 g)", tabl, "1/4 1/4 1/4 1/8 1/8 1/8 1/16 1/16 1/16 ");
+stFails = stFails + check("Fable 2 pairs (d,g) with ge = 0", nzero, 5);
+
+list S;
+// 4. DI-86 type count at d = 2 (lane RC13-G s.3 table): K/xR with x = (u1-1)f(zeta)
+stDI86Init(2, "DI86");
+list T = stDI86TypeCount(2, 2, "gen", 0, 0, 1);
+stFails = stFails + check("DI-86 d=2 generic window: maximal submodules (exact)", string(T[1]) + "," + string(T[2]), "1,1");
+T = stDI86TypeCount(2, 2, "adv", 0, 0, 1);
+stFails = stFails + check("DI-86 d=2 adversarial window: maximal submodules (exact)", string(T[1]) + "," + string(T[2]), "2,1");
+stFails = stFails + check("DI-86 d=2 adversarial window: points mu^A, A = 0 and A = I", string(T[4][1][4]) + ";" + string(T[4][2][4]), "0,0;1,0");
+
+// the same rational types from the monomials in ker f(zeta) (no Groebner basis)
+stFails = stFails + check("DI-86 d=2 monomials in ker f(zeta), generic / adversarial",
+  string(size(stDI86RationalTypes(2, 2, "gen", 4))) + "/" + string(size(stDI86RationalTypes(2, 2, "adv", 4))), "1/2");
+
+S = stDI86MonomialScan(2, 2, "adv", 8, 2, 24);
+stFails = stFails + check("DI-86 d=2 adversarial: monomials in ker f(zeta) by point evaluation, all in V",
+  string(size(S[1])) + "/" + string(size(S[2])), "2/2");
+
+// 5. Kernel bound dim_Fp K[b] <= width of b in the DI-86 domain (lane RC2-A Lemma 4)
+// b = w(u1-1) - (u1 u2^-1 - 1) acts by h -> sigma^-1(h)(u1-1) - h(u1^2 s - 1); K[b] = F_p (u1-1)
+list Kb = stDI86Kernel(list(-(u1^2*s-1), u1-1), 1, 2);
+stFails = stFails + check("DI-86 kernel of w(u1-1)-(u1u2^-1-1): dim, width", string(Kb[1]) + "," + string(Kb[3]), "1,1");
+stFails = stFails + check("DI-86 kernel of w(u1-1)-(u1u2^-1-1) is F_p(u1-1)", reduce(Kb[2][1] - (u1-1), std(stUnit)), 0);
+// f(zeta) at d = 2 on k0: kernel V' = V (dimension = width 2, lane RC13-G s.3)
+intvec f2 = stFirstIrreducible(2, 2);
+list fz = stDI86FZeta(stDI86Zeta(stDI86WindowBasis(2, "gen"), f2), f2);
+list phi; for (j = 1; j <= size(fz); j++) { phi[j] = poly(stDI86AlphaNum(fz[j], -(j-1))); }
+list Kf = stDI86Kernel(phi, 3, 0);
+stFails = stFails + check("DI-86 kernel of f(zeta), d=2, mu-box 3: dim, width", string(Kf[1]) + "," + string(Kf[3]), "2,2");
+// a width-2 operator with coefficients in C: the bound holds
+list Kr = stDI86Kernel(list(poly(par(1)), u1, poly(1)), 1, 1);
+stFails = stFails + check("DI-86 kernel of w^2 + w u1 + mu1 within the bound", Kr[1] <= Kr[3], 1);
+
+"total " + string(rtimer - tstart) + " s, failures " + string(stFails);
+if (stFails > 0) { ERROR("test_stafford: failures"); }
+quit;

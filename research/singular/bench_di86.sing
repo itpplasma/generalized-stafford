@@ -1,0 +1,30 @@
+// Benchmark: DI-86 type count (lane RC13-G s.3) at degree D with window W.
+// From research/singular:
+//   D=3 W=gen C=3 timeout 1200 Singular -q bench_di86.sing
+// Stage 1 scans the monomials in ker f(zeta) (rational types, exact when all
+// candidates lie in V); stage 2 is the exact closure and top count (ONLYRAT=1 skips it).
+// C is the centring shift c of x' = sigma^c(g f(zeta)) (default D(D-1)/2).
+LIB "stafford.lib";
+int d = 3; string w = "gen";
+if (system("getenv", "D") != "") { execute("d = " + system("getenv", "D") + ";"); }
+if (system("getenv", "W") != "") { w = system("getenv", "W"); }
+int c = (d*(d-1)) div 2;
+if (system("getenv", "C") != "") { execute("c = " + system("getenv", "C") + ";"); }
+"DI-86 type count, p = 2, d = " + string(d) + ", window " + w + ", c = " + string(c);
+stDI86Init(2, "DI86");
+printlevel = 2;
+int tt = rtimer;
+int B = 20; if (system("getenv", "B") != "") { execute("B = " + system("getenv", "B") + ";"); }
+list Sc = stDI86MonomialScan(2, d, w, B, 3, 24);
+"monomials mu^m in V' = ker f(zeta), |m_i| <= " + string(B) + ": " + string(size(Sc[1])) + " candidates, " + string(size(Sc[2])) + " in V (" + string(rtimer - tt) + " s)";
+for (int i0 = 1; i0 <= size(Sc[1]); i0++) { "  m = (" + string(Sc[1][i0]) + ")"; }
+if (system("getenv", "ONLYRAT") != "") { quit; }
+tt = rtimer;
+list T = stDI86TypeCount(2, d, w, c, 0, 1);
+"maximal submodules " + string(T[1]) + ", exact " + string(T[2]) + ", vdim C/I_x " + string(T[3]);
+int i;
+for (i = 1; i <= size(T[4]); i++) {
+  "  point " + string(i) + ": vdim " + string(T[4][i][2]) + ", alpha-fixed " + string(T[4][i][3]) + ", mu^A " + string(T[4][i][5]) + ", A = (" + string(T[4][i][4]) + ")";
+}
+"total " + string(rtimer - tt) + " s";
+quit;
