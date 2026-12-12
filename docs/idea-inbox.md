@@ -492,3 +492,37 @@ the strict inequality, allowing some of (zR) to be lost.
 **Cheapest test.** Try (h=c u) with (hR) mapping onto a simple
 submodule of (M/zR). Here the left length must vanish. If that case
 stalls, try a length-two image, where a loss of one is allowed.
+
+## Blind2 A1
+
+**Claim (rank 1).** One relation suffices if its solution space in N maps onto a particular semisimple quotient.
+
+**Mechanism.** Choose a in J with θ(a) ≠ 0. Put L = N/θ(a)R and T = L/rad L, where rad denotes the intersection of maximal submodules. Every n with na = 0 keeps θ(a) in the image. Suppose these n map onto T. For each simple type S in T put Δ = End_R(S) and H = {s in S | sJ = 0}. Evaluation identifies H with Hom_R(R/J,S), of dimension at most one over Δ. Faithfulness and the density theorem give infinite dimension of S over Δ since R is not Artinian.
+
+On the subspace of f in Hom_R(T,S) for which fθ extends to R, the extending value at 1 modulo H depends linearly on f. Here θ is projected to T. These values span a finite dimensional space in S/H. Choose the S-coordinates of a point of T independent over Δ modulo that space and H, for every type simultaneously. Lift the point to n with na = 0. No nonzero f can kill the perturbed image since then fθ extends with value −f(n). Surjectivity onto T implies surjectivity onto L by finite length.
+
+**First unproved implication.** Does some a give the required surjectivity of the solution space?
+
+**Cheapest test.** For simple T test the additive equality
+{r in R | ra in I} + ker(R → T) = R.
+The solution space need not be an R-submodule.
+
+## Blind2 A2
+
+**Claim (rank 2).** A cyclic presentation of N gives a sufficient condition in terms of the square of a relation between two quotient maps.
+
+**Mechanism.** Choose v with vJ = N, initially 1 + I. Put K = {j in J | vj = 0}, U = θ(K). Then U ≠ 0 since otherwise θ factors through vJ and extends. Define F:N → N/U by F(vj) = θ(j) + U and let π be the quotient map. For n = v the image contains U and modulo U equals im(F + π). In particular F(U) = N/U suffices. More generally put U₀ = 0 and Uᵢ₊₁ = θ({j in J | vj in Uᵢ}). Every Uᵢ lies in the same perturbed image by induction. At stabilization the relation induces an endomorphism of N/Uᵢ.
+
+**First unproved implication.** Can v be chosen so the stabilized endomorphism has no simple quotient on which it acts by −1? This would make its sum with the identity onto by finite length.
+
+**Cheapest test.** When N/U is simple the only failure is F = −π. Compute the change under v ↦ vu for units u satisfying uJ = J. Check first whether these units move v at all.
+
+## Blind2 A3
+
+**Claim (rank 3, counterexample search).** Two commuting shifts give a finite-centre model in which failure requires a persistent common divisor under coefficient shifts.
+
+**Mechanism.** Take k = F_p(t_{i,j} | (i,j) in Z²) with σ and τ shifting the respective indices. Form R with commuting invertible X,Y and Xc = σ(c)X, Yc = τ(c)Y for c in k. Minimal support and commutation with k give simplicity, and the common fixed field is F_p. Iterated skew Laurent extension gives right Noetherianity. For I = (X−1)R the module N identifies over B = k[Y,Y⁻¹;τ] with B. Each nonzero submodule has finite codimension over k by Laurent division, and (Y−1)^m B gives an infinite descending chain of submodules. The ring is a domain and each vector is torsion by dependence of its X-translates in a finite dimensional k-space.
+
+**First unproved implication.** Find a maximal right ideal J and nonsplit map such that every perturbation has all generator images and their X-translates in a proper principal right ideal of B. Transport J by left multiplication by a unit moving J outside I in the sense I + uJ = R. Precomposition preserves the perturbation family because n ↦ nu is bijective.
+
+**Cheapest test.** Before transport take J = (X−1)R + h(Y)R with h over F_p. The generator images b,c satisfy bh = c(X−1). Reduce c modulo Bh by perturbation. For h = Y−1 the remainder is zero or a unit, and zero forces b = 0. Try an irreducible quadratic next. Test simplicity first, then whether a nonconstant remainder survives all coefficient shifts in a common proper right ideal.
