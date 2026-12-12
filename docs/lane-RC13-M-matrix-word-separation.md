@@ -175,15 +175,89 @@ The \(j=3\) condition \(mK_3+u_3 K_2=M\) therefore simplifies to
   \(0=m(xt-1)a=mxta-ma=mxta-m\), giving \(m=mxta\in mxtR\) and hence
   \(M=mxtR\). \(\square\)
 
-## 3. Conclusion
+## 3. Moving right ideal \(H\subseteq J\) and Fitting-component collapse
 
-Both variants of the three-letter matrix-size separation route are refuted:
+Suppose the one-vertex model is modified by allowing \(y\notin\mathbb{I}(I)\)
+and replacing \(yI\subseteq I\) by the containment
+\[
+ H=\sum_{j\ge0}y^j I\ \subseteq\ J=I+xt B,\qquad
+ C=\bigcap_{j\ge0}\operatorname{ann}_R(my^j),\qquad
+ B=\{b\in R:ztb\in C\}. \tag{4}
+\]
+Because \(yH\subseteq H\), left multiplication by \(y\) induces an
+\(R\)-module endomorphism \(\overline{\phi}_y\) of \(M/mH\cong R/H\).
+Define \(H_0=H\) and \(H_{k+1}=\{r\in R:yr\in H_k\}\). By right
+Noetherianity of \(R\), this ascending chain stabilizes at some
+\(\widetilde{H}=H_k\), which satisfies \(y\widetilde{H}\subseteq\widetilde{H}\)
+and \(\{r\in R:yr\in\widetilde{H}\}=\widetilde{H}\).
+
+**Proposition 3 (Collapse under \(H\subseteq J\)).** Assume (4).
+
+1. Every extra term \(my^j I\) (\(j\ge1\)) lies in
+   \(m(x+(-1)^{n-1}y^{n-1}z)tR\) for all \(n\ge1\), and in \(mxtR\).
+   In particular \(H=R\) gives \(M=mxtR\).
+2. If \(C=0\) and \(zt\) has zero right annihilator in \(R\), then \(J=I\),
+   hence \(H=I\) and \(y\in\mathbb{I}(I)\), returning to Proposition 2(3).
+3. If \(\widetilde{H}=R\) (equivalently \(y^k\in H\) for some \(k\ge1\)),
+   then for every \(n>k\) we have
+   \(m(x+(-1)^{n-1}y^{n-1}z)tR\subseteq mxtR\), so no size \(n>k\) can
+   generate \(M\) unless \(M=mxtR\).
+4. If the deglex constant-reduction condition \(mK_3+u_j K_{j-1}=M\)
+   (\(j=1,2,3\)) holds for **any** permutation \((u_1,u_2,u_3)\) of
+   \((m(xt-1),my,mzt)\), then:
+   - whenever \(my\) precedes \(m(xt-1)\), \(M=mxtR+m\widetilde{H}\);
+   - whenever \(m(xt-1)\) precedes \(my\), \(M=myxtR+m\widetilde{H}\), and if
+     \(M/m\widetilde{H}\) has finite length (in particular at \(\delta=1\)
+     when \(H\supsetneq I\)), then \(M=mxtR+m\widetilde{H}\) as well.
+   In particular, whenever \(\widetilde{H}=H\) and either \(my\) precedes
+   \(m(xt-1)\) or \(M/mH\) has finite length, this forces
+   \(M=mxtR+mH=mxtR\).
+
+**Proof.** For (1), any \(h\in H\subseteq J\) writes as \(h=a+xtb\) with
+\(a\in I\) and \(ztb\in C\). Since \(my^{n-1}ztb=0\) for all \(n\ge1\),
+\(mh=mxtb=m(x+(-1)^{n-1}y^{n-1}z)tb\). For (2), \(C=0\) and
+\(\operatorname{ann}_R(zt)=0\) give \(B=0\) and \(J=I\). For (3),
+\(y^k\in H\) implies \(y^{n-1}zt\in H\) for all \(n>k\), so
+\(my^{n-1}ztR\subseteq mH\subseteq mxtR\), giving
+\(m(x+(-1)^{n-1}y^{n-1}z)tR\subseteq mxtR\).
+
+For (4), the stabilization \(\{r\in R:yr\in\widetilde{H}\}=\widetilde{H}\)
+makes the induced endomorphism \(\overline{\phi}_y\) on \(M/m\widetilde{H}\)
+injective. Hence \(a\in\operatorname{ann}_R(my)\) implies
+\(mya=0\in m\widetilde{H}\), so \(ma\in m\widetilde{H}\). In particular
+\(mK_3\subseteq m\widetilde{H}\). Now split the six permutations according to
+the relative order of \(my\) and \(m(xt-1)\):
+
+- If \(my\) precedes \(m(xt-1)\), let \(u_j=m(xt-1)\). Then
+  \(K_{j-1}\subseteq\operatorname{ann}_R(my)\), so every \(a\in K_{j-1}\) has
+  \(ma\in m\widetilde{H}\) and hence
+  \(m(xt-1)a=mxta-ma\equiv mxta\pmod{m\widetilde{H}}\). Thus
+  \(M=mK_3+u_j K_{j-1}\subseteq mxtR+m\widetilde{H}\).
+- If \(m(xt-1)\) precedes \(my\), let \(u_j=my\). For every
+  \(a\in K_{j-1}\subseteq\operatorname{ann}_R(m(xt-1))\), we have
+  \(ma=mxta\), so
+  \(mya=\overline{\phi}_y(ma+m\widetilde{H})=myxta+m\widetilde{H}\) in
+  \(M/m\widetilde{H}\). Thus \(M=mK_3+myK_{j-1}\) gives
+  \(M=myxtR+m\widetilde{H}\). Moreover, if \(M/m\widetilde{H}\) has finite
+  length, then the injective endomorphism \(\overline{\phi}_y\) of
+  \(M/m\widetilde{H}\) is an automorphism; since
+  \(\overline{\phi}_y(\overline{mK_{j-1}})=M/m\widetilde{H}\), we obtain
+  \(\overline{mK_{j-1}}=M/m\widetilde{H}\), and \(ma=mxta\) on \(K_{j-1}\)
+  yields \(M=mxtR+m\widetilde{H}\). \(\square\)
+
+## 4. Conclusion
+
+Both original variants of the three-letter matrix-size separation route are
+refuted, and the moving-ideal repair \(H\subseteq J\) is tightly constrained:
 
 - The two-vertex model \(V'\) is never right Noetherian over \(R\) for regular
   (or domain-nonzero) \(y,z,t\), even when the scalar family succeeds at every
   size \(n\).
-- In the one-vertex model \(V\), either \(y\notin\mathbb{I}(I)\) (so
-  \(myI\ne0\) and \(V_n=0\) gives only generation modulo a nonzero submodule
-  of \(M\)), or \(y\in\mathbb{I}(I)\) (so the deglex constant-reduction
-  hypotheses in every letter ordering already presuppose \(M=mxtR\) or
-  \(M=mztR\)).
+- In the one-vertex model \(V\), \(y\in\mathbb{I}(I)\) forces \(mK_3=0\)
+  and makes deglex constant reduction in all six letter orderings presuppose
+  \(M=mxtR\) or \(M=mztR\).
+- Under the moving-ideal condition \(H\subseteq J\), any non-trivial instance
+  must have \(C\ne0\) and \(I\subsetneq H\subsetneq\widetilde{H}\subsetneq R\)
+  (non-injective, non-nilpotent \(\overline{\phi}_y\) on \(M/mH\)) when
+  \(M/m\widetilde{H}\) has finite length (e.g. \(\delta=1\)), or else
+  \(mxtR\) (or \(myxtR\)) already covers \(M/m\widetilde{H}\).
