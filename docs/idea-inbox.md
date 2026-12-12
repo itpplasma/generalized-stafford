@@ -3389,3 +3389,363 @@ Unblocker agent (Claude Fable 5.2), round 9, after the Stafford 3.8 pattern, 12 
 **Test.** DI-86 domain, p = 2, fixed z = w g − α^{-1}(g), x ∈ C: (a) fails for k ≥ 1 (x z^k ∈ gR), so the literal z^N candidate is refuted on this slice; the decisive test with x outside C needs a hand-coded normal form in T (Plural did not finish k = 0 in 150 s). Scratch `/tmp/rc14`, not kept.
 
 **Nearest rows.** UM-24, EQ-10, EQ-19, PR-149, DI-86, PR-143/144, DI-95/96, CF-59. Steps 2, 4 and 6 not found. Author's estimate for RL in general: about 10 %.
+
+## Blind10 A1 (low effort)
+
+**Status: WALL** — controller record (`DI-121`). Sufficient criterion proved: a proper injective endomorphism f of some L ⊆ N with ker T_S² = ker T_S on Hom(L,S) and admissible representatives gives the rigidity lemma RL (two-layer Ext test). In the DI-86-type ring the width bound makes End_R(L) finite, so every nonzero endomorphism is an automorphism and no contraction exists (agrees with Fable 5, step 7). Works in the double shift ring (covered by PR-7).
+
+Round 10, blind Generator at low effort on RL, 12 December 2026.
+
+The mechanism I would pursue is a contracting endomorphism of a submodule of N, with a condition excluding infinite chains of generalized eigenvectors on simple quotients.
+
+It gives a sufficient criterion for rigidity. The first unproved implication is the existence of the contraction. The width bound in (iii), if the dimension there is over F_p, actually rules out this mechanism.
+
+1. The claim
+
+Put A = ann(g) and H = gR ∩ N.
+
+Suppose there are a nonzero submodule L of N and an injective R-endomorphism f of L such that
+
+    fL ⊊ L.                                           (1)
+
+Suppose further that, for every integer i ≥ 0, there is an element x_i of L satisfying
+
+    x_i R = L,
+    f(x_{i+1}) ∈ x_i A,
+    H + f^i L = N.                                    (2)
+
+The x_i may vary. In particular, this does not require iteration of a fixed element of R.
+
+Let C = L/fL. For each isomorphism class of simple quotients S of C, put
+
+    D_S = End_R(S),
+    V_S = Hom_R(L,S),
+    T_S(φ) = φ ∘ f.
+
+The structural condition is
+
+    ker T_S² = ker T_S                                (3)
+
+for every such S.
+
+Claim. Conditions (1)–(3) imply the rigidity lemma.
+
+Condition (3) can be weakened to stabilization of the kernels at any finite exponent. The exponent-one version has a particularly cheap test.
+
+2. Proof
+
+Since L is a nonzero submodule of N, both N/L and N/fL have finite length. In particular C has finite length.
+
+Define
+
+    y_i = f^i(x_i).
+
+By (2), there is z_{i+1} in A with
+
+    f(x_{i+1}) = x_i z_{i+1}.
+
+Consequently
+
+    y_{i+1} = f^i(f(x_{i+1}))
+            = f^i(x_i z_{i+1})
+            = y_i z_{i+1}.                           (4)
+
+Moreover,
+
+    y_i R = f^i L,
+    gR + y_i R = M.
+
+Thus these elements form an admissible chain.
+
+The remaining argument concerns the submodules f^i L alone.
+
+For every simple right module S,
+
+    Hom_R(L/f^i L,S) = ker T_S^i.                     (5)
+
+Here the equality uses the natural inclusion into Hom_R(L,S).
+
+If S is not a quotient of C, then T_S is injective, so every power is injective.
+
+Otherwise (3) gives, inductively,
+
+    ker T_S^{i+1} = ker T_S^i
+                  = ker T_S.
+
+Indeed, if T_S^{i+1}φ = 0, then
+
+    T_S^{i-1}φ ∈ ker T_S²
+                = ker T_S,
+
+whence T_S^i φ = 0.
+
+It follows that every map from L to a simple module which vanishes on f^i L already vanishes on fL.
+
+Now let P be a maximal submodule of M containing y_i. The restriction of the quotient map
+
+    M → M/P
+
+to L vanishes on f^i L. Hence it vanishes on fL.
+
+Therefore every such P contains the same nonzero submodule
+
+    Z = fL.
+
+In particular,
+
+    t_i ≤ length(top(M/fL))
+
+for every i. The proved chain theorem gives cyclicity.
+
+This argument also gives a quantitative version. If the kernels stabilize at exponents e_S, take their maximum e over the finitely many simple quotients of C. Then Z = f^e L works.
+
+3. The structural content
+
+The finite-length factors of the filtration
+
+    L ⊃ fL ⊃ f²L ⊃ ...
+
+are all isomorphic to C.
+
+That fact alone does not bound the top. Multiplicities of the same simple quotient could grow indefinitely.
+
+The missing distinction is between repeated composition factors and repeated independent quotient maps.
+
+Condition (3) has the equivalent form
+
+    im T_S ∩ ker T_S = 0.                             (6)
+
+It says that no nonzero quotient map L → S annihilating fL can be lifted one step backwards through f.
+
+There is also a formulation involving only the first two layers. The exact sequence
+
+    0 → fL/f²L → L/f²L → L/fL → 0
+
+gives
+
+    0 → Hom_R(C,S)
+      → Hom_R(L/f²L,S)
+      → Hom_R(C,S)
+      → Ext¹_R(C,S).
+
+Condition (3) says that the last displayed map is injective.
+
+Thus the entire infinite filtration can be controlled by the extension between its first two layers.
+
+4. The first unproved implication
+
+The implication I cannot establish is
+
+    criticality of N and simplicity of R
+        ⇒ some nonzero L ⊆ N admits a proper
+           injective endomorphism.
+
+Even allowing arbitrary nonzero L, this is a substantial additional hypothesis.
+
+Criticality does supply injectivity. If α is a nonzero endomorphism of L with nonzero kernel, then
+
+    αL ≅ L/ker α
+
+has finite length. But N contains no nonzero finite-length submodule, since such a submodule and its quotient would make N have finite length.
+
+Hence every nonzero endomorphism of L is injective.
+
+What criticality does not supply is a nonunit in End_R(L).
+
+There are two further gaps even if such a nonunit exists. Its consecutive layers must satisfy the extension condition (6), and its filtration must admit the representatives in (2).
+
+The existence of a nonunit is the first question to test.
+
+5. Test ring (i)
+
+Write
+
+    R = K[u^{±1};σ].
+
+This is a left and right principal ideal domain by skew polynomial division.
+
+For every nonzero r in R, multiplication by a unit reduces r to a skew polynomial with nonzero constant coefficient and degree n. The quotient R/rR has right K-dimension n.
+
+Every cyclic torsion module therefore has finite length. A finitely generated torsion module is a sum of finitely many such modules and also has finite length.
+
+Consequently the stated M of Krull dimension 1 does not exist in (i).
+
+There is nevertheless a useful negative test. On every nonzero torsion module L of finite length, an injective endomorphism is surjective by length additivity. Thus (1) fails throughout the torsion category of this ring.
+
+6. Test ring (ii)
+
+I take σ to shift the t_i and fix the s_i, and τ to shift the s_i and fix the t_i. Put
+
+    B = K[v^{±1};τ].
+
+Use the usual right R-module structure on N = B, with right multiplication by B and right action of u given by σ^{-1} on coefficients.
+
+Put
+
+    d = v − 1,
+    f(b) = db.
+
+Because σ fixes d, left multiplication by d is R-linear. It is injective and has proper image.
+
+Take L = B for the structural test.
+
+The quotient
+
+    S = B/dB
+
+has right K-dimension one and is simple. Identify it with K by the image of 1. Its right v-action is τ^{-1} and its right u-action is σ^{-1}.
+
+A homomorphism B → S is determined by the image a of 1. Since 1u = 1, the possible images are exactly
+
+    F = K^σ = F_p(s_i : i ∈ Z).
+
+Under this identification,
+
+    T(a) = τ^{-1}(a) − a.
+
+Therefore
+
+    ker T = F_p.
+
+The test for (3) reduces to the equation
+
+    τ^{-1}(a) − a = c,       c ∈ F_p.                 (7)
+
+Every rational function a involves only finitely many s_i. If a is nonconstant, let j be the largest index on which it genuinely depends.
+
+Then τ^{-1}(a) is independent of s_j, whereas a depends on s_j. Their difference cannot be constant.
+
+Thus (7) forces a ∈ F_p and c = 0.
+
+It follows that
+
+    ker T² = ker T.
+
+The mechanism works in every characteristic, including characteristic two. In particular,
+
+    top(B/d^n B) ≅ B/dB
+
+for every n ≥ 1.
+
+This is an actual stabilization result for an infinite descending filtration.
+
+One can also test the compatibility with A on a concrete pair of cyclic submodules, without assuming that compatibility for arbitrary extensions.
+
+Put t = t_0 and
+
+    h = 1 + td,
+    A = ann_R(h).
+
+Choose P in R with
+
+    1P = 0,
+    tP = 1.
+
+Explicitly,
+
+    P = (u − 1)(σ^{-1}(t) − t)^{-1}.
+
+Put Q = 1 − Pt. Then
+
+    1Q = 1,
+    tQ = 0,
+    hP = d,
+    hQ = 1.
+
+Hence
+
+    w = P − Qd ∈ A,
+    1w = −d.
+
+For every r in A,
+
+    0 = hr = 1r + d(tr),
+
+so 1r belongs to dB. Together these calculations give
+
+    1A = dB.
+
+Since left multiplication by d commutes with the R-action,
+
+    d^i A = d^{i+1}B.
+
+Thus the transition required in (2) is compatible with a proper contraction in this example. The stabilization proof uses the extension test (7). It does not depend on a formula for powers of w.
+
+This calculation concerns the local transition and the filtration. It does not establish (2) for the original arbitrary pair M,N.
+
+7. Test ring (iii)
+
+Here the cheapest refutation is especially informative.
+
+Suppose the stated width bound means that for every nonzero Laurent operator r of width n,
+
+    dim_{F_p} ker_N(r) ≤ n,
+
+where ker_N(r) consists of the elements x of N satisfying xr = 0.
+
+Take any nonzero submodule L of N and any nonzero x in L. By torsion, choose a nonzero regular r with xr = 0.
+
+Evaluation at x gives an F_p-linear map
+
+    End_R(L) → ker_N(r),
+    α ↦ α(x).
+
+This map is injective. Indeed, if α(x) = 0, then ker α contains xR. The injectivity argument in section 4 forces α = 0.
+
+Consequently
+
+    dim_{F_p} End_R(L) ≤ width(r).
+
+In particular End_R(L) is finite.
+
+Every nonzero member is injective. For any such f, finiteness gives integers j > i ≥ 1 with
+
+    f^j = f^i.
+
+Cancellation of the injective map f^i gives
+
+    f^{j−i} = 1.
+
+Thus f is surjective.
+
+This proves that no nonzero submodule L admits the contraction (1).
+
+The argument applies even to contractions originally obtained from maps between different submodules. If a map defined on L has image strictly inside L, it is already an endomorphism of L.
+
+If the dimension in the width bound is over a larger field, the finiteness conclusion needs separate justification. The name of that field and the action on N are missing from the description of (iii).
+
+8. Collapse condition
+
+The structural step
+
+    ker T_S² = ker T_S
+
+contains no reference to g or its annihilator. It neither puts N inside gR nor produces a generator by annihilator comaximality.
+
+The transition in (2) requires only
+
+    f(x_{i+1}) ∈ x_i A.
+
+In fact it implies
+
+    f^{i+1}L ⊆ y_i A ⊆ f^i L.
+
+For i ≥ 1, the upper bound is a proper submodule of N. If desired, discard the initial index and start at i = 1. No vector used for a transition then satisfies y_i A = N.
+
+In the concrete calculation in (ii),
+
+    1A = dB ⊊ B,
+
+so the computation itself does not give the prohibited surjectivity either. With c = 1 as generator of B, it also gives
+
+    ann_R(h) + ann_R(c) ≠ R.
+
+The example does have hR = B, as witnessed by hQ = 1. It therefore cannot serve as a noncollapsed example of the original extension problem. Its evidential value is limited to the transition calculation and the independent stabilization test.
+
+9. Conclusion
+
+The two-layer extension criterion proves rigidity for a contracting filtration with admissible representatives.
+
+The width test exposes a fundamental obstruction. Finite-dimensional annihilator spaces over the finite centre force every nonzero endomorphism of every nonzero submodule of N to be invertible.
+
+Under that interpretation of (iii), the proposed mechanism is refuted in its first necessary step. The general rigidity lemma remains open.
