@@ -2617,6 +2617,9 @@ The outstanding step for this mechanism is (13), with b chosen to detect B(a). T
 
 ## Blind8 A1 (low effort)
 
+**Status: WALL** — [lane-RC13-M-pairwise-subspaces.md](lane-RC13-M-pairwise-subspaces.md) (`DI-117`).
+The finiteness of F fails for a repeated simple with infinite endomorphism ring, but D_i-independence in the joint top repairs the construction, and sections 3-4 and (7a) are correct with no collapse. Rank d-1 holds at every place, and the residual P(T_d)+(q-1)P_1(T_d)<q^d is a pure place count, the known DI-111/UM-22 count (B').
+
 Round 8, blind Generator at low effort on the rank-colength trade-off (B'), 12 December 2026.
 
 The mechanism I would pursue is to construct a subspace in which every two linearly independent vectors generate the same submodule. This gives a uniform rank estimate at all places, including those that appear only after the subspace has been constructed.
