@@ -296,10 +296,14 @@ $\operatorname{ann}(e)=(z-1)R$. $\square$
 ## 6. Status and open
 
 - Proved, with one fresh-context check each after repairs: everything in
-  this note. Theorem 8 uses RC12-H §5 A1a step 2 and the Ore property of
-  $C_z$, which are controller calculations without independent audit.
-- Corollary 9 settles Controller 3 for $N=P$, conditional on these two
-  RC12-H inputs. Corollary 10 rests on RC12-H §3, which has no independent
+  this note. The two RC12-H §5 inputs of Theorem 8 are now verified
+  (Codex falsifier round 4, controller-checked).
+  - $C_z$ is right Ore, because the monomials normalise $K[z^{\pm1}]$.
+  - A nonzero $E$-module of $D$-dimension $n$ is impossible. Determinants of
+    the semilinear matrices of $x$ and $y$ in $xy=zyx$ give
+    $\det A\,\sigma(\det B)=z^n\det B\,\sigma'(\det A)$, and the $z$-adic
+    valuation, invariant under $z\mapsto qz$, forces $n=0$.
+- Corollary 9 settles Controller 3 for $N=P$. Corollary 10 rests on RC12-H §3, which has no independent
   audit. Together with DI-126 and UM-29 it settles every test module listed
   in catalogue §3. The question remains open for
   other cyclic critical modules of $R_H$, and so does G2 for $R_H$.

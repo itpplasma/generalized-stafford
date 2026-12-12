@@ -236,6 +236,16 @@ unchecked.
     of $P$ is $e\psi(T)R\cong P$.
   - $w^2-y$ has the fixed element $q_1^3q_2T^5$, with its places unclassified.
     $w-(1+x+y)$ and $(w-1)(z-1)-x$ remain open.
+- **Remaining $R_H$ anchors** (falsifier round 4, Codex gpt-6.3-astra, low; unchecked except the RC12-H inputs).
+  - $R/(w^2-y)R$ has radical 0, places $e\varphi(U)R$ with $U=q_1^3q_2T^5$, and
+    $\operatorname{End}=\mathbb F_p[U^{\pm1}]$, so it is structured.
+  - $R/(w-(1+x+y))R$ and $R/((w-1)(z-1)-x)R$ are simple, with
+    $\operatorname{End}=\mathbb F_p$ (a height argument with the irrational
+    eigenvaluation of $M$). Simple anchors are trivially avoidable.
+  - The conjecture that every cyclic 1-critical $R_H$-module has infinite
+    $D_N$ stays open. Its first gap is a uniform finite support for the
+    twisted iterates of one dual vector. No twin-rigid 1-critical anchor in
+    $R_H$ is known.
 - **Open (first gap).** A dichotomy: either $L$ satisfies (A), or (A) fails
   in a way that admits counting or generic avoidance. No implication from
   the failure of (A) to sparse places is known. The relaxations to $L$
