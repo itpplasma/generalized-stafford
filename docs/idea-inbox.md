@@ -218,3 +218,30 @@ covers a generator, starting with \(h\in aR\) so the action on
 equations are \(wr=-uh\) and \(w(1-r)=vh\). Test whether the resulting
 \(w=(v-u)h\) can escape \(xR\) in a simple quotient of \(M/xR\)
 before solving the kernel equations.
+
+## 5. Independent return multipliers
+
+**Gap.** For a cyclic critical torsion right module \(M\) over a simple
+right Noetherian ring \(R\) and \(0\ne t\in R\), suppose every proper
+quotient admits a generator in the image of \(Mt\). Find
+\(x,u,v\in Mt\) and \(a+b+c=1\) with \(xa=ub=vc=0\) and
+\(xR+(ucR\cap vbR)=M\).
+
+**Claim to test.** Prefer this to 4. The equal-value shortcut in 4
+already forces \(x+(v-u)\) to generate, since \((v-u)a=v-u\) and
+\(w\in(v-u)R\). Instead use independent multipliers on the two images.
+
+**Mechanism.** Put \(b=(1-a)r,c=(1-a)(1-r)\) and
+\(U=u(1-a), V=v(1-a)\). Seek \(Ur=0,Vr=V\) and
+\(Up=Vq\) generating modulo \(xR\), with \(p,q\in R\).
+Fix \(a,u,v\) first. Existence of \(r\) is exactly the vanishing
+of the class of \((0,V)\) in \(M^2/(U,V)^TR\). Vary \(a\) inside
+\(\operatorname{ann}(x)\) to change that class.
+
+**First unproved implication.** Keep one return \(Up=Vq\) fixed by
+varying \(a\) by \(d\) with \(xd=0,udp=vdq=0\). Can these variations
+kill the class while preserving the generator modulo \(xR\)?
+
+**Cheapest falsifier.** Compute the allowed additive space of \(d\)
+first. If \(p,q\) act injectively on \(M\), neither image moves.
+Choose multipliers with nonzero kernels before testing the class.
