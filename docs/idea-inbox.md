@@ -254,6 +254,9 @@ Choose multipliers with nonzero kernels before testing the class.
 
 ## 6. Cyclic images
 
+**Status: REFUTED** — [lane-RC13-C-evaluation-and-pairing-walls.md](lane-RC13-C-evaluation-and-pairing-walls.md) (`DI-107`, Section 1).
+Maximality of \(A\) already forces every nonzero \(L\subseteq N\) to be detected by an extendible map \(\psi_{m,\varphi}:N\to M/mA\twoheadrightarrow S\), so the common kernel is \(0\) unconditionally (no invisible nonzero submodule exists).
+
 **Gap.** Let \(R\) be simple right Noetherian and \(M\) a cyclic critical torsion right module. For \(0\ne t\in R\), find \(x\in M\) with \(xtR=M\), assuming every proper quotient by a nonzero submodule admits a generator from every nonzero tail.
 
 **Claim.** Seek a contradiction on the domain of evaluation. Enlarge
@@ -278,6 +281,9 @@ annihilator of its given generator. That generator already realizes
 every map. Any separation must use maximality beyond zero radical.
 
 ## 7. A maximal failure of evaluation
+
+**Status: WALL** — [lane-RC13-C-evaluation-and-pairing-walls.md](lane-RC13-C-evaluation-and-pairing-walls.md) (`DI-107`, Section 2).
+Verified injectivity of \(\partial_a:\ker_Q(1-a)\to L/L(1-a)\) for all \(a\in A\) with \(m\in M(1-a)\). Non-injectivity is equivalent to the comaximal pair UM-24, and prescribing a large \(\ker_Q(1-a)\) by density does not bound \(\dim_k(L/L(1-a))\) from above.
 
 **Gap.** Let \(A\ne0\) be a right ideal of a simple right Noetherian ring
 \(R\), maximal among those satisfying \(xA\ne M\) for every \(x\)
@@ -312,6 +318,9 @@ classes, a large fixed space alone cannot work.
 
 ## 8. Simultaneous fixed spaces
 
+**Status: WALL** — [lane-RC13-C-evaluation-and-pairing-walls.md](lane-RC13-C-evaluation-and-pairing-walls.md) (`DI-107`, Section 3).
+Verified the finite-orbit Fitting projector \(p(a)\in I\) fixing \(v_0\in E_{\mathrm{inv}}\setminus L\). Prefix-preserving variations \(b\in B_j\) confront an uncontrolled codimension of \((wa^j)B_j\) in \(L\) against only a \((j+1)\)-dimensional affine \(k\)-space \(-wa^{j+1}+\sum_{i\le j}kwa^i\).
+
 **Gap.** Let \(M\) be a cyclic critical torsion right module over a simple
 right Noetherian ring \(R\). Let \(0\ne L\subsetneq M\) and let
 \(I\ne0\) be a right ideal. Seek \(a\in I\) fixing some element
@@ -341,6 +350,9 @@ If this misses \(-wa^{j+1}+\sum_{i\le j}kwa^i\), that length cannot
 work with the chosen prefix. Test first on a unilateral shift.
 
 ## 9. Two terms in a full ideal
+
+**Status: REFUTED (homogeneous) / WALL** — [lane-RC13-C-evaluation-and-pairing-walls.md](lane-RC13-C-evaluation-and-pairing-walls.md) (`DI-107`, Section 4).
+Verified the compression identity. At \(n=3\) over a principal Ore domain, the homogeneous pairing is \(v\Delta_0 u\) with \(\Delta_0=s_2^0 d b_2(a_1 d b_1)^{-1}(1-a_3 d b_3)b_2^{-1}r_2^0\), so \(v\Delta_0 u=d\) fails whenever \(\deg\Delta_0>\deg d\) for atomic \(d\); the inhomogeneous coupling supplies no integral solver.
 
 **Gap.** Let \(d\) be regular in a simple right Noetherian ring \(R\).
 Can \(1\) always be expressed as \(adb+cde\) with \(a,b,c,e\in R\)?
