@@ -4176,3 +4176,22 @@ so the corresponding torus isogeny is surjective, and the twisted monomial map h
 The missing implication for the general cyclicity problem is the existence of a nonzero T-annihilator I for a suitable y, or a replacement for the induced-thickening argument when I = 0. The stated bounds on K and the endomorphism rings do not supply that implication in the argument above.
 
 The proved structural result is that once an admissible transverse coefficient f exists, repeated intersection multiplicity contributes nothing further to the top.
+## Fable 6. DI-86 domain: extensions of K by T-torsion simples are cyclic
+
+**Status: READY-FOR-CHECK** — controller record (`UM-27`); hand proof by the unblocker acting as falsifier, unaudited.
+
+Unblocker agent (Claude Fable 5.2) as falsifier in the DI-86 domain, 12 December 2026. Notation of `lane-RC2-A-adaptive-recovery.md` §3: k = F_p(μ1, μ2), C = k[u^±], T = C[z^±; θ], R = T[w^±; σ], σ(z) = λz, λ = 1 + μ1, K = R/(w−1)R = T with h·w = σ^{-1}(h), F = Frac C, D = Frac T.
+
+**Lemma A (submodules of K).** Every nonzero σ-stable right ideal of T meets C. The maximal R-submodules of K are exactly I_Ω T for periodic α-orbits Ω of closed points of the torus; a subset E ⊂ T generates K once the ideal of C spanned by the left coefficients of E (its content) is C. Proof: minimal-width element, top coefficient q with α(q) = λ^{-n} q, Newton polytopes (hyperbolic P) force q ∈ k, valuations along α^j(1 + μ1) force n = 0; 𝔞 ∩ C is α-stable of finite colength.
+
+**Lemma B.** Ext^1_R(S, K) = 0 for every C-torsion simple S (localisation at a height-one prime orbit; R/πR is not simple).
+
+**Lemma C.** No nonzero T-torsion R-module has finite rank r ≥ 1 over F (determinant cocycles of z and w; divisor classes modulo θ-orbits; valuation sum along the primes α^j(1 + μ1)).
+
+**Theorem 1.** Every nonsplit 0 → K → M → S → 0 with S simple and T-torsion is cyclic, with generator y = z^N + x for M = K + xR ⊂ D and N large. Proof: M ⊂ D by essentiality; S is C-torsion-free by Lemma B; 𝔫 = (T : x) has content C by Lemma C; for N beyond the degree spread, y𝔫 has content ⊇ θ^N(content 𝔫) = C, so y𝔫R = K and yR = M. First instance: y = 1 + c(z − b)^{-1}, y(z − b) = z − (b − c).
+
+**Proposition 2.** For S = R/(w − t)R with t = z − 1, if S is simple then every extension of S by K that splits over T is cyclic.
+
+**Mechanism.** An explicit source with a large parameter (z^N) separates z-degrees, and the maximal submodules are detected by left content, so all are escaped at once (the Stafford 3.8 pattern). Not a comaximal pair, window or chain.
+
+**Open.** Existence of a T-torsion-free simple R-module (test: is S_t = R/(w − z + 1)R simple?); extensions by such S not split over T; other N (twisted R/(w − t)R with t a unit, C-torsion N). Covering criterion for a counterexample with N = K: for every ŝ ∈ M \ K, T = ∪_{Ω ∈ Spl} (−π_Ω(ŝ) + I_Ω T).
