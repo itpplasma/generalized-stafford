@@ -181,6 +181,9 @@ used. The new first coordinate can escape the original cyclic image.
 
 ## 4. Three annihilators
 
+**Status: REFUTED (collapses to two-annihilator comaximal pair)** — [lane-RC13-A-three-annihilators-collapse.md](lane-RC13-A-three-annihilators-collapse.md) (`DI-106`).
+From \(ub=0\) and \(vc=0\) with \(b+c=1-a\), we get \(w=u(1-a)=v(1-a)\), so \(d=v-u\in Mt\) satisfies \(da=d\) (hence \(\operatorname{ann}(x)+\operatorname{ann}(d)=R\)), \(w=dh\in dR\), and \((x+d)R=xR+dR\supseteq xR+wR\). Covering \(M/xR\) by \(w\) already presupposes the open comaximal pair UM-24 with \((x+d)R=M\).
+
 **Gap.** Let \(M\) be a cyclic critical torsion right module over a simple
 right Noetherian ring \(R\), and \(0\ne t\in R\). Assume every nonzero
 quotient by a nonzero submodule admits a generator from every nonzero

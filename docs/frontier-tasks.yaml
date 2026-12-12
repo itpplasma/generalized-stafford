@@ -6881,3 +6881,23 @@ tasks:
       exact obstruction map Psi: W -> (M+M)/S; vanishing S = M+M triggers UM-23
       (ell_e(M/H_3) >= (q^2-1)c(tR)), and covering xR requires the comaximal
       triple ann(u)+ann(v)+ann(x)=R.
+
+  - id: RC13-A
+    lane: RC13
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/idea-inbox.md#4-three-annihilators
+    inputs: [idea-inbox.md, lane-RC8-G2-comaximal-first-gap.md]
+    allowed_files: [docs/lane-RC13-A-*.md]
+    mechanism: >-
+      Test the partition a+b+c=1 with a in ann(x), b=(1-a)r+h, c=1-a-b,
+      ub=0, vc=0, and common value w=uc=vb.
+    accept: >-
+      Either a construction of (x,u,v) with xR+W=M and ann(x)+ann(u)+ann(v)=R,
+      or a collapse/refutation of the ansatz.
+    outcome: >-
+      DI-106 (REFUTED). Setting d=v-u gives da=d, w=dh, and (x+d)R=xR+dR >= xR+wR,
+      so the ansatz collapses directly to a two-annihilator comaximal pair (UM-24)
+      already generating M.
