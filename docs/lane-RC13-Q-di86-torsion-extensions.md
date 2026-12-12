@@ -4,8 +4,7 @@ Ledger row `UM-27`. Question: in the `DI-86` domain \(R\), is every extension
 of the cyclic module \(K\) by a simple module \(S\) cyclic? Answer for
 \(T\)-torsion \(S\): yes, with an explicit generator \(z^N+x\) (Theorem 1). For
 one \(T\)-torsion-free \(S\) and extensions split over \(T\): yes, provided
-\(S\) is simple (Proposition 2). Both rest on condition (8) of Lemma A, see
-Open 1.
+\(S\) is simple (Proposition 2).
 
 ## Ring and notation
 
@@ -45,9 +44,9 @@ The \(R\)-submodules of \(K\) are the right ideals \(J\subset T\) with
 ## Lemma A (submodules of K)
 
 (i) Every nonzero \(\sigma\)-stable right ideal \(J\) of \(T\) meets \(C\).
-(ii) Under condition (8) below, every maximal \(R\)-submodule of \(K\) is \(I_\Omega T\) for a finite
-\(\alpha\)-orbit \(\Omega\). (iii) Under (8), if \(G\subset T\) has content \(C\), then
-\(GR=K\).
+(ii) Every maximal \(R\)-submodule of \(K\) is \(I_\Omega T\) for a finite
+\(\alpha\)-orbit \(\Omega\), and every \(I_\Omega T\) is maximal. (iii) If
+\(G\subset T\) has content \(C\), then \(GR=K\).
 
 *Proof of (i).* Take \(0\ne f\in J\) of minimal width \(n\). Right
 multiplication by a power of \(z\) gives \(f=\sum_{i=0}^na_iz^i\),
@@ -84,25 +83,81 @@ of \(\mathfrak a\), so each is \(\alpha^d\)-stable for some \(d\ge1\). A
 height-one one, \((\pi)\), would have \(\alpha^d(\pi)\) a unit multiple of
 \(\pi\), and the Newton polytope argument of (i) with \(P^d\) makes \(\pi\) a
 unit. So \(C/\mathfrak a\) is Artinian and \(Z=V(\mathfrak a)\) is a finite
-\(\alpha\)-stable set of maximal ideals. Now assume
+\(\alpha\)-stable set of maximal ideals.
+
+For a maximal ideal \(\mathfrak m\) of \(C\) and a finite \(\alpha\)-orbit
+\(\Omega\) put \(\kappa(\mathfrak m)=C/\mathfrak m\), \(W_\mathfrak m=T/\mathfrak mT\),
+\(S_\Omega=T/I_\Omega T\) (an \(R\)-module quotient of \(K\)) and
+\(\lambda'=\alpha^{-1}(\lambda)^{-1}\in k\), so \(\sigma^{-1}(z)=\lambda'z\).
+In left coefficients, with \(c_jz^j\cdot c=c_j\theta^j(c)z^j\),
 
 \[
-Z\cap\theta^j(Z)=\varnothing\qquad(j\ne0). \tag{8}
+W_\mathfrak m=\bigoplus_{j\in\mathbb Z}\kappa(\mathfrak m)z^j,\qquad
+\operatorname{ann}_C(\kappa(\mathfrak m)z^j)=\theta^{-j}(\mathfrak m). \tag{8}
 \]
 
-Let \(f=\sum_ia_iz^i\in J\) and fix \(i\). By (8) the ideals
-\(\theta^{-i'}(\mathfrak a)\), \(i'\) in the support of \(f\), are pairwise
-comaximal, so the Chinese remainder theorem gives \(c\in C\) with
-\(\theta^i(c)-1\in\mathfrak a\) and \(\theta^{i'}(c)\in\mathfrak a\) for
-\(i'\ne i\). Since \(\mathfrak aT=\bigoplus_i\mathfrak az^i\subset J\),
+1. \(\theta^l(\mathfrak m)\ne\mathfrak m\) for \(l\ne0\). \(\mathfrak m\) is the
+   Galois orbit of a point \(c\in(\bar k^\times)^2\), and
+   \(\theta^l(\mathfrak m)=\mathfrak m\) makes \(\mu^{\pm l}c\) conjugate to
+   \(c\). Iterating inside the finite orbit gives \(\mu^{lN}=1\) for some
+   \(N\ge1\), which is false. So the summands in (8) have pairwise distinct
+   \(C\)-supports: \(W_\mathfrak m\) is a simple \(T\)-module and a semisimple
+   \(C\)-module, and \(W_\mathfrak m\cong W_{\mathfrak m'}\) over \(T\) only if
+   \(\mathfrak m'\in\theta^{\mathbb Z}(\mathfrak m)\).
+2. \(\Omega\cap\theta^j(\Omega)=\varnothing\) for \(j\ne0\). If
+   \(\alpha^i(\mathfrak m)=\theta^j(\mathfrak m)\), then
+   \(\alpha^{iN}(\mathfrak m)=\theta^{jN}(\mathfrak m)\) for all \(N\) by
+   \(\theta\alpha=\alpha\theta\), and \(N=|\Omega|\) contradicts 1. So the
+   \(W_\mathfrak m\), \(\mathfrak m\in\Omega\), are pairwise non-isomorphic
+   simple \(T\)-modules, the \(T\)-submodules of
+   \(S_\Omega=\bigoplus_{\mathfrak m\in\Omega}W_\mathfrak m\) are partial sums,
+   and \(w\) permutes the summands transitively. Hence \(S_\Omega\) is a simple
+   \(R\)-module.
+3. \(\operatorname{Hom}_R(S_\Omega,S_{\Omega'})=0\) for \(\Omega\ne\Omega'\),
+   also for \(\Omega'=\theta^j(\Omega)\). A homomorphism is given by
+   \(v=\sum_jc_jz^j\in S_{\Omega'}\) with
+   \(c_j\in C/I_{\Omega'}=\prod_{\mathfrak m'\in\Omega'}\kappa(\mathfrak m')\),
+   \(v\cdot I_\Omega=0\) and \(v\cdot w=\sigma^{-1}(v)=v\). The \(w\)-action
+   preserves \(z\)-degree, so for every \(j\)
+   \[
+   \alpha^{-1}(c_j)\,\lambda'^j=c_j. \tag{8'}
+   \]
+   By (8') the support of \(c_j\) in \(\Omega'\) is \(\alpha\)-stable, so it is
+   empty or \(\Omega'\). In the second case \(v\cdot I_\Omega=0\) gives
+   \(\Omega'=\theta^{j}(\Omega)\), so \(j\ne0\). Put \(n=|\Omega'|\), fix
+   \(\mathfrak m'\in\Omega'\), let \(c\ne0\) be the \(\mathfrak m'\)-component
+   of \(c_j\), \(\varphi\) the automorphism of \(\kappa(\mathfrak m')\) induced by
+   \(\alpha^{-n}\) and \(d=[\kappa(\mathfrak m'):k]\). Iterating (8') \(n\)
+   times, and taking the norm \(a=N_{\kappa(\mathfrak m')/k}(c)\in k^\times\)
+   with \(N(\varphi(c))=\alpha^{-n}(N(c))\):
+   \[
+   c=\varphi(c)\Lambda,\quad \Lambda=\prod_{l=0}^{n-1}\alpha^{-l}(\lambda'^j)\in k^\times
+   \ \Rightarrow\ a=\alpha^{-n}(a)\,\Lambda^d. \tag{9}
+   \]
+   Sum \(v_l\) over \(l\in\mathbb Z\): the terms of \(a\) and \(\alpha^{-n}(a)\)
+   cancel since \(v_l\circ\alpha^{-n}=v_{l+n}\), and \(\Lambda^d\) contributes
+   \(-jnd\ne0\). So all \(c_j=0\).
+4. \(\mathfrak a\) is radical. \(Q=K/J\) is a quotient of \(T/\mathfrak aT\),
+   which has finite \(T\)-length with factors \(W_\mathfrak m\),
+   \(\mathfrak m\in Z\) (filter by \((\sqrt{\mathfrak a})^eT\)). The
+   \(T\)-socle of \(Q\) is nonzero and \(w\)-stable, hence equal to the simple
+   \(R\)-module \(Q\). So \(Q\) is a sum of copies of \(W_\mathfrak m\),
+   semisimple over \(C\) by 1, and \(\mathfrak a=\operatorname{ann}_C(1+J)\)
+   gives \(\mathfrak a=I_Z\).
+5. Let \(Z=\Omega_1\cup\dots\cup\Omega_s\) be the \(\alpha\)-orbits. The
+   Chinese remainder theorem in \(C\) gives
+   \(C/I_Z=\prod_iC/I_{\Omega_i}\). Each \(I_{\Omega_i}T\) is
+   \(\sigma\)-stable, so as \(R\)-modules
+   \(T/I_ZT\cong S_{\Omega_1}\oplus\dots\oplus S_{\Omega_s}\).
+6. By 2 and 3 this is a sum of pairwise non-isomorphic simple \(R\)-modules,
+   whose maximal submodules are the kernels of the \(s\) projections. \(J\)
+   is maximal and contains \(I_ZT\), so \(J=I_\Omega T\) for one orbit
+   \(\Omega\). Every \(I_\Omega T\) is maximal by 2.
 
-\[
-fc=\sum_{i'}a_{i'}\theta^{i'}(c)z^{i'}\equiv a_iz^i \pmod{\mathfrak aT}, \tag{9}
-\]
-
-so \(a_iz^i\in J\), \(a_i\in\mathfrak a\), and \(J=\mathfrak aT\). For an
-\(\alpha\)-orbit \(\Omega\subset Z\), \(\mathfrak aT\subset I_\Omega T\subsetneq T\),
-and maximality gives \(J=I_\Omega T\).
+Example: \(\Omega=\{(u_1-1,u_2-1)\}\) and \(\theta(\Omega)\) (the point
+\(u=\mu^{-1}\)) are \(\alpha\)-fixed. Left multiplication by \(z\) is a
+\(T\)-isomorphism \(S_\Omega\to S_{\theta(\Omega)}\), but by 3 they are not
+isomorphic over \(R\): that map rescales the \(w\)-action by \(\lambda'\).
 
 *Proof of (iii).* If \(GR\ne K\), then \(GR\) lies in a maximal submodule
 \(I_\Omega T\) because \(K\) is cyclic, and the content of \(G\) lies in
@@ -318,15 +373,9 @@ hence zero by Step 1, so \(L=I_\Omega T\oplus S\). The element \((1,s)\),
 
 ## Open
 
-1. Condition (8) in Lemma A(ii). It holds for a single fixed point
-   (\(Z=\{(u_1-1,u_2-1)\}\), \(\theta^j(Z)\) is \(u=\mu^{-j}\)). A general
-   argument is missing: \(\theta\alpha=\alpha\theta\), so \(\theta\) maps
-   \(\alpha\)-periodic points to \(\alpha\)-periodic points (both \(u=1\) and
-   \(u=\mu^{-1}\) are \(\alpha\)-fixed), and (8) does not follow from
-   periodicity alone. Lemma A(ii)-(iii), Theorem 1(c) and Proposition 2 use it.
-2. \(T\)-torsion-free simple modules: is \(1*R\subset D_t\), \(t=z-1\),
+1. \(T\)-torsion-free simple modules: is \(1*R\subset D_t\), \(t=z-1\),
    simple?
-3. Extensions of a \(T\)-torsion-free simple \(S\) that do not split over
+2. Extensions of a \(T\)-torsion-free simple \(S\) that do not split over
    \(T\).
-4. Other \(N\) in place of \(K\): twisted \(R/(w-t)R\) with \(t\) a unit,
+3. Other \(N\) in place of \(K\): twisted \(R/(w-t)R\) with \(t\) a unit,
    \(C\)-torsion \(N\).
