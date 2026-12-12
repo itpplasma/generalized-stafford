@@ -1,0 +1,6 @@
+plan = "PLAN.md"
+plan_max_lines = 150
+records = ["docs/idea-ledger.md", "docs/frontier-tasks.yaml"]
+record_max_chars = 1000
+notes = ["docs"]
+forbid = ["PLAN.history-*.md"]

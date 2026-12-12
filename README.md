@@ -342,7 +342,7 @@ The main new notes contain written proofs from explicit upstream inputs and sepa
 
 [Scalar criterion](docs/scalar-compression.md) · [tensor rank preservation](docs/tensor-rank-preservation.md) · [Artinian rank exchange](docs/artinian-rank-exchange.md) · [finite-coefficient descent](docs/finite-coefficient-descent.md) · [graded Azumaya theorem](docs/graded-azumaya-generation.md) · [finite-coalgebra compression](docs/finite-coalgebra-compression.md) · [full divided-power theorem](docs/full-divided-power-compression.md) · [core graph](docs/proof-graph.yaml) · [completion graph](docs/completion-proof-graph-2026-10-31.yaml) · [source ledger](literature/SOURCES.md) · [Lean counterpart](https://github.com/itpplasma/generalized-stafford-formal).
 
-The preceding [full plan](PLAN.history-through-2026-10-31-corollary-planning.md) and [README](docs/README.history-through-2026-10-31-execution.md) are preserved byte-for-byte. Their unfinished matrix-residue/constant-rank restrictions are superseded only by the precise new notes, not by an unqualified universal claim. No original proof source or companion manuscript was replaced.
+The preceding [full plan](https://github.com/itpplasma/generalized-stafford/blob/6a427fe5a6ffdca780be6e0f4ea9336d76eefd72/PLAN.history-through-2026-10-31-corollary-planning.md) and [README](docs/README.history-through-2026-10-31-execution.md) are preserved byte-for-byte. Their unfinished matrix-residue/constant-rank restrictions are superseded only by the precise new notes, not by an unqualified universal claim. No original proof source or companion manuscript was replaced.
 
 Apache-2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 

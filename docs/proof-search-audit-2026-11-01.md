@@ -360,7 +360,7 @@ possible future methods is claimed.
 ## 7. Integration and evidence record
 
 The integration preserves the original PLAN byte-for-byte as
-[PLAN.history-through-2026-11-01-frontier-audit.md](../PLAN.history-through-2026-11-01-frontier-audit.md),
+[PLAN.history-through-2026-11-01-frontier-audit.md](https://github.com/itpplasma/generalized-stafford/blob/6a427fe5a6ffdca780be6e0f4ea9336d76eefd72/PLAN.history-through-2026-11-01-frontier-audit.md),
 original Git blob 6695f148cf8cb4e4e95b49748c67ceef7d1a1112.
 All existing mathematical proof files, older dependency inventories,
 literature records and verification scripts keep their contents.
