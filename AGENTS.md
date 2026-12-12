@@ -8,7 +8,7 @@ manuscript lives only in `generalized-stafford-paper` and the Lean only in
 ## Workflow
 
 The repository follows the `math-frontier` skill at
-[9ca2120](https://github.com/krystophny/prompts/blob/9ca2120b4c357af1cc6250fb1bc6923b0510c321/skills/math-frontier/SKILL.md):
+[d52dff2](https://github.com/krystophny/prompts/blob/d52dff205c3f74818e718687c244203acc69ecd8/skills/math-frontier/SKILL.md):
 research here until a whole-proof candidate exists and passes its audit, then
 Lean in the formal repository (published on Palomar when done), then the paper,
 then aligning paper and Lean. Roles and their assignment follow the skill. The
@@ -41,6 +41,11 @@ status, obstruction, reopen condition, link) and its detail goes into the note.
 Persist only a theorem, a counterexample, a reusable lemma, a route-changing
 obstruction, a verified external premise or a restart decision. Scratch,
 probes and logs stay untracked.
+
+Test rings for quick falsification are simple right Noetherian rings: the
+skew Laurent ring R_P over the algebraic closure of F_p with Frobenius (finite
+centre), R_2, the Nagata ring T and A_n(Q). Weyl algebras in characteristic p
+are not simple and test nothing here.
 
 Commit with explicit paths, `git pull --rebase` before pushing, never rewrite
 history. Other sessions commit to the same checkout.
