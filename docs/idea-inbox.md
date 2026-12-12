@@ -2243,6 +2243,9 @@ The strongest unconditional result here is (6). The two-block argument shows exa
 
 ## Fable 3. Combining windows; places split by type
 
+**Status: WALL** — [lane-RC13-L-type-split.md](lane-RC13-L-type-split.md) (`DI-116`).
+Claims (a)-(e) hold (the injection F_Y -> D_S is k-linear, and (c) uses nR = N). The type split is new to the ledger. Unions or intersections of windows give only the subspace window of SJ-18/SJ-26.
+
 Unblocker agent (Claude Fable 5.2), round 6, 12 December 2026. No computation.
 
 **Result.** Combining windows does not prove (H1): a union of windows is the
@@ -2273,6 +2276,9 @@ is UM-24); type S needs a window with PJ ⊄ Y for every split place Y of type S
 for this line alone.
 
 ## Blind7 A1 (low effort)
+
+**Status: WALL** — [lane-RC13-L-type-split.md](lane-RC13-L-type-split.md) (`DI-116`).
+Steps (i)-(iii) and ring (ii) are correct, and there is no collapse to UM-24. (13) holds by Jacobson density whenever dim_D H is finite. B(a) = 0 still leaves each type-S place killing a 1/q fraction of candidates, so the residual is the place count of UM-24/DI-111.
 
 Round 7, blind Generator at low effort on the type-S part, with the collapse check, 12 December 2026.
 
