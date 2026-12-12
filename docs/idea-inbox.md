@@ -4494,6 +4494,10 @@ is a simple right R-module. Its underlying right T-module is torsion-free becaus
 
 ## Blind13 A1 (low effort)
 
+**Status: DUPLICATE** — [lane-RC13-S-spectral-separation.md](lane-RC13-S-spectral-separation.md) (`DI-125`).
+Sections 1-4 and 6 follow (corrections: generator e_{mh} directly, char-free σ-simplicity step); Section 8 is correct and refutes only the detector, since (13) fails there in odd characteristic (holds in characteristic 2); M stays cyclic by PR-83.
+Coverage: PR-83 (rank one), PR-138/139 (every rank); new only the explicit family e_{mh} + x. PR-138 also applies to the DI-86 domain (faithful C * Z^2), and (13) fails for every height-one prime there.
+
 Round 13, Codex CLI at low effort: abstract detector plus large parameter, 12 December 2026.
 
 The most promising mechanism is separation by the spectrum of a commutative subring. It gives a theorem for induced critical modules over crossed products, with no restriction on the simple module S. The same separation proves both the detector property and the large-parameter property.
