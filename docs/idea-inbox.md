@@ -309,3 +309,33 @@ vectors modulo \(L\). Allow \(ma^j=0\) instead, using a finite geometric sum.
 vectors by density and compute the cokernel on \(L\) for that same
 operator. If all fixed vectors lift only to independent obstruction
 classes, a large fixed space alone cannot work.
+
+## 8. Simultaneous fixed spaces
+
+**Gap.** Let \(M\) be a cyclic critical torsion right module over a simple
+right Noetherian ring \(R\). Let \(0\ne L\subsetneq M\) and let
+\(I\ne0\) be a right ideal. Seek \(a\in I\) fixing some element
+outside \(L\) by right multiplication.
+
+**Claim.** Test periodic returns using elements whose action has
+small growth on one orbit. Let \(k\) be the centre. Seek \(a\in I\)
+and \(v\in M\) with \(va^j\notin L\) for arbitrarily large \(j\)
+and \(\dim_k\sum_{j<n}kva^j<n\) for some \(n\).
+
+**Mechanism.** Split the resulting finite orbit into nilpotent and
+invertible parts. The projector onto the latter is a polynomial in
+\(a\) with zero constant term, hence belongs to \(I\) and fixes a
+vector outside \(L\). To construct \(a\), prescribe a nonzero fixed
+class in \(M/L\) first. Then \(w=v(a-1)\) lies in \(L\). It suffices
+to trap the single error \(w\) in a finite-dimensional invariant space,
+even if \(a\) is not algebraic on the rest of \(L\).
+
+**First unproved implication.** Vary \(a\) by \(b\in I\cap
+\operatorname{ann}(v)\), leaving \(w\) unchanged. Seek a short return
+of \(w\) by prescribing the last step on the tuple
+\((v,w,wa,\ldots,wa^j)\) while keeping the preceding steps unchanged.
+
+**Cheapest falsifier.** Compute the image of \(wa^j\) on the common
+annihilator of the preceding tuple intersected with \(I\).
+If this misses \(-wa^{j+1}+\sum_{i\le j}kwa^i\), that length cannot
+work with the chosen prefix. Test first on a unilateral shift.
