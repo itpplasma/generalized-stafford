@@ -385,18 +385,29 @@ one-sided ideals, write the two homogeneous kernels using generators
 
 ## Blind A1
 
-**Rank 1. Claim.** The stated hypotheses are inconsistent.
+**Rank 1. Claim.** It suffices to find an outside vector (z) and a
+generator (d) of (N) such that (d\operatorname{ann}(z)=N).
+Throughout, (N/U) has finite length for (0\ne U\subseteq N).
 
-**Mechanism.** Since (M/N) is simple, (M\ne0). Essentiality gives
-(N\ne0). The nonzero quotient (N/0) has finite length by hypothesis.
-Adding the simple factor (M/N) gives a finite composition series for
-(M), hence Krull dimension zero.
+**Mechanism.** Put (A=\operatorname{ann}(z)). Then
+((z+d)A=N), so (z+d) generates. Allow (d=cu) to vary.
+For fixed (z), simplicity gives (RAR=R) since torsion gives
+(A\ne0). Thus there is a shortest expression
+\[
+ c=\sum_{i=1}^{s}d_i a_i,\qquad d_i\in N,\quad a_i\in A.
+\]
+Minimize (s) also over (z\notin N). For (s>1) set
+(V=\sum_{i=3}^{s}d_i A). Replacing the first pair by one term
+requires only (c+V\in(d_1+d_2 t)A+V) for some (t\in R).
+For (s\ge3), (N/V) has finite length by minimality.
 
-**First unproved implication.** None. The remaining packets address the
-variant in which (N/U) has finite length for every **nonzero submodule**
-(U\subseteq N).
+**First unproved implication.** Compress a minimal pair, possibly
+changing (z) while retaining the other annihilation relations.
+The last pair has (V=0), so finite length alone cannot finish.
 
-**Cheapest test.** Substitute (U=0) to distinguish the two statements.
+**Cheapest test.** For (s=2) keep (a_1) fixed. The exact test is
+(a_2\in Ra_1+\operatorname{ann}(d_2)). Try both orders and vary
+(a_1) by (A\cap\operatorname{ann}(d_1)).
 
 ## Blind A2
 
