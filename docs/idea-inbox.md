@@ -538,6 +538,9 @@ For every \(h(Y)\in\mathbb{F}_p[Y]\) (\(\deg h\ge1, h(0)\ne0\)), every \(\sigma\
 
 ## Blind3 A1
 
+**Status: REFUTED** — [lane-RC13-F-blind3-A1.md](lane-RC13-F-blind3-A1.md) (`DI-110`).
+The interpolation lemma is correct but is the finite-length case of the target (Stafford 1982, Prop. 1.3, `PR-16`). Condition (2) forces \(\theta(K)=N\) whenever some nonzero \(a\in K\) has \(\dim_{Z(R)}N[a]<\infty\), because \(L(K)\subseteq N[a]\) cannot map onto an infinite top. This holds for every nonzero operator in the centre-\(\mathbb{F}_p\) ring of `DI-86`. The one-point version (2') survives. At \(K_0\) it is the endomorphism wall of Blind2 A2.
+
 Round 3, blind Generator (one mechanism, seven exclusions), 12 December 2026.
 
 Mechanism: simultaneous interpolation on a finite-length quotient.
