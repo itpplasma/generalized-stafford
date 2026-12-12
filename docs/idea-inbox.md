@@ -68,3 +68,59 @@ CF-49 would keep \(yI\subseteq I\). The proposed allowance is
 \(yH\subseteq H\) with \(H/I\) absorbed by the first column.
 UM-26 uses commuting variables and a dimension estimate. The proposed
 contradiction uses an ascending chain at any ordinal.
+
+## 2. Simultaneous changes of three retained generators
+
+**Claim to test.** Let \(M\) be a least-dimensional cyclic critical failure
+for a nonzero tail \(t\) over a simple right Noetherian ring \(R\).
+Choose \(x,u,v\in Mt\). Seek a large common submodule of the images of
+the vectors \(x+pu+qv\) for central scalars \(p,q\) by allowing every
+retained generator to move. The target is a quotient of dimension below
+the least residual dimension, or of equal dimension and smaller critical
+length. This contradicts minimality for G3, hence reaches G2 and G1.
+
+**Mechanism.** Form \(L=(x,u,v)^T R\subseteq M^3\). Take all triples
+\((a,b,c)\in M^3\) for which the three columns of
+\[
+ \begin{pmatrix}a&b&c\\-c&a&0\\ b&0&a\end{pmatrix}
+\]
+belong to \(L\). Let \(H\) be the sum of their coordinate images.
+For each solution the three values attained by the candidate on the
+column witnesses form the row
+\[
+ (a,b,c)(1+N),\qquad
+ N=\begin{pmatrix}0&p&q\\q&0&0\\-p&0&0\end{pmatrix}.
+\]
+Since \(N^3=0\), the inverse is \(1-N+N^2\). The two coefficient
+matrices have no common nonzero kernel vector. Thus every candidate
+contains \(H\) without fixing a generator of each triple.
+
+**First gap.** Compute \(H\) before any scalar selection. In
+\(U=M^3/L\) write \(A,B,C\) for the three coordinate maps from \(M\).
+The equations are
+\[
+ Aa=Bc-Cb,\qquad Ab=-Ba,\qquad Ac=-Ca.
+\]
+If \(A\) is onto, put \(T=\ker A\). When \(B,C\) kill \(T\), they
+induce endomorphisms \(D,E\) via \(B=DA,C=EA\). Then
+\[
+ A(H)=K+DK+EK,\qquad K=\ker( DE-ED ).
+\]
+Seek the corresponding calculation with the indeterminacy
+\(B(T)+C(T)\) retained. Test whether iterating these relations in
+overlapping triples forces a drop of the residual dimension or length.
+The operators on the quotient can be noncentral even over a prime field.
+
+**Cheapest falsifier.** First take \(D,E\) to be two matrices over a
+finite field with invertible commutator. Then \(H=T\) in the displayed
+model. Check whether such a block can occur for the actual tuple after
+choosing \(u,v\) by the lower-dimensional critical test. Also test the
+opposite extreme of a common left eigenvector. It can survive in the
+head even when the commutator kernel is large. Reject any estimate
+using only the ranks of the three coordinate maps.
+
+**Ledger difference.** UM-21 through UM-23 retain the image of a common
+annihilator, here \(T=x(\operatorname{ann}u\cap\operatorname{ann}v)\).
+DI-86 freezes a value. The new quantity is \(H/T\), computed by coupled
+column relations. DI-104 uses a growing matrix with an elimination error.
+Here the inverse acts on actual elements of \(M\) at fixed size.
