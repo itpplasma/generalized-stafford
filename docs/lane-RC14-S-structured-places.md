@@ -130,6 +130,23 @@ size of the centre and no Krull dimension enter.
   - The same round found no counterexample at the anchors $x+z-1$ ($R/dR$
     simple), $w-(1+x)$ (simple, given finite length over $S_H$) and
     $w-z-1$ ((A) with $A=\mathbb F_p[T^{\pm1}]$). All three are unchecked.
+- **Rigid side** (blind Generator round 2, Codex gpt-6.3-astra, low; controller-checked). Let $N$ be cyclic and 1-critical.
+  - If $\operatorname{rad}N\ne0$, then (G) holds by finite-top compression: $N/\operatorname{rad}N$ has finite length, and $St$
+    has infinite $\operatorname{End}(S)$-rank for each simple $S$. This is already
+    in [finite-top compression](intrinsic-finite-top.md) and DI-52, so it is not new.
+  - If $\operatorname{rad}N=0$, the bad set $\{h:htR\ne N\}$ is *thick*: it contains a
+    translate of every finite subset of every nonzero submodule $L$. Choose
+    maximal $M_i\not\supseteq L\cap M_1\cap\dots\cap M_{i-1}$. Then
+    $L\to\bigoplus_iN/M_i$ is onto, and one $l$ puts each $a+l+f_i$ into
+    $M_i$. By an invariant mean on $(N,+)$, a thick set lies in no finite
+    union of cosets of infinite-index subgroups (DI-128). So no
+    finite-union bound on bad choices exists, with or without twin-rigidity.
+  - The gap is therefore the anchors with $\operatorname{rad}N=0$ that admit
+    no $A$ as in (A). In $R_H$, every $R/(w-\lambda m)R$ with $m$ a monomial
+    and $\lambda\in K^\times$ admits $A=\mathbb F_p[(\kappa z)^{\pm1}]$. Here
+    $\sigma=(\text{conjugation by }m)\circ\tau^{-1}$ fixes $\kappa z$ for a
+    monomial $\kappa$, because $M-I$ is unimodular. Whether $A$ also gives
+    freeness and places $\mathfrak mL$ is unchecked.
 - **Open (first gap).** A dichotomy: either $L$ satisfies (A), or (A) fails
   in a way that admits counting or generic avoidance. No implication from
   the failure of (A) to sparse places is known. The relaxations to $L$
