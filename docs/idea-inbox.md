@@ -224,6 +224,9 @@ before solving the kernel equations.
 
 ## 5. Independent return multipliers
 
+**Status: WALL** — [lane-RC13-A-three-annihilators-collapse.md](lane-RC13-A-three-annihilators-collapse.md) (`DI-106`, Section 2).
+Existence of \(r\) with \(Ur=0,Vr=V\) is equivalent to the comaximal pair \(\operatorname{ann}_R(U)+\operatorname{ann}_R(V)=R\) (cyclicity of \(UR\oplus VR\), UM-24 Lemma 3). Varying \(a\mapsto a+d\) with \(d\in\mathcal D\) shifts \((U,V)\) only inside \((U+K_p)\times(V+K_q)\) (trivial if \(K_p=K_q=0\), and of size at most \(p^2\) for first-order multipliers in DI-86) with no mechanism forcing \(\operatorname{ann}_R(U')+\operatorname{ann}_R(V')=R\).
+
 **Gap.** For a cyclic critical torsion right module \(M\) over a simple
 right Noetherian ring \(R\) and \(0\ne t\in R\), suppose every proper
 quotient admits a generator in the image of \(Mt\). Find
