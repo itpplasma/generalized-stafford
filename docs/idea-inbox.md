@@ -734,6 +734,10 @@ This would refute the interpolation mechanism, independently of the truth of the
 
 ## Fable 1. Orbit window: non-central scalars on a window
 
+**Status: WALL** — [lane-RC13-G-orbit-window.md](lane-RC13-G-orbit-window.md) (`DI-111`).
+Proposition A holds, and top multiplicities of M'/gf(z)R are bounded by those of M' for all d; in the DI-86 domain the count stays far below p^d.
+The remaining type-count bound is the UM-22 residual-head condition with degree d in place of r.
+
 Unblocker agent (Claude Fable 5.2, informed by the repository), 12 December 2026.
 Scripts were in `/tmp/orbitwin/` and are not kept.
 
