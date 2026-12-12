@@ -5,7 +5,7 @@ the current state and stays under 150 lines (`frontier.py check`). History is
 in git. Results are one row each in the [idea ledger](docs/idea-ledger.md),
 with details in their notes.
 
-Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/d52dff205c3f74818e718687c244203acc69ecd8/skills/math-frontier/SKILL.md),
+Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/8a2807fe65bc4f9ed621cbab5c5e18b6bd7d6266/skills/math-frontier/SKILL.md),
 roles and repository split as in [AGENTS.md](AGENTS.md). Query memory with
 `frontier.py ideas QUERY` or `frontier.py dup FILE`; do not read the ledger,
 task record or archives whole. New ideas arrive in
