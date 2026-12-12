@@ -4974,7 +4974,7 @@ The same proof works for Z = K[x^{±1}] with the shift n ↦ n z^k (z x = q1^{-1
 
 ## Controller 3. R_H: extensions of simple modules by P = R/(w − 1)R
 
-**Status: CANDIDATE, UNCHECKED** (controller, by hand, 12 December 2026).
+**Status: FILED** as UM-30 and DI-127 in [RC14-P](lane-RC14-P-extensions-by-P.md): steps 1–4 and 6 proved, step 7 refuted, steps 5 and 8 replaced by the reduction (NP) ⇒ (Q) ⇒ (AI_{w−1}). "P/Pφ(t)" below means P/eφ(t)R. (controller, by hand, 12 December 2026).
 
 Notation: R = R_H = S[w^{±1}; τ], S = S_H, K = K_H, P = R/(w − 1)R with generator e. As right S-module P ≅ S (e s ↔ s), w acting by τ^{-1}; R-submodules of P correspond to τ-stable right ideals of S. Put t = q1^{-1} z; then τ(t) = t, so t commutes with w.
 

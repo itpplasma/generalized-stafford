@@ -6901,3 +6901,22 @@ tasks:
       DI-106 (REFUTED). Setting d=v-u gives da=d, w=dh, and (x+d)R=xR+dR >= xR+wR,
       so the ansatz collapses directly to a two-annihilator comaximal pair (UM-24)
       already generating M.
+
+  - id: RC14-P
+    lane: RC14
+    rung: G2
+    mode: REPAIR
+    role: controller
+    status: done
+    packet: docs/idea-inbox.md#controller-3-r_h-extensions-of-simple-modules-by-p--rw--1r
+    inputs: [idea-inbox.md, lane-RC12-H-heisenberg-modules.md, test-ring-catalogue.md]
+    allowed_files: [docs/lane-RC14-P-*.md]
+    mechanism: >-
+      Check Controller 3 by hand, prove cyclicity of extensions of simple R_H-modules
+      by P = R/(w-1)R where possible, and reduce the rest to one statement.
+    accept: >-
+      Either all extensions of simple modules by P cyclic, or a refutation, or a
+      named first gap.
+    outcome: >-
+      UM-30 (CONDITIONAL) and DI-127 (REFUTED step 7). Sigma_phi-tops and split
+      extensions are cyclic; (NP) => (Q) => (AI_{w-1}) => all cyclic tops. First gap (NP).
