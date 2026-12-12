@@ -4938,3 +4938,18 @@ The mechanism works whenever a commutative subring supplies movable, spectrally 
 The hand test identifies the precise failure of the generalization. Criticality permits intersections supported in dimension zero. Those intersections are exactly where simple quotients can identify different homogeneous coordinates.
 
 The remaining problem for this mechanism is to construct a finite commutative detector that retains these identifications at intersection points and still separates the moving relations from the stationary ones. The ordinary coefficient ideal loses that information. The parabola calculation shows that any extension of this approach must recover it.
+## Controller 1. R_H: is M_1 = L/(z−1)²R_H cyclic? A reduction to dual numbers
+
+**Status: CANDIDATE, UNCHECKED — would refute G2 if every step holds; the correspondence step (C) is unproved.** Controller (main session), 12 December 2026.
+
+Setting: R = R_H, L = (z−1)R + (w−y)R, P = R/(z−1)²R, M_1 = L/(z−1)²R ⊂ P (finite colength, since R/L ≅ X/(w−y)X has finite length by RC12-H §2). Key identity (checked in `research/singular/test_rh.sing`): (z−1)(w−y) = (w−y)(q2^{-1}z−1).
+
+(A) Over S_H, (z−1)²R = ⊕_k w^k (τ^{-k}(z)−1)² S_H, so P = ⊕_k E_k w^k with E_k ≅ S_H/(c_k z−1)²S_H, a length-two self-extension of N = S_H/(z−1)S_H (z acts by a Jordan block). Left multiplication by monomials identifies all E_k with E = S_H/(z−1)²S_H (as for N in RC12-H §2). End_{S_H}(E) ⊇ A = K_H[ε]/(ε²), ε = left multiplication by z−1.
+
+(B) Twist: as in RC12-H §2, w induces a bijective semilinear map ψ of V_2 = Hom_{S_H}(E, P), giving a module over T'' = A[s^{±1}; θ''] with θ'' = θ on K_H and θ''(ε) = uε for a unit u ∈ K_H.
+
+(C) UNPROVED correspondence: R-submodules of P correspond to T''-submodules of V_2 ≅ T'' (via the generator 1 + (z−1)²R), and cyclic R-submodules to cyclic T''-submodules (an E-version of the Jacobson density step of RC12-H §2). This needs End_{S_H}(E) = A exactly and that every S_H-submodule of a finite sum of copies of E is E-generated in the A-module sense (quasi-projectivity/quasi-injectivity of E); neither is checked.
+
+(D) Under (C), M_1 corresponds to I = εT'' + (s − β)T'' with β ≠ 0 (L ≠ R). If g = (s − β)a s^k + εh generates I, normalise a s^k = 1; then for t ∈ T'' with gt ∈ εT'', t ∈ εT'' and gεt' = ε(us − β)t' (since εhε = 0 and ε commutes with K_H), so gT'' ∩ εT'' = ε(us − β)T' ≠ εT'' (us − β is not a unit of T' = K_H[s^{±1};θ]). Hence I is not principal and M_1 would not be cyclic.
+
+**What to check first.** Step (C). Known results suggest it fails somewhere (G2 is believed true); the most likely failure points are: End_{S_H}(E) larger than A; cyclic S_H-submodules of ⊕E_k that are not E-generated (so that a cyclic R-submodule does not correspond to a cyclic T''-submodule); the action of ψ on ε (θ''(ε) may have an additional non-nilpotent part); and β (the image of w − y) possibly being a unit times s, which would make I = T''.
