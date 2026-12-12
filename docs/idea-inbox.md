@@ -385,6 +385,9 @@ one-sided ideals, write the two homogeneous kernels using generators
 
 ## Blind A1
 
+**Status: WALL** — [lane-RC13-D-blind-A1-A4.md](lane-RC13-D-blind-A1-A4.md) (`DI-108`).
+The \(s=1\) target \(d_1\operatorname{ann}(z)=N\) is equivalent to `UM-24`; at \(s=2\) (\(V=0\)), the unvaried test \(a_2\in Ra_1+\operatorname{ann}(d_2)\) fails in both orders already on \(A_2(\mathbb{C})/x_1A_2\) with \(A=x_2A_2\), \(c=(c\partial_2)x_2-c(x_2\partial_2)\), and varying \(a_1\) by \(A\cap\operatorname{ann}(d_1)\) has no producer.
+
 **Rank 1. Claim.** It suffices to find an outside vector (z) and a
 generator (d) of (N) such that (d\operatorname{ann}(z)=N).
 Throughout, (N/U) has finite length for (0\ne U\subseteq N).
@@ -411,6 +414,9 @@ The last pair has (V=0), so finite length alone cannot finish.
 
 ## Blind A2
 
+**Status: DUPLICATE (`DI-107`, `UM-24`)** — [lane-RC13-D-blind-A1-A4.md](lane-RC13-D-blind-A1-A4.md) (`DI-108`).
+Setting \(b=1-a\in 1+I\) identifies \(M/N\to N/Nb\) on \(\ker_{M/N}(b)\) with \(\partial_a\) of `DI-107` (Packet 7), whose non-injectivity is `UM-24`; \(Nb=N\) is the stronger special case \(N/Nb=0\).
+
 **Rank 2. Claim.** A single right multiplication on (N) could suffice.
 
 **Mechanism.** Take (y,J) as in the question. Choose (b\in J)
@@ -432,6 +438,9 @@ In the presentation (N=R/I) this is the additive equality
 (R=I+Rb). Check it separately from (R=I+bR).
 
 ## Blind A3
+
+**Status: DUPLICATE (`DI-86`, `EQ-7`)** — [lane-RC13-D-blind-A1-A4.md](lane-RC13-D-blind-A1-A4.md) (`DI-108`).
+The family \(y+H\) with \(H=\{h\in N:ha=0\}\) is the fixed-retention fibre of `DI-86` (which can contain no generator in \(R_P\)), and \(\operatorname{Hom}_R(F,S)\to S\) injectivity is `EQ-7`.
 
 **Rank 3. Claim.** One can try to retain a fixed submodule while varying
 a generator in a finite length quotient.
@@ -458,6 +467,9 @@ maximal submodule. Start with (a\in I\cap J) so (c\in H), provided
 (ya\ne0).
 
 ## Blind A4
+
+**Status: WALL** — [lane-RC13-D-blind-A1-A4.md](lane-RC13-D-blind-A1-A4.md) (`DI-108`).
+At \(m=\min_{z\notin N}\ell(M/zR)=1\), every \(h\in N\setminus zR\) has \(\ell(R/K_0)=1\) (no length-two image, zero loss allowed), and \(K_1\supseteq\operatorname{ann}(h)+\operatorname{ann}(z)\) reduces to `UM-24` (at \(m=1\)) or the uncontrolled annihilator-colength bound \(\ell(hR/h\cdot\operatorname{ann}(z))<m\) (at \(m\ge2\)).
 
 **Rank 4. Claim.** A strict descent in the length of a cyclic cokernel
 would bypass the prescribed annihilator condition.
