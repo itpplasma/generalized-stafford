@@ -42,10 +42,12 @@ Persist only a theorem, a counterexample, a reusable lemma, a route-changing
 obstruction, a verified external premise or a restart decision. Scratch,
 probes and logs stay untracked.
 
-Test rings for quick falsification are simple right Noetherian rings: the
-skew Laurent ring R_P over the algebraic closure of F_p with Frobenius (finite
-centre), R_2, the Nagata ring T and A_n(Q). Weyl algebras in characteristic p
-are not simple and test nothing here.
+Test rings for quick falsification (simple, right Noetherian): K[u^{±1};Frob]
+with K the algebraic closure of F_p (centre F_p), the centre-F_p domain of
+DI-86, R_P (FA-12), R_2 (PR-156), the Nagata ring T and A_n(Q). Check
+simplicity before using any other ring: Weyl algebras in characteristic p and
+skew Laurent rings over F_q[u_1^{±1},u_2^{±1}] with monomial twist are not
+simple.
 
 Commit with explicit paths, `git pull --rebase` before pushing, never rewrite
 history. Other sessions commit to the same checkout.
