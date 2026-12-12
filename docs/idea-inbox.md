@@ -382,3 +382,90 @@ whether this can remove the common divisors of the pairing values.
 one-sided ideals, write the two homogeneous kernels using generators
 \(s^0,r^0\). Check whether \(d\) is a single two-sided multiple of
 \(\sum s_i^0 d r_i^0\). A sum of multiples gives no compression.
+
+## Blind A1
+
+**Rank 1. Claim.** The stated hypotheses are inconsistent.
+
+**Mechanism.** Since (M/N) is simple, (M\ne0). Essentiality gives
+(N\ne0). The nonzero quotient (N/0) has finite length by hypothesis.
+Adding the simple factor (M/N) gives a finite composition series for
+(M), hence Krull dimension zero.
+
+**First unproved implication.** None. The remaining packets address the
+variant in which (N/U) has finite length for every **nonzero submodule**
+(U\subseteq N).
+
+**Cheapest test.** Substitute (U=0) to distinguish the two statements.
+
+## Blind A2
+
+**Rank 2. Claim.** A single right multiplication on (N) could suffice.
+
+**Mechanism.** Take (y,J) as in the question. Choose (b\in J)
+with (cb=c), possible since (J+I=R). Write (Nb=\{nb:n\in N\})
+as an additive subgroup. If (yb\in Nb), subtract a preimage from
+(y) to obtain an outside vector killed by (b). More generally the
+obstruction is the additive map
+\[
+ M/N\longrightarrow N/Nb,\qquad z+N\longmapsto zb+Nb
+\]
+on the kernel of right multiplication by (b) on (M/N).
+A nonzero kernel of this restricted map suffices.
+
+**First unproved implication.** Some (b\in 1+I) makes the restricted
+map noninjective.
+
+**Cheapest test.** First try (b\in J\cap(1+I)) with (Nb=N).
+In the presentation (N=R/I) this is the additive equality
+(R=I+Rb). Check it separately from (R=I+bR).
+
+## Blind A3
+
+**Rank 3. Claim.** One can try to retain a fixed submodule while varying
+a generator in a finite length quotient.
+
+**Mechanism.** Choose (a\in J) with (ya\ne0), using essentiality
+on (yR). Put (U=yaR), (F=M/U), and
+(H=\{h\in N:ha=0\}). Every (y+h) for (h\in H) generates
+a submodule containing (U). Thus it suffices to generate (F).
+For each simple quotient type (S) of (F), put
+(D=\operatorname{End}_R(S)). Generation is equivalent to injectivity
+of every left (D)-linear evaluation
+\[
+ \operatorname{Hom}_R(F,S)\to S,\qquad f\mapsto f(y+h+U),
+\]
+since a proper image lies in a maximal submodule. There are finitely
+many types and each domain has finite dimension.
+
+**First unproved implication.** Some (a) permits simultaneous injectivity
+with (h\in H). Unrestricted cyclicity of (F) gives no such constraint.
+
+**Cheapest test.** For a simple head of (F), only the case where
+(y) maps to zero needs work. Test if (H) escapes the corresponding
+maximal submodule. Start with (a\in I\cap J) so (c\in H), provided
+(ya\ne0).
+
+## Blind A4
+
+**Rank 4. Claim.** A strict descent in the length of a cyclic cokernel
+would bypass the prescribed annihilator condition.
+
+**Mechanism.** Minimize the length of (M/zR) over outside vectors
+(z). These lengths are finite by essentiality and the variant hypothesis.
+For (h\in N) put (T=zR+hR). The exchange (z\mapsto z+h)
+improves the minimum precisely if
+\[
+ \ell(R/\{r:hr\in(z+h)R\})<
+ \ell(R/\{r:hr\in zR\}).
+\]
+Indeed these lengths measure (T/(z+h)R) and (T/zR), respectively.
+The left denominator contains both (\operatorname{ann}(h)) and
+(\operatorname{ann}(z)).
+
+**First unproved implication.** For a positive minimum find (h) with
+the strict inequality, allowing some of (zR) to be lost.
+
+**Cheapest test.** Try (h=c u) with (hR) mapping onto a simple
+submodule of (M/zR). Here the left length must vanish. If that case
+stalls, try a length-two image, where a loss of one is allowed.
