@@ -1899,6 +1899,9 @@ regular annihilators in a centraliser); overlap unchecked. Author's estimate:
 
 ## Blind6 A1 (low effort)
 
+**Status: PROVED-OBSTRUCTION** — [lane-RC13-K-blind6-direct-powers.md](lane-RC13-K-blind6-direct-powers.md) (`DI-115`).
+DUPLICATE of UM-24: coordinate 0 of (3) gives a_0 ann(x) = N, so x+a_0 generates M without (2) or the blocks; that is DI-114 P_1, the comaximal pair. The rest adds G2 instances (N^m, W_j^m cyclic). Two-block step and (6) are correct.
+
 Round 6, blind Generator at low effort on the general window bound (H1), 12 December 2026.
 
 The mechanism I would pursue is simultaneous generation of several direct powers of fixed submodules of N. It gives the desired bound, in fact zero, on ring (ii). In general I can prove the corresponding simultaneous generation statement up to finite length. I cannot remove that finite-length defect.
