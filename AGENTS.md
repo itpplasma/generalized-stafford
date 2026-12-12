@@ -42,17 +42,13 @@ Persist only a theorem, a counterexample, a reusable lemma, a route-changing
 obstruction, a verified external premise or a restart decision. Scratch,
 probes and logs stay untracked.
 
-Test rings for quick falsification (simple, right Noetherian): K[u^{±1};Frob]
-with K the algebraic closure of F_p (centre F_p), the centre-F_p domain of
-DI-86, R_P (FA-12), R_2 (PR-156), the Nagata ring T and A_n(Q). Check
-simplicity before using any other ring: Weyl algebras in characteristic p and
-skew Laurent rings over F_q[u_1^{±1},u_2^{±1}] with monomial twist are not
-simple. All of these are already known to satisfy the conjecture
-(FA-12/PR-71, PR-156, PR-64, PR-7 for the double shift ring, PR-139 for the
-DI-86 domain, which is strongly Z^2-graded over a commutative Noetherian
-degree-zero ring), so they can refute a mechanism but cannot show that it
-does more than known producers. A discriminating test ring must lie outside
-every producer, in particular outside PR-139.
+Test rings are catalogued in [test-ring catalogue](docs/test-ring-catalogue.md), with the
+producers and the reason each fails. The known rings (K[u^{±1};Frob], the
+DI-86 domain, R_P, R_2, the Nagata ring T, A_n(Q)) all satisfy the conjecture
+and can only refute a mechanism. The one open test ring is the Heisenberg ring
+R_H (centre F_p, Kdim 2, outside every recorded producer, unaudited), with test modules in
+Section 3 of the catalogue. With infinite centre, dimension-one cyclicity is
+already proved (UM-9). Check simplicity before using any other ring.
 
 Computations on these test rings go through the Singular library
 `research/singular/stafford.lib` (rings with certificates, skew Euclid,
