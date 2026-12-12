@@ -339,3 +339,34 @@ of \(w\) by prescribing the last step on the tuple
 annihilator of the preceding tuple intersected with \(I\).
 If this misses \(-wa^{j+1}+\sum_{i\le j}kwa^i\), that length cannot
 work with the chosen prefix. Test first on a unilateral shift.
+
+## 9. Two terms in a full ideal
+
+**Gap.** Let \(d\) be regular in a simple right Noetherian ring \(R\).
+Can \(1\) always be expressed as \(adb+cde\) with \(a,b,c,e\in R\)?
+
+**Claim.** Choose a shortest identity \(1=\sum_{i=1}^n a_i d b_i\).
+For \(n>2\), try to represent \(d\) by a pairing of two relation modules
+after reordering the summands and changing the presentation.
+
+**Mechanism.** Take columns \(r\) and rows \(s\) of length \(n-1\)
+and elements \(h,k\) satisfying
+\[
+ \sum_{i<n}a_i d r_i=a_n h,\qquad
+ \sum_{i<n}s_i d b_i=k b_n.
+\]
+If \(h+k+\sum s_i d r_i=d\), replace \(a_i,b_i\) by
+\(a_i+a_n s_i,b_i+r_i b_n\). The last summand disappears.
+Start with \(h=k=0\). Compute the skew pairing on the two kernels
+in the classical quotient ring, then intersect both kernels with
+their original lattices before choosing the value.
+
+**First unproved implication.** Get one integral pairing value \(d\),
+allowing the linear corrections \(h,k\). Vary the presentation first
+by adding a right relation to the column of all \(b_i\). Determine
+whether this can remove the common divisors of the pairing values.
+
+**Cheapest falsifier.** At \(n=3\) over an Ore domain with principal
+one-sided ideals, write the two homogeneous kernels using generators
+\(s^0,r^0\). Check whether \(d\) is a single two-sided multiple of
+\(\sum s_i^0 d r_i^0\). A sum of multiples gives no compression.
