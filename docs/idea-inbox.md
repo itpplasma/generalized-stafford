@@ -1514,6 +1514,9 @@ The dimension-one example shows that a noncentral multiplier can eliminate an ob
 Neither establishes the intersection in general.
 ## Blind5 A1 (low effort)
 
+**Status: DUPLICATE (of UM-24)** — [lane-RC13-J-blind5-companion.md](lane-RC13-J-blind5-companion.md) (`DI-114`).
+Any companion action of z in ann(g) gives a_0 in ann(n)+ann(g), the UM-24 pair; d=1 suffices and (P_d) only adds N^d cyclic. Ring (ii) check correct: there xI=N for every nonzero I.
+
 Round 5, blind Generator at low effort on the type-count statement, 12 December 2026.
 
 The most promising mechanism I find is to construct a finite field action on a finite-dimensional subspace of N while forcing z to annihilate g. This makes the quotient whose top must be counted independent of d.
