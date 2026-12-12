@@ -94,6 +94,61 @@ so $\theta_n(J)=N$ and $(y+n)R=M$. $\square$
 The anchor's top needs to have structured places. No count of places, no
 size of the centre and no Krull dimension enter.
 
+## 3b. Noncommutative structure
+
+Generator round (Codex, gpt-6.3-astra, low), checked line by line by the
+controller. $N$ is cyclic and 1-critical, $B$ is a principal right ideal
+domain of right Krull dimension 1 with division ring of fractions $Q$, and:
+
+- (B1) $B$ acts on $N$ on the left by $R$-endomorphisms, $N=\bigoplus_iBe_i$ is
+  free, and $I\mapsto IN$ is a lattice isomorphism from right ideals of $B$
+  to $R$-submodules of $N$;
+- (B2) for $j\ne0$, $Q\otimes_BNj$ has infinite $Q$-dimension;
+- (B3) every simple right $B$-module $T$ is infinite-dimensional over
+  $\operatorname{End}_B(T)$ (for example, $B$ simple).
+
+Then $u=\sum u_ie_i$ generates $N$ iff $\sum u_iB=B$.
+
+**Theorem 5.** Under (B1)–(B3), every coset $b+Nj$, $j\ne0$, contains a
+generator of $N$.
+
+*Proof.* We may take $b\ne0$ (otherwise replace $b$ by a nonzero element of
+$Nj$).
+1. $N/bR$ has finite length, so finite-top compression gives
+   $v_0\in Nj$ with $bR+v_0R=N$. With $bR=d_0N$, the coset
+   $v_0+d_0(Nj)$ has infinite $Q$-rank, so it contains $v\notin Qb$, and still
+   $bR+vR=N$.
+2. Take a left-linear functional over $Q$ killing $v$ but not $b$, and clear
+   a right denominator. This gives $\lambda(u)=\sum u_ic_i$, $c_i\in B$, with
+   $\lambda(v)=0$, $d=\lambda(b)\ne0$ and $\lambda(IN)\subseteq I$.
+3. If $b+av\in\mathfrak MN$ for a maximal right ideal $\mathfrak M$, then
+   $d=\lambda(b+av)\in\mathfrak M$. So $B/\mathfrak M$ is one of the
+   finitely many simple classes $T$ in $B/dB$. Put $D=\operatorname{End}_B(T)$,
+   $W=\{t\in T:td=0\}$ (finite $D$-dimension), $\beta(t)=(tb_i)_i$ and
+   $\nu(t)=(tv_i)_i$.
+4. $bR+vR=N$ gives $\sum b_iB+\sum v_iB=B$, so
+   $\ker\beta\cap\ker\nu=0$. By (B3), $\nu(T)$ has infinite $D$-dimension,
+   because $\ker\nu$ embeds in $\operatorname{Hom}(B/v_iB,T)$. Take a
+   complement $C$ of $U=W\cap\ker\beta$ in $W$ and a $D$-linear
+   $A:W\to T$, zero on $C$, sending a basis of $U$ to elements with
+   $\nu$-images independent modulo $\beta(C)$. Then $\beta+\nu A$ is
+   injective on $W$.
+5. Jacobson density on the finitely many classes gives one $a\in B$ with
+   $ta=A(t)$ on each $W$. If $b+av\in\mathfrak MN$, the image $t\ne0$ of
+   $1$ in $B/\mathfrak M\cong T$ satisfies $td=0$ and
+   $\beta(t)+\nu(ta)=0$, a contradiction. Since $av\in Nj$, the element
+   $b+av$ is the required generator. $\square$
+
+Theorems 4 and 5 are complementary. In the commutative case (B3) fails,
+because $A/\mathfrak m$ is one-dimensional over itself, and the Chinese
+remainder theorem replaces density.
+
+**Test.** $X=R_H/(z-1)R_H$ satisfies (B1)–(B3) with
+$B=K[s^{\pm1};\theta]$, $s=wy^{-1}$ (DI-129). $B$ is simple because $\theta$
+has infinite order. (B2) holds by the two-sided-ideal argument of Lemma 3.
+The freeness of $X$ over $B$ is taken from the falsifier round and is
+unchecked.
+
 ## 4. Test and scope
 
 - In $R_H$, $N=P=R/(w-1)R$ satisfies (A) with $A=\mathbb F_p[T^{\pm1}]$,
