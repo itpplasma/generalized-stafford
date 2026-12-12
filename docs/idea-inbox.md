@@ -3373,3 +3373,19 @@ The hand tests give the following results.
            the second relation.
 
 The recurrence criterion is proved. Its noncircular realization remains open, even as a general construction for test ring (ii). The hand calculation identifies precisely where the attractive example ceases to address the hard part of the problem.
+
+## Fable 5. Annihilator chains: infinitely many pairwise comaximal candidates
+
+**Status: CONDITIONAL** — controller record (`DI-120`), from the unblocker's own checks; not yet executed by an independent executor.
+
+Unblocker agent (Claude Fable 5.2), round 9, after the Stafford 3.8 pattern, 12 December 2026.
+
+**Candidate.** g ∈ M \ N, a = ann(g), a chain y_{k+1} = y_k z_{k+1} with z_{k+1} ∈ a, candidates c_k = g + y_k, W_k = y_k R, t_k = length of top(M/W_k).
+
+**Proved (steps 1-7).** c_k z_{k+1} = y_{k+1}; under (a) gR + y_k R = M for all k, every proper submodule contains at most one c_k, so the c_k are infinitely many pairwise comaximal candidates (no q^d limit); c_k is a non-generator iff some maximal X contains W_{k+1} and c_k but not y_k, and then t_{k+1} > t_k; hence if t_k ≤ t for all k at most t candidates fail, and a non-cyclic M forces t_k ≥ k + 1 along every chain with (a), from every g. An adaptive chain with (a) always exists (finite-rank elements on a simple module form a zero ideal, density). One-step form: gR + yR = M, z ∈ a, and every maximal submodule over yz contains y give a generator g + y; UM-24 is the case y ∈ yzR. Idealizer case: W_k = λ^k(N) with factors from N/λN.
+
+**First unproved implication (RL).** Some g and chain with (a) and bounded t_k, i.e. a nonzero Z ⊆ N inside every maximal submodule of M containing some y_k. Choosing z_{k+1} to avoid new places is (B') again, so RL must come from structure.
+
+**Test.** DI-86 domain, p = 2, fixed z = w g − α^{-1}(g), x ∈ C: (a) fails for k ≥ 1 (x z^k ∈ gR), so the literal z^N candidate is refuted on this slice; the decisive test with x outside C needs a hand-coded normal form in T (Plural did not finish k = 0 in 150 s). Scratch `/tmp/rc14`, not kept.
+
+**Nearest rows.** UM-24, EQ-10, EQ-19, PR-149, DI-86, PR-143/144, DI-95/96, CF-59. Steps 2, 4 and 6 not found. Author's estimate for RL in general: about 10 %.
