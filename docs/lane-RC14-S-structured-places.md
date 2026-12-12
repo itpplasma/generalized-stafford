@@ -246,6 +246,31 @@ unchecked.
     $D_N$ stays open. Its first gap is a uniform finite support for the
     twisted iterates of one dual vector. No twin-rigid 1-critical anchor in
     $R_H$ is known.
+- **Rigid anchors are structured by subrings of $R$** (Generator and falsifier rounds 5, Codex gpt-6.3-astra, low; controller-checked in outline).
+  - $\operatorname{rad}X'=0$ for the rigid module $X'$ of
+    [W23-C Theorem 3](lane-W23-C-function-field-dichotomy.md#3-a-rigid-1-critical-module).
+    It has infinitely many pairwise non-isomorphic simple quotients, while
+    $\operatorname{rad}\ne0$ would make them factor through one finite-length
+    quotient. So $X'$ is a radical-zero anchor with $D_{X'}=\mathbb F_p$ at
+    which (G) holds, and endomorphism structure is not necessary.
+  - (S4): suppose a commutative domain $\Lambda\subseteq R$ is normalised by a
+    group $U$ of units with $R=\sum_{u\in U}u\Lambda$, every simple quotient
+    of $N$ has positive generic $\Lambda$-rank, the orbit lines are
+    preserved by an element acting with infinite order, and
+    $\operatorname{Frac}\Lambda$ is imperfect. Then (G) holds, by Zariski
+    density of twisted coefficient vectors and one nonzero minor. This is
+    the chart and orbit-separation mechanism of PR-26 and PR-49 in another
+    form, so it is not new.
+  - Further facts:
+    - $R/(I\cap J)$ is never 1-critical for incomparable 1-critical $R/I$,
+      $R/J$;
+    - every 1-critical quotient of $X\oplus X$ is $\cong X$ when $D_X$ is the
+      prime field.
+  - Conclusion: at $\delta=1$, G2 is settled at every anchor whose places are
+    organised by an endomorphism PID (UM-31, UM-33) or by a chart (PR-26,
+    PR-49), and at every anchor with nonzero radical. The universal gap is
+    a radical-zero 1-critical anchor in a ring with neither structure
+    (DI-131).
 - **Open (first gap).** A dichotomy: either $L$ satisfies (A), or (A) fails
   in a way that admits counting or generic avoidance. No implication from
   the failure of (A) to sparse places is known. The relaxations to $L$
