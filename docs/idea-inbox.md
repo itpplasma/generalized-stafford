@@ -3752,6 +3752,9 @@ Under that interpretation of (iii), the proposed mechanism is refuted in its fir
 
 ## Blind11 A1 (low effort)
 
+**Status: WALL** — [lane-RC13-O-induced-thickenings.md](lane-RC13-O-induced-thickenings.md) (`DI-122`).
+Constant-top lemma and criterion (9) are correct and prove RL in this class, but every simple T[w^{±1};α] over a commutative Noetherian domain is already covered by PR-83 (all Goldie-torsion modules, any T-rank). In the DI-86 domain the module is free over the commutative coefficients, so I = 0: positive coefficient rank is the gap.
+
 Round 11, blind Generator at low effort on rigidity from the twist dynamics, 12 December 2026. Note: the controller's statement of the ring was inconsistent (an F_p-monomial twist has only periodic points, so the displayed ring is not simple); the packet tests a consistent variant over F_p(t_i).
 
 The most promising mechanism is to control the top through the radical of a finite-dimensional commutative quotient. Powers increase the length of that quotient but leave its radical quotient unchanged. Induction to R preserves this distinction under a precise orbit hypothesis.
