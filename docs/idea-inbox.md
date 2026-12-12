@@ -71,6 +71,9 @@ contradiction uses an ascending chain at any ordinal.
 
 ## 2. Simultaneous changes of three retained generators
 
+**Status: REFUTED** — [lane-RC13-B-coupled-column-witnesses.md](lane-RC13-B-coupled-column-witnesses.md) (`DI-105`).
+First-row memberships give \(a=xr_1\), \(b=xr_2\), \(c=xr_3\), so \(H_2\subseteq xR\) unconditionally; \(M/H_2\) can never drop dimension below \(e\) or length below \(c(tR)\).
+
 **Claim to test.** Let \(M\) be a least-dimensional cyclic critical failure
 for a nonzero tail \(t\) over a simple right Noetherian ring \(R\).
 Choose \(x,u,v\in Mt\). Seek a large common submodule of the images of
@@ -126,6 +129,9 @@ column relations. DI-104 uses a growing matrix with an elimination error.
 Here the inverse acts on actual elements of \(M\) at fixed size.
 
 ## 3. A singular constant term and a binary norm
+
+**Status: WALL** — [lane-RC13-B-coupled-column-witnesses.md](lane-RC13-B-coupled-column-witnesses.md) (`DI-105`).
+Determinant \(-f(p,q)\) gives \(H_3\subseteq\bigcap_{(p,q)\ne0}(x+pu+qv)R\) and first coordinates equal \(\ker(\Psi:W\to(M\oplus M)/S)\) with \(W=u\operatorname{ann}_R(v)\cap v\operatorname{ann}_R(u)\) and \(S=(u,v)^T\operatorname{ann}_R(x)+(T\oplus T)\). Choosing \(x\) after \(u,v\) passes \(W+xR=M\), but \(S=M\oplus M\) triggers UM-23 (\(\ell_e(M/H_3)\ge(q^2-1)c(tR)\) in any counterexample), and covering \(xR\) by \(b,c\) requires the comaximal triple \(\operatorname{ann}_R(u)+\operatorname{ann}_R(v)+\operatorname{ann}_R(x)=R\).
 
 **Priority above 2.** In packet 2, \(H\subseteq xR\) by setting
 \(p=q=0\), and surjectivity of \(A\) already implies

@@ -6860,3 +6860,24 @@ tasks:
       independent even for successful families). In V, size-n evaluation adds
       sum_(j=1)^(n-1) m y^j I, which vanishes iff y in I(I), forcing m K_3 = 0 and
       making deglex reduction in all 6 orderings presuppose M = mxtR or M = mztR.
+
+  - id: RC13-B
+    lane: RC13
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/idea-inbox.md#3-a-singular-constant-term-and-a-binary-norm
+    inputs: [idea-inbox.md, lane-20261123-spectral-quotient-obstruction.md, lane-RC8-G2-comaximal-first-gap.md]
+    allowed_files: [docs/lane-RC13-B-*.md]
+    mechanism: >-
+      Test the coupled 3x3 column witness matrices for x+pu+qv (nilpotent 1+N in
+      Packet 2 and irreducible binary norm f(p,q) in Packet 3).
+    accept: >-
+      Either a construction giving M/H smaller than (e, c(tR)) or H_3 = M, or
+      an exact refutation/obstruction for both packets.
+    outcome: >-
+      DI-105. Packet 2 REFUTED (H_2 <= xR unconditionally). Packet 3 WALL:
+      exact obstruction map Psi: W -> (M+M)/S; vanishing S = M+M triggers UM-23
+      (ell_e(M/H_3) >= (q^2-1)c(tR)), and covering xR requires the comaximal
+      triple ann(u)+ann(v)+ann(x)=R.
