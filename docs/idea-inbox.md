@@ -3045,3 +3045,331 @@ including non-rational periodic points.
 Circular: x = gA and y = gB lie in gR, so xR + yR = N already makes g a generator (n = 0), the trivial end of EQ-10/UM-24. Corrections with nz^jA = 0 and nz^jB in xR never change the tested span, so the recurrence has no content.
 
 Round 9, blind Generator at low effort: candidates g + nz^j for a unit z commuting with A, B in ann(gbar), with x = gA, y = gB, xR + yR = N, nA = 0 and nB in xR. Example in ring (ii) of DI-112.
+
+Original packet text (blind Generator, low effort, round 9):
+
+The most promising mechanism is recurrence on a fixed quotient of N. The parameter should move the candidate while leaving one obstruction to a simple quotient unchanged. A second relation must then exclude that obstruction.
+
+This gives a sufficient criterion and a nontrivial family in test ring (ii). I cannot prove the existence of the required recurrence in general.
+
+1. The criterion
+
+Write T = M/N. Choose g outside N and n in N. Let A and B be elements of R annihilating the image of g in T. Write
+
+    gA = x,
+    gB = y,
+
+with x and y in N.
+
+Choose z in R. The candidate is
+
+    m_j = g + n z^j.
+
+Consider the following four conditions.
+
+    (1)  0 ≠ xR ⊊ N.
+
+    (2)  N = xR + yR.
+
+    (3)  n z^j A = 0                  for all sufficiently large j.
+
+    (4)  n z^j B ∈ xR                 for all sufficiently large j.
+
+The claim is that these conditions imply
+
+    M = m_j R                         for all sufficiently large j.
+
+The relevant structural property is that the two relations of the candidate have fixed, jointly generating images on the successive modules xR and N/xR.
+
+Here is the argument through simple quotients.
+
+Suppose S is simple and
+
+    φ : M → S,
+    φ(m_j) = 0.
+
+Then
+
+    0 = φ(m_j A)
+      = φ(x) + φ(n z^j A)
+      = φ(x).                                      (5)
+
+Consequently φ vanishes on xR. The second relation gives
+
+    0 = φ(m_j B)
+      = φ(y) + φ(n z^j B)
+      = φ(y).                                      (6)
+
+By (2), φ vanishes on N. Hence
+
+    φ(g) = −φ(n z^j) = 0.                          (7)
+
+Since g maps to a generator of T, this gives φ = 0.
+
+The cokernel is finitely generated. If it were nonzero, it would have a maximal submodule. Thus it is zero.
+
+The question is whether one can obtain (3) and (4) from an intrinsic recurrence without already solving the generation problem.
+
+2. A source of recurrence
+
+Suppose z is a unit and
+
+    zA = Az,
+    nA = 0.                                        (8)
+
+Then (3) holds identically.
+
+For (4), suppose further that
+
+    zB = Bz,
+    nB ∈ xR.                                       (9)
+
+Then
+
+    n z^j B = (nB) z^j ∈ xR.                     (10)
+
+There is a useful weakening. It suffices that the orbit of n under z have an eventually periodic image modulo
+
+    D = {w ∈ N : wB ∈ xR}.
+
+Here D is an additive subgroup. To speak of an induced action of z, one needs Dz ⊆ D.
+
+If a power z^d returns the image of n to itself modulo D and n belongs to D, the explicit sequence becomes
+
+    m_j = g + n z^(dj).
+
+This version does not require the coefficient ring to be a field. Its difficulty is establishing the recurrence.
+
+3. Test ring (i)
+
+Let
+
+    K = F_p(t_i : i ∈ Z),
+    R = K[u^±1; σ],
+
+where σ shifts the indices.
+
+There is no module M satisfying the hypotheses in this ring.
+
+Indeed, every nonzero Laurent polynomial can be multiplied by a unit to obtain a polynomial
+
+    f = a_0 + a_1 u + ... + a_d u^d,
+
+with a_0 and a_d nonzero.
+
+Both extremal coefficients are invertible. Reduction at the two ends gives
+
+    dim_K(R/fR) ≤ d.                               (11)
+
+Every torsion cyclic right module is therefore finite-dimensional over K. A finitely generated torsion module is a quotient of a finite direct sum of such modules and is consequently of finite length.
+
+This contradicts Krull dimension 1.
+
+The test is vacuous for the theorem. It does expose a limitation of the recurrence mechanism. The shift itself has no general periodicity property on K. For example,
+
+    σ^j(t_0) = t_j
+
+has infinite orbit, including modulo the additive subgroup F_p.
+
+Finite length over R cannot by itself justify a recurrence argument over the finite centre.
+
+4. Test ring (ii)
+
+Write
+
+    D = K[v^±1; τ],
+    R = D[u^±1; σ],
+
+where σ shifts the t variables and τ shifts the s variables. The two automorphisms commute and fix the other family of variables.
+
+Use the right R-module D with its usual right D-action and
+
+    w u = σ^−1(w).
+
+Consider the concrete instance
+
+    M = D,
+    N = (v−1)D.
+
+Multiplication on the left by v−1 identifies N with the prescribed module D.
+
+The quotient M/N is simple because it has dimension one over K. Every nonzero D-submodule of M has finite codimension over K by Laurent division. Thus N is essential, and every proper quotient of N by a nonzero submodule has finite length.
+
+Put
+
+    n = v−1,
+    g = 1 + (v−1)² t_0,
+    A = u−1,
+    B = v−1,
+    z = v.
+
+The single candidate is
+
+    m_j = 1 + (v−1)² t_0 + (v−1)v^j.
+
+The first relation is
+
+    gA = (v−1)²(t_−1 − t_0).                     (12)
+
+Since the coefficient is invertible,
+
+    xR = (v−1)²D.
+
+In particular,
+
+    0 ⊊ xR ⊊ N.
+
+The second relation is
+
+    gB = (v−1) + (v−1)² t_0(v−1).                (13)
+
+Consequently
+
+    y ≡ v−1 modulo xR,
+
+and
+
+    xR + yR = N.                                  (14)
+
+The perturbation satisfies
+
+    n v^j A = 0,                                  (15)
+
+because σ fixes v, and
+
+    n v^j B = (v−1)²v^j ∈ xR.                    (16)
+
+Thus every simple quotient killing m_j vanishes by (5)–(7). In fact every integer j works.
+
+The mechanism uses the first nonzero layer of the filtration
+
+    D ⊋ (v−1)D ⊋ (v−1)²D.
+
+The u relation detects the second power. The v relation detects the remaining first-order term.
+
+5. Collapse condition
+
+The example has a serious defect as a proposed solution to the research problem.
+
+For the actual perturbation
+
+    a_j = (v−1)v^j,
+
+the first collapse does not occur.
+
+Let ε denote the quotient map
+
+    D → D/(v−1)D.
+
+Since g ≡ 1 modulo (v−1)D, every r in ann(g) satisfies
+
+    ε(1)r = 0.
+
+Also multiplication on the left by v−1 identifies
+
+    D/(v−1)D ≅ N/(v−1)²D.
+
+Under this identification a_j corresponds to the class of v^j, which equals the class of 1. Therefore
+
+    a_j ann(g) ⊆ (v−1)²D ⊊ N.                    (17)
+
+The same argument gives
+
+    ann(g) + ann(n) ≠ R,                          (18)
+
+because both annihilators are contained in the proper annihilator of the class of 1 in D/(v−1)D.
+
+However, the construction of the example used the vector 1 in M. That vector already generates M. Worse, the coefficient used to create the first relation gives an explicit collapse for that choice of lift.
+
+Put
+
+    g_0 = 1,
+    a = (v−1)t_0.
+
+Then
+
+    u−1 ∈ ann(g_0),
+
+and
+
+    a(u−1) = (v−1)(t_−1 − t_0).
+
+Hence
+
+    a ann(g_0) = N.                               (19)
+
+Thus the example passes the collapse check for its displayed candidate but fails it at an earlier construction step. It cannot serve as evidence that the recurrence mechanism constructs a generator without circularity.
+
+The abstract criterion itself does not use (19). The missing step is obtaining its hypotheses independently of such a construction.
+
+6. Test ring (iii)
+
+The stated width bound gives, for a nonzero Laurent operator P of width d,
+
+    dim ker(P|N) ≤ d.
+
+It gives no lower bound on that kernel. In particular it does not supply the common annihilation required in (8).
+
+There is a second, independent obstruction. The calculation in (12) used
+
+    (v−1)²(t_−1 − t_0)D = (v−1)²D.
+
+Over a coefficient domain, this equality requires a right inverse for the coefficient. In a domain that means it is a unit.
+
+If δ is a nonzero nonunit, cancellation gives
+
+    (v−1)²δD ⊊ (v−1)²D.                          (20)
+
+Even the containment needed for (16) can fail. In the corresponding Laurent domain,
+
+    (v−1)²v^j ∈ (v−1)²δD
+
+would imply
+
+    v^j ∈ δD,
+
+which would make δ a unit.
+
+The width bound does nothing to prevent this failure. The description of ring (iii) does not specify enough multiplication or module data to perform a more particular calculation.
+
+7. First unproved implication and cheapest refutation
+
+The first implication I cannot establish is the following.
+
+Given the stated extension, there exist g, n, A, B and a unit z obtained independently of a cyclic generator or complementary annihilators, such that
+
+    0 ⊊ gAR ⊊ N,
+    N = gAR + gBR,
+    n z^j A = 0,
+    n z^j B ∈ gAR
+
+for all sufficiently large j, with the orbit n z^j infinite.
+
+The cheapest refutation of this particular mechanism is to examine the common kernel
+
+    L(A,z) = ⋂_{j≥0} ker(z^j A|N).
+
+For an invertible z, an eventually annihilated orbit supplies a nonzero element of L(A,z) after shifting its starting point.
+
+In a setting with the width bound, start with
+
+    L_0 = ker(A|N),
+    L_{i+1} = L_i ∩ {w : wz ∈ L_i}.
+
+If L_0 has dimension at most d over a field over which these are subspaces, there can be at most d strict drops. Equality at one step makes the subspace z-stable and ends the calculation.
+
+The hand tests give the following results.
+
+    (i)    No admissible module.
+
+    (ii)   A nonzero stable kernel exists for A = u−1
+           and z = v. The displayed construction fails
+           the earlier collapse check (19).
+
+    (iii)  The width bound makes the kernel test cheap
+           under the stated linearity assumption.
+           It does not imply a nonzero stable kernel.
+           Nonunit coefficients independently obstruct
+           the second relation.
+
+The recurrence criterion is proved. Its noncircular realization remains open, even as a general construction for test ring (ii). The hand calculation identifies precisely where the attractive example ceases to address the hard part of the problem.
