@@ -4178,7 +4178,7 @@ The missing implication for the general cyclicity problem is the existence of a 
 The proved structural result is that once an admissible transverse coefficient f exists, repeated intersection multiplicity contributes nothing further to the top.
 ## Fable 6. DI-86 domain: extensions of K by T-torsion simples are cyclic
 
-**Status: READY-FOR-CHECK** — controller record (`UM-27`); hand proof by the unblocker acting as falsifier, unaudited.
+**Status: CHECKED, GAP** — controller record (`UM-27`). Cross-family check (Codex, low, read-only): Lemma A and Lemma B have gaps with supplied repairs (σ(f)a_0 − fα(a_0) gives the top-coefficient equation; Chinese remaindering over disjoint θ-translates gives J = (J ∩ C)T; distinct denominator primes give ann(d + T) = πR); Lemma C follows with an explicit determinant cocycle and Gauss valuations. Theorem 1: the degree separation follows, but the step content(𝔫) = C via Lemma C is a GAP (T/𝔫 is only a T-module). Proposition 2: gap, no argument for passing from a T-linear splitting to a generator.
 
 Unblocker agent (Claude Fable 5.2) as falsifier in the DI-86 domain, 12 December 2026. Notation of `lane-RC2-A-adaptive-recovery.md` §3: k = F_p(μ1, μ2), C = k[u^±], T = C[z^±; θ], R = T[w^±; σ], σ(z) = λz, λ = 1 + μ1, K = R/(w−1)R = T with h·w = σ^{-1}(h), F = Frac C, D = Frac T.
 
