@@ -3038,3 +3038,10 @@ length(D_i) along one admissible flag suffices at every q.
 subexponential total along one flag: the open step of UM-26 and task RC11-L2.
 Discriminating next step: length(K/g f(ζ)R) in the DI-86 domain for d = 3,
 including non-rational periodic points.
+
+## Blind9 A1 (low effort)
+
+**Status: DUPLICATE** — [lane-RC13-N-recurrence.md](lane-RC13-N-recurrence.md) (`DI-119`).
+Circular: x = gA and y = gB lie in gR, so xR + yR = N already makes g a generator (n = 0), the trivial end of EQ-10/UM-24. Corrections with nz^jA = 0 and nz^jB in xR never change the tested span, so the recurrence has no content.
+
+Round 9, blind Generator at low effort: candidates g + nz^j for a unit z commuting with A, B in ann(gbar), with x = gA, y = gB, xR + yR = N, nA = 0 and nB in xR. Example in ring (ii) of DI-112.
