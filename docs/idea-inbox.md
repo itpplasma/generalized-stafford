@@ -766,6 +766,9 @@ EQ-10/UM-24, CF-56. Not recorded in this form. Author's estimate: 10 to 15 %.
 
 ## Blind4 A1 (low effort)
 
+**Status: WALL** — [lane-RC13-H-blind4.md](lane-RC13-H-blind4.md) (`DI-112`).
+The counting lemma is correct: a first-moment window criterion of the `SJ-18` type, weighted by non-central ranks. Its skew Laurent "failure" only loses the criterion: there \(B_n\) is onto for all \(n\notin-n_0+\mathbb F_p\). The open step is existence of a window; in the binary square case it is \(b\le c\), and no recorded mechanism controls compatibility.
+
 Round 4, blind Generator at low effort, one mechanism, seven exclusions, 12 December 2026.
 
 I would try a finite-dimensional rank argument over the prime field. The quantity to control is the number of solutions of a homogeneous equation in two variables, one in \(N\) and one in \(J\). The noncentral perturbations enter through the ranks of right multiplication on finite-dimensional subspaces of \(N\).
@@ -1195,6 +1198,10 @@ The precise missing information is a relation between rank defects and incompati
 I do not have a derivation of that relation from criticality, torsion and nonextendability, or a proof of the original assertion.
 
 ## Blind4 A2 (high effort)
+
+**Status: DUPLICATE** — [lane-RC13-H-blind4.md](lane-RC13-H-blind4.md) (`DI-112`).
+Criterion (1)-(4), equivalence (6)-(9) and statement (10) are correct. Over all \(j\), (7) is the comaximal pair \(\operatorname{ann}(g)+\operatorname{ann}(x)=R\) with \(g\in y+N\) (`UM-24`, `DI-107`/`DI-108`), and (10) is the finite-length interpolation (`PR-16`, `DI-110`).
+The test ring is valid (simple, Noetherian, centre \(\mathbb F_p\), \(N\) 1-critical, \(\theta(ja)=0\)) but repeats `DI-109`. It shows that \(D(j)\) is not an invariant.
 
 Round 4, same statement, blind Generator at high effort, 12 December 2026.
 
