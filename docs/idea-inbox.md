@@ -763,3 +763,741 @@ d = 2, 3, 4: do the multiplicities grow with d?
 
 **Nearest rows.** SJ-24, SJ-26 (missing aggregate bound), SJ-23, UM-22/23,
 EQ-10/UM-24, CF-56. Not recorded in this form. Author's estimate: 10 to 15 %.
+
+## Blind4 A1 (low effort)
+
+Round 4, blind Generator at low effort, one mechanism, seven exclusions, 12 December 2026.
+
+I would try a finite-dimensional rank argument over the prime field. The quantity to control is the number of solutions of a homogeneous equation in two variables, one in \(N\) and one in \(J\). The noncentral perturbations enter through the ranks of right multiplication on finite-dimensional subspaces of \(N\).
+
+The argument gives a sufficient condition with a sharp counting threshold over \(\mathbb F_2\). I cannot prove that the required subspaces exist.
+
+1. The proposed mechanism
+
+Suppose first that the characteristic is \(p>0\), and put \(k=\mathbb F_p\).
+
+Choose finite-dimensional \(k\)-subspaces
+
+\[
+V\subseteq N,\qquad W\subseteq J,
+\]
+
+and put
+
+\[
+Z=\theta(W)+\operatorname{span}_k\{vj:v\in V,\ j\in W\}.
+\]
+
+Write \(v,w,z\) for their respective dimensions.
+
+For \(j\in W\), define
+
+\[
+r(j)=\dim_k Vj.
+\]
+
+Call \(j\) compatible if
+
+\[
+\theta(j)\in Vj.
+\]
+
+Both the rank and compatibility can be determined without finding a successful perturbation.
+
+My proposed claim is that there exist \(V,W\) with \(x\in Z\), \(w\geq z\), and
+
+\[
+1+\sum_{\substack{0\ne j\in W\\
+                  \theta(j)\in Vj}}
+p^{-r(j)}
+<
+p^{w-z+1}.
+\tag{1}
+\]
+
+This would suffice for the theorem. The interesting case is \(w=z\), where the required inequality becomes
+
+\[
+\sum_{\substack{0\ne j\in W\\
+                  \theta(j)\in Vj}}
+p^{-r(j)}
+<
+p-1.
+\tag{2}
+\]
+
+In particular, the threshold over \(\mathbb F_2\) is exactly 1.
+
+2. Proof of the sufficient condition
+
+For each \(n\in V\), consider the linear map
+
+\[
+B_n:W\longrightarrow Z,
+\qquad
+B_n(j)=\theta(j)+nj.
+\tag{3}
+\]
+
+If some \(B_n\) is onto, then
+
+\[
+x\in B_n(W)\subseteq(\theta+\lambda_n)(J).
+\tag{4}
+\]
+
+Since \(xR=N\), this proves the required surjectivity.
+
+Suppose every \(B_n\) fails to be onto. Then, for every \(n\in V\),
+
+\[
+\operatorname{rank}_k B_n\leq z-1,
+\tag{5}
+\]
+
+\[
+\dim_k\ker B_n\geq w-z+1,
+\tag{6}
+\]
+
+\[
+|\ker B_n|\geq p^{w-z+1}.
+\tag{7}
+\]
+
+Consequently,
+
+\[
+\sum_{n\in V}|\ker B_n|
+\geq p^{v+w-z+1}.
+\tag{8}
+\]
+
+Count the same pairs \((n,j)\) in the opposite order.
+
+For \(j=0\), there are \(p^v\) choices of \(n\).
+
+For \(j\ne0\), the equation
+
+\[
+nj=-\theta(j)
+\tag{9}
+\]
+
+has either no solutions in \(V\), or exactly
+
+\[
+p^{v-r(j)}
+\tag{10}
+\]
+
+solutions.
+
+Thus
+
+\[
+\begin{aligned}
+\sum_{n\in V}|\ker B_n|
+&=p^v+
+\sum_{\substack{0\ne j\in W\\
+                \theta(j)\in Vj}}
+p^{v-r(j)}.
+\end{aligned}
+\tag{11}
+\]
+
+Combining (8) and (11) contradicts (1).
+
+This argument uses the entire multiplication tensor
+
+\[
+V\times W\longrightarrow N.
+\]
+
+There is no requirement that elements of \(V\) come from endomorphisms of \(N\). In particular, one can take
+
+\[
+V=\operatorname{span}_k\{xa_1,\ldots,xa_v\}
+\]
+
+with noncentral \(a_i\in R\).
+
+3. The first unproved implication
+
+The missing implication is that the module hypotheses force finite-dimensional subspaces satisfying (1).
+
+There is one useful structural fact in that direction.
+
+For every finite-dimensional \(V\subseteq N\), put
+
+\[
+K_V=\{a\in J:Va=0\}.
+\]
+
+Then
+
+\[
+\theta(K_V)\ne0.
+\tag{12}
+\]
+
+Here is the argument.
+
+Choose a basis \(n_1,\ldots,n_v\) of \(V\). If \(\theta(K_V)=0\), then \(\theta\) factors through
+
+\[
+J\longrightarrow N^v,
+\qquad
+j\longmapsto(n_1j,\ldots,n_vj).
+\tag{13}
+\]
+
+However, this factorization alone does not give an extension to \(R\). It would require an extension of the resulting map from the image in \(N^v\) to \(N^v\).
+
+I therefore cannot establish (12). In fact, this is an earlier obstruction than the counting estimate itself.
+
+The part that does follow from the hypotheses is
+
+\[
+K_V\ne0.
+\tag{14}
+\]
+
+Indeed, each \(n_i\) has an annihilator containing a regular element. In a prime right Noetherian ring, every right ideal containing a regular element is essential, and finite intersections of essential right ideals are essential. Intersecting with \(J\) gives (14).
+
+If \(\theta(K_V)\ne0\), then criticality gives
+
+\[
+\ell_R(N/\theta(K_V))<\infty.
+\tag{15}
+\]
+
+This supplies a large common image for the perturbations in \(V\), but it gives no bound on the prime-field dimension of the remaining obstruction.
+
+The rank argument needs a genuinely stronger statement about multiplication. Specifically, it needs enough \(j\)'s for which either \(Vj\) has large dimension or \(\theta(j)\) lies outside \(Vj\), while keeping the total span \(Z\) small.
+
+4. Cheapest refutation test
+
+The cheapest test is the square case
+
+\[
+v=w=z=d.
+\]
+
+Suppose every nonzero \(j\in W\) acts injectively on \(V\). Then \(Vj=Z\), and the left side of (2) is
+
+\[
+(p^d-1)p^{-d}=1-p^{-d}.
+\tag{16}
+\]
+
+This succeeds even over \(\mathbb F_2\).
+
+Now allow a single nonzero \(j\) to have rank \(d-1\), with \(\theta(j)\in Vj\), while all other nonzero elements have full rank.
+
+Over \(\mathbb F_2\), the sum becomes
+
+\[
+(2^d-2)2^{-d}+2^{1-d}=1.
+\tag{17}
+\]
+
+The strict inequality is already lost.
+
+Thus a bound on the dimensions of individual kernels, even a bound of one, cannot by itself prove the proposed claim.
+
+5. Hand calculations on the test rings
+
+Skew Laurent ring
+
+Let
+
+\[
+R=K[u^{\pm1};F],\qquad
+K=\overline{\mathbb F_p},
+\qquad F(a)=a^p.
+\]
+
+Use the standard right module \(K\), with
+
+\[
+t\cdot a=ta,\qquad t\cdot u=t^{1/p}.
+\]
+
+Choose \(L=\mathbb F_{p^d}\subseteq K\).
+
+First take
+
+\[
+V=L,\qquad W=aL
+\]
+
+for an operator \(a\) whose action maps \(V\) bijectively onto \(L\). Assume \(a\in J\) and \(\theta(a)\in L\).
+
+Every nonzero \(j=ab\) in \(W\) has rank \(d\), because \(b\in L^\times\). Equation (16) gives
+
+\[
+1-p^{-d}<p-1.
+\]
+
+The mechanism passes this test. The perturbations use the noncentral coefficient field \(L\).
+
+Now take
+
+\[
+a=u-1,\qquad V=L,\qquad W=aL.
+\]
+
+On \(L\),
+
+\[
+t\longmapsto t^{1/p}-t
+\]
+
+has kernel \(\mathbb F_p\). Its image has dimension \(d-1\).
+
+For \(d\geq2\), the span of all \(Vab\), \(b\in L\), is \(L\).
+
+If \(\theta(a)\in Va\), every nonzero \(ab\) is compatible. The sum in (2) is
+
+\[
+(p^d-1)p^{1-d}=p-p^{1-d}.
+\]
+
+For \(p=2\) and \(d=2\), it is \(3/2\), exceeding the threshold 1.
+
+If \(\theta(a)\notin Va\), no nonzero \(ab\) is compatible, and the sum is zero.
+
+The difference between success and failure here is entirely compatibility. The ranks are identical.
+
+There is also a limitation to this test ring. Skew Laurent division with remainder implies that every quotient by a nonzero right ideal is finite-dimensional over \(K\), hence has finite length. The required torsion module of Krull dimension 1 does not exist in this ring. These calculations test the proposed mechanism on multiplication operators, not the full theorem.
+
+Domain with the Laurent width bound
+
+Suppose an operator of width \(h\) kills at most an \(h\)-dimensional subspace of \(N\), with dimensions taken over the prime field.
+
+For every \(d\)-dimensional \(V\),
+
+\[
+r(j)\geq d-h.
+\]
+
+In a square window of dimension \(d\), if all nonzero operators have width at most \(h\), the resulting estimate is
+
+\[
+\sum_{\substack{0\ne j\in W\\
+                \theta(j)\in Vj}}
+p^{-r(j)}
+\leq
+p^h(1-p^{-d}).
+\]
+
+For \(p=2\), \(h=1\), \(d=2\), this gives
+
+\[
+3/2.
+\]
+
+For \(d=3\), it gives
+
+\[
+7/4.
+\]
+
+Both exceed 1.
+
+More precisely, over \(\mathbb F_2\), let \(b\) count compatible rank-\((d-1)\) operators and let \(c\) count incompatible nonzero operators. Suppose all remaining nonzero operators have full rank.
+
+The sum is exactly
+
+\[
+1+2^{-d}(b-c-1).
+\]
+
+The sufficient condition is therefore
+
+\[
+b\leq c.
+\tag{18}
+\]
+
+This is the sharpest outcome of the hand test. The width bound supplies no comparison between \(b\) and \(c\). The second test ring is specified only through that bound, so an actual compatibility count cannot be computed from the information given.
+
+Weyl algebra
+
+Take
+
+\[
+R=A_1(\mathbb Q),\qquad
+\partial t-t\partial=1.
+\]
+
+Use the right module \(\mathbb Q[t]\), with \(t\) acting by multiplication and \(\partial\) by negative differentiation.
+
+The operator
+
+\[
+a=-\partial t
+\]
+
+acts on \(t^i\) by multiplication by \(i\).
+
+On
+
+\[
+V=\operatorname{span}_{\mathbb Q}
+\{1,t,\ldots,t^{d-1}\},
+\]
+
+the operator \(a\) has rank \(d-1\). The operator \(a+1\) has rank \(d\).
+
+The finite-field count has an elementary infinite-field analogue in a square window. If some \(n_0\in V\) makes
+
+\[
+W\longrightarrow Z,\qquad j\longmapsto n_0j
+\]
+
+an isomorphism, then
+
+\[
+\det(B_{s n_0})
+\]
+
+is a degree-\(d\) polynomial in \(s\) with nonzero leading coefficient. A rational \(s\) avoiding its roots exists.
+
+For example, take
+
+\[
+J=tR,\qquad \theta(t)=1,
+\qquad W=\mathbb Q t,\qquad V=\mathbb Q.
+\]
+
+Here
+
+\[
+Z=\operatorname{span}_{\mathbb Q}\{1,t\},
+\]
+
+so \(w=1<2=z\). The proposed window criterion fails, although \(\theta\) itself is already surjective.
+
+Thus even in a simple explicit example the criterion can demand more than the desired conclusion.
+
+As in the skew Laurent example, the standard polynomial module is simple. It tests the linear algebra, without realizing the dimension-1 hypothesis.
+
+6. Conclusion
+
+The finite-field rank argument is valid, but the existence of suitable windows remains unproved.
+
+The hand tests refute the most immediate route to establishing their existence. A uniform bound of one on the dimensions of multiplication kernels already permits failure over \(\mathbb F_2\).
+
+The precise missing information is a relation between rank defects and incompatibility. In the first nontrivial binary case it is exactly (18).
+
+I do not have a derivation of that relation from criticality, torsion and nonextendability, or a proof of the original assertion.
+
+## Blind4 A2 (high effort)
+
+Round 4, same statement, blind Generator at high effort, 12 December 2026.
+
+The most promising mechanism I found is to change a right multiplier until a single additive division problem becomes soluble. The obstruction for a fixed multiplier can be calculated exactly. Noncentral right multiplication can remove it even when every polynomial substitution fails.
+
+I cannot prove that such a multiplier always exists.
+
+1. The division problem
+
+Write k for the prime field. Choose j ∈ J with xj = x, which is possible because I + J = R. Put z = θ(j).
+
+For a ∈ R define
+
+    D(a) = N / (Na + ⋃ₘ₋₁ ker(aᵐ)),
+
+where the union is over positive integers m, and kernels and images refer to right multiplication on the additive group of N. This is a quotient of k-vector spaces.
+
+The following criterion is exact.
+
+There exist n ∈ N and P ∈ k[T] with P(0) = 0, P(1) = 1 and
+
+    (θ + λₙ)(P(j)) = x                              (1)
+
+if and only if z vanishes in D(j).
+
+Indeed, suppose
+
+    z = wj + e,                  ejᵐ = 0.           (2)
+
+Then
+
+    (θ + λₓ₋w)(jᵐ⁺¹)
+      = zjᵐ + (x − w)jᵐ⁺¹
+      = ejᵐ + x
+      = x.                                         (3)
+
+Conversely, write P(T) = TQ(T). Equation (1) gives
+
+    (z + (n − x)j)Q(j) = 0.                        (4)
+
+Factor Q(T) = TᵐG(T) with G(0) ≠ 0. Since Tᵐ and G are coprime, Bézout's identity decomposes the vector in (4) into a vector killed by jᵐ and a vector killed by G(j). The latter belongs to Nj because G(0) ≠ 0. Thus z vanishes in D(j).
+
+In particular, an infinite orbit of z under j need not be an obstruction. The obstruction is the part that survives both division by j and removal of the generalized kernel.
+
+2. The noncentral step
+
+Consider the multiplicative monoid
+
+    B = {b ∈ R : xb = x} = 1 + I.
+
+For every b ∈ B,
+
+    jb ∈ J,
+    xjb = x,
+    θ(jb) = zb.                                    (5)
+
+My proposed sufficient claim is
+
+    For some b ∈ B, the class of zb in D(jb) is zero. (6)
+
+Here j is any fixed initial choice with xj = x.
+
+There is an equivalent formulation that removes all powers and polynomial substitutions from the claim.
+
+    Some v ∈ z + Nj satisfies vI = vR.             (7)
+
+To see this, suppose v = z − wj and vI = vR. Choose i ∈ I with vi = v and put b = 1 − i. Then
+
+    vb = 0,
+    zb = wjb,
+    (θ + λₓ₋w)(jb) = x.                           (8)
+
+Conversely, if (6) holds, the criterion gives a polynomial P with
+
+    (θ + λₙ)(P(jb)) = x.
+
+Writing P(T) = TQ(T) and c = bQ(jb) gives
+
+    xc = x,
+    (z + (n − x)j)c = 0.                           (9)
+
+Thus v = z + (n − x)j satisfies v(1 − c) = v, with 1 − c ∈ I.
+
+This makes the role of noncentral multiplication explicit. The multiplier must fix x and kill another vector in a prescribed additive coset. It need not preserve any prescribed finite-length quotient.
+
+3. The first unproved implication
+
+Every nonzero submodule U of N admits a vector v ∈ z + Nj satisfying
+
+    vI + U = N.                                    (10)
+
+Here is a proof.
+
+Put T = N/U. For each simple module L occurring in the largest semisimple quotient of T, put Δ = End_R(L). Write the corresponding summand as Lᵈ.
+
+Choose a regular element i ∈ I, using the torsion hypothesis on x. Then ji ≠ 0.
+
+The image Lji has infinite dimension over Δ. Indeed, simplicity gives a finite identity
+
+    1 = Σₖ aₖ(ji)bₖ.
+
+If Lji had finite dimension, the identity would make L finite-dimensional over Δ. Density would then identify R with a full matrix ring over a division ring, contrary to the hypotheses.
+
+The d coordinates of the image of w ∈ N in Lᵈ can be prescribed independently. Consequently the d coordinates of
+
+    (z − wj)i
+
+can be chosen successively to be Δ-linearly independent. At each step the available affine space is a translate of the infinite-dimensional space Lji.
+
+Do this simultaneously on the finitely many simple summands. The resulting vector (z − wj)i generates the largest semisimple quotient of T, hence generates T. This proves (10).
+
+The missing implication is
+
+    ∀ U ≠ 0  ∃ v ∈ z + Nj     vI + U = N
+
+                         ⇒
+
+    ∃ v ∈ z + Nj              vI = vR.             (11)
+
+The quantifier change is substantial. If the class of z in D(j) is nonzero, then every v ∈ z + Nj has vI ≠ 0. Otherwise v = φ(x) for an endomorphism φ of N, so vj = v and z ∈ Nj.
+
+Thus every unsuccessful v has its own nonzero obstruction submodule vI and its own finite-length obstruction quotient N/vI. Equation (10) can eliminate any finite collection of these quotients. I have no argument eliminating the obstruction attached to the newly chosen vector.
+
+4. Cheapest refutation test
+
+For a fixed j, calculate
+
+    (z + Nj) ∩ ⋃_{b ∈ 1+I} ker b.                 (12)
+
+An empty intersection refutes (6).
+
+The cheapest preliminary calculation is to find an injective j with z outside Nj. This rules out every polynomial substitution at once. One can then test whether the smallest available noncentral multipliers remove the obstruction.
+
+For Laurent operators, the outermost coefficients often settle both calculations.
+
+5. Tests by hand
+
+Skew Laurent ring over the algebraic closure of Fₚ
+
+Let K be the algebraic closure of Fₚ and use the natural right module K, with u acting by inverse Frobenius.
+
+Every nonzero Laurent operator acts surjectively on K. After a Frobenius power and a shift of the exponents, the equation for a prescribed preimage is a nonconstant polynomial equation over K.
+
+Consequently
+
+    D(j) = 0
+
+for every nonzero j on this module.
+
+The ring itself cannot realize the proposed dimension-one example. Laurent division makes every cyclic torsion module finite-dimensional over K, hence of finite length.
+
+Outcome. The fixed multiplier already passes.
+
+Finite-centre domain with the width bound
+
+The width bound alone does not control (12). The following example realizes the bound and gives the smallest possible failure of the fixed-multiplier calculation, including in characteristic two.
+
+Let
+
+    K = Fₚ(tᵢ : i ∈ ℤ),
+    σ(tᵢ) = tᵢ₊₁,
+
+with algebraically independent variables tᵢ. Take the skew Laurent ring in which u acts on the right module K by σ. Its centre is Fₚ.
+
+A nonzero operator of width d has kernel dimension at most d over Fₚ. This follows by induction on d, factoring off a first-order operator associated with a nonzero solution whenever one exists.
+
+Set
+
+    x = 1,
+    I = (u − 1)R,
+    J = (u − t₀)R,
+    j = (u − t₀)(1 − t₀)⁻¹,
+    θ(j) = z = (1 − t₀)⁻¹.
+
+Then xj = x. Right multiplication by j is
+
+    f ↦ (σ(f) − t₀f)/(1 − t₀).
+
+The equations
+
+    σ(f) − t₀f = 0,
+    σ(f) − t₀f = 1
+
+have respectively only the zero solution and no solution in K.
+
+Indeed, a largest variable index at least zero would produce an uncancelled variable one index higher in σ(f). A smallest negative index would produce an uncancelled variable in t₀f. Only constants remain, and substitution settles both equations.
+
+Thus j acts injectively and z ∉ Nj. In particular θ does not extend.
+
+Every normalized width-one element of J is juʳ for some integer r. Right multiplication by uʳ is bijective, so the same obstruction persists for all of them.
+
+Now put
+
+    c = (1 − z)/(σ(z) − z),
+    b = 1 + (u − 1)c.
+
+Direct substitution gives
+
+    xb = 1,
+    zb = 1.
+
+Hence θ(jb) = x. The width-two operator jb succeeds.
+
+Outcome. Every width-one choice fails. A noncentral right multiplier removes the obstruction. The module in this calculation is simple, so this tests the width argument without testing the dimension-one hypothesis.
+
+Weyl algebra A₁(Q)
+
+Write dt − td = 1 and take the right module Q[T] with t acting by multiplication by T and d by negative differentiation.
+
+Set
+
+    x = 1,
+    I = dR,
+    J = tR,
+    θ(t) = 1 + T²,
+    j = −td.
+
+The map θ does not extend because 1 + T² is not divisible by T. We have
+
+    xj = 1,
+    θ(j) = 2T,
+    Tj = 2T.
+
+Thus z ∈ Nj and
+
+    (θ + λ₁₋T)(j) = 1.
+
+Outcome. The fixed multiplier passes.
+
+Here too, cyclic torsion modules have finite length. For a nonzero operator of total degree d, the degree filtration on its cyclic quotient grows at most linearly, with leading coefficient d. Every nonzero cyclic subquotient contributes at least one to that coefficient, since a finite-dimensional Weyl module would contradict the trace of dt − td = 1.
+
+6. A dimension-one test
+
+The preceding examples leave open the effect of criticality. The following construction tests it directly.
+
+Take
+
+    K = Fₚ(tᵢ,sᵢ : i ∈ ℤ).
+
+Let σ shift the t variables and fix the s variables. Let τ shift the s variables and fix the t variables. Form the iterated skew Laurent ring R with commuting operators u and v acting by σ and τ respectively.
+
+This is a simple Noetherian domain with centre Fₚ. For simplicity, a nonzero ideal element with minimal Laurent support can be reduced to a monomial by commuting it with elements of K, since distinct pairs of exponents induce distinct automorphisms of K.
+
+Put
+
+    A = K[v±¹;τ],
+    N = A,
+
+with its regular right A-action and u acting coefficientwise by σ.
+
+Every nonzero R-submodule contains a nonzero right ideal of A, so its quotient has finite dimension over K. The descending chain
+
+    N ⊋ (v − 1)A ⊋ (v − 1)²A ⊋ ⋯
+
+consists of R-submodules. Hence N has Krull dimension one and satisfies the required quotient condition. Every element is torsion by linear dependence of its successive u-translates over K.
+
+Choose x = t₀ and define
+
+    I = ann_R(x),
+    J = {r ∈ R : 1·r ∈ (v − 1)A},
+    θ(r) = (v − 1)⁻¹(1·r),    r ∈ J.
+
+The notation for θ denotes unique left division in A. The quotient R/J is simple. The map θ cannot extend because an extension would require an element n ∈ A satisfying n(v − 1) = 1.
+
+Put
+
+    a = (u − 1)t₀/(t₁ − t₀),
+    j = 1 − (1 − a)v.
+
+Then
+
+    xa = x,          1·a = 0,
+    xj = x,          θ(j) = −1.
+
+Writing C for right multiplication by 1 − a on the coefficients, right multiplication by j on A is
+
+    f ↦ f − C(f)v.
+
+This map is injective by comparison of the lowest Laurent coefficient. It cannot have −1 in its image. The coefficient recurrence would force every coefficient from degree zero onwards to equal −1, since C(−1) = −1.
+
+Therefore
+
+    [θ(j)] ≠ 0 in D(j).
+
+Every polynomial substitution fails, now under the full dimension-one hypotheses.
+
+The noncentral multiplier b = a gives
+
+    xb = x,
+    θ(jb) = −1·a = 0.
+
+Consequently
+
+    (θ + λₓ)(jb) = x.
+
+Outcome. The proposed mechanism survives a genuinely dimension-one test in which its fixed-multiplier version fails.
+
+7. Remaining question
+
+The unresolved claim is the additive coset intersection
+
+    (z + Nj) ∩ ⋃_{b ∈ 1+I} ker b ≠ ∅.
+
+The dimension-one example shows that a noncentral multiplier can eliminate an obstruction which persists under every polynomial substitution. The finite-quotient calculation shows that a counterexample must evade every finite collection of quotient tests.
+
+Neither establishes the intersection in general.
