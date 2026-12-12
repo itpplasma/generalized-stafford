@@ -283,13 +283,25 @@ Hence (Q) and (AI$_{w-1}$) hold, by Proposition 7 and Theorem 6.
 torsion quotient is cyclic. In particular every extension of a simple
 $R_H$-module by $P$ is cyclic.
 
+**Corollary 10 (the anchor $z-1$).** Every $R_H$-module containing
+$X=R/(z-1)R$ with cyclic torsion quotient is cyclic. In particular every
+extension $M_{n_1,n_2}$ of $M_H$ by $X$ in
+[catalogue §3 (6)](test-ring-catalogue.md#3-the-open-ring-r_h) is cyclic.
+
+*Proof.* [RC12-H §3](lane-RC12-H-heisenberg-modules.md#3-the-affine-identity-at-the-anchor-z-1)
+proves $(z-1)R+(x+Ht)R=R$ for every $x$ and every $t\ne0$, with suitable $H$.
+The proof of Proposition 4 applies verbatim with $e$ the generator of $X$,
+$\operatorname{ann}(e)=(z-1)R$. $\square$
+
 ## 6. Status and open
 
 - Proved, with one fresh-context check each after repairs: everything in
   this note. Theorem 8 uses RC12-H §5 A1a step 2 and the Ore property of
   $C_z$, which are controller calculations without independent audit.
 - Corollary 9 settles Controller 3 for $N=P$, conditional on these two
-  RC12-H inputs. The question remains open for
+  RC12-H inputs. Corollary 10 rests on RC12-H §3, which has no independent
+  audit. Together with DI-126 and UM-29 it settles every test module listed
+  in catalogue §3. The question remains open for
   other cyclic critical modules of $R_H$, and so does G2 for $R_H$.
 - Not claimed: that $P$ is 1-critical, and the change-of-rings sequence of
   Controller 3 step 5, which is no longer needed.
