@@ -85,8 +85,9 @@ prescribed in \(v^{j_0}K\), and \(ba\in I\).
 
 Result: in ring (ii), every nonzero right ideal \(I\) has a generator \(x\) of
 \(N\) with \(xI=N\). Therefore every \(M\supseteq N\) essential with \(M/N\)
-simple is cyclic, and the pair holds at every \(g\notin N\). `DI-112` had the
-pair at one \(y\) only. The packet's bound
+simple is cyclic, and the pair holds at every \(g\notin N\). This is a new
+proof route, not a new case: the ring is a field crossed product covered by
+`PR-7`. The packet's bound
 \(|\operatorname{End}_R S|\le p^{l^2}\) is not needed and was not checked.
 
 **Rings (i) and (iii).** Correct. In \(K[u^{\pm1};\sigma]\) over a field,
@@ -107,7 +108,8 @@ Recordable:
 2. Criterion (S): if a subring \(A\) makes \(N\) a direct sum of copies of
    one \(A\)-simple \(V\) with \(\dim_DV=\infty\), and the components of
    \(x_ib\) can be chosen \(D\)-independent, then (13) holds at \(I\ni b\).
-   Ring (ii) satisfies it for every nonzero \(b\), a positive control class.
+   Ring (ii) satisfies it for every nonzero \(b\), inside the known `PR-7`
+   class.
 
 Reopen with a subring \(A\) over which a 1-critical module of the `DI-86`
 domain or of \(R_P\) (`FA-12`) is semisimple of infinite \(D\)-dimension. In
