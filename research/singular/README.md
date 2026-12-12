@@ -159,3 +159,17 @@ type is rational (lane RC13-P).
 
 The table field GF(2^14) is about 50 times faster than F_2(a) with a
 minimal polynomial of degree 20.
+
+## R_H (Heisenberg test ring)
+
+`rh.lib` gives the exact normal form of R_H = S_H[w^{±1};τ_H] from
+`docs/test-ring-catalogue.md` §3: elements are sums of c·x^a y^b z^c w^n with c a
+Laurent polynomial in q1, q2 (a1 = 1/q1, a2 = 1/q2, in a qring over F_p).
+`rhRing(p)` sets up the ring; `rhMono`, `rhAdd`, `rhSub`, `rhScale`, `rhMul`,
+`rhEq`, `rhStr` do arithmetic. Multiplication normalises words with the
+relations xz = q1 zx, yz = q2 zy, xy = zyx and applies τ^n (and τ^{-n}, with
+τ^{-1}(x) = y^{-1}x, τ^{-1}(y) = q2^{-2} x^{-1}y^2 z, τ^{-1}(z) = q2^{-1} z) to
+the right factor. `Singular -q test_rh.sing` checks the defining relations,
+w w^{-1} = 1, associativity on 40 random products and the identity
+(z−1)(w−y) = (w−y)(q2^{-1}z−1); it runs in under a second. Not yet available:
+right-ideal membership (no Gröbner basis theory for R_H).

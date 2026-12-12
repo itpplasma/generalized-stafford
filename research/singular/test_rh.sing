@@ -1,0 +1,27 @@
+// Checks for rh.lib; run from research/singular: Singular -q test_rh.sing
+LIB "rh.lib";
+rhRing(3);
+list X = rhMono(1,1,0,0,0); list Y = rhMono(1,0,1,0,0); list Z = rhMono(1,0,0,1,0);
+list W = rhMono(1,0,0,0,1); list Wi = rhMono(1,0,0,0,-1); list ONE = rhMono(1,0,0,0,0);
+int fails = 0; int i;
+proc chk(int b, string s) { if (!b) { "FAIL: " + s; } return(!b); }
+fails = fails + chk(rhEq(rhMul(X,Z), rhScale(q1, rhMul(Z,X))), "xz = q1 zx");
+fails = fails + chk(rhEq(rhMul(Y,Z), rhScale(q2, rhMul(Z,Y))), "yz = q2 zy");
+fails = fails + chk(rhEq(rhMul(X,Y), rhMul(Z, rhMul(Y,X))), "xy = zyx");
+fails = fails + chk(rhEq(rhMul(W,X), rhMul(rhMul(Y,rhMul(X,X)),W)), "wx = yx^2 w");
+fails = fails + chk(rhEq(rhMul(W,Y), rhMul(rhMul(Y,X),W)), "wy = yx w");
+fails = fails + chk(rhEq(rhMul(W,Z), rhScale(q1*q2, rhMul(Z,W))), "wz = q1q2 zw");
+fails = fails + chk(rhEq(rhMul(W,rhMono(q1,0,0,0,0)), rhMul(rhMono(q1^2*q2,0,0,0,0),W)), "w q1 = q1^2 q2 w");
+fails = fails + chk(rhEq(rhMul(W,rhMono(q2,0,0,0,0)), rhMul(rhMono(q1*q2,0,0,0,0),W)), "w q2 = q1 q2 w");
+for (i=1;i<=3;i++) { list g = rhMono(1, i==1, i==2, i==3, 0); fails = fails + chk(rhEq(rhMul(Wi, rhMul(g, W)), rhMul(rhMul(Wi,g),W)), "w^-1 g w"); fails = fails + chk(rhEq(rhMul(W, rhMul(Wi, g)), g), "w w^-1 g = g"); kill g; }
+list A,B,C;
+for (i=1;i<=40;i++)
+{
+  A = rhAdd(rhMono(q1^random(0,2)*a2^random(0,1), random(-2,2),random(-2,2),random(-2,2),random(-1,1)), rhMono(1,random(-1,1),random(-1,1),random(-1,1),random(-1,1)));
+  B = rhMono(q2^random(0,2), random(-2,2),random(-2,2),random(-2,2),random(-1,1));
+  C = rhMono(a1^random(0,1), random(-2,2),random(-2,2),random(-2,2),random(-1,1));
+  fails = fails + chk(rhEq(rhMul(rhMul(A,B),C), rhMul(A,rhMul(B,C))), "associativity " + rhStr(A) + " " + rhStr(B) + " " + rhStr(C));
+}
+fails = fails + chk(rhEq(rhMul(rhSub(Z,ONE), rhSub(W,Y)), rhMul(rhSub(W,Y), rhSub(rhScale(a2,Z),ONE))), "(z-1)(w-y) = (w-y)(q2^-1 z - 1)");
+"rh.lib checks failed: " + string(fails);
+quit;
