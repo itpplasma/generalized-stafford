@@ -8,7 +8,7 @@ manuscript lives only in `generalized-stafford-paper` and the Lean only in
 ## Workflow
 
 The repository follows the `math-frontier` skill at
-[8a2807f](https://github.com/krystophny/prompts/blob/8a2807fe65bc4f9ed621cbab5c5e18b6bd7d6266/skills/math-frontier/SKILL.md):
+[b814cea](https://github.com/krystophny/prompts/blob/b814ceaf925f67a2a622876a43c83e5721239c98/skills/math-frontier/SKILL.md):
 research here until a whole-proof candidate exists and passes its audit, then
 Lean in the formal repository (published on Palomar when done), then the paper,
 then aligning paper and Lean. Roles and their assignment follow the skill. The
