@@ -1,0 +1,137 @@
+# Structured places: avoidance by an arithmetic of endomorphisms
+
+Mechanism from a blind Generator round (Codex, gpt-6.3-astra, low effort, 12 December 2026),
+completed by the controller (Lemma 3). Applies to the
+$\delta=1$ normal form of [RC8-G2](lane-RC8-G2-comaximal-first-gap.md).
+
+**Question.** Which anchors $N$ have places that one choice of $n$ can avoid
+all at once?
+
+**Setting.** $R$ is a simple right Noetherian ring that is not Artinian.
+Modules are right modules. $M$ is finitely generated, $N=cR\subseteq M$ is a
+maximal submodule and $M/N$ is simple. Fix $y\in M\setminus N$,
+$J=\{r:yr\in N\}$ and $\theta(j)=yj$. Then $y+n$ generates $M$ iff
+$\theta_n(J)=N$, where $\theta_n(j)=yj+nj$
+([RC8-G2 §0](lane-RC8-G2-comaximal-first-gap.md)). Put
+$D=\operatorname{rad}N$, the intersection of the maximal submodules, and
+$L=N/D$.
+
+**Hypothesis (A).** There is a commutative Noetherian domain $A$ of Krull
+dimension at most one (for example a principal ideal domain),
+$A\subseteq\operatorname{End}_R(L)$, such that $L$ is a free $A$-module and
+every maximal $R$-submodule of $L$ equals $\mathfrak mL$ for some maximal
+ideal $\mathfrak m$ of $A$.
+
+An element of $L$ is *primitive* if it lies in no $\mathfrak mL$. Under (A),
+a primitive element lies in no maximal submodule of $L$. Since $N$ is cyclic,
+every proper submodule of $L$ lies in a maximal one and $\operatorname{rad}N$
+is superfluous in $N$, so any lift of a primitive element generates $N$.
+The proofs below use only that a nonzero element of $A$ lies in finitely
+many maximal ideals and the Chinese remainder theorem for finitely many of
+them.
+
+## 1. Affine avoidance
+
+**Lemma 1.** Let $U\subseteq L$ be an $A$-submodule of infinite rank with
+$U\not\subseteq\mathfrak mL$ for every maximal $\mathfrak m$. Then every
+coset $b+U$ contains a primitive element.
+
+*Proof.*
+1. Choose $u\in U$ with $a=b+u\ne0$, and a finite coordinate summand $E\ni a$
+   with $L=E\oplus F$. Let $\Sigma$ be the finite set of maximal ideals
+   $\mathfrak m$ with $a\in\mathfrak mL$.
+2. For $\mathfrak m\in\Sigma$ pick $v_{\mathfrak m}\in U\setminus\mathfrak mL$.
+   Since $U/(\prod_\Sigma\mathfrak m)U\cong\bigoplus_\Sigma U/\mathfrak mU$,
+   some $v_0\in U$ has $v_0\equiv v_{\mathfrak m}$ modulo
+   $\mathfrak mU\subseteq\mathfrak mL$.
+3. $U$ has infinite rank and $E$ finite rank, so some $h\in U$ has
+   $\operatorname{pr}_F h\ne0$. For a suitable $c\in\prod_\Sigma\mathfrak m$,
+   $v=v_0+ch$ satisfies $v\notin\mathfrak mL$ for $\mathfrak m\in\Sigma$ and
+   $\operatorname{pr}_Fv\ne0$. Let $\Theta$ be the finite set of $\mathfrak m$
+   with $\operatorname{pr}_Fv\in\mathfrak mF$.
+4. Choose $s\in A$ with $s\equiv1$ modulo every $\mathfrak m\in\Sigma$ and
+   $s\equiv0$ modulo every $\mathfrak m\in\Theta\setminus\Sigma$. Then
+   $a+sv\in b+U$ is primitive:
+   - $\mathfrak m\in\Sigma$: $a+sv\equiv v\not\equiv0$;
+   - $\mathfrak m\in\Theta\setminus\Sigma$: $a+sv\equiv a\not\equiv0$;
+   - otherwise, if $s\in\mathfrak m$ then $a+sv\equiv a\not\equiv0$, and if
+     $s\notin\mathfrak m$ the $F$-component $s\operatorname{pr}_Fv$ is
+     nonzero modulo $\mathfrak mF$. $\square$
+
+## 2. The evaluation images
+
+For $j\in R$, $Lj$ is an $A$-submodule because $A$ commutes with the
+$R$-action.
+
+**Lemma 2.** For $j\ne0$ and every maximal $\mathfrak m$ with
+$\mathfrak mL\ne L$, $Lj\not\subseteq\mathfrak mL$.
+
+*Proof.* $L/\mathfrak mL$ is a nonzero module over the simple ring $R$, so
+its annihilator, a proper two-sided ideal, is $0$. $\square$
+
+**Lemma 3.** Under (A), $Lj$ has infinite $A$-rank for every $j\ne0$.
+
+*Proof.* $L\ne0$ is faithful, because $\operatorname{ann}_R(L)$ is a proper
+two-sided ideal. If $L\cong A^r$ with $r<\infty$, then $R$ embeds in
+$\operatorname{End}_A(A^r)=M_r(A)$ and satisfies a polynomial identity. A
+simple PI ring is finite-dimensional over its centre (Kaplansky), hence
+Artinian, a contradiction. So $L$ has infinite rank. The set
+$\{r:\operatorname{rank}_ALr<\infty\}$ is a two-sided ideal: it is closed
+under sums, under $r\mapsto rs$ (right multiplication by $s$ is $A$-linear)
+and under $r\mapsto sr$ (since $Lsr\subseteq Lr$). It does not contain $1$,
+so it is $0$. $\square$
+
+## 3. Theorem
+
+**Theorem 4.** Under (A), $M$ is cyclic.
+
+*Proof.* $J\ne0$, since $J$ is a maximal right ideal and $R$ is not a
+division ring. Take any $j\in J\setminus0$, $b=\theta(j)+D$ and $U=Lj$. Lemmas 2
+and 3 give the hypotheses of Lemma 1, so some $l\in L$ makes $b+lj$
+primitive. Lift $l$ to $n\in N$. Then $\theta_n(j)=yj+nj$ generates $N$,
+so $\theta_n(J)=N$ and $(y+n)R=M$. $\square$
+
+The anchor's top needs to have structured places. No count of places, no
+size of the centre and no Krull dimension enter.
+
+## 4. Test and scope
+
+- In $R_H$, $N=P=R/(w-1)R$ satisfies (A) with $A=\mathbb F_p[T^{\pm1}]$,
+  $T=q_1^{-1}z$, acting by $a\cdot es=e\,as$:
+  - $\tau(T)=T$ makes this $R$-linear;
+  - $P\cong S_H=K\otimes_{\mathbb F_p}A\otimes(\text{monomials }y^jx^i)$ is free;
+  - the maximal submodules are $e\varphi(T)R$ ([RC14-P](lane-RC14-P-extensions-by-P.md), Lemma 5, Proposition 7 and Theorem 8, conditional on RC12-H §5 A1a step 2 and the Ore property of $C_z$);
+  - $\operatorname{rad}P=\bigcap_\varphi e\varphi(T)R=0$.
+
+  Under the same conditions, Theorem 4 recovers RC14-P Corollary 9 for
+  simple tops without the shift $y^N$.
+- **Counterexample template.** A non-cyclic $M$ of the normal form needs an
+  anchor that admits no $A$ as in (A). In $\mathbb F_2[T]$ the coset
+  $T+(T^2+T+1)\mathbb F_2[T]$ contains no unit, but there
+  $U=(T^2+T+1)A$ lies in a place, which Lemma 2 excludes in a simple ring.
+- **Relation to the function-field dichotomy** ([W23-C](lane-W23-C-function-field-dichotomy.md), CF-55).
+  Its structured side uses pencils over a commutative subring of $D_N$.
+  Theorem 4 instead uses the Chinese remainder theorem over a PID inside
+  $\operatorname{End}_R(L)$ and needs no infinite field. Its rigid side,
+  $N$ twin-rigid with $D_N=Z(R)$, is where (A) has no candidate $A$ beyond
+  the centre, so it is the natural home of a counterexample.
+- **(A) is not necessary** (falsifier round, Codex gpt-6.3-astra, low; unchecked except the first point).
+  - $N=P\oplus P$ is cyclic, with generator $(e,ex)$: $(e,ex)(w-1)=(0,e(\tau^{-1}(x)-x))$
+    generates $0\oplus P$ by RC14-P Lemma 5, because the content of
+    $\tau^{-1}(x)-x$ is 1.
+  - Its places are the kernels of $(a,b)\mapsto\alpha a+\beta b$ modulo
+    $\varphi$, with $[\alpha:\beta]\in\mathbb P^1(\mathbb F_p[T]/\varphi)$, so
+    no $A$ satisfies (A).
+  - Avoidance still holds, by separating supports with $(ey^n,ey^{2n})$.
+  - The natural extension (A$_r$) has $L/\mathfrak mL$ of finite length and every
+    place containing some $\mathfrak mL$. It needs an element whose image
+    generates every $L/\mathfrak mL$, which the rank-one Chinese remainder
+    step does not give.
+  - The same round found no counterexample at the anchors $x+z-1$ ($R/dR$
+    simple), $w-(1+x)$ (simple, given finite length over $S_H$) and
+    $w-z-1$ ((A) with $A=\mathbb F_p[T^{\pm1}]$). All three are unchecked.
+- **Open (first gap).** A dichotomy: either $L$ satisfies (A), or (A) fails
+  in a way that admits counting or generic avoidance. No implication from
+  the failure of (A) to sparse places is known. The relaxations to $L$
+  projective but not free, and to places $\mathfrak mL$ only up to a
+  finite-length correction, are open.

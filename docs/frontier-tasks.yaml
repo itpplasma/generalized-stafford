@@ -6920,3 +6920,22 @@ tasks:
     outcome: >-
       UM-30 (CONDITIONAL) and DI-127 (REFUTED step 7). (NP) => (Q) => (AI_{w-1}) =>
       all cyclic torsion tops over P cyclic; (NP) proved by Codex (exceptional rays).
+
+  - id: RC14-S
+    lane: RC14
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-RC14-S-structured-places.md
+    inputs: [lane-RC8-G2-comaximal-first-gap.md, lane-RC14-P-extensions-by-P.md]
+    allowed_files: [docs/lane-RC14-S-*.md]
+    mechanism: >-
+      Blind Generator round on a structure-versus-randomness dichotomy for the places of
+      the anchor in the delta=1 normal form.
+    accept: >-
+      An intrinsic invariant deciding structured versus spread places, with a generator
+      in each case, or the exact first gap.
+    outcome: >-
+      UM-31: structured case proved universally (PID of endomorphisms, CRT avoidance,
+      infinite evaluation rank by simplicity plus Kaplansky). Spread case open.
