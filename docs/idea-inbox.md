@@ -1512,3 +1512,354 @@ The unresolved claim is the additive coset intersection
 The dimension-one example shows that a noncentral multiplier can eliminate an obstruction which persists under every polynomial substitution. The finite-quotient calculation shows that a counterexample must evade every finite collection of quotient tests.
 
 Neither establishes the intersection in general.
+## Blind5 A1 (low effort)
+
+Round 5, blind Generator at low effort on the type-count statement, 12 December 2026.
+
+The most promising mechanism I find is to construct a finite field action on a finite-dimensional subspace of N while forcing z to annihilate g. This makes the quotient whose top must be counted independent of d.
+
+The construction works in all three test rings, with the specified N in (ii). The missing implication is the existence of sufficiently many independent vectors for the action of a single annihilator in a general critical module.
+
+1. The claim
+
+Choose g outside N and put
+
+    I = ann_R(g).
+
+Then gR + N = M. Moreover,
+
+    L = gR ∩ N ≠ 0
+
+by essentiality, so
+
+    M/gR ≅ N/L
+
+has finite length.
+
+Consider the following property.
+
+    (P) For arbitrarily large d there exist x₁,...,x_d in N
+        with x₁R = N such that
+
+        I → N^d
+        a ↦ (x₁a,...,x_da)
+
+        is surjective.
+
+I claim that (P) solves the existence problem and makes the type count constant. It also gives cyclicity directly, even if some endomorphism division rings are infinite.
+
+2. Construction of z
+
+Let f be a monic irreducible polynomial of degree d with nonzero constant term,
+
+    f(t) = t^d + a_{d-1}t^{d-1} + ... + a₁t + a₀.
+
+By (P), choose z in I satisfying
+
+    x₁z = x₂,
+    x₂z = x₃,
+    ...
+    x_{d-1}z = x_d,
+    x_dz = −∑_{i=1}^d a_{i-1}x_i.
+
+Put n = x₁. Then
+
+    nf(z) = 0,                                      (1)
+    gz = 0,                                         (2)
+    gf(z) = a₀g,                                    (3)
+    gf(z)R = gR.                                    (4)
+
+Consequently,
+
+    M/gf(z)R = M/gR                                 (5)
+
+for every d furnished by (P).
+
+In particular, if every simple type occurring in the top of M/gR has finite endomorphism ring, the required bound follows immediately. Writing S₁,...,S_r for those types, D_i for their endomorphism rings and m_i for their multiplicities, the bound is
+
+    q^d > ∑_{i=1}^r (|D_i|^{m_i} − 1)/(|D_i| − 1).
+
+The right side is a fixed integer.
+
+There is also a stronger consequence. Equations (1)–(3) give
+
+    (g+n)f(z) = a₀g,
+
+hence
+
+    g ∈ (g+n)R,
+    n ∈ (g+n)R,
+    M = (g+n)R.                                     (6)
+
+Thus this mechanism bypasses even the finite-endomorphism-ring difficulty for cyclicity. For the precise weighted-count statement, infinite endomorphism rings with multiplicity greater than one remain a separate issue.
+
+3. A sufficient condition for (P)
+
+The useful structure in the examples is an auxiliary subring A of R and a simple right A-submodule V of N.
+
+Suppose that
+
+    VR = N,
+    D = End_A(V),
+    dim_D V = ∞,
+
+and that, as an A-module,
+
+    N = ⊕_{j∈J} V_j,
+
+where every V_j is isomorphic to V. Fix A-linear identifications V_j ≅ V.
+
+Take a nonzero b in I. For x in V, write
+
+    xb = ∑_{j∈J} e_j B_j(x),                         (7)
+
+where e_j denotes the inclusion of the j-th copy and B_j(x) belongs to V.
+
+The B_j are additive maps. They need not be A-linear.
+
+Here is a sufficient condition that can be checked directly on b.
+
+    (S) There is a finite nonempty set F ⊂ J such that
+        B_j = 0 outside F, and for every d one can choose
+        x₁,...,x_d in V for which the d|F| vectors
+
+        B_j(x_i),    1 ≤ i ≤ d, j ∈ F,
+
+        are D-linearly independent.
+
+Assume also that some j₀ in F satisfies V_{j₀}R = N.
+
+Then (P) follows.
+
+Indeed, the density theorem for the simple A-module V permits independent prescription of the images of the d|F| vectors under one element of A.
+
+For any y₁,...,y_d in V_{j₀}, choose a in A with
+
+    B_{j₀}(x_i)a = e_{j₀}^{−1}(y_i),
+    B_j(x_i)a = 0                    for j ≠ j₀.
+
+Therefore
+
+    x_i ba = y_i.
+
+Since ba belongs to I, the image of the evaluation map contains V_{j₀}^d. That image is a right R-submodule of N^d. Hence it contains
+
+    V_{j₀}^d R = N^d.
+
+Finally, every nonzero x₁ in V satisfies
+
+    x₁R ⊇ x₁AR = VR = N.
+
+This proves (P).
+
+The point of (S) is that it asks for independence before any finite-length quotient is formed. The interpolation takes place inside an infinite simple module over a smaller ring.
+
+4. Hand test on ring (ii)
+
+This is the substantive test.
+
+Write
+
+    A = K[u^{±1}; σ],
+    B = K[v^{±1}; τ],
+    N = B.
+
+Let V = K be the constant Laurent polynomials in N. Use the convention in the question that u acts by σ on coefficients. Replacing σ by its inverse throughout gives the other convention.
+
+As a right A-module,
+
+    N = ⊕_{j∈Z} v^j K.
+
+Each summand is a copy of V because σ and τ commute.
+
+The module V is simple since A contains K. An A-endomorphism of V is multiplication by an element of K fixed by σ. Thus
+
+    D = K^σ = F_p(s_i : i ∈ Z).                      (8)
+
+To see the equality, a rational function involves only finitely many t-indices. A sufficiently large shift moves all of those indices to a disjoint set. A rational function belonging to both resulting rational function fields is independent of the t's.
+
+In particular,
+
+    dim_D V = ∞.
+
+Take any nonzero b in I, which exists by the torsion hypothesis on g. Normal ordering gives, for x in K,
+
+    xb = ∑_{j∈F} v^j B_j(x),
+
+where
+
+    B_j(x) = ∑_{r∈E_j} c_{jr} τ^{-j}σ^r(x),           (9)
+
+with nonzero coefficients c_{jr} in K and finite nonempty sets E_j. Signs of the exponents depend only on the convention for normal ordering.
+
+A first attempt is to take x_i = t_{L_i} with widely separated indices. This fails a useful stress test. For
+
+    b = 1 + v,
+
+the two components of t_L b are equal under the identifications above, since τ fixes t_L. Thus fresh t-indices alone do not establish (S).
+
+The repair is to use both families of variables and let the s-exponents distinguish the v-components over the field of t-independent coefficients. There is a further subtlety. Since D already contains all the s's, multiplying a single fresh t-variable by an s-variable still leaves the two components D-dependent.
+
+Instead choose
+
+    x_i = ∑_{h=1}^{m} s_{P_h} t_{L_{ih}},
+
+where m = |F|.
+
+Choose the L_{ih} so far apart that the sets
+
+    {L_{ih}+r : r ∈ ⋃_j E_j}
+
+are pairwise disjoint and avoid every t-index occurring in any c_{jr}.
+
+Choose the P_h so that all indices P_h−j, for h in {1,...,m} and j in F, are distinct and avoid every s-index occurring in any c_{jr}.
+
+I claim that the B_j(x_i) are D-linearly independent.
+
+Suppose
+
+    ∑_{i,j} λ_{ij} B_j(x_i) = 0,    λ_{ij} ∈ D.
+
+Comparing the coefficients of the fresh independent variables t_{L_{ih}+r} gives
+
+    ∑_{j∈F} λ_{ij} c_{jr} s_{P_h−j} = 0              (10)
+
+for every i,h,r, with missing coefficients interpreted as zero.
+
+For fixed i,r, the matrix in (10) is
+
+    C = (s_{P_h−j})_{h,j}.
+
+Its determinant is nonzero. Its entries are distinct algebraically independent variables, so the determinant expansion has distinct monomials, including in characteristic two.
+
+Consequently,
+
+    λ_{ij} c_{jr} = 0
+
+for every i,j,r. Each j has at least one nonzero c_{jr}, giving λ_{ij} = 0.
+
+This proves (S) for every nonzero b.
+
+Every summand v^jK generates N over R because v is a unit. Thus (P) holds for every d.
+
+The weighted count is finite here as well. Every simple quotient S of N is finite-dimensional over K. Indeed, its kernel contains a nonzero Laurent polynomial in v, and reduction by that polynomial leaves a finite-dimensional K-space.
+
+Put l = dim_K S. The R-endomorphisms of S are K-linear maps commuting with the two invertible semilinear operators induced by u and v.
+
+Their dimension over the common fixed field is at most l². To see this, take a shortest K-linear dependence among otherwise F_p-linearly independent commuting maps and normalize one coefficient to 1. Conjugation by either semilinear operator, followed by subtraction, gives a shorter dependence unless all coefficients are fixed by both σ and τ. Their common fixed field is F_p, a contradiction.
+
+Hence
+
+    |End_R(S)| ≤ p^{l²}.
+
+The quotient in (5) therefore has a fixed finite weighted count.
+
+Outcome for (ii): the full requested conclusion holds for every essential extension M in the question with this N. The construction works for every d and every irreducible f with nonzero constant term.
+
+5. Hand test on rings (i) and (iii)
+
+Both are skew Laurent polynomial rings over a field with an automorphism. In both, a nonzero principal right ideal has finite-dimensional quotient over the coefficient field, by Laurent polynomial division.
+
+Consequently every finitely generated torsion module has finite length. Take a finite generating set and use the direct sum of the corresponding cyclic torsion modules as a covering module.
+
+Thus neither ring admits M of the stipulated Krull dimension 1. The appropriate nonvacuous test is the annihilator mechanism on a simple module V.
+
+Take A = R and any simple right module V. Its endomorphism division ring D satisfies
+
+    dim_D V = ∞.
+
+Otherwise density would identify the faithful simple ring R with a full matrix ring over a division ring, making it Artinian.
+
+Every nonzero b in R has infinite D-rank on V. If b had finite rank, then simplicity would give
+
+    1 = ∑_{i=1}^m a_i b c_i,
+
+making the identity on V finite rank.
+
+For any d, choose x₁,...,x_d such that
+
+    x₁b,...,x_db
+
+are D-linearly independent. Density then gives arbitrary prescribed images under one element a in R. The element ba belongs to bR.
+
+This is precisely the one-component instance of (S).
+
+For (iii), one can also see it directly on the natural module K. A nonzero b acts, after an invertible Frobenius shift, by a nonzero additive polynomial
+
+    P(X) = ∑_{r=0}^m c_r X^{p^r}.
+
+Its kernel is finite and its image is infinite. Hence arbitrarily many independent images exist over F_p. There is no obstruction from every individual coefficient lying in a finite subfield.
+
+Outcome for (i) and (iii): the mechanism passes the simple-module test for every d. The dimension-one hypothesis itself is impossible in these rings.
+
+6. The first unproved implication
+
+The missing step is already visible without the auxiliary subring formulation.
+
+For the original N and I, consider the assertion
+
+    For every d there exist generators x₁,...,x_d of N
+    such that the cyclic submodule
+
+        (x₁,...,x_d)I
+
+    equals N^d.                                      (11)
+
+Simplicity of R gives the much weaker statement
+
+    NI = N.                                         (12)
+
+Indeed, RI is a nonzero two-sided ideal, so RI = R and
+
+    NI = N(RI) = N.
+
+The passage from (12) to (11) is unproved. In particular, (12) allows the element of I and the vector in N to vary independently in each summand.
+
+Criticality supplies a useful but insufficient intermediate fact. For any x with xI ≠ 0,
+
+    length(N/xI) < ∞.
+
+If x₁,...,x_r have already been chosen, put
+
+    I_r = I ∩ ann(x₁) ∩ ... ∩ ann(x_r).
+
+These are nonzero right ideals. To see this, each annihilator contains a regular element, and finite intersections of essential right ideals are essential. Therefore
+
+    NI_r = N.
+
+The next coordinate can always be made nonzero while preserving all previously prescribed coordinates. Its attainable submodule has finite colength. I cannot show that this submodule can be made equal to N.
+
+That is exactly what the independent coefficient directions establish in (ii). The general hypotheses give no evident analogue of those directions.
+
+7. Cheapest refutation test
+
+Before attempting arbitrary d, test the one-vector assertion
+
+    For every nonzero right ideal I containing a regular
+    element, some generator x of N satisfies xI = N.    (13)
+
+A counterexample refutes the proposed uniform annihilator mechanism immediately.
+
+An even cheaper necessary test uses the given generator c. Put
+
+    H = ann_R(c).
+
+Write x = cr. Then (13) becomes
+
+    rI + H = R                                      (14)
+
+for some r in R.
+
+Thus one can test the mechanism on a single nonzero principal right ideal bR by asking whether some left multiple rb maps to a generator of R/H.
+
+The hand-test outcomes are:
+
+    Ring     One-vector test     Arbitrary d
+
+    (i)      Pass on simples     Pass on simples
+    (ii)     Pass on N           Pass on N
+    (iii)    Pass on simples     Pass on simples
+
+The stronger stress test b = 1+v in (ii) refutes the naive fresh-variable argument but passes the corrected matrix argument.
+
+The remaining research question for this mechanism is whether a cyclic critical module over a simple right Noetherian ring necessarily has enough independent directions to obtain (11), or at least enough to realize the companion action (1) with gz = 0. The latter is strictly less demanding than arbitrary prescription. I have no general proof of either implication.
