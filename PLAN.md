@@ -303,7 +303,9 @@ RC11-L extension mechanism on \(H=\{a\in A_{i-1}:xa\in T\}\), \(1\)-criticality
 of \(T\) excludes finite-colength restrictions \(B\subseteq H\). The remaining
 wall (RC11-L2) is any subexponential upper bound \(\ell_e(D_i)<(q-1)q^{i-1}c(A)\)
 at some \(i\ge1\) (finite centre) or sublinear \(\dim_R(D_i)<e+i\) (infinite
-centre at a limit ordinal).
+centre at a limit ordinal). A separate three-letter matrix-size separation
+route (RC13-M, DI-104, [matrix word separation](docs/lane-RC13-M-matrix-word-separation.md))
+is refuted in both its two-vertex and one-vertex forms.
 
 ## 1. Goal ladder
 

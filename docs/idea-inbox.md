@@ -2,6 +2,10 @@
 
 ## 1. Matrix sizes separated by words in three letters
 
+**Status: REFUTED** — [lane-RC13-M-matrix-word-separation.md](lane-RC13-M-matrix-word-separation.md) (`DI-104`).
+Two-vertex \(V'\): vertex-1 elimination forces \((y^{S+1}zt)\alpha=0\), so \(M\otimes e_0B\hookrightarrow V'\) whenever \(y^s zt\) has zero right annihilator (positive words freely independent even for successful families).
+One-vertex \(V\): size-\(n\) evaluation kernel adds \(\sum_{j=1}^{n-1}my^j I\); this vanishes iff \(y\in\mathbb I(I)\), which forces \(mK_3=0\) and makes deglex constant reduction in all six letter orderings presuppose \(M=mxtR\) or \(M=mztR\).
+
 **Claim to test.** In the [critical test](cyclic-critical-reduction-2026-10-31.md),
 write the cyclic critical right module as \(M=mR\) and fix a nonzero tail
 \(t\in R\). Seek \(x,y,z\in R\) for which all sufficiently large integers

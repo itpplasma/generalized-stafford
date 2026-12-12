@@ -6837,3 +6837,26 @@ tasks:
       A subexponential upper bound on ell_e(D_i) (or sublinear bound on dim_R(D_i))
       contradicting Theorem 1 of UM-26, or a structural falsifier/obstruction model
       showing why no such bound follows from simplicity and right Noetherianity alone.
+
+  - id: RC13-M
+    lane: RC13
+    rung: G3
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/idea-inbox.md#1-matrix-sizes-separated-by-words-in-three-letters
+    inputs: [idea-inbox.md, cyclic-critical-reduction-2026-10-31.md]
+    allowed_files: [docs/lane-RC13-M-*.md]
+    mechanism: >-
+      Compute the exact vertex-0 presentation of the two-vertex path model V' after
+      eliminating vertex 1, and compute the exact size-n evaluation kernel and deglex
+      constant-reduction conditions of the one-vertex model V.
+    accept: >-
+      Either a Noetherian ambient module separating matrix sizes without extra kernel
+      terms, or a decisive refutation of both the two-vertex and one-vertex models.
+    outcome: >-
+      DI-104 (REFUTED). In V', vertex-1 elimination forces (y^(S+1)zt)alpha = 0, so
+      M tensor e_0 B embeds in V' whenever y^s zt is right-regular (words freely
+      independent even for successful families). In V, size-n evaluation adds
+      sum_(j=1)^(n-1) m y^j I, which vanishes iff y in I(I), forcing m K_3 = 0 and
+      making deglex reduction in all 6 orderings presuppose M = mxtR or M = mztR.
