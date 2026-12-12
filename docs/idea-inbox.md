@@ -178,3 +178,43 @@ Test first in the rigid example FA-20.
 Here the norm is only the determinant of a change of witnesses over the
 original ring. No extension of scalars or projection of a generator is
 used. The new first coordinate can escape the original cyclic image.
+
+## 4. Three annihilators
+
+**Gap.** Let \(M\) be a cyclic critical torsion right module over a simple
+right Noetherian ring \(R\), and \(0\ne t\in R\). Assume every nonzero
+quotient by a nonzero submodule admits a generator from every nonzero
+tail. Find \(x,u,v\in Mt\) with
+\[
+ W=u\operatorname{ann}(v)\cap v\operatorname{ann}(u)\ne0,
+ \quad xR+W=M,\quad
+ \operatorname{ann}(x)+\operatorname{ann}(u)+\operatorname{ann}(v)=R.
+\]
+Here \(\operatorname{ann}\) denotes the right annihilator.
+
+**Claim to test.** Fix \(x\in Mt\) with \(xR\ne0\). Split the
+identity on the smaller quotient \(M/xR\) by two maps which lift to
+opposite fixed spaces on \(M\).
+
+**Mechanism.** Choose \(a\in\operatorname{ann}(x)\) and \(r\in R\).
+Take \(u,v\in Mt\) with
+\[
+ u(1-a)r=0,\qquad v(1-a)(1-r)=0.
+\]
+The three annihilators then contain a partition of 1. Put
+\(b=(1-a)r,c=(1-a)(1-r)\). It suffices that
+\(ucR\cap vbR\) cover \(M/xR\). In choosing the two vectors, solve
+\(uc=vb\) first as a fibre product of additive maps on the two
+kernels. A common value generating the quotient suffices.
+
+**First unproved implication.** The factorized split above forces
+\(uc=vb=0\) if the two values agree, since right multiplication by
+\(r\) kills one and fixes the other. Replace the factorization by
+\(b=(1-a)r+h, c=1-a-b\). Seek \(h\) for which the common image
+covers a generator, starting with \(h\in aR\) so the action on
+\(x\) is unchanged.
+
+**Cheapest falsifier.** For a proposed common value \(w\), the necessary
+equations are \(wr=-uh\) and \(w(1-r)=vh\). Test whether the resulting
+\(w=(v-u)h\) can escape \(xR\) in a simple quotient of \(M/xR\)
+before solving the kernel equations.
