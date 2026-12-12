@@ -535,3 +535,196 @@ For every \(h(Y)\in\mathbb{F}_p[Y]\) (\(\deg h\ge1, h(0)\ne0\)), every \(\sigma\
 **First unproved implication.** Find a maximal right ideal J and nonsplit map such that every perturbation has all generator images and their X-translates in a proper principal right ideal of B. Transport J by left multiplication by a unit moving J outside I in the sense I + uJ = R. Precomposition preserves the perturbation family because n ↦ nu is bijective.
 
 **Cheapest test.** Before transport take J = (X−1)R + h(Y)R with h over F_p. The generator images b,c satisfy bh = c(X−1). Reduce c modulo Bh by perturbation. For h = Y−1 the remainder is zero or a unit, and zero forces b = 0. Try an irreducible quadratic next. Test simplicity first, then whether a nonconstant remainder survives all coefficient shifts in a common proper right ideal.
+
+## Blind3 A1
+
+Round 3, blind Generator (one mechanism, seven exclusions), 12 December 2026.
+
+Mechanism: simultaneous interpolation on a finite-length quotient.
+
+The idea is to preserve a nonzero part of the image of θ exactly, then use non-central right multipliers to prescribe the remaining map on the entire semisimple top of the quotient at once.
+
+I can prove the interpolation step. The missing implication concerns the supply of multipliers that preserve the chosen part of the image.
+
+1. The proposed sufficient condition
+
+For a right ideal K contained in J, put
+
+    L(K) = {u ∈ N : uK = 0},
+    T(K) = N/θ(K).
+
+Write rad T for the intersection of the maximal submodules of T.
+
+My proposed claim is that there exists K ⊆ J such that
+
+    θ(K) ≠ 0,                                      (1)
+    L(K) + π⁻¹(rad T(K)) = N,                       (2)
+
+where π : N → T(K) is the quotient map.
+
+The sum in (2) is a sum of additive groups. In particular, L(K) need not be a right submodule.
+
+Conditions (1) and (2) imply the requested conclusion, including over F₂.
+
+2. A finite-length interpolation lemma
+
+Let V be a finite-length right R-module and let α : J → V be any homomorphism. Suppose V is cyclic.
+
+Then there exists v ∈ V such that
+
+    j ↦ α(j) + vj
+
+is surjective.
+
+It suffices to prove this for the semisimple module W = V/rad V. Indeed, a submodule of V that maps onto W equals V.
+
+Write
+
+    W = ⊕ᵢ Sᵢ^{mᵢ},
+
+where the Sᵢ are pairwise nonisomorphic simple modules. Put Dᵢ = End_R(Sᵢ), acting on the left.
+
+Every Sᵢ has infinite dimension over Dᵢ. Otherwise the density theorem, together with simplicity of R, identifies R with a full matrix ring over a division ring, contrary to the non-Artinian hypothesis.
+
+Fix one constituent S, of multiplicity m, and write α₁,…,αₘ for the coordinate maps J → S.
+
+Consider the D-linear map
+
+    ρ : S → Hom_R(J,S),
+    ρ(s)(j) = sj.
+
+Its kernel is isomorphic to Hom_R(R/J,S), so
+
+    dim_D ker ρ ≤ 1.
+
+Consequently, im ρ is infinite-dimensional.
+
+Choose s₁,…,sₘ successively so that
+
+    αₖ + ρ(sₖ) ∉ span_D{α₁ + ρ(s₁), …,
+                         αₖ₋₁ + ρ(sₖ₋₁)}.
+
+At each step the forbidden space has finite dimension, whereas the affine space αₖ + im ρ has infinite dimension.
+
+The resulting coordinate maps are D-linearly independent. Hence their joint map J → S^m is surjective. A proper image would admit a nonzero map S^m → S vanishing on it, giving a dependence.
+
+Perform this construction for every isomorphism class. The joint map onto W is surjective because every simple quotient of W belongs to one of these classes.
+
+This proves the lemma. In fact, cyclicity of V was unnecessary.
+
+The essential freedom comes from the infinite-dimensional simple R-modules. No assumption on the cardinality of the centre enters.
+
+3. Application to θ
+
+Assume (1) and (2). Write T = T(K) and W = T/rad T.
+
+By (1), T has finite length.
+
+Apply the lemma to the composite
+
+    J → N → T → W.
+
+It gives w ∈ W such that
+
+    j ↦ θ(j) + wj    in W
+
+is surjective.
+
+By (2), choose n ∈ L(K) mapping to w.
+
+The image B = (θ + λₙ)(J) then satisfies
+
+    B + π⁻¹(rad T) = N.                              (3)
+
+Since nK = 0,
+
+    (θ + λₙ)(K) = θ(K),
+    θ(K) ⊆ B.                                      (4)
+
+Equations (3) and (4) imply
+
+    B/θ(K) + rad T = T,
+    B/θ(K) = T,
+    B = N.
+
+This finishes the conditional proof.
+
+4. Construction of an initial K
+
+Let x = 1 + I ∈ N. The hypothesis I + J = R gives
+
+    xJ = N.
+
+Put K₀ = I ∩ J. Then
+
+    0 → K₀ → J → N → 0,
+
+where the last map is j ↦ xj.
+
+If θ(K₀) = 0, θ factors through this map. Thus there is an endomorphism a of N such that
+
+    θ(j) = a(xj) = a(x)j.
+
+This contradicts the hypothesis on θ. Therefore
+
+    θ(K₀) ≠ 0.                                    (5)
+
+The first condition is available without any further construction.
+
+There is also an exact description of the available perturbations at this initial choice. The Chinese remainder map gives
+
+    R/K₀ ≅ N ⊕ R/J.
+
+Every nonzero submodule of N has infinite length. Otherwise N itself would have finite length, since its quotient by that submodule has finite length. In particular,
+
+    Hom_R(R/J,N) = 0.
+
+It follows that
+
+    L(K₀) ≅ Hom_R(R/K₀,N)
+          ≅ End_R(N),
+
+and, under evaluation,
+
+    L(K₀) = End_R(N)x.                             (6)
+
+Equation (6) identifies the difficulty. The initial choice can leave very few perturbations.
+
+For smaller K, additional perturbations arise from homomorphisms R/K → N that do not factor through R/K₀.
+
+5. First implication I cannot prove
+
+I cannot establish the following assertion:
+
+    There is a finitely generated right ideal K ⊆ K₀
+    with θ(K) ≠ 0 for which the evaluation map
+
+        Hom_R(R/K,N) → top(N/θ(K)),
+        f ↦ f(1 + K) mod π⁻¹(rad T(K))
+
+    is surjective as a map of additive groups.
+
+Here top T means T/rad T.
+
+There is a concrete way to formulate the required construction using non-central elements. Choose r₁,…,r_d ∈ R and put
+
+    K = K₀ ∩ ⋂ᵢ ann_R(xrᵢ).
+
+Then L(K) contains every xrᵢ. The problem is to choose these elements so that their available additive span fills the resulting top while θ(K) remains nonzero.
+
+The difficulty is that the target of interpolation changes with the chosen elements. Neither right Noetherianity nor the finite-length hypothesis gives me the required control of that dependence.
+
+6. Cheapest refutation test
+
+Look for an example in characteristic p satisfying both of the following properties for every K ⊆ K₀ with θ(K) ≠ 0:
+
+    Hom_R(R/K,N) is finite-dimensional over F_p,
+    θ(K) ≠ N.
+
+These two properties would refute my proposed assertion immediately.
+
+Indeed, the source of the evaluation map would be finite-dimensional over F_p, whereas its target would contain a simple constituent of infinite dimension over F_p.
+
+The first place I would test is a critical module N with finite endomorphism ring and strong rigidity of maps from cyclic submodules of finite powers of N. Equation (6) already gives the obstruction at K₀. The decisive calculation is whether passing to smaller K can remove it.
+
+This would refute the interpolation mechanism, independently of the truth of the original statement.
