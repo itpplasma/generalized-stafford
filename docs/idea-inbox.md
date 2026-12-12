@@ -495,6 +495,9 @@ stalls, try a length-two image, where a loss of one is allowed.
 
 ## Blind2 A1
 
+**Status: REFUTED** — [lane-RC13-E-blind2-A1-A3.md](lane-RC13-E-blind2-A1-A3.md) (`DI-109`).
+Sufficiency holds, but in \(R_P=\mathbb{F}_q[u_1^{\pm1},u_2^{\pm1}][w^{\pm1};\sigma]\) on \(N=R_P/(w-1)R_P\), the Casoratian bound gives \(\dim_{\mathbb{F}_q}N[a]\le s-r<\infty\) for every nonzero \(a\in R_P\), so \(N[a]\) is finite and can never map onto any nonzero semisimple quotient \(T=L/\operatorname{rad} L\) (infinite since \(R_P\) is simple non-Artinian).
+
 **Claim (rank 1).** One relation suffices if its solution space in N maps onto a particular semisimple quotient.
 
 **Mechanism.** Choose a in J with θ(a) ≠ 0. Put L = N/θ(a)R and T = L/rad L, where rad denotes the intersection of maximal submodules. Every n with na = 0 keeps θ(a) in the image. Suppose these n map onto T. For each simple type S in T put Δ = End_R(S) and H = {s in S | sJ = 0}. Evaluation identifies H with Hom_R(R/J,S), of dimension at most one over Δ. Faithfulness and the density theorem give infinite dimension of S over Δ since R is not Artinian.
@@ -509,6 +512,9 @@ The solution space need not be an R-submodule.
 
 ## Blind2 A2
 
+**Status: WALL** — [lane-RC13-E-blind2-A1-A3.md](lane-RC13-E-blind2-A1-A3.md) (`DI-109`).
+The stabilized endomorphism \(\bar F:N/U_\infty\to N/U_\infty\) is an exact detector for \((\theta+v)(J)=N\); central units scale \(\bar F\mapsto\lambda^{-1}\bar F\) (no motion at \(Z(R)=\mathbb{F}_2\), and all of \(\mathbb{F}_q^\times\) can appear as eigenvalues), while noncentral units \(uJ=J\) need not exist.
+
 **Claim (rank 2).** A cyclic presentation of N gives a sufficient condition in terms of the square of a relation between two quotient maps.
 
 **Mechanism.** Choose v with vJ = N, initially 1 + I. Put K = {j in J | vj = 0}, U = θ(K). Then U ≠ 0 since otherwise θ factors through vJ and extends. Define F:N → N/U by F(vj) = θ(j) + U and let π be the quotient map. For n = v the image contains U and modulo U equals im(F + π). In particular F(U) = N/U suffices. More generally put U₀ = 0 and Uᵢ₊₁ = θ({j in J | vj in Uᵢ}). Every Uᵢ lies in the same perturbed image by induction. At stabilization the relation induces an endomorphism of N/Uᵢ.
@@ -518,6 +524,9 @@ The solution space need not be an R-submodule.
 **Cheapest test.** When N/U is simple the only failure is F = −π. Compute the change under v ↦ vu for units u satisfying uJ = J. Check first whether these units move v at all.
 
 ## Blind2 A3
+
+**Status: REFUTED (testbed family always cyclic)** — [lane-RC13-E-blind2-A1-A3.md](lane-RC13-E-blind2-A1-A3.md) (`DI-109`).
+For every \(h(Y)\in\mathbb{F}_p[Y]\) (\(\deg h\ge1, h(0)\ne0\)), every \(\sigma\)-invariant right ideal of \(B=k[Y^{\pm1};\tau]\) is \(g(Y)B\) with \(g\in\mathbb{F}_p[Y]\), and for \(M\) larger than all \(j\)-indices in \(c=\theta(h)\), \(c+t_{0,M}h(Y)\) has no nontrivial left divisor in \(\mathbb{F}_p[Y]\), so \((c+t_{0,M}h(Y))R=N\); unit transport preserves cyclicity.
 
 **Claim (rank 3, counterexample search).** Two commuting shifts give a finite-centre model in which failure requires a persistent common divisor under coefficient shifts.
 
