@@ -1866,6 +1866,10 @@ The remaining research question for this mechanism is whether a cyclic critical 
 
 ## Fable 2. Annihilator window: retain g·ann(P) instead of g f(z)
 
+**Status: CONDITIONAL** — [lane-RC13-I-annihilator-window.md](lane-RC13-I-annihilator-window.md) (`DI-113`).
+Steps 1-3 hold; (H1) is the missing DI-111/SJ-26 aggregate bound made uniform in d, and M = N is W26-I.
+Ring (ii) is a faithful field crossed product, so PR-7 already makes every module there cyclic; its known non-split M is degenerate (g·a generates for every a in A outside J), and "M/N = R/(v-1)R" is not simple.
+
 Unblocker agent (Claude Fable 5.2), round 5, 12 December 2026. Scratch script
 `/tmp/annwin/t.sage`, not kept.
 
