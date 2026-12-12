@@ -2614,3 +2614,403 @@ at each split place of type S.
 For d = 1 each such place kills at most one candidate. There is still no bound on the number of contributing places, and increasing d requires a further construction of admissible windows.
 
 The outstanding step for this mechanism is (13), with b chosen to detect B(a). The two-shift calculation proves exactly that step by coefficient independence. Extending it to the nonfield coefficient case is where the argument stops.
+
+## Blind8 A1 (low effort)
+
+Round 8, blind Generator at low effort on the rank-colength trade-off (B'), 12 December 2026.
+
+The mechanism I would pursue is to construct a subspace in which every two linearly independent vectors generate the same submodule. This gives a uniform rank estimate at all places, including those that appear only after the subspace has been constructed.
+
+The construction works in the general setting. The missing implication is a bound on the number of places introduced by its common annihilator.
+
+1. The claim
+
+Fix a nonzero proper submodule U of N. For every integer d ≥ 2 there exists a d-dimensional k-subspace E of U such that
+
+    aR + bR = U                                      (1)
+
+for every linearly independent pair a,b in E.
+
+There is also a stronger version,
+
+    aJ + bJ = U,                                     (2)
+
+which admits the same inductive construction.
+
+Put
+
+    I = J ∩ ann E,
+    T = (g + x₀)I.
+
+One can choose x₀ so that
+
+    T + U = N.                                       (3)
+
+Under (2) and (3), every place Y containing T satisfies
+
+    rank_Y E ≥ d − 1.                                (4)
+
+Consequently, writing P(T) for the number of split places containing T, the sufficient condition is
+
+    P(T) < q^(d−1).                                  (5)
+
+The advantage of (2) is that the rank estimate has no dependence on the endomorphism rings of the simple quotients.
+
+2. Construction of the subspace
+
+Suppose E has already been constructed, with dimension m ≥ 1.
+
+For every nonzero a in E, the submodule aJ is nonzero. Indeed, otherwise aR would be a simple quotient of R/J. But N has no simple submodule, since such a submodule would have finite-length quotient and N would have finite length.
+
+Thus U/aJ has finite length.
+
+Let F be the set of maximal submodules Z of U containing aJ for some nonzero a in E. Under the finiteness premise in the question, F is finite.
+
+For Z in F put
+
+    H_Z = {b in U : bJ ⊆ Z}.
+
+The crucial fact is
+
+    dim_k U/H_Z = ∞.                                 (6)
+
+To prove this, put P = U/Z and D = End_R(P).
+
+If P is not isomorphic to S, then H_Z = Z.
+
+If P is isomorphic to S, then H_Z/Z is a one-dimensional D-subspace of P.
+
+In both cases P has infinite dimension over D. Otherwise, density would identify the faithful simple representation of R on P with a full matrix ring over a division ring, making R Artinian.
+
+This proves (6).
+
+Choose b outside
+
+    E ∪ ⋃_{Z in F}(E + H_Z).
+
+Such a choice exists even over F₂. For each of the finitely many subspaces of infinite codimension, choose a finite-dimensional witness to codimension at least h. Their sum is a finite-dimensional space on which the proportion covered is at most
+
+    (|F| + 1)q^(−h).
+
+Take h large enough.
+
+Now consider any independent pair in E + kb. Row reduction over k reduces its span to one of the following forms.
+
+    span(a,a′),       a,a′ in E,
+    span(a,b+c),      0 ≠ a in E, c in E.
+
+The first case is covered by induction.
+
+In the second case, if
+
+    aJ + (b+c)J ≠ U,
+
+some maximal submodule Z of U contains both summands. Hence
+
+    Z in F,
+    b in −c + H_Z,
+
+contrary to the choice of b.
+
+Starting with any nonzero vector proves (2) for arbitrary d.
+
+The weaker statement (1) follows immediately.
+
+There is a qualification about the stated finiteness premise. Finite length alone does not imply finitely many maximal submodules when a repeated simple factor has infinite endomorphism ring. The argument above uses the finiteness assertion supplied in the question, applied also to U/aJ. Without that assertion or a substitute, the induction has an earlier gap.
+
+3. The base point
+
+Fix E and I. The right ideal I contains a regular element, by the torsion hypothesis and the right Ore property.
+
+Write A = N/U. This module has finite length.
+
+I claim that some x₀ satisfies
+
+    (g+x₀)I + U = N.
+
+In fact one can arrange that x₀I maps onto A and compensate for the contribution from g.
+
+Let
+
+    B = A/rad A
+      = ⊕_i P_i^(m_i)
+
+be the semisimple top, with pairwise nonisomorphic simple modules P_i. Put D_i = End_R(P_i).
+
+In each P_i define
+
+    C_i = {p in P_i : pI = 0}.
+
+The quotient P_i/C_i has infinite D_i-dimension.
+
+Indeed, if it had finite dimension, any nonzero r in I would act on P_i with finite-dimensional image. Simplicity gives
+
+    1 = Σ_j a_j r b_j.
+
+The identity on P_i would then have finite-dimensional image, a contradiction.
+
+For a fixed i, the coordinates of the map
+
+    I → B,
+    r ↦ gr + U + rad A
+
+give m_i homomorphisms I → P_i. Changing x₀ adds homomorphisms of the form
+
+    r ↦ pr.
+
+These form an infinite-dimensional D_i-subspace of Hom_R(I,P_i), isomorphic to P_i/C_i.
+
+Choose the m_i corrections successively so that the resulting coordinate homomorphisms are D_i-linearly independent.
+
+Do this for every i and lift the resulting element of B to x₀ in N.
+
+The map I → B is then onto. Otherwise its image would be killed by a nonzero homomorphism B → P_i for some i, contradicting the independence just imposed.
+
+Passing from the top to A proves (3).
+
+This step chooses an unrestricted base point. It does not interpolate with vectors killed by I.
+
+4. The rank estimate
+
+Suppose Y contains T.
+
+By (3),
+
+    U ⊈ Y.
+
+If rank_Y E ≤ d−2, then E ∩ L_Y contains two independent vectors a,b.
+
+Therefore
+
+    aJ ⊆ Y,
+    bJ ⊆ Y,
+    U = aJ+bJ ⊆ Y,
+
+a contradiction.
+
+Thus
+
+    Σ_{split Y ⊇ T} q^(−rank_Y E)
+        ≤ P(T)q^(1−d).
+
+There is a slightly sharper exact formula. Let P₁(T) count the split places containing T for which E ∩ L_Y is a line. Then
+
+    Σ_{split Y ⊇ T} q^(−rank_Y E)
+        = q^(−d)[P(T)+(q−1)P₁(T)].
+
+The precise target for this construction is therefore
+
+    P(T)+(q−1)P₁(T) < q^d.                           (7a)
+
+5. Hand test on ring (i)
+
+Take
+
+    R = K[u^±1;σ],
+    K = F_p(t_i : i in Z).
+
+Every nonzero cyclic torsion module is finite-dimensional over K.
+
+Indeed, after multiplication by a unit, an annihilating Laurent polynomial of width n has nonzero constant and leading coefficients. Reduction in both directions leaves at most n consecutive powers of u.
+
+A finitely generated torsion module is consequently finite-dimensional over K and has finite length.
+
+Thus ring (i) has no M satisfying the hypotheses.
+
+It still tests the proposed rank argument. In the simple module
+
+    P = R/(u−1)R,
+
+identified with K, the fixed field of the shift is F_p. For J = (u−1)R,
+
+    {a in P : aJ = 0} = F_p.
+
+Taking
+
+    E = span_Fp(t₁,…,t_d)
+
+gives
+
+    E ∩ L_0 = 0,
+    rank_0 E = d.
+
+Every nonzero vector in E has nonzero J-image and therefore generates P through J.
+
+The rank calculation works for p = 2. The common annihilator already exhibits the cost, however. A nonzero difference operator annihilating E must have width at least d, by the difference-equation dimension bound.
+
+6. Hand test on ring (ii)
+
+Use the commuting shifts, with σ shifting the t variables and fixing the s variables, and τ shifting the s variables and fixing the t variables. Write
+
+    A = K[v^±1;τ],
+    N = A,
+
+with u acting by the corresponding shift on coefficients and fixing v.
+
+Here one can prove the desired inequality by the weaker pairwise construction (1). The reason is that the common annihilator can be held fixed.
+
+Take
+
+    c = v−1,
+    U = cR,
+    E_d = span_Fp(c,s₀c,…,s₀^(d−1)c).
+
+Left multiplication by any nonzero element of F_p(s₀) is an R-module automorphism of N. Hence every nonzero a in E_d satisfies
+
+    aR = U,
+    ann(a) = ann(c).
+
+Moreover,
+
+    ann(c) = (u−1)R,
+
+since c is fixed by u and multiplication by c is injective on A.
+
+Consequently,
+
+    I = J ∩ (u−1)R
+
+is independent of d.
+
+Choose x₀ once by Section 3, so that
+
+    T + U = N.
+
+Both T and its set of places are now independent of d.
+
+For every Y containing T,
+
+    E_d ∩ Y = 0,
+
+because any nonzero element of this intersection would generate U.
+
+If N/Y is not isomorphic to S, this gives rank d. Otherwise,
+
+    rank_Y E_d ≥ d − dim_Fp End_R(S).
+
+The endomorphism dimension here is finite whenever such a quotient occurs. To see this, N/Y is finite-dimensional over K, since every nonzero right ideal of A has finite K-codimension. Its endomorphisms are K-linear matrices commuting with both semilinear shifts.
+
+A family of such matrices independent over the simultaneous fixed field is independent over K. A shortest K-linear dependence, normalized to have one coefficient equal to 1, can be transformed by either shift and subtracted from itself. Minimality forces all coefficients to be fixed by both shifts.
+
+The simultaneous fixed field is F_p. Thus for an n-dimensional quotient the endomorphism dimension is at most n².
+
+Writing h for the maximum relevant endomorphism dimension, with h = 0 if no such quotient occurs, gives
+
+    Σ_{split Y ⊇ T} p^(−rank_Y E_d)
+        ≤ P(T)p^(h−d).
+
+Any integer d satisfying
+
+    d > h + log_p P(T)
+
+works when P(T) is positive. If P(T) is zero, every d works.
+
+Here the trade-off disappears completely.
+
+There is a useful failure of the stronger construction in this example. If J contains (u−1)R and cJ is proper in U, the displayed E_d need not satisfy (2). The weaker condition succeeds because the endomorphism loss is bounded independently of d.
+
+7. Hand test on ring (iii)
+
+Interpret the width hypothesis as
+
+    dim_Fp ker_N r ≤ width(r)
+
+for every nonzero Laurent operator r.
+
+For any d-dimensional E and any nonzero r in ann E,
+
+    d ≤ dim_Fp ker_N r
+      ≤ width(r).
+
+Thus
+
+    min_{0 ≠ r in J ∩ ann E} width(r) ≥ d.
+
+In particular, the fixed-annihilator realization from ring (ii) is impossible.
+
+The pairwise construction survives this test. For d = 2, choose a nonzero a in U and choose b outside
+
+    ka + H_Z
+
+for every maximal Z of U containing aJ.
+
+Over F₂ the three nonzero vectors are
+
+    a, b, a+b.
+
+Their three pairs have the same J-span,
+
+    aJ+bJ
+      = aJ+(a+b)J
+      = bJ+(a+b)J
+      = U.
+
+Every contributing place therefore has rank at least one. After the next inductive step, every contributing place has rank at least two.
+
+The numerical test at p = 2 is
+
+    d    Minimum width    Minimum rank    Sufficient P(T)
+    2          2                1               ≤ 1
+    3          3                2               ≤ 3
+    4          4                3               ≤ 7
+    5          5                4               ≤ 15
+
+Width growth alone does not refute the mechanism. Even polynomial growth of P(T) in d would suffice.
+
+The description of ring (iii) gives no multiplication rule, module action, g or J from which to calculate T or its maximal overmodules. The width inequality is the strongest numerical test available from the specified data. It rules out a fixed annihilator, but supplies no upper or lower bound on P(T).
+
+8. Collapse condition (7)
+
+The pairwise construction explicitly keeps
+
+    E ⊆ U ⊊ N.
+
+For every a in E,
+
+    a ann(g) ⊆ aR ⊆ U ⊊ N.
+
+It therefore cannot produce the first forbidden witness.
+
+The induction also never requires a generator c of N or a vector v with
+
+    ann(v) + ann(c) = R.
+
+Its avoidance conditions concern maximal submodules of the proper module U. They imply generation of U by pairs.
+
+In ring (ii) there is a stronger direct check. The standard generator 1 of N satisfies
+
+    ann(1) = (u−1)R = ann(a)
+
+for every nonzero a in E_d. Hence
+
+    ann(a) + ann(1) = (u−1)R ≠ R.
+
+The base-point argument only proves generation modulo U. Its conclusion is
+
+    (g+x₀)I + U = N,
+
+and the contribution from U is indispensable to the argument. Neither of the forbidden identities is used to establish it.
+
+9. The first unproved implication
+
+The precise conjecture I would test is that one can make the choices in Section 2 and Section 3 so that, along an unbounded sequence of dimensions,
+
+    liminf (log_q max(1,P(T_d)))/d < 1,
+
+where
+
+    T_d = (g+x_d)(J ∩ ann E_d).
+
+This would finish the problem.
+
+The obstruction is concentrated in one place. The induction avoids finitely many subspaces of infinite codimension, so it has considerable freedom in choosing the next vector. I cannot turn that freedom into a bound on the new common annihilator's cost.
+
+The cheapest refutation test on a fully specified example of ring (iii) is to calculate, for d = 2,3,4, the minimum of
+
+    P(T_d) + (p−1)P₁(T_d)
+
+over pairwise-generating spaces of the smallest attainable annihilator width, with base points satisfying (3).
+
+The sharp failure threshold is p^d. A structural lower bound of p^d for all such spaces and all widths would refute the mechanism outright. Failure at the first few dimensions would refute only the corresponding small-dimensional constructions.
+
+The result established here is uniform rank growth at every newly appearing place, with a loss of at most one dimension. The unresolved quantity is exclusively the number of those places.
