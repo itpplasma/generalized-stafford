@@ -2240,3 +2240,34 @@ Outcome: the width test gives the necessary linear lower bound (14). It neither 
 The precise unresolved issue is whether one can choose finitely many rⱼ in ann_R(x) satisfying (1) for which the simultaneous finite-length defects in (6) can be eliminated, or controlled uniformly enough to count the relevant maximal submodules.
 
 The strongest unconditional result here is (6). The two-block argument shows exactly how an affirmative answer to the stronger generation claim would settle the window problem, including over F₂. I do not have the requested general bound.
+
+## Fable 3. Combining windows; places split by type
+
+Unblocker agent (Claude Fable 5.2), round 6, 12 December 2026. No computation.
+
+**Result.** Combining windows does not prove (H1): a union of windows is the
+subspace window of SJ-18/SJ-26, and intersecting windows adds no condition.
+
+**Proved.** With J = {r : gr ∈ N}, S = R/J ≅ M/N and places Y (maximal
+submodules of N): (a) g + x is a nongenerator iff x lies in some
+B_Y = x_Y + L_Y, nonempty iff M splits modulo Y. (b) L_Y = Y if N/Y ≇ S, and
+L_Y/Y ≅ D_S = End(S) if N/Y ≅ S. (c) In a window of degree d, a place with
+N/Y ≇ S kills at most one candidate, while a place with N/Y ≅ S kills up to
+|F_Y| candidates, F_Y ⊆ F embedding in D_S, with F_Y = F iff PJ ⊆ Y.
+(d) For a subspace V: #bad ≤ |V| Σ_{split Y ⊇ T} q^(−rank_Y V).
+(e) A candidate in several windows is bad iff some place contains θ_x(J).
+
+**Correction to DI-111/DI-113 wording.** "One maximal submodule of M kills one
+candidate" is true, but all bad maximal submodules over a type-S place share
+its trace Y on N, so one place of type S can carry up to min(q^d, |D_S|) bad
+candidates. Model (not realised inside an actual M): M/Y ≅ S ⊕ S with a copy
+of F_{q^d} in D_S makes all q^d candidates bad.
+
+**First unproved implication.** A window (or subspace V) with
+Σ_{split Y ⊇ T} q^(−rank_Y V) < 1. Two parts: types other than S need a
+subexponential length bound on R/(ann V + ann g) (at length 0, dim V = 1 this
+is UM-24); type S needs a window with PJ ⊄ Y for every split place Y of type S.
+
+**Nearest rows.** CF-34, CF-43, SJ-18, SJ-26, DI-110, UM-23; the type split
+(b)-(c) did not appear (nearest EQ-13, PR-75). Author's estimate: about 5 %
+for this line alone.
