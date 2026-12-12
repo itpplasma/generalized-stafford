@@ -4178,7 +4178,7 @@ The missing implication for the general cyclicity problem is the existence of a 
 The proved structural result is that once an admissible transverse coefficient f exists, repeated intersection multiplicity contributes nothing further to the top.
 ## Fable 6. DI-86 domain: extensions of K by T-torsion simples are cyclic
 
-**Status: CHECKED, GAP** — controller record (`UM-27`). Cross-family check (Codex, low, read-only): Lemma A and Lemma B have gaps with supplied repairs (σ(f)a_0 − fα(a_0) gives the top-coefficient equation; Chinese remaindering over disjoint θ-translates gives J = (J ∩ C)T; distinct denominator primes give ann(d + T) = πR); Lemma C follows with an explicit determinant cocycle and Gauss valuations. Theorem 1: the degree separation follows, but the step content(𝔫) = C via Lemma C is a GAP (T/𝔫 is only a T-module). Proposition 2: gap, no argument for passing from a T-linear splitting to a generator.
+**Status: REPAIRED, RE-CHECK PENDING** — controller record (`UM-27`). First check: Cross-family check (Codex, low, read-only): Lemma A and Lemma B have gaps with supplied repairs (σ(f)a_0 − fα(a_0) gives the top-coefficient equation; Chinese remaindering over disjoint θ-translates gives J = (J ∩ C)T; distinct denominator primes give ann(d + T) = πR); Lemma C follows with an explicit determinant cocycle and Gauss valuations. Theorem 1: the degree separation follows, but the step content(𝔫) = C via Lemma C is a GAP (T/𝔫 is only a T-module). Proposition 2: gap, no argument for passing from a T-linear splitting to a generator.
 
 Unblocker agent (Claude Fable 5.2) as falsifier in the DI-86 domain, 12 December 2026. Notation of `lane-RC2-A-adaptive-recovery.md` §3: k = F_p(μ1, μ2), C = k[u^±], T = C[z^±; θ], R = T[w^±; σ], σ(z) = λz, λ = 1 + μ1, K = R/(w−1)R = T with h·w = σ^{-1}(h), F = Frac C, D = Frac T.
 
@@ -4195,3 +4195,11 @@ Unblocker agent (Claude Fable 5.2) as falsifier in the DI-86 domain, 12 December
 **Mechanism.** An explicit source with a large parameter (z^N) separates z-degrees, and the maximal submodules are detected by left content, so all are escaped at once (the Stafford 3.8 pattern). Not a comaximal pair, window or chain.
 
 **Open.** Existence of a T-torsion-free simple R-module (test: is S_t = R/(w − z + 1)R simple?); extensions by such S not split over T; other N (twisted R/(w − t)R with t a unit, C-torsion N). Covering criterion for a counterexample with N = K: for every ŝ ∈ M \ K, T = ∪_{Ω ∈ Spl} (−π_Ω(ŝ) + I_Ω T).
+
+### Fable 6 repair (after the cross-family check)
+
+Theorem 1, content step, repaired via the R-simplicity of S: (1) S_F = SΣ^{-1} is a simple R_F-module, Σ = C \ 0; (2) S_F is semisimple over the PID T_F = F[z^±; θ], S_F = Σ_j V'w^j; (3) the classes of V'w^j are pairwise distinct, otherwise U = Hom_{T_F}(V', H) is a simple module over the PID E[τ^±; φ], hence finite-dimensional over E, so 0 < dim_F S_F < ∞, excluded by Lemma C; (4) S = ⊕_j S_j with S_j = S ∩ V'w^j ≠ 0; (5) S_0 is a simple T-module; (6) choose x with 0 ≠ x̄ ∈ S_0, then T/𝔫 ≅ S_0 is simple and C-torsion-free, so 𝔫 ⊄ mT for every maximal m of C, hence content(𝔫) = C; (7) degree separation as before. Statement change: x is a lift of an element of S_0.
+
+Proposition 2 repaired: D_t with h∗w = tσ^{-1}(h) is an R-module and S = ∪_J d_J^{-1}T, d_J = σ^J(t)⋯σ(t); Hom_T(S, T/I_Ω T) = 0 (the factors λ^j z − 1 are pairwise coprime nonunits in k(m)[z^±]); every maximal submodule not containing K is I_Ω T ⊕ S; so (1, s) generates M for s ≠ 0, given S simple.
+
+Remaining: step 3's correspondence between submodules of H and of U, and the PID property of E[τ^±; φ] (stated, not fully proved); simplicity of S = 1·R ⊂ D_t for t = z − 1; extensions of a T-torsion-free simple S not split over T.
