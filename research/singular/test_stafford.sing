@@ -75,6 +75,17 @@ S = stDI86MonomialScan(2, 2, "adv", 8, 2, 24);
 stFails = stFails + check("DI-86 d=2 adversarial: monomials in ker f(zeta) by point evaluation, all in V",
   string(size(S[1])) + "/" + string(size(S[2])), "2/2");
 
+// 4b. The same counts from fibres over random specialisations mu0 in F_q^2
+// (independent of the exact closure: recurrence coordinates chi_n, section E)
+system("random", 11);
+string sp = ""; list L; int i0;
+L = stSpecCount(2, 2, "gen", 14, 3, 4);
+for (i0 = 1; i0 <= size(L); i0++) { sp = sp + string(L[i0][1]) + "," + string(L[i0][2]) + "," + string(L[i0][4]) + " "; }
+L = stSpecCount(2, 2, "adv", 20, 2, 4);
+for (i0 = 1; i0 <= size(L); i0++) { sp = sp + string(L[i0][1]) + "," + string(L[i0][2]) + "," + string(L[i0][4]) + " "; }
+stFails = stFails + check("DI-86 d=2 specialised fibres gen (q=2^14) x3, adv (q=2^20) x2: vdim,points,mu^m", sp, "1,1,1 1,1,1 1,1,1 2,2,2 2,2,2 ");
+stFails = stFails + check("DI-86 d=2 adversarial, specialised: monomial points m = 0 and m = e1", string(L[1][5][1]) + ";" + string(L[1][5][2]), "0,0;1,0");
+
 // 5. Kernel bound dim_Fp K[b] <= width of b in the DI-86 domain (lane RC2-A Lemma 4)
 // b = w(u1-1) - (u1 u2^-1 - 1) acts by h -> sigma^-1(h)(u1-1) - h(u1^2 s - 1); K[b] = F_p (u1-1)
 list Kb = stDI86Kernel(list(-(u1^2*s-1), u1-1), 1, 2);

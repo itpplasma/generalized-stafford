@@ -1,0 +1,25 @@
+// Benchmark: fibres of the DI-86 closure V(I_x) (lane RC13-G datum) over random
+// specialisations mu0 in F_(2^K)^2. From research/singular:
+//   D=4 W=gen K=14 NS=5 N=40 SEED=1 timeout 1200 Singular -q bench_spec.sing
+// D degree of f, W window gen|adv, NS number of specialisations, N recurrence
+// margin (2N consecutive shifts; larger N is faster), B monomial box (20).
+LIB "stafford.lib";
+int d = 3; string w = "gen"; int k = 14; int ns = 3; int N = 20; int seed = 1; int B = 20;
+if (system("getenv", "D") != "") { execute("d = " + system("getenv", "D") + ";"); }
+if (system("getenv", "W") != "") { w = system("getenv", "W"); }
+if (system("getenv", "K") != "") { execute("k = " + system("getenv", "K") + ";"); }
+if (system("getenv", "NS") != "") { execute("ns = " + system("getenv", "NS") + ";"); }
+if (system("getenv", "N") != "") { execute("N = " + system("getenv", "N") + ";"); }
+if (system("getenv", "SEED") != "") { execute("seed = " + system("getenv", "SEED") + ";"); }
+if (system("getenv", "B") != "") { execute("B = " + system("getenv", "B") + ";"); }
+system("random", seed);
+ring r0 = 2,(x),dp;
+int tt = rtimer;
+list L = stSpecCount(2, d, w, k, ns, N, B);
+int i, j; string ms;
+for (i = 1; i <= size(L); i++) {
+  ms = ""; for (j = 1; j <= size(L[i][5]); j++) { ms = ms + " (" + string(L[i][5][j]) + ")"; }
+  "d=" + string(d) + " w=" + w + " q=2^" + string(k) + " N=" + string(N) + " seed=" + string(seed) + " #" + string(i) + ": vdim " + string(L[i][1]) + ", points " + string(L[i][2]) + ", F_q-rational " + string(L[i][3]) + ", mu^m " + string(L[i][4]) + ":" + ms + ", " + string(L[i][6]) + " s";
+}
+"total " + string(rtimer - tt) + " s";
+quit;
