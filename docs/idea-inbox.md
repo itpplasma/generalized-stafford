@@ -3014,3 +3014,24 @@ over pairwise-generating spaces of the smallest attainable annihilator width, wi
 The sharp failure threshold is p^d. A structural lower bound of p^d for all such spaces and all widths would refute the mechanism outright. Failure at the first few dimensions would refute only the corresponding small-dimensional constructions.
 
 The result established here is uniform rank growth at every newly appearing place, with a loss of at most one dimension. The unresolved quantity is exclusively the number of those places.
+
+## Fable 4. Rank-colength trade-off
+
+**Status: WALL (duplicate of UM-25/UM-26; first gap is RC11-L2)** — controller record (`DI-118`), from the unblocker's own checks.
+New pieces: the (B') sum diverges when a split type of multiplicity ≥ 2 has infinite End, so (B') must read Σ_T d_T q^(e_T − d) < 1 (UM-22 form); in the double shift ring every finite window has bounded loss (length(N/g ann V) ≤ width g); (U) reduces to two recorded one-step bounds (W64-F and DI-108 A4).
+
+Unblocker agent (Claude Fable 5.2), round 8, 12 December 2026. Test with
+`research/singular/stafford.lib` (`stN2WindowCount`) in the double shift ring,
+p = 2, d ≤ 4 and p = 3, d ≤ 2: one bad candidate of q^d in all 30 runs (not
+discriminating, ring covered by PR-7).
+
+**Mechanism.** All candidates g + x, x ∈ V, retain G_d = g·ann(V). Enlarging V
+costs D_{i+1} = G_i/G_{i+1}, and Σ length(D_i) = length(R/(ann g + ann V)).
+(T): for admissible V, Σ_{x∈V} Φ(g+x) ≤ Φ(g) + Σ length(D_i), so one flag with
+Σ length(D_i) < (q^d − 1) min Φ gives a generator. (U): a polynomial bound on
+length(D_i) along one admissible flag suffices at every q.
+
+**First unproved implication.** From finite length of each D_i to a
+subexponential total along one flag: the open step of UM-26 and task RC11-L2.
+Discriminating next step: length(K/g f(ζ)R) in the DI-86 domain for d = 3,
+including non-rational periodic points.
