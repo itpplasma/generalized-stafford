@@ -251,3 +251,28 @@ kill the class while preserving the generator modulo \(xR\)?
 **Cheapest falsifier.** Compute the allowed additive space of \(d\)
 first. If \(p,q\) act injectively on \(M\), neither image moves.
 Choose multipliers with nonzero kernels before testing the class.
+
+## 6. Cyclic images
+
+**Gap.** Let \(R\) be simple right Noetherian and \(M\) a cyclic critical torsion right module. For \(0\ne t\in R\), find \(x\in M\) with \(xtR=M\), assuming every proper quotient by a nonzero submodule admits a generator from every nonzero tail.
+
+**Claim.** Seek a contradiction on the domain of evaluation. Enlarge
+\(tR\) to a maximal right ideal among those \(A\) with \(xA\ne M\)
+for every \(x\). Write \(N=R/A\). For any nonzero submodule \(L\subset N\),
+some generator \(m\) of \(M\) makes evaluation \(L\to M/mA\) onto.
+
+**Mechanism.** Apply maximality to the inverse image of \(L\).
+Hence every nonzero \(L\) maps onto a simple quotient of \(M\) by a map
+extending to \(N\). Reapply this inside the intersection of previous
+kernels. In particular these simple targets separate every submodule
+of \(N\), even a critical submodule of least dimension.
+
+**First unproved implication.** Find a nonzero submodule invisible to
+these extendible maps. For each simple target \(S\) compare the restriction
+of \(\operatorname{Hom}(N,S)\) with maps induced by
+\(M\to S\) and a generator \(m\) whose image is killed by \(A\).
+Test whether the latter span a proper space with a common kernel.
+
+**Cheapest falsifier.** Take \(N=M\) with zero radical and \(A\) the
+annihilator of its given generator. That generator already realizes
+every map. Any separation must use maximality beyond zero radical.
