@@ -1662,3 +1662,30 @@ nodes:
     source: lane-RC10-N-residual-growth.md
     location: Four quotients from two corrections
     depends_on: [residual-growth]
+
+  - id: individual-losses
+    kind: written-reduction
+    rung: G3
+    statement: >-
+      Under strengthened pairwise selection W_i + zA_(i-1) = M and W_i + W_j = M,
+      each individual loss D_i = zA_(i-1)/zA_i satisfies ell_e(D_i) >= (q-1)q^(i-1)c(A)
+      (finite centre F_q, when dim D_i <= e) and dim_R(D_i) >= e+i (infinite centre),
+      telescoping to ell_e(M/zA_r) >= q^r c(A), with an explicit scalar-extension degree
+      bound and a 1-criticality obstruction to finite-colength extensions in RC11-L.
+    source: lane-RC11-L-individual-losses.md
+    location: Theorem 1, Propositions 2 and 4, Corollary 3
+    depends_on: [residual-growth]
+    review: Exploratory note; independent proof-audit deferred until a full proof is completed.
+    formalize: not-required
+    not_a_dependency_of: unrestricted-S
+
+  - id: subexponential-loss-bound
+    kind: open
+    rung: G3
+    statement: >-
+      At a first failure under strengthened pairwise selection, supply some i >= 1 with
+      dim D_i <= e and ell_e(D_i) < (q-1)q^(i-1)c(A) (finite centre) or dim_R(D_i) < e+i
+      (infinite centre at a limit ordinal).
+    source: lane-RC11-L-individual-losses.md
+    location: Section 5
+    depends_on: [individual-losses]

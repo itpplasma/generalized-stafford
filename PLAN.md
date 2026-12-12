@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 11 December 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
+Updated: 12 December 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
 Baseline: `61d3d2d8da953ee604ccdc71d81807ba70b6e700` (actual GitHub main synchronized before RC6). Private research; work on `main`.
 Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/math-frontier/SKILL.md)
 and [proof-audit](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/proof-audit/SKILL.md),
@@ -283,6 +283,27 @@ Such lists exist for every \(r\). The [two-correction test](docs/lane-RC10-N-res
 uses only four vectors. Two successive quotients of \(zA\) must cover
 three failures. At dimension one this also applies to ordinary cyclicity
 at every critical length. The missing upper bound is in Section 5.
+
+## 12 December · Individual exponential losses and RC11-L wall
+
+[Previous plan](PLAN.history-through-2026-12-12-individual-losses.md) ·
+[Individual loss bounds](docs/lane-RC11-L-individual-losses.md)
+
+Strengthening the diagonal selection at step \(i\) to the pairwise
+comaximality \(W_i+zA_{i-1}=M\) and \(W_i+W_j=M\) (\(1\le j<i\)) charges the
+entire finite grid at step \(i\) to the single successive loss
+\(D_i=zA_{i-1}/zA_i\) (UM-26, exploratory note). Over a central finite field
+\(\mathbb F_q\), either \(\dim D_i>e\) or
+\(\ell_e(D_i)\ge(q-1)q^{i-1}c(A)\) (and \(h(D_i)\ge(q-1)q^{i-1}h_{\min}(A)\)
+at \(e=0\)), telescoping to \(\ell_e(M/zA_r)\ge q^r c(A)\). Over an infinite
+central field, \(\dim_R(D_i)\ge e+i\), closing successor ordinals
+\(\delta=e+1\) at \(i=1\). At \(e=0\), scalar extension to \(\mathbb F_{q^d}\)
+yields at least \((q^d-1)q^{d(i-1)}-d\ell_R(D_i)\) generating tuples. In the
+RC11-L extension mechanism on \(H=\{a\in A_{i-1}:xa\in T\}\), \(1\)-criticality
+of \(T\) excludes finite-colength restrictions \(B\subseteq H\). The remaining
+wall (RC11-L2) is any subexponential upper bound \(\ell_e(D_i)<(q-1)q^{i-1}c(A)\)
+at some \(i\ge1\) (finite centre) or sublinear \(\dim_R(D_i)<e+i\) (infinite
+centre at a limit ordinal).
 
 ## 1. Goal ladder
 
@@ -663,7 +684,7 @@ ledger; no established theorem is weakened or removed.
 | G1 directly | Ordinary two-term fullness (UM-14) | Compress a finite identity 1 = sum f_i d v_i to two terms for every regular d, using an actual exchange. Simplicity gives the finite sum; it does not give the compression. |
 | G2 directly | Exclusion of the sharpened UM-19 / UM-17 normal form (`RC8-G2`) | Exclude non-split short exact sequences 0 -> C -> M -> K -> 0 (C cyclic essential, K alpha-critical, purity above alpha, mu(M^r)=2, iterated-annihilator filtration M/c_k A_{k-1}); at delta=1 (Kdim R <= 2, arbitrary finite centre), C is cyclic essential 1-pure and K=S is simple. Do not assume compatible epimorphisms or lifted matrix units. |
 | G3 (E2, infinite centre) | Uniform threshold e > N(I) >= 1 for DI-92 (`W64-V`, DI-101/102) | Skip the collapsed e=0 level (DI-102) and produce one uniform finite integer N(I) >= 1 such that every source of residual e > N(I) admits a good second source g with dev_{\overline\varphi_g}(X_g^{>e}) <= e. |
-| G3 and dimension-one G2 | [Four quotients](docs/lane-RC10-N-residual-growth.md#four-quotients-from-two-corrections) (RC11-L, UM-25) | Choose corrections satisfying (9) with both losses (10) of dimension at most \(e\) and total top length below \(3c\). In the cyclic maximal submodule case it suffices to allow one simple factor per loss. |
+| G3 and dimension-one G2 | [Individual exponential losses](docs/lane-RC11-L-individual-losses.md) (RC11-L2, UM-26) | Under \(W_i+zA_{i-1}=M\) and \(W_i+W_j=M\), produce any step \(i\ge1\) with \(\dim D_i\le e\) and \(\ell_e(D_i)<(q-1)q^{i-1}c(A)\) (finite centre), or \(\dim_R(D_i)<e+i\) (infinite centre at a limit ordinal). |
 | G3 falsification | `W64-K0` (FA-41/42); R_2 is closed by PR-156 | Exhibit odd K_0-torsion or fast-growth perforation keeping 2[R]-[P] outside K_0(R)^+, or close R_H: DI-103 rules out the PR-156 route, and [RC12-H](docs/lane-RC12-H-heisenberg-modules.md) proves Kdim R_H >= 2 and the affine identity at d = z-1 by separating eigen-supports with the hyperbolic twist. Open: cyclic critical R_H-modules not semisimple over S_H. |
 
 For G2, the presentation and extension approaches are distinct. In an extension

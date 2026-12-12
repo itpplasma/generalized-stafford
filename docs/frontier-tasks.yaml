@@ -6797,7 +6797,7 @@ tasks:
     rung: G3
     mode: DISCOVER
     role: creative
-    status: ready
+    status: done
     packet: docs/lane-RC10-N-residual-growth.md#four-quotients-from-two-corrections
     inputs: [lane-RC10-N-residual-growth.md, lane-RC8-G2-comaximal-first-gap.md]
     allowed_files: [docs/lane-RC11-L-*.md]
@@ -6810,3 +6810,30 @@ tasks:
       Keep dim(zK/zB) at most e at both steps with total e-length below 3c(A),
       or isolate an obstruction to this restriction of the map. The two bounds
       together contradict (11) in a first failure. Zero loss is not required.
+    outcome: >-
+      UM-26. Strengthened pairwise selection W_i + zA_(i-1) = M charges the whole
+      grid to each individual loss D_i: ell_e(D_i) >= (q-1)q^(i-1)c(A) (finite
+      centre) and dim_R(D_i) >= e+i (infinite centre), plus explicit scalar-extension
+      degree bound. For the RC11-L extension mechanism, 1-criticality of T excludes
+      any finite-colength restriction B in H (H/B must be 1-critical). No upper
+      bound below (q-1)q^(i-1)c(A) or e+i obtained.
+
+  - id: RC11-L2
+    lane: RC11
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: ready
+    packet: docs/lane-RC11-L-individual-losses.md
+    inputs: [lane-RC11-L-individual-losses.md, lane-RC10-N-residual-growth.md]
+    allowed_files: [docs/lane-RC11-L2-*.md]
+    mechanism: >-
+      Under strengthened pairwise selection W_i + zA_(i-1) = M and W_i + W_j = M,
+      construct x_i (or bound the diagonal colength (zA_(i-1) + x_i A_(i-1))/(z,x_i)A_(i-1))
+      using simplicity and right Noetherianity of R to obtain ell_e(D_i) < (q-1)q^(i-1)c(A)
+      at some i >= 1 (finite centre), or dim_R(D_i) < e+i at some i >= 1 (infinite centre
+      at limit ordinal).
+    accept: >-
+      A subexponential upper bound on ell_e(D_i) (or sublinear bound on dim_R(D_i))
+      contradicting Theorem 1 of UM-26, or a structural falsifier/obstruction model
+      showing why no such bound follows from simplicity and right Noetherianity alone.
