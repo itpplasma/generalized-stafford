@@ -183,6 +183,28 @@ finite centre removes every central pencil (E1).
 
 - \(R_3=S_3[y^{\pm1};\tau]\) with \(S_3=K_{\mathbf q}[u_1^{\pm1},u_2^{\pm1},u_3^{\pm1}]\), \(K=\mathbb F_p(q_1,q_2,q_3)\), relations (9)--(11) of RC7-F without \(v\). It is a simple domain with centre \(\mathbb F_p\) by the RC7-F proof for \(R_2\), \(G=\mathbb Z^3\rtimes_{M_3}\mathbb Z\), \(h=4\), \(G^{\mathrm{ab}}\cong\mathbb Z\), and the same producers fail as for \(R_H\). Its Kdim is 1 or 2. The twisted summands of \(R_3/(u_1-1)R_3\) are expected to be pairwise non-isomorphic, which would make it simple. A 1-critical module of infinite length is needed before \(R_3\) can serve. \(R_2\) adds the central \(v\) to obtain one, and PR-156 then covers it.
 - \(T\otimes_{\mathbb Q}A_1(\mathbb Q)\): simple (a simple ring tensored with a central simple algebra), Noetherian domain, centre \(\mathbb Q\), \(\operatorname{Kdim}\ge\omega+1\). UM-9 makes every torsion module of finite dimension cyclic. G2 is open there only for modules of dimension \(\ge\omega\), and PR-6 eligibility has not been checked.
+- **Chart-free candidate \(R_\iota\)** (falsifier round, Codex gpt-6.3-astra, low; unchecked).
+  - Construction:
+    - \(K=\mathbb F_p(q_1,q_2,r_i:i\in\mathbb Z)\), \(p\) odd;
+    - \(B=K[z_1^{\pm1},z_2^{\pm1}][y^{\pm1};\sigma]\), \(\sigma(z^a)=q^az^a\);
+    - \(\tau\) acts by \(M\) on \(q\) and \(z\), shifts \(r_i\mapsto r_{i+1}\) and sends
+      \(y\mapsto r_0y\);
+    - the involution \(\iota\) inverts \(z_j\), \(y\) and \(r_i\);
+    - \(R_\iota=B^\iota[w^{\pm1};\tau]\).
+  - Claims:
+    - simple Noetherian domain with centre \(\mathbb F_p\);
+    - units \(k^\times\rtimes\langle w\rangle\) only, so no crossed-product
+      presentation;
+    - \(N=R_\iota/(w-1)R_\iota\) is 1-critical with \(\operatorname{rad}N=0\) and
+      \(\operatorname{End}(N)=D_N=\mathbb F_p\), so it is twin-rigid;
+    - its places come from torsion-point orbits.
+  - Not yet shown: that no chart exists for an arbitrary normalised commutative
+    \(\Lambda\), and the producer audit, in particular PR-26, PR-83/84, PR-95 and
+    PR-107/108. PR-146 transfers cyclicity upward to finite extensions only,
+    so it does not reach this fixed ring.
+  - Key question: descent of cyclicity from the skew group ring
+    \(R_B*\langle\iota\rangle\), \(R_B=B[w^{\pm1};\tau]\) (chart-covered), to its corner
+    \(R_\iota\).
 - Families without an explicit uncovered member: \(K*G\) with \(h(G)\ge4\), \(G\) not virtually abelian, infinite kernel and no Frobenius element (\(R_H\) is the smallest known member), and \(D*\mathbb Z^n\) with \(D\) infinite-dimensional over \(Z(D)\) and a non-faithful action on \(Z(D)\) (FA-40).
 
 ## 5. Open
