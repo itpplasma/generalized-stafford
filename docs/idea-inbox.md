@@ -4940,7 +4940,7 @@ The hand test identifies the precise failure of the generalization. Criticality 
 The remaining problem for this mechanism is to construct a finite commutative detector that retains these identifications at intersection points and still separates the moving relations from the stationary ones. The ordinary coefficient ideal loses that information. The parabola calculation shows that any extension of this approach must recover it.
 ## Controller 1. R_H: is M_1 = L/(z−1)²R_H cyclic? A reduction to dual numbers
 
-**Status: CANDIDATE, UNCHECKED — would refute G2 if every step holds; the correspondence step (C) is unproved.** Controller (main session), 12 December 2026.
+**Status: REFUTED (cross-family check)** — (`DI-126`). M_1 is cyclic: g = (w−y) + (z−1) mod (z−1)²R. With m = e(w−y), n = e(z−1): m(z−q2)² = 0 and nz = n, so for p(z) = (z−q2)²/(1−q2)², gp(z) = n and g(1−p(z)) = m, hence gR = M_1 (separation of the generalized z-eigenvalues 1 and q2, every characteristic). Steps (A), (B) (u = 1), the submodule half of (C) and the non-principality in (D) (β = 1) hold; the false implication is that cyclic R-submodules correspond to cyclic T''-submodules (already v = (1, dx) in E² generates E ⊕ dE over S_H while A ⊕ εA needs two generators). Controller (main session), 12 December 2026. Original text:
 
 Setting: R = R_H, L = (z−1)R + (w−y)R, P = R/(z−1)²R, M_1 = L/(z−1)²R ⊂ P (finite colength, since R/L ≅ X/(w−y)X has finite length by RC12-H §2). Key identity (checked in `research/singular/test_rh.sing`): (z−1)(w−y) = (w−y)(q2^{-1}z−1).
 
