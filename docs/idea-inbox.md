@@ -731,3 +731,35 @@ Indeed, the source of the evaluation map would be finite-dimensional over F_p, w
 The first place I would test is a critical module N with finite endomorphism ring and strong rigidity of maps from cyclic submodules of finite powers of N. Equation (6) already gives the obstruction at K₀. The decisive calculation is whether passing to smaller K can remove it.
 
 This would refute the interpolation mechanism, independently of the truth of the original statement.
+
+## Fable 1. Orbit window: non-central scalars on a window
+
+Unblocker agent (Claude Fable 5.2, informed by the repository), 12 December 2026.
+Scripts were in `/tmp/orbitwin/` and are not kept.
+
+**Mechanism.** For non-central z in R, an irreducible f of degree d over the
+centre k = F_q and n in M with n f(z) = 0, the window P = n·k[z] is a
+one-dimensional space over F = k[t]/(f) = F_{q^d}, with z acting as a primitive
+element. All q^d candidates g_λ = g + nλ(z) retain g f(z) ∈ g_λR. Any two
+distinct ones generate M' = gR + nR, so one maximal submodule kills at most one
+candidate. Non-central z supplies the missing scalars on the window only.
+
+**Proposition A (proved; random tests in M_3(F_2) pass).** (a) g f(z) ∈ g_λR.
+(b) g_λR + g_λ'R = M' for λ ≠ λ' mod f. (c) If fewer than q^d maximal
+submodules of M' contain g f(z) and not n, some g_λ generates M'. (d) If z ∈
+ann(g) and f(0) ≠ 0, every λ ≠ 0 works (the comaximal pair UM-24).
+
+**Datum existence.** In the DI-86 domain, data with n = 1 exist for every d and
+monic f (Vandermonde argument, computed for d = 2, 3).
+
+**First unproved implication.** In the dimension-one normal form, a datum with
+gR + nR = M, n f(z) = 0 and fewer than q^d maximal submodules of M over
+g f(z)R not containing n. A counterexample needs at least q^d such maximal
+submodules for every datum: top multiplicity about d, or a multiplicity-two
+block with infinite endomorphism ring.
+
+**Cheapest decisive test.** Compute top(K/g f(ζ)R) in the DI-86 ring for
+d = 2, 3, 4: do the multiplicities grow with d?
+
+**Nearest rows.** SJ-24, SJ-26 (missing aggregate bound), SJ-23, UM-22/23,
+EQ-10/UM-24, CF-56. Not recorded in this form. Author's estimate: 10 to 15 %.
