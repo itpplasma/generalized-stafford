@@ -124,3 +124,51 @@ annihilator, here \(T=x(\operatorname{ann}u\cap\operatorname{ann}v)\).
 DI-86 freezes a value. The new quantity is \(H/T\), computed by coupled
 column relations. DI-104 uses a growing matrix with an elimination error.
 Here the inverse acts on actual elements of \(M\) at fixed size.
+
+## 3. A singular constant term and a binary norm
+
+**Priority above 2.** In packet 2, \(H\subseteq xR\) by setting
+\(p=q=0\), and surjectivity of \(A\) already implies
+\((u,v)^TR=M^2\) by projection. Use the actual proper image of \(A\).
+A different family can retain elements outside \(xR\).
+
+**Claim to test.** Over a finite centre \(k\) choose a binary quadratic
+form \(f(p,q)=p^2+d p q+e q^2\) with no nontrivial zero, by taking an
+irreducible monic quadratic. With the tuple and maps of packet 2 retain
+the coordinates of all triples whose columns lie in \(L\) in
+\[
+ \begin{pmatrix}0&b&c\\ b&a&0\\ d b+e c&0&a\end{pmatrix}.
+\]
+Seek to cover \(M/xR\) by the first coordinates and recover \(xR\)
+by the others. Then every nonzero parameter pair gives a generator.
+
+**Mechanism.** The row of values is \((a,b,c)\) times
+\[
+ \begin{pmatrix}0&p&q\\ p+dq&1&0\\ eq&0&1\end{pmatrix},
+ \qquad \det=-f(p,q).
+\]
+Only the discarded origin loses rank. The exact equations are
+\[
+ Bb+C(db+ec)=0,\qquad Ab=-Ba,\qquad Ac=-Ca.
+\]
+Write \(T=\ker A\). First require \(Ba,Ca\in A(M)\), choose any
+lifts \(b,c\) in the last two equations, then test the first equation
+modulo \((B+dC)T+CT\) in \(U\). This obstruction is independent of
+both choices. It sees the two orders of composition separately.
+
+**First gap.** Produce a tuple for which the kernel of this obstruction
+maps onto \(M/xR\), with the corresponding second and third coordinates
+spanning \(xR\). Use the lower-dimensional test on
+\(U/A(M)=M^2/(u,v)^TR\) first. Over a centre without an irreducible
+quadratic restrict to pairs with \(f\ne0\) and check the same equations.
+
+**Cheapest falsifier.** Project both lift conditions to \(U/A(M)\).
+They require \((a,0),(0,a)\in(u,v)^TR\). Compute the intersection
+\(u\operatorname{ann}(v)\cap v\operatorname{ann}(u)\) modulo \(xR\)
+before attempting any lifts. Reject a tuple if this misses the quotient.
+Test first in the rigid example FA-20.
+
+**Ledger difference.** CF-6 folds a generator by multiplication.
+Here the norm is only the determinant of a change of witnesses over the
+original ring. No extension of scalars or projection of a generator is
+used. The new first coordinate can escape the original cyclic image.
