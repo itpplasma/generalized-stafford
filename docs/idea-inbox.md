@@ -276,3 +276,36 @@ Test whether the latter span a proper space with a common kernel.
 **Cheapest falsifier.** Take \(N=M\) with zero radical and \(A\) the
 annihilator of its given generator. That generator already realizes
 every map. Any separation must use maximality beyond zero radical.
+
+## 7. A maximal failure of evaluation
+
+**Gap.** Let \(A\ne0\) be a right ideal of a simple right Noetherian ring
+\(R\), maximal among those satisfying \(xA\ne M\) for every \(x\)
+in a cyclic critical torsion right module \(M\). Show this is impossible
+if for every \(0\ne L\subset M\) and every \(0\ne b\in R\) some
+\(x\in M\) satisfies \(xbR+L=M\).
+
+**Claim.** Choose \(m\) maximizing \(L=mA\) by inclusion. Seek
+\(a\in A\) for which \(m\in M(1-a)\) and multiplication by \(1-a\)
+on \(M\) has a kernel outside \(L\).
+
+**Mechanism.** Every solution \(y(1-a)=m\) satisfies \(L\subseteq yA\)
+since \((1-a)A\subseteq A\). Maximality gives \(yA=L\), so all
+solutions lie in \(m+L\). Put \(Q=M/L\). Use right multiplication
+as an additive operator and form the connecting map
+\[
+ \partial_a:\ker_Q(1-a)\longrightarrow L/L(1-a),
+ \qquad \bar v\longmapsto[v(1-a)].
+\]
+A nonzero kernel contradicts maximality whenever \(m\) is divisible
+by \(1-a\).
+
+**First unproved implication.** Use \(a\in A\cap\operatorname{ann}(m)\)
+for automatic divisibility. Force two fixed vectors modulo \(L\) with
+the same obstruction by varying \(a\) while fixing its action on those
+vectors modulo \(L\). Allow \(ma^j=0\) instead, using a finite geometric sum.
+
+**Cheapest falsifier.** In a simple quotient \(Q\), prescribe the fixed
+vectors by density and compute the cokernel on \(L\) for that same
+operator. If all fixed vectors lift only to independent obstruction
+classes, a large fixed space alone cannot work.
