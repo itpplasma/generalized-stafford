@@ -6,10 +6,10 @@ requested by Chris. Use English and preserve unrelated work.
 ## Research workflow: math-frontier, pinned
 
 This repository runs the `math-frontier`, `proof-audit` and `math-paper` skills
-of `krystophny/prompts` at revision `e85297df6ffcb6e1051a136a4f8dcee27a6629a3`
-([math-frontier](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/math-frontier/SKILL.md),
-[proof-audit](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/proof-audit/SKILL.md),
-[math-paper](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/math-paper/SKILL.md)).
+of `krystophny/prompts` at revision `ca737262a0da1e6ce610e56565061ca5171d4291`
+([math-frontier](https://github.com/krystophny/prompts/blob/ca737262a0da1e6ce610e56565061ca5171d4291/skills/math-frontier/SKILL.md),
+[proof-audit](https://github.com/krystophny/prompts/blob/ca737262a0da1e6ce610e56565061ca5171d4291/skills/proof-audit/SKILL.md),
+[math-paper](https://github.com/krystophny/prompts/blob/ca737262a0da1e6ce610e56565061ca5171d4291/skills/math-paper/SKILL.md)).
 The skills define the three phases (research, formalization, paper) and their
 gates; the sections below map them onto this project.
 Use the installed skills when available; this section maps them onto local files.
@@ -41,13 +41,11 @@ One controller owns `PLAN.md`, `docs/frontier-tasks.yaml`, `docs/idea-ledger.md`
 evidence and edit only the task's `allowed_files` (repo-relative). Parallel
 lanes must be different mechanisms; idle capacity beats correlated duplication.
 
-- **creative:** the packet and one mechanism only, not the repository narrative.
-- **falsifier:** exact claim, weakest hypotheses, the required counterexample
-  data and the PLAN candidate filter.
-- **reviewer:** an immutable candidate (commit SHA plus path), named audit
-  scopes, the proof-audit output format. Do not reveal the hoped-for verdict.
-- **implementer:** an already reviewed statement, allowed files and a
-  behavioral oracle. Implementation and Lean never substitute for review.
+The roles (Controller, Scout, Generator, Executor, Checker, Auditor,
+Formalizer) and their assignment rules are those of the pinned math-frontier
+skill. The controller maps them to the available sessions. Explore fast: the
+Checker runs only before a piece enters the whole-proof candidate, and
+`proof-audit` runs on the finished candidate or on request.
 
 ### Formalization gate
 

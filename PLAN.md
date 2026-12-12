@@ -2,8 +2,8 @@
 
 Updated: 12 December 2026. Mode: **INTEGRATE** (research only; paper and formal repository frozen).
 Baseline: `61d3d2d8da953ee604ccdc71d81807ba70b6e700` (actual GitHub main synchronized before RC6). Private research; work on `main`.
-Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/math-frontier/SKILL.md)
-and [proof-audit](https://github.com/krystophny/prompts/blob/e85297df6ffcb6e1051a136a4f8dcee27a6629a3/skills/proof-audit/SKILL.md),
+Workflow: [math-frontier](https://github.com/krystophny/prompts/blob/ca737262a0da1e6ce610e56565061ca5171d4291/skills/math-frontier/SKILL.md)
+and [proof-audit](https://github.com/krystophny/prompts/blob/ca737262a0da1e6ce610e56565061ca5171d4291/skills/proof-audit/SKILL.md),
 wired as described in [AGENTS.md](AGENTS.md).
 
 This file is the only live status and frontier authority. Its state files are:
@@ -712,8 +712,8 @@ refutation or a proof that the target is impossible.
 **Checks for any candidate.** Keep right multiplication order, the exact
 regularity hypotheses, finite generation, arbitrary ordinal dimension and
 possibly singular tails. Verify simplicity and right Noetherianity before
-promoting a counterexample. Any new lemma or proof is frozen and independently
-audited before integration. Paper and formal repositories remain frozen; the
+promoting a counterexample. A piece is checked before it enters the
+whole-proof candidate, and the finished candidate is audited. Paper and formal repositories remain frozen; the
 new normal-form lemma is a research reduction, not a proved terminal theorem
 or a new formalization target.
 
