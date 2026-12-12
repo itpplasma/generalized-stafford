@@ -98,21 +98,20 @@ The packets P-S, P-C1, P-Dω and P-G2 are defined in
 
 ## 5. Next work
 
-**Universal-only priority (user, 19 November 2026).** Complete G1--G3 with their
-full quantifiers. New ring classes, examples already covered by a producer,
-and another restatement of a known gap are not completion milestones. The
-previous catalogue and its evidence remain in the archived plan and idea
-ledger; no established theorem is weakened or removed.
+**Universal-only priority (user, 19 November 2026).** Complete G1--G3 with
+full quantifiers; covered classes and restated gaps are not milestones.
 
 | Universal target | Current mechanism | Exact obligation |
 | --- | --- | --- |
 | G1 directly | Ordinary two-term fullness (UM-14) | Compress a finite identity 1 = sum f_i d v_i to two terms for every regular d, using an actual exchange. Simplicity gives the finite sum; it does not give the compression. |
 | G2 directly | Exclusion of the sharpened UM-19 / UM-17 normal form (`RC8-G2`) | Exclude non-split short exact sequences 0 -> C -> M -> K -> 0 (C cyclic essential, K alpha-critical, purity above alpha, mu(M^r)=2, iterated-annihilator filtration M/c_k A_{k-1}); at delta=1 (Kdim R <= 2, arbitrary finite centre), C is cyclic essential 1-pure and K=S is simple. Do not assume compatible epimorphisms or lifted matrix units. |
 | G3 (E2, infinite centre) | Uniform threshold e > N(I) >= 1 for DI-92 (`W64-V`, DI-101/102) | Skip the collapsed e=0 level (DI-102) and produce one uniform finite integer N(I) >= 1 such that every source of residual e > N(I) admits a good second source g with dev_{\overline\varphi_g}(X_g^{>e}) <= e. |
-| G3 and dimension-one G2 | [Individual exponential losses](docs/lane-RC11-L-individual-losses.md) (RC11-L2, UM-26) | Under \(W_i+zA_{i-1}=M\) and \(W_i+W_j=M\), produce any step \(i\ge1\) with \(\dim D_i\le e\) and \(\ell_e(D_i)<(q-1)q^{i-1}c(A)\) (finite centre), or \(\dim_R(D_i)<e+i\) (infinite centre at a limit ordinal). |
+| G3 and dimension-one G2 | Windows over F_{q^d} from non-central z (DI-111/113), annihilator chains (DI-120), type split (DI-116), pairwise subspaces (DI-117) | All counting routes end at the place count (DI-117/UM-22, RC11-L2); the chain route needs the rigidity lemma RL (DI-120). Large-parameter plus content detection (UM-27/28, DI-125) works but only in rings already covered by PR-83/138/139. |
 | G3 falsification | `W64-K0` (FA-41/42); R_2 is closed by PR-156 | Exhibit odd K_0-torsion or fast-growth perforation keeping 2[R]-[P] outside K_0(R)^+, or close R_H: DI-103 rules out the PR-156 route, and [RC12-H](docs/lane-RC12-H-heisenberg-modules.md) proves Kdim R_H >= 2 and the affine identity at d = z-1 by separating eigen-supports with the hyperbolic twist. Open: cyclic critical R_H-modules not semisimple over S_H. |
 
-G1--G3 remain **OPEN**.
+G1--G3 remain **OPEN**. State on 12 December: no known test ring lies outside
+every producer (the DI-86 domain is covered by PR-139); the next step is the
+catalogue `docs/test-ring-catalogue.md` and a ring where G2 is open.
 
 ## 6. Gates
 
