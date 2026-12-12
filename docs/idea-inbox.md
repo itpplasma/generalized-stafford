@@ -1863,3 +1863,29 @@ The hand-test outcomes are:
 The stronger stress test b = 1+v in (ii) refutes the naive fresh-variable argument but passes the corrected matrix argument.
 
 The remaining research question for this mechanism is whether a cyclic critical module over a simple right Noetherian ring necessarily has enough independent directions to obtain (11), or at least enough to realize the companion action (1) with gz = 0. The latter is strictly less demanding than arbitrary prescription. I have no general proof of either implication.
+
+## Fable 2. Annihilator window: retain g·ann(P) instead of g f(z)
+
+Unblocker agent (Claude Fable 5.2), round 5, 12 December 2026. Scratch script
+`/tmp/annwin/t.sage`, not kept.
+
+**Mechanism.** For the window P = n·k[z] (an F_{q^d}-line), every e in
+ann_R(P) satisfies (g + nλ(z))e = ge for all λ. Bad maximal submodules
+therefore lie over G_P = g·ann_R(P) ⊇ g f(z)R, and e can be chosen so that
+ge ≠ 0 has colength bounded independently of d.
+
+**Conditional theorem.** Subring A ⊆ R with (H1) C = sup #Max(M/yR) over
+nonzero y ∈ gA finite, and (H2) a window of degree d with q^d > C and some
+e ∈ A ∩ ann(n k[z]) with ge ≠ 0. Then some g + nλ(z) generates M.
+
+**Status of steps.** Steps 1-3 proved. In the double shift ring (ii) with
+M = N and A = K[u^{±1};σ]: (H1) from the v-grading (width bound; endomorphism
+bound sketched), windows of every d by a Moore system, ge ≠ 0 for a window
+transverse to g. Sage test at p = 2, d = 2, 3, 4: one bad candidate of 2^d in
+every case. M ≠ N in ring (ii) is sketched when J ∩ A ≠ 0 and open when
+J ∩ A = 0. A general A with (H1) is unproved: it restates SJ-26 as uniform
+colength.
+
+**Nearest record.** `docs/lane-W26-I-coefficient-annihilators.md` (common
+regular annihilators in a centraliser); overlap unchecked. Author's estimate:
+5-10 % for the general case, about 60 % for crossed-product test classes.
