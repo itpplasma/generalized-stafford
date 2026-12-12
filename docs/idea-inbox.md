@@ -4205,3 +4205,285 @@ Theorem 1, content step, repaired via the R-simplicity of S: (1) S_F = SΣ^{-1} 
 Proposition 2 repaired: D_t with h∗w = tσ^{-1}(h) is an R-module and S = ∪_J d_J^{-1}T, d_J = σ^J(t)⋯σ(t); Hom_T(S, T/I_Ω T) = 0 (the factors λ^j z − 1 are pairwise coprime nonunits in k(m)[z^±]); every maximal submodule not containing K is I_Ω T ⊕ S; so (1, s) generates M for s ≠ 0, given S simple.
 
 Remaining: step 3's correspondence between submodules of H and of U, and the PID property of E[τ^±; φ] (stated, not fully proved); simplicity of S = 1·R ⊂ D_t for t = z − 1; extensions of a T-torsion-free simple S not split over T.
+
+## Blind12 A1 (low effort)
+
+Round 12, Generator at low effort, DI-86 domain: is S = 1·R ⊂ D_t (t = z − 1) simple? Claimed: yes, so T-torsion-free simple modules exist. 12 December 2026.
+
+S is simple. Hence R has a simple right module that is torsion-free over T.
+
+The mechanism is to use the two different coefficient fields in succession. Over Frac(C), a determinant obstruction forces every nonzero submodule to meet C. Over a residue field of C, a bound on the number of nonzero coefficients of a polynomial contradicts the valuations of its roots.
+
+1. Reduction to a nonzero element of C
+
+Put
+
+    F = Frac(C),
+    A = F[z^{±1}; θ],
+    τ = σ⁻¹,
+    t = z − 1.
+
+Let N be a nonzero R-submodule of S and put L = N ∩ T. The description of S by denominators gives L ≠ 0, since applying a sufficiently large positive power of w takes any element of S into T.
+
+Extend L to the right ideal LA of A. The map
+
+    W(x) = t τ(x)
+
+preserves LA. I claim that its induced map on
+
+    M = A/LA
+
+is injective.
+
+Indeed, LA is the right F-span of L. If W(x) belongs to LA, choose a nonzero c ∈ C clearing the right denominators so that
+
+    W(x)c ∈ L.
+
+Applying w⁻¹ gives
+
+    x σ(c) ∈ N.
+
+Clearing any remaining coefficient denominators of x by a further right multiplication from C gives x ∈ LA.
+
+Since L ≠ 0, M has finite dimension d over F. Thus W is bijective on M. Right multiplication by z also induces a bijective map Z on M.
+
+These maps are semilinear over F, with respective automorphisms τ and θ⁻¹. The defining relation of R gives
+
+    ZW(m) = W(Z(mλ)),
+
+where composition is written in the usual function order.
+
+Choose an F-basis and write
+
+    W(v) = B τ(v),
+    Z(v) = H θ⁻¹(v)
+
+on column vectors. Then
+
+    H θ⁻¹(B) = τ(λ) B τ(H).
+
+Taking determinants, with b = det B and a = det H, gives
+
+    a θ⁻¹(b) = τ(λ)^d b τ(a).                 (1)
+
+For each integer j, let v_j be the valuation at the prime α^j(λ) of the Laurent polynomial ring in μ₁, μ₂, extended to F by the Gauss valuation in u₁, u₂.
+
+The hypotheses give
+
+    v_j(θ⁻¹(b)) = v_j(b),
+    v_j(τ(a)) = v_{j+1}(a),
+    v_j(τ(λ)) = δ_{j,−1}.
+
+Consequently (1) implies
+
+    v_j(a) − v_{j+1}(a) = d δ_{j,−1}.         (2)
+
+Only finitely many of the valuations of a are nonzero. Summing (2) over all integers gives d = 0.
+
+Thus LA = A. Clearing right denominators in an expression for 1 in LA gives
+
+    L ∩ C ≠ 0.                                 (3)
+
+Fix a nonzero c ∈ L ∩ C.
+
+2. A uniform bound along θ-orbits
+
+Write
+
+    c = Σ_{a∈E} c_a u^a,
+
+where E is its finite exponent support and every c_a is nonzero. Set
+
+    B₀ = |E|(|E| − 1)/2.
+
+For every point x of the torus over an algebraic extension of k, and every integer n, I claim
+
+    #{l ∈ ℤ : θ⁻ˡ(τⁿ(c))(x) = 0} ≤ B₀.       (4)
+
+To see this, choose a real monomial valuation v of k for which v(μ₁) and v(μ₂) are rationally independent. Extend it to the field of definition of x.
+
+The polynomial τⁿ(c) has |E| distinct exponents, since P is invertible. Write it as
+
+    τⁿ(c) = Σ_a d_a u^a.
+
+The valuations of the summands after evaluation are
+
+    v(d_a x^a) + l v(μ^a).                     (5)
+
+These are affine functions of l with pairwise distinct slopes.
+
+A vanishing sum requires its minimum valuation to occur at least twice. Each pair of lines in (5) meets at most once. This proves (4).
+
+The bound is independent of both x and n.
+
+3. A proper right ideal gives a finite functional
+
+Suppose L ≠ T. Consider the nonzero right C-module
+
+    Q = T/L.
+
+Choose a maximal ideal m of C containing the annihilator of 1 + L. Then Q_m ≠ 0. Write κ = C/m and let x be the corresponding closed point.
+
+Since cT ⊆ L, there is a surjection of right C-modules
+
+    T/cT → Q.
+
+Using right coefficients in the Laurent expansion gives
+
+    T/cT ≅ ⊕_{j∈ℤ} z^j C/θ⁻ʲ(c)C.            (6)
+
+After localization at m, at most B₀ summands survive by (4). In particular Q_m is finitely generated over C_m.
+
+Nakayama's lemma gives
+
+    Q_m/mQ_m ≠ 0.
+
+Choose a nonzero κ-linear functional on this vector space and pull it back to T. It has the form
+
+    φ(Σ_j z^j f_j) = Σ_j b_j f_j(x),           (7)
+
+where b_j ∈ κ, only finitely many b_j are nonzero, and at least one is nonzero.
+
+Moreover,
+
+    φ(L) = 0.                                  (8)
+
+4. The resulting convolution has bounded support
+
+For n ≥ 1 define
+
+    q_n(z) = t τ(t) ⋯ τ^{n−1}(t)
+           = Σ_{r=0}^n d_{n,r} z^r ∈ k[z].
+
+Since N is stable under w,
+
+    Wⁿ(c) = q_n(z) τⁿ(c) ∈ L.
+
+Right multiplication by any z^l and application of (7) yield
+
+    0 = φ(q_n(z) τⁿ(c) z^l)
+      = θ⁻ˡ(τⁿ(c))(x) Σ_{r=0}^n d_{n,r} b_{l+r}.    (9)
+
+The factor outside the sum is independent of r. This is the reason to use right coefficients in (6) and (7).
+
+Put
+
+    G(X) = Σ_j b_j X^j ∈ κ[X^{±1}].
+
+The sum in (9) is the coefficient of X^l in
+
+    G(X) q_n(X⁻¹).
+
+By (4), this coefficient can be nonzero for at most B₀ integers l. Hence
+
+    |supp(G(X) q_n(X⁻¹))| ≤ B₀                (10)
+
+for every n.
+
+Here G is fixed and nonzero.
+
+5. The roots force unbounded support
+
+The factors of q_n are explicit. Put
+
+    ρ₀ = 1,
+    ρ_r = ∏_{s=1}^r α⁻ˢ(λ).
+
+Then
+
+    τʳ(t) = ρ_r⁻¹ z − 1,
+
+so q_n(X⁻¹) has the roots
+
+    ρ₀⁻¹, ρ₁⁻¹, …, ρ_{n−1}⁻¹.
+
+Choose a monomial valuation v of k with rationally independent weights on μ₁, μ₂. Let v' be the monomial valuation with the opposite weights. Extend both valuations to κ.
+
+For each s ≥ 1, write
+
+    α⁻ˢ(λ) = 1 + μ^{a_s},
+
+where a_s is a nonzero integer vector. Rational independence gives v(μ^{a_s}) ≠ 0. Thus
+
+    v(α⁻ˢ(λ))  = min(0, v(μ^{a_s})),
+    v'(α⁻ˢ(λ)) = min(0, −v(μ^{a_s})).
+
+Exactly one of these two numbers is strictly negative. The other is zero.
+
+It follows that the two sequences
+
+    v(ρ_r⁻¹),   v'(ρ_r⁻¹)
+
+are nondecreasing, and at each step exactly one increases strictly.
+
+Among the first n roots, at least one valuation therefore takes at least
+
+    1 + ⌈(n−1)/2⌉                              (11)
+
+distinct values.
+
+Now a nonzero Laurent polynomial with m nonzero coefficients has roots of at most m − 1 distinct valuations.
+
+Indeed, for
+
+    f(X) = Σ_{i=1}^m e_i X^{j_i},
+
+a root of valuation y requires the minimum of
+
+    v(e_i) + j_i y
+
+to occur at least twice. The lower envelope of m lines of distinct slopes has at most m − 1 breakpoints. This argument works in every characteristic.
+
+Apply this bound to
+
+    f_n(X) = G(X) q_n(X⁻¹).
+
+All the roots used in (11) remain roots of f_n. Consequently
+
+    |supp(f_n)| ≥ 2 + ⌈(n−1)/2⌉.              (12)
+
+Equations (10) and (12) contradict each other for sufficiently large n.
+
+Thus L = T, so 1 ∈ N and N = S.
+
+6. Cheapest refutation test, carried out by hand
+
+The vulnerable implication is (9). An extra θ-twist depending on r would destroy the convolution argument.
+
+Test it with n = 2 and l = −1, so that both a nontrivial scalar twist and a negative Laurent exponent occur.
+
+Put a = α⁻¹(λ)⁻¹ and f = τ²(c). Then
+
+    q₂(z) = (z − 1)(az − 1)
+          = az² − (1+a)z + 1.
+
+Direct multiplication gives
+
+    q₂(z) f z⁻¹
+      = az² f z⁻¹ − (1+a)z f z⁻¹ + f z⁻¹
+      = z a θ(f) − (1+a)θ(f) + z⁻¹ θ(f).
+
+Therefore
+
+    φ(q₂(z) f z⁻¹)
+      = θ(f)(x) [a b₁ − (1+a)b₀ + b₋₁].
+
+This is exactly (9), including the common coefficient and the direction of the shift.
+
+The other inexpensive failure test is characteristic-two cancellation. Even if intermediate coefficients of q_n vanish, the root argument still applies. For example, in characteristic two,
+
+    (X − 1)² = X² + 1
+
+has only two terms, but its roots have only one distinct valuation. The proof uses distinct valuations, so repeated roots and cancellation do not weaken (12).
+
+7. Conclusion
+
+There is no remaining unproved implication in this argument under the stated assumptions.
+
+The determinant obstruction supplies a nonzero Laurent polynomial in C. Its θ-translates give a uniform bound on the support of a residue-field functional. The σ-translates of z − 1 force the support of the same functional after convolution to grow without bound.
+
+Therefore
+
+    S = 1·R ⊆ D_t
+
+is a simple right R-module. Its underlying right T-module is torsion-free because it lies in Frac(T).
