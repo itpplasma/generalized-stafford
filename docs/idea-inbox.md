@@ -4208,6 +4208,10 @@ Remaining: step 3's correspondence between submodules of H and of U, and the PID
 
 ## Blind12 A1 (low effort)
 
+**Status: CHECKED** — [lane-RC13-R-torsion-free-simple.md](lane-RC13-R-torsion-free-simple.md) (`UM-28`).
+All five steps follow (cross-family check); omissions filled: L ≠ 0, clearing the denominator of x before applying W, b_j = 0 off the surviving summands, R/(w−t)R ≅ S. Convolution (9) verified symbolically for n = 3, l = −2.
+Consequence: T-torsion-free simple modules exist, so UM-27 does not cover all extensions of K; Proposition 2 of RC13-Q is unconditional (split over T: cyclic); extensions of K by S not split over T are open.
+
 Round 12, Generator at low effort, DI-86 domain: is S = 1·R ⊂ D_t (t = z − 1) simple? Claimed: yes, so T-torsion-free simple modules exist. 12 December 2026.
 
 S is simple. Hence R has a simple right module that is torsion-free over T.
