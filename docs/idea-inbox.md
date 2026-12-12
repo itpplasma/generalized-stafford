@@ -4491,3 +4491,446 @@ Therefore
     S = 1·R ⊆ D_t
 
 is a simple right R-module. Its underlying right T-module is torsion-free because it lies in Frac(T).
+
+## Blind13 A1 (low effort)
+
+Round 13, Codex CLI at low effort: abstract detector plus large parameter, 12 December 2026.
+
+The most promising mechanism is separation by the spectrum of a commutative subring. It gives a theorem for induced critical modules over crossed products, with no restriction on the simple module S. The same separation proves both the detector property and the large-parameter property.
+
+The first obstruction is that distinct translates of a prime ideal need not be comaximal. A hand calculation below shows that this obstruction persists in a simple right Noetherian ring with finite centre and a cyclic 1-critical module.
+
+1. The abstract mechanism
+
+Let D be a commutative subring of R containing 1. Suppose that, as a right D-module,
+
+    N = ⊕_{i∈I} N_i,
+
+and that there are ideals P_i of D satisfying
+
+    N_i P_i = 0,                                      (1)
+    P_i + P_j = D                 for i ≠ j.           (2)
+
+Write π_i for the projection onto N_i.
+
+The detector is the single coordinate map
+
+    c : N → ⊕_{i∈I} N_i,
+    c(a) = (π_i(a))_{i∈I}.
+
+Its target is a module over a commutative ring. In the crossed-product application below, the target can be taken to be a commutative Laurent polynomial ring, and the detector becomes an ordinary coefficient ideal.
+
+The essential property is
+
+    π_i(U) ⊆ U for every R-submodule U of N.           (3)
+
+Proof. Take a ∈ U with finite support J. For i ∈ J, the Chinese remainder theorem gives d ∈ D with
+
+    d ≡ 1 mod P_i,
+    d ≡ 0 mod P_j                 for j ∈ J \ {i}.
+
+Consequently,
+
+    ad = π_i(a) ∈ U.                                  (4)
+
+No uniform bound on the size of J is needed.
+
+Now suppose there is a unit z ∈ R and a generator v of N such that
+
+    v_m = vz^m ∈ N_{i(m)},
+
+where the indices i(m) are pairwise distinct for m ≥ 0.
+
+Claim. For every extension
+
+    0 → N → M → S → 0
+
+with S simple, and every x ∈ M \ N,
+
+    M = (v_m + x)R
+
+for all sufficiently large m, provided the following finite-support separation holds.
+
+For a finite generating set r_1,...,r_t of
+
+    n = {r ∈ R : xr ∈ N},
+
+the supports of v_m r_j eventually avoid the supports of xr_j, for every j.
+
+In a crossed product this last condition follows immediately from translation of degrees.
+
+Proof. Put
+
+    y_m = v_m + x,
+    U_m = y_m n ⊆ N.
+
+By separation and (3),
+
+    y_m r_j = v_m r_j + xr_j ∈ U_m,                  (5)
+    v_m r_j ∈ U_m,                                    (6)
+    v_m n ⊆ U_m.                                      (7)
+
+It remains to show that v_m n = N eventually. This is the second use of the same commutative spectrum.
+
+Suppose
+
+    v_m n ≠ N.
+
+Since v_m generates N, there is a surjection
+
+    R/n → N/v_m n,
+    r+n ↦ v_m r + v_m n.                              (8)
+
+Its source is simple and its target is nonzero. Hence it is an isomorphism.
+
+Write s = x+N ∈ S. Because v_m P_{i(m)} = 0, equation (8) gives
+
+    s P_{i(m)} = 0.                                   (9)
+
+If this happened for two distinct indices m and k, then
+
+    sD = s(P_{i(m)} + P_{i(k)}) = 0,                 (10)
+
+contrary to s ≠ 0.
+
+Thus at most one m satisfies v_m n ≠ N.
+
+For every sufficiently large m,
+
+    N = v_m n ⊆ U_m ⊆ y_m R,                         (11)
+    M = y_m R.                                        (12)
+
+This proves the claim.
+
+The important point is that the large parameter has two independent effects.
+
+  • It separates the two finite supports in (5).
+  • It moves the annihilator of the generator through pairwise comaximal ideals.
+
+The second effect replaces the calculation of the content of n in the model case. It does not require a torsion assumption on S.
+
+2. A crossed-product theorem
+
+Let D be a commutative Noetherian domain, G a free abelian group of finite positive rank, and
+
+    R = D * G
+
+a crossed product with homogeneous units u_g. Write σ_g for the automorphism determined by
+
+    u_g d = σ_g(d)u_g.
+
+Let P be a prime ideal of D. Assume
+
+    P + σ_g(P) = D                 for every g ≠ 0.   (13)
+
+Geometrically, the translates of the closed subset defined by P are pairwise disjoint.
+
+Set
+
+    A = D/P,
+    N = R/PR,
+    e_g = u_g + PR.
+
+Then
+
+    N = ⊕_{g∈G} A e_g.                                (14)
+
+Theorem. Every extension of a simple right R-module by N is cyclic. For every nonzero h ∈ G, every lift x of a nonzero element of the simple quotient, and all sufficiently large m,
+
+    M = (e_{mh} + x)R.                                (15)
+
+If A has Krull dimension 1, then N is 1-critical.
+
+The result also holds for twisted crossed products.
+
+3. The explicit commutative detector
+
+Choose a basis of G of rank d. Introduce commuting indeterminates X_1,...,X_d and write X^g for the corresponding Laurent monomial.
+
+The single coordinate map is
+
+    c : N → A[X_1^{±1},...,X_d^{±1}],
+
+    c(Σ_g a_g e_g) = Σ_g a_g X^g.                     (16)
+
+For E ⊆ N, let C(E) be the ideal of A generated by the coefficients of c(a) for a ∈ E.
+
+I claim the exact identity
+
+    ER = ⊕_{g∈G} C(E)e_g.                             (17)
+
+Indeed, the annihilator in D of the component A e_g is
+
+    P_g = σ_g^{-1}(P).
+
+These ideals are pairwise comaximal by (13). Equation (4) therefore extracts every homogeneous component of every element of ER.
+
+Right multiplication by a homogeneous unit moves a coefficient from any degree to any other degree, multiplying it by a unit of A arising from the crossed-product cocycle. Right multiplication by D supplies every scalar of A.
+
+Thus each coefficient generates its full principal ideal in every degree. Conversely, multiplication in R preserves membership of the left coefficients in any fixed ideal of A. This proves (17).
+
+In particular,
+
+    ER = N  ⇔  C(E) = A.                              (18)
+
+Every submodule of N has the form
+
+    N(J) = ⊕_{g∈G} J e_g                              (19)
+
+for a unique ideal J of A. Its maximal submodules correspond exactly to the maximal ideals of A.
+
+If A is a one-dimensional Noetherian domain, every nonzero ideal J has Artinian quotient A/J. The lattice identification (19) proves that every proper quotient of N has finite length and that N has Krull dimension 1.
+
+4. The large parameter
+
+Choose z = u_h with h ≠ 0 and put v = 1+PR.
+
+Powers of z differ from u_{mh} by homogeneous coefficients that are units. We can therefore work with v_m = vz^m.
+
+Since R is right Noetherian, choose
+
+    n = r_1 R + ... + r_t R.
+
+Write
+
+    B_j = supp(r_j) ⊆ G,
+    F_j = supp(xr_j) ⊆ G.
+
+Then
+
+    supp(v_m r_j) ⊆ mh + B_j.                         (20)
+
+An intersection with F_j requires
+
+    mh ∈ F_j − B_j.                                   (21)
+
+The right side is a fixed finite set. Since h has infinite order, for all sufficiently large m the two supports are disjoint for every j.
+
+Consequently,
+
+    C(y_m n) ⊇ C(v_m n).                              (22)
+
+The argument in (8)–(10) gives
+
+    C(v_m n) = A                                      (23)
+
+with at most one exceptional m.
+
+Combining (18), (22) and (23) proves (15).
+
+The proof uses neither the cardinality of the centre nor the simplicity of R. Those hypotheses matter when identifying rings and modules to which the mechanism applies.
+
+5. A family satisfying the original ring hypotheses
+
+Here is a concrete family where the theorem is nonvacuous and the centre is exactly F_q.
+
+Let
+
+    K = F_q(t_i,s_i : i ∈ Z)
+
+be the rational function field in algebraically independent variables. Set
+
+    D = K[u,v].
+
+Define an automorphism σ by
+
+    σ(t_i) = t_{i+1},
+    σ(s_i) = s_{i+1},
+    σ(u) = u + t_0,
+    σ(v) = v + s_0.
+
+Take
+
+    R = D[z^{±1};σ],
+    P = (u).
+
+For m > 0, put
+
+    T_m = Σ_{i=0}^{m−1} t_i,
+    V_m = Σ_{i=0}^{m−1} s_i.
+
+Then
+
+    σ^m(P) = (u + T_m).
+
+Distinct translates are comaximal because their defining polynomials differ by a nonzero element of K.
+
+Moreover,
+
+    D/P = K[v].
+
+Thus N = R/uR is cyclic, torsion and 1-critical.
+
+For completeness, the ring hypotheses can be checked directly.
+
+First, D is σ-simple. Suppose J is a nonzero σ-stable ideal. Choose a polynomial f ∈ J with least leading monomial in a degree-compatible monomial order, normalized to leading coefficient 1.
+
+Translation preserves its leading monomial and normalized coefficient. Hence
+
+    σ(f) − f ∈ J
+
+has smaller leading monomial unless it vanishes. Therefore σ(f) = f.
+
+Every coefficient of f involves only finitely many indexed variables. For sufficiently large m, the identity
+
+    f(u,v) = σ^m(f)(u,v)                              (24)
+
+has on its right side the shifted coefficients evaluated at
+
+    (u + T_m, v + V_m).
+
+Choose an index j strictly between the original and shifted coefficient supports. The variables t_j and s_j occur on the right only through the two translations. They do not occur on the left.
+
+Algebraic independence forces f to have degree zero in u and v. Shift invariance then gives f ∈ F_q. Thus J = D.
+
+Second, every nonzero two-sided ideal of R meets D. Choose a nonzero element with the fewest homogeneous terms and shift one term to degree zero. Its commutator with any d ∈ D has fewer terms. Minimality forces all these commutators to vanish. Since σ has infinite order on K, only the degree-zero term can remain.
+
+The intersection with D is σ-stable. Hence R is simple.
+
+The same commutator argument gives
+
+    Z(R) = D^σ = F_q.
+
+The skew Laurent extension is Noetherian. It is not Artinian, as witnessed by the strictly descending right ideals u^k R.
+
+This provides a simple right Noetherian non-Artinian ring with finite centre in which every simple extension of the specified critical module is cyclic.
+
+6. The weakest hypotheses used
+
+The proof actually needs less than pairwise comaximality of all the coordinate annihilators.
+
+For a chosen sequence of generators v_m, it suffices that:
+
+  (i) For every fixed finite collection of pairs (r_j,a_j) in R × N, all sufficiently large m satisfy
+
+      v_m r_j ∈ (v_m r_j + a_j)D
+
+      for every j.
+
+  (ii) The ideals ann_D(v_m) are eventually pairwise comaximal.
+
+  (iii) The annihilator in R of the chosen simple quotient generator is finitely generated.
+
+Condition (i) follows whenever
+
+    ann_D(v_m r_j) + ann_D(a_j) = D.                  (25)
+
+Indeed, choose d ∈ D congruent to 1 modulo the first ideal and to 0 modulo the second. Then
+
+    (v_m r_j + a_j)d = v_m r_j.                       (26)
+
+Thus a full classification of maximal submodules is unnecessary for the cyclicity argument. It suffices to separate the moving and stationary pieces of finitely many relations.
+
+The crossed-product hypothesis (13) provides the stronger result of a single explicit detector valid simultaneously for every submodule.
+
+7. The first implication I cannot prove
+
+Even within commutative crossed products, the missing implication is
+
+    simplicity of R,
+    criticality of R/PR,
+    distinct translates of P
+
+        ⇒ eventual separation of the translated supports
+           in the commutative spectrum.
+
+In fact, the implication is false.
+
+Simplicity controls invariant closed subsets. Separation controls intersections of two moving closed subsets. These are different geometric conditions.
+
+The cheapest test is to replace the parallel lines in the preceding example by translates of a parabola. This preserves the ring, the coefficient dimension and the natural grading.
+
+8. Hand test with intersecting translates
+
+Keep the same D, σ and R. Replace P by
+
+    P = (v − u²).
+
+Again,
+
+    A = D/P = K[u].
+
+For m > 0,
+
+    σ^m(P) = (v + V_m − (u + T_m)²).
+
+On the original parabola, its defining equation reduces to
+
+    V_m − 2T_m u − T_m² = 0.                         (27)
+
+Assume odd characteristic. Equation (27) has the solution
+
+    u = (V_m − T_m²)/(2T_m).                         (28)
+
+Every positive translate meets the original parabola in a K-rational point. The translates are distinct, but no positive translate is comaximal with P.
+
+The module remains 1-critical.
+
+To see this, take a nonzero submodule U ⊆ N and a nonzero element a ∈ U with finite support. Choose one nonzero component of a. For every other component, choose an element of its annihilator prime outside the prime of the chosen component.
+
+Multiplying these elements gives d ∈ D such that ad is nonzero and homogeneous. This uses only the incomparability of the distinct translated primes.
+
+After shifting degree,
+
+    0 ≠ b e_0 ∈ U
+
+for some b ∈ K[u]. Consequently,
+
+    ⊕_g bA e_g ⊆ U.                                  (29)
+
+The quotient by the left side is induced from the finite-length D-module A/bA.
+
+Each simple D-factor induces a simple R-module here. Indeed, the translates of every maximal ideal of D are distinct. A finite orbit would give a nonzero proper σ-stable ideal by intersecting the orbit, contradicting σ-simplicity. Distinct maximal ideals are comaximal, so homogeneous extraction proves simplicity of the induced module.
+
+Induction is exact because R is free as a left D-module. Hence the quotient in (29) has finite length.
+
+The descending chain of submodules
+
+    ⊕_g u^k A e_g
+
+is strict. Therefore N is 1-critical.
+
+The hand test goes further. It refutes the ordinary coefficient detector itself.
+
+Choose a maximal ideal Q containing P and σ(P). Let L be the simple induced module
+
+    L = R/QR,
+
+with homogeneous generators δ_i = z^i + QR.
+
+Both δ_0 and δ_1 are killed by P. Hence there is a surjection
+
+    φ : N → L,
+    φ(e_0) = δ_0 + δ_1.
+
+The two components δ_0 and δ_1 have distinct maximal annihilators in D. Choose a ∈ D acting as 0 on δ_0 and as 1 on δ_1. Put b = 1 − a.
+
+Using left coefficients in N gives
+
+    φ(a e_0) = δ_1,                                   (30)
+    φ(b e_1) = δ_1.                                   (31)
+
+For (31), use b e_1 = (e_0 b)z.
+
+Therefore
+
+    w = a e_0 − b e_1 ∈ ker φ.                        (32)
+
+Its two left coefficients in A generate the unit ideal because
+
+    a + b = 1.
+
+Thus
+
+    C(w) = A,
+    wR ⊆ ker φ ≠ N.                                   (33)
+
+A single element with unit content lies in a proper maximal submodule.
+
+9. Conclusion
+
+The mechanism works whenever a commutative subring supplies movable, spectrally separated coordinates. It proves cyclicity for induced modules on pairwise disjoint translates, including simple Noetherian crossed products with finite centre and critical modules of coefficient dimension one.
+
+The hand test identifies the precise failure of the generalization. Criticality permits intersections supported in dimension zero. Those intersections are exactly where simple quotients can identify different homogeneous coordinates.
+
+The remaining problem for this mechanism is to construct a finite commutative detector that retains these identifications at intersection points and still separates the moving relations from the stationary ones. The ordinary coefficient ideal loses that information. The parabola calculation shows that any extension of this approach must recover it.
