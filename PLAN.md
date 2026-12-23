@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 12 December 2026. Pure noncommutative ring theory (generalized Stafford's theorem, unrelated to cryptography; finite fields appear only as coefficient fields for test rings). Private research on `main`. This file holds only
+Updated: 23 December 2026. Noncommutative ring theory. Private research on `main`. This file holds only
 the current state and stays under 150 lines (`frontier.py check`). History is
 in git. Results are one row each in the [idea ledger](docs/idea-ledger.md),
 with details in their notes.
@@ -109,11 +109,10 @@ full quantifiers; covered classes and restated gaps are not milestones.
 | G3 and dimension-one G2 | Windows over F_{q^d} from non-central z (DI-111/113), annihilator chains (DI-120), type split (DI-116), pairwise subspaces (DI-117) | All counting routes end at the place count (DI-117/UM-22, RC11-L2); the chain route needs the rigidity lemma RL (DI-120). Large-parameter plus content detection (UM-27/28, DI-125) works but only in rings already covered by PR-83/138/139. |
 | G2/G3 falsification | Chart-free test ring | R_H is exhausted as a falsifier: every catalogued test module is cyclic, every examined anchor is structured or simple, and UM-30 is unconditional ([RC14-P](docs/lane-RC14-P-extensions-by-P.md), [RC14-S](docs/lane-RC14-S-structured-places.md), DI-130). R_ι = B^ι[w^±;τ] (FA-44) has a twin-rigid radical-zero anchor, but (G) holds there because its transcendentals act as fresh coordinates. Next: a rigid anchor over a finitely generated field. W64-K0 (odd K_0-torsion) stays open. |
 
-G1--G3 remain **OPEN**. State on 12 December: G2 holds in R_H as a whole-proof candidate
-(UM-34, [RC14-G](docs/lane-RC14-G-rh-avoidance.md), audit pending); no universal rung moved. Today closed the
+G1--G3 remain **OPEN**. State on 23 December: G2 holds in R_H as a whole-proof candidate
+(UM-34, [RC14-G](docs/lane-RC14-G-rh-avoidance.md), audited with one repair, which passed an independent check; human review pending); no universal rung moved. The 12 December work closed the
 R_H lane and reduced G2 at δ=1 to radical-zero anchors in rings without an
-endomorphism PID or a chart (DI-131). R_ι (FA-44) is covered at its anchor by fresh-coordinate extraction. Next: proof-audit
-of UM-34, then an intrinsic source of structure, or G1 directly.
+endomorphism PID or a chart (DI-131). R_ι (FA-44) is covered at its anchor by fresh-coordinate extraction. Next: G1 directly (the two-term identity), then an intrinsic source of structure.
 
 ## 6. Gates
 

@@ -256,7 +256,7 @@ $0\ne f\in\operatorname{ann}(\nu)$.
    Multiplying $f$ on the right by an element of $D$ and a monomial gives
    $f'=1+\sum_bm_bd_b\in\operatorname{ann}(\nu)$ with $h(b)\le-\delta<0$. So
    $\nu\,m_a=-\sum_b\nu\,m_bd_bm_a\in\sum_b \nu\,m_{a+b}D$ has height at most
-   $h(a)-\delta$, and iteration gives $V=\sum_a\nu\,m_aD=wA_h$. So every
+   $h(a)-\delta$, and iteration gives $V=\sum_a\nu\,m_aD=\nu A_h$. So every
    exceptional ray is an outer normal ray of an edge of the Newton polygon
    of $f$.
 2. *Nonempty.* Suppose $V$ is finitely generated over every $A_h$. For a
