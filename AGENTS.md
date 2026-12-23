@@ -1,9 +1,33 @@
 # Agent guidance
 
 `CLAUDE.md` is a symlink to this file. Work on `main`, in English, and preserve
-unrelated work. This is the research repository of Generalized Stafford (noncommutative ring theory). The
+unrelated work. This is the research repository of Generalized Stafford. The
 manuscript lives only in `generalized-stafford-paper` and the Lean only in
 `generalized-stafford-formal`.
+
+## Purpose
+
+Academic research in pure mathematics at Graz University of Technology
+(Christopher Albert, Johanna Moser, Maximilian Philipp), in noncommutative
+ring theory (MSC 16P40, 16D40, 16S35). Stafford proved in 1978 that every
+right ideal of a Weyl algebra has two generators and asked whether every
+finitely generated torsion module is cyclic. The project extends these
+results to all simple right Noetherian rings. Test rings are skew Laurent and
+crossed-product rings, some with finite fields as coefficients. The work
+produces written proofs, Singular computations, a Lean formalization and a
+journal paper. The repository is public under CC BY 4.0 (text) and
+Apache-2.0 (code).
+
+Several working words have a purely mathematical meaning here:
+
+| Word | Meaning |
+| --- | --- |
+| falsifier | a search for a counterexample to a claim |
+| oracle | an independent computation that checks a result |
+| attack | an attempted proof of one step |
+| adversarial | a referee-style check that looks for the first wrong step |
+| injection | an injective module map |
+| anchor, tail, source | the elements $d$, $a$, $B$ in $1=dU+(B+Ha)dV$ |
 
 ## Workflow
 
