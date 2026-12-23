@@ -2,7 +2,7 @@
 
 Programme status across all branches: [symplectic-rigidity-programme](https://github.com/itpplasma/symplectic-rigidity-programme/blob/main/PLAN.md).
 
-Private research dossier on scalar compression, module generation, splitting and cancellation. [PLAN.md](PLAN.md) is the sole live status authority.
+Research dossier on scalar compression, module generation, splitting and cancellation. Text and mathematics are licensed under [CC BY 4.0](LICENSE), code under [Apache-2.0](LICENSE-CODE). Cite as in [CITATION.cff](CITATION.cff). [PLAN.md](PLAN.md) is the sole live status authority.
 
 **Goal ladder (see [PLAN.md](PLAN.md#1-goal-ladder)).** G0, Theorem A, is
 written: the affine identity, cyclic torsion modules and two-generated right
