@@ -184,7 +184,7 @@ a^jA_{n-1} argument of core Lemma 6.1). So N_{n-1}(M) = {0}, which gives one tra
 So even with finite delta, Neumann counting certifies only the first level below the top. Every finite
 level of an omega-critical M is below its top. Hence a counting route to E2 needs modules without
 |k| deep pencils (1+λc)f_0. In a counterexample, [CT] Cor 2.3' already forces transcendental
-endomorphisms with large cokernels at every good g, which is the pencil shape that Prop 4.3 exploits.
+endomorphisms with large cokernels at every good g, which is the pencil shape that Prop 4.3 uses.
 This is a heuristic link, not a proved implication.
 
 ## 5. Falsifier: the open anchor of T

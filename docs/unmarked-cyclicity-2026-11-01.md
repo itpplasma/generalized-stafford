@@ -305,7 +305,7 @@ call's target, and the epic selection becomes a pencil over the compatible
 parameters. With only central compatible parameters it is literally E1.
 E2 is untouched. Details follow.
 
-### D1. The unmarked problem attacked by descent
+### D1. The unmarked problem approached by descent
 
 By Theorem B1 and Lemma B0 the critical unmarked unknown is: given a right
 ideal J with R/J critical torsion and an essential right ideal E (the

@@ -1,6 +1,6 @@
 # Generalized Stafford: live plan
 
-Updated: 12 December 2026. Private research on `main`. This file holds only
+Updated: 12 December 2026. Pure noncommutative ring theory (generalized Stafford's theorem, unrelated to cryptography; finite fields appear only as coefficient fields for test rings). Private research on `main`. This file holds only
 the current state and stays under 150 lines (`frontier.py check`). History is
 in git. Results are one row each in the [idea ledger](docs/idea-ledger.md),
 with details in their notes.

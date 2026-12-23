@@ -406,7 +406,7 @@ Noetherian, the critical dimension, the universal mixing lemma, or infinite
 termination. Those are written proofs. The tests are NOT an independent
 mathematical review, and no Lean compiler/build was available in this pass.
 
-## 8. Adversarial self-audit and exact remaining frontier
+## 8. Critical self-audit and exact remaining frontier
 
 The load-bearing checks were: pairwise distinct embeddings even when L is
 not invariant; rank scaling by s rather than s^2 in the split column functor;

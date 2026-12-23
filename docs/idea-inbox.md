@@ -4452,7 +4452,7 @@ Thus L = T, so 1 ∈ N and N = S.
 
 6. Cheapest refutation test, carried out by hand
 
-The vulnerable implication is (9). An extra θ-twist depending on r would destroy the convolution argument.
+The fragile implication is (9). An extra θ-twist depending on r would destroy the convolution argument.
 
 Test it with n = 2 and l = −1, so that both a nontrivial scalar twist and a negative Laurent exponent occur.
 

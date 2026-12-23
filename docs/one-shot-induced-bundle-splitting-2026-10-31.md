@@ -113,7 +113,7 @@ Suppose C is an integral commutative Q-algebra and L,M are invertible C-modules.
 
 An ordinary isomorphism clearly extends. Conversely, trivialize L and M on a common finite principal cover. A right-module isomorphism and its inverse are then multiplication on the LEFT by mutually inverse elements a,b of A_1(C_f). The Bernstein associated graded ring C_f[t,xi] is a domain, so nonzero degrees add. From ab=1 one gets degree a=degree b=0, hence a,b in C_f. These local C-linear isomorphisms obey the same overlap identities as the given operator maps, and therefore glue to L~=M.
 
-Thus rank-one operator ideals carrying higher K0 data are not secretly ordinary line bundles whose topological distinctions have disappeared. The new realization has changed the kind of rank-one object, not the original geometry's isomorphism relation.
+Thus rank-one operator ideals carrying higher K0 data are not implicitly ordinary line bundles whose topological distinctions have disappeared. The new realization has changed the kind of rank-one object, not the original geometry's isomorphism relation.
 
 ## 6. Geometric interpretation and limitations
 
