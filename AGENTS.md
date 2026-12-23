@@ -1,7 +1,7 @@
 # Agent guidance
 
 `CLAUDE.md` is a symlink to this file. Work on `main`, in English, and preserve
-unrelated work. This is the research repository of Generalized Stafford (pure noncommutative ring theory, unrelated to cryptography: generalizing Stafford's theorem on two-generated right ideals and cyclic Goldie-torsion modules over simple right Noetherian rings, where finite fields appear only as coefficient fields for test rings). The
+unrelated work. This is the research repository of Generalized Stafford (noncommutative ring theory). The
 manuscript lives only in `generalized-stafford-paper` and the Lean only in
 `generalized-stafford-formal`.
 
