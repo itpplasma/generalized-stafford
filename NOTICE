@@ -7,3 +7,7 @@ the Creative Commons Attribution 4.0 International License (LICENSE). Code
 (research/**/*.py, research/**/*.sing, research/**/*.lib, research/**/*.cpp)
 is licensed under the Apache License 2.0 (LICENSE-CODE). Any reuse must credit
 the authors and cite this repository as given in CITATION.cff.
+
+If any result, proof, method, test ring or counterexample from this
+repository contributes to other work, including a proof written
+independently, the authors ask that this repository be cited.
