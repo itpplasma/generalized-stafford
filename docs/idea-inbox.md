@@ -4994,3 +4994,7 @@ Notation: R = R_H = S[w^{±1}; τ], S = S_H, K = K_H, P = R/(w − 1)R with gene
 ## Blind15 B1–B3 (RC16 round 2, running)
 
 **Status: RUNNING.** B1: a zero-free element of z + Φ(C) in the product form of [§2](lane-RC16-blind-rounds.md#2-round-a2-the-extension-class-for-g2). B2: maximal right ideals of Kdim-2 domains with finite centre are two-generated. B3: a simple ring with root existence (falsifier).
+
+## Blind15 B4 (RC16 round 2, G3, running)
+
+**Status: RUNNING.** G3 in Krull dimension 2 at finite centre, given as (G_0): for every 1-critical cyclic torsion module D with infinite head and every s ≠ 0, some element of Ds generates D. (G_0) is equivalent to the affine identity at every anchor: sufficiency is [Proposition A](lane-L1b-fs-delta1.md#2-proposition-a-where-the-gap-really-is-field-free-any-centre), and necessity follows from dR + HsdR ⊆ J + HsR for regular d ∈ J.

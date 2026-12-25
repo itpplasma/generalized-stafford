@@ -7050,3 +7050,21 @@ tasks:
       An explicit simple ring and non-cyclic torsion module, or the exact reason the
       construction fails.
     outcome: pending
+
+  - id: RC16-B4
+    lane: RC16
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: docs/lane-L1b-fs-delta1.md#7-first-gap
+    inputs: [lane-L1b-fs-delta1.md, finite-centre-interface-2026-11-01.md, hereditary-monoform-obstruction-2026-10-31.md]
+    allowed_files: [docs/lane-RC16-*.md]
+    mechanism: >-
+      Blind Generator round on G3 in Krull dimension 2 at finite centre, stated as (G_0): every
+      1-critical cyclic torsion module D with infinite head and every s != 0 admit n in D with
+      nsR = D. Equivalent to the affine identity at every anchor (CF-26 sufficiency, trivial
+      necessity through d in ann).
+    accept: >-
+      A proof of (G_0), a counterexample to the affine identity, or the exact first gap.
+    outcome: pending
