@@ -7006,7 +7006,7 @@ tasks:
     rung: G2
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
     packet: docs/lane-RC16-blind-rounds.md#2-round-a2-the-extension-class-for-g2
     inputs: [lane-RC16-blind-rounds.md]
     allowed_files: [docs/lane-RC16-*.md]
@@ -7016,15 +7016,18 @@ tasks:
     accept: >-
       A zero-free element for every radical-zero delta=1 normal form, or the exact
       first gap.
-    outcome: pending
+    outcome: >-
+      DI-137 (PROVED-OBSTRUCTION). Exact criterion: some lift of s generates M iff 1 - beta(j) lies in
+      Rj + ann(c) for some j in ann(s). The uniform condition R = Rj + ann(c) fails in a simple quantum
+      torus where M is cyclic with rad M = 0.
 
   - id: RC16-B2
     lane: RC16
     rung: G1
     mode: DISCOVER
     role: creative
-    status: running
-    packet: docs/idea-inbox.md#blind15-b1b3-rc16-round-2-running
+    status: done
+    packet: docs/idea-inbox.md#blind15-b1b3-rc16-round-2
     inputs: [lane-RC16-blind-rounds.md]
     allowed_files: [docs/lane-RC16-*.md]
     mechanism: >-
@@ -7032,15 +7035,18 @@ tasks:
       Krull dimension two with finite centre are two-generated.
     accept: >-
       A proof for maximal right ideals, or the exact first gap.
-    outcome: pending
+    outcome: >-
+      DI-136 (CONDITIONAL). (u:L) = Q l_1 R + (1 - Q u) R in any ring. With stable range 2 every maximal
+      right ideal of a simple module with one two-generated member is two-generated. Unconditional in R_H
+      for the module M_H, inside UM-34.
 
   - id: RC16-B3
     lane: RC16
     rung: G2
     mode: FALSIFY
     role: falsifier
-    status: running
-    packet: docs/idea-inbox.md#blind15-b1b3-rc16-round-2-running
+    status: done
+    packet: docs/idea-inbox.md#blind15-b1b3-rc16-round-2
     inputs: [lane-RC16-blind-rounds.md, test-ring-catalogue.md]
     allowed_files: [docs/lane-RC16-*.md]
     mechanism: >-
@@ -7049,14 +7055,17 @@ tasks:
     accept: >-
       An explicit simple ring and non-cyclic torsion module, or the exact reason the
       construction fails.
-    outcome: pending
+    outcome: >-
+      FA-46 (PROVED-OBSTRUCTION). In a simple ring no coset of an infinite submodule lies in finitely many
+      annihilator subgroups, so the cusp mechanism does not transplant. Open: M not isomorphic to C with
+      every element outside C generating a copy of C.
 
   - id: RC16-B4
     lane: RC16
     rung: G3
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
     packet: docs/lane-L1b-fs-delta1.md#7-first-gap
     inputs: [lane-L1b-fs-delta1.md, finite-centre-interface-2026-11-01.md, hereditary-monoform-obstruction-2026-10-31.md]
     allowed_files: [docs/lane-RC16-*.md]
@@ -7067,4 +7076,6 @@ tasks:
       necessity through d in ann).
     accept: >-
       A proof of (G_0), a counterexample to the affine identity, or the exact first gap.
-    outcome: pending
+    outcome: >-
+      Duplicate of TA-2 (corner transfer). The brief credited UM-13 with all tails, but UM-13 needs a regular
+      tail, and the corner transfer needs a zero-divisor tail. (G_0) unchanged.

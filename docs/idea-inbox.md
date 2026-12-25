@@ -4991,10 +4991,10 @@ Notation: R = R_H = S[w^{±1}; τ], S = S_H, K = K_H, P = R/(w − 1)R with gene
 
 **Status: FILED** as DI-134, DI-135 and FA-45 in [RC16 blind rounds](lane-RC16-blind-rounds.md), 25 December 2026. A1 (G1 through the first generator) is conditional. A cyclic torsion module plus a finite-top module is cyclic, and the first gap is anchors whose extension class vanishes on a cyclic summand carrying the infinite top. A2 (G2 through the extension class) is refuted. rad M is the intersection of the locally split places, which can be dense. A3 (falsifier through K_0) fails. K_0 = Z for torsion-free polycyclic crossed products over regular rings with trivial K_0, R_H included.
 
-## Blind15 B1–B3 (RC16 round 2, running)
+## Blind15 B1–B3 (RC16 round 2)
 
-**Status: RUNNING.** B1: a zero-free element of z + Φ(C) in the product form of [§2](lane-RC16-blind-rounds.md#2-round-a2-the-extension-class-for-g2). B2: maximal right ideals of Kdim-2 domains with finite centre are two-generated. B3: a simple ring with root existence (falsifier).
+**Status: FILED** as DI-137, DI-136 and FA-46 in [RC16 blind rounds](lane-RC16-blind-rounds.md), 25 December 2026. B1 (zero-free element) gives an exact criterion, one j ∈ ann(s) with 1−β(j) ∈ Rj+ann(c), and refutes its uniform form R = Rj+ann(c). B2 (maximal right ideals) is conditional on stable range 2 and proves (u:L) = Ql_1R+(1−Qu)R in any ring. B3 (root-existence falsifier) fails: no coset of an infinite submodule lies in finitely many annihilator subgroups of a simple ring.
 
-## Blind15 B4 (RC16 round 2, G3, running)
+## Blind15 B4 (RC16 round 2, G3)
 
-**Status: RUNNING.** G3 in Krull dimension 2 at finite centre, given as (G_0): for every 1-critical cyclic torsion module D with infinite head and every s ≠ 0, some element of Ds generates D. (G_0) is equivalent to the affine identity at every anchor: sufficiency is [Proposition A](lane-L1b-fs-delta1.md#2-proposition-a-where-the-gap-really-is-field-free-any-centre), and necessity follows from dR + HsdR ⊆ J + HsR for regular d ∈ J.
+**Status: DUPLICATE** of TA-2 (corner transfer), filed in [RC16 §7](lane-RC16-blind-rounds.md#7-round-b4-g3-as-a-prescribed-right-factor). The brief credited UM-13 with all tails, but UM-13 needs a regular tail. G3 in Krull dimension 2 at finite centre, given as (G_0): for every 1-critical cyclic torsion module D with infinite head and every s ≠ 0, some element of Ds generates D. (G_0) is equivalent to the affine identity at every anchor: sufficiency is [Proposition A](lane-L1b-fs-delta1.md#2-proposition-a-where-the-gap-really-is-field-free-any-centre), and necessity follows from dR + HsdR ⊆ J + HsR for regular d ∈ J.
