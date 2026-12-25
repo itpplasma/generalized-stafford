@@ -7084,7 +7084,7 @@ tasks:
     rung: G2
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
     packet: docs/lane-RC16-blind-rounds.md#8-conclusion
     inputs: [lane-RC16-blind-rounds.md, finite-intrinsic-endomorphisms.md, lane-W23-D-closed-point-sieve.md, lane-L1b-fs-delta1.md, lane-RC14-G-rh-avoidance.md, test-ring-catalogue.md]
     allowed_files: [docs/lane-RC17-*.md]
@@ -7101,12 +7101,17 @@ tasks:
       Central or normalizing scalar pencils, window counts, finite coset avoidance, scalar extension,
       extension-class genericity (DI-135), uniform top-annihilator forms (DI-137, FA-46), corner transfer (TA-2).
     budget: one wave
+    outcome: >-
+      Partial (note lane-RC17-E). A fixed commutative height-2 point with infinite stabiliser forces Kdim >= 3
+      (FA-47), so FA-20, R_P and the CF-16 ring are not Kdim-2 examples. Layered rank-one anchors have
+      transcendental E unless a hyperbolic rank-2 layer has a finite-codimensional stable ideal (DI-138, wall W).
+      CRT pencil under (R2) (DI-139). Power and Frobenius pencils fail (DI-140).
   - id: RC17-V
     lane: RC17
     rung: G3
     mode: DISCOVER
     role: creative
-    status: running
+    status: done
     packet: docs/lane-W64-K-k0-filter.md#2-a-bound-by-the-deviation-of-varphi-stable-submodules
     inputs: [lane-W64-K-k0-filter.md, lane-RC7-V-ry-deviation.md, colon-transversality-2026-11-01.md, bilateral-merge-2026-11-01.md, lane-W25-T-differential-jets.md, lane-W30-F-trace-operators.md, lane-W23-G-limit-compactness.md]
     allowed_files: [docs/lane-RC17-*.md]
@@ -7123,3 +7128,7 @@ tasks:
       (DI-101), the level e = 0 (DI-102), fixing g first (DI-12), uniform-fibre extraction, scalar or
       ultrapower choices (W23-G), uniform minima without fullness (DI-3).
     budget: one wave
+    outcome: >-
+      New E2 producer (note lane-RC17-V): the fixed-I theorem holds whenever the head filtration has finite
+      length jd(R/I) (PR-157). Shape of an omega-critical failure (DI-141). Threshold lemma open, first gap:
+      bounded jd over the proper quotients of an omega-critical R/I.

@@ -64,8 +64,8 @@ under the stated hypotheses.
 | \(K*G\), \(G\) virtually abelian | possible, yes, any, \(\le h(G)\) | PR-146 + PR-139 | |
 | \(K*G\), \(h(G)\le3\) | possible, yes, any, \(\le3\) | PR-155 | |
 | double shift ring | yes, yes, \(\mathbb F_p\) | PR-7 | faithful field action |
-| \(R_P\) (FA-12) | yes, yes, \(\mathbb F_p\), \(\le4\) | PR-71 | ring-specific |
-| \(R'=T[w^{\pm1};\alpha']\) (FA-20) | yes, yes, \(\mathbb F_p\) | PR-139 | strongly \(\mathbb Z^2\)-graded over \(K[u_1^{\pm1},u_2^{\pm1}]\) |
+| \(R_P\) (FA-12) | yes, yes, \(\mathbb F_p\), 3 or 4 (FA-47) | PR-71 | ring-specific |
+| \(R'=T[w^{\pm1};\alpha']\) (FA-20) | yes, yes, \(\mathbb F_p\), 3 or 4 (FA-47) | PR-139 | strongly \(\mathbb Z^2\)-graded over \(K[u_1^{\pm1},u_2^{\pm1}]\) |
 | DI-86 domain | yes, yes, \(\mathbb F_p\), 2 | PR-139 | strongly \(\mathbb Z^2\)-graded over commutative Noetherian \(C\) |
 | FA-40 | yes, yes, \(\mathbb F_q\), 2 | PR-139, PR-68 | |
 | \(R^{(2)}\), FA-24, FA-37 | yes, yes, finite | PR-153, own theorems | ring-specific |
