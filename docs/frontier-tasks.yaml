@@ -7101,3 +7101,25 @@ tasks:
       Central or normalizing scalar pencils, window counts, finite coset avoidance, scalar extension,
       extension-class genericity (DI-135), uniform top-annihilator forms (DI-137, FA-46), corner transfer (TA-2).
     budget: one wave
+  - id: RC17-V
+    lane: RC17
+    rung: G3
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: docs/lane-W64-K-k0-filter.md#2-a-bound-by-the-deviation-of-varphi-stable-submodules
+    inputs: [lane-W64-K-k0-filter.md, lane-RC7-V-ry-deviation.md, colon-transversality-2026-11-01.md, bilateral-merge-2026-11-01.md, lane-W25-T-differential-jets.md, lane-W30-F-trace-operators.md, lane-W23-G-limit-compactness.md]
+    allowed_files: [docs/lane-RC17-*.md]
+    mechanism: >-
+      Threshold closing lemma at an omega-critical R/I with infinite centre: one integer N(I) >= 1 such that
+      every source of residual e > N(I) admits a good second source g with dev(X_g^{>e}) <= e, through an
+      intrinsic height function on R/I of the kind that bounds residuals in the Nagata ring (PR-64) and the
+      trace domains (PR-76, PR-77). Alternatively an omega-critical R/I where the fixed-I theorem fails.
+    accept: >-
+      A proof of the threshold lemma (hence the fixed-I theorem at omega-critical R/I), a counterexample to the
+      fixed-I theorem at infinite centre, or the exact first gap.
+    reject: >-
+      Stable versus ordinary deviation (RC4-V), dynamic cancellation (DI-43, RC5-V), the R[y] sandwich alone
+      (DI-101), the level e = 0 (DI-102), fixing g first (DI-12), uniform-fibre extraction, scalar or
+      ultrapower choices (W23-G), uniform minima without fullness (DI-3).
+    budget: one wave
