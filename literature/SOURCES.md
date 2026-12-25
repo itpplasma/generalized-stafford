@@ -1568,3 +1568,20 @@ the pointwise capacity dominates one plus the dimension of each point's
 closure. Taking the support of the target as the basic set gives global
 surjectivity. [Primary text, pp. 4–7](https://arxiv.org/pdf/1710.06010v2#page=7) ·
 [Application to prescribed tails](../docs/lane-W40-B-local-surjections.md)
+
+## Stable range two at finite centre (checked 25 December 2026)
+
+Question: does any source prove right stable range at most two for a simple
+right Noetherian ring of Krull dimension 2 with finite centre? Stafford,
+[*Stable structure of noncommutative Noetherian rings*](https://doi.org/10.1016/0021-8693(77)90224-1),
+Theorem 2.5, p. 251, gives stable range at most Kdim R + 1 for right ideal
+invariant rings, which include simple rings, hence at most 3 here. Theorem
+2.2, p. 249, shortens generating tuples of modules of Kdim n - 1 over a
+simple ring to n entries, which for R/aR of Kdim 1 gives two generators and
+nothing more. Web searches on generic terms (stable range or stable rank of
+simple Noetherian rings, skew Laurent rings, crossed products, quantum tori)
+found no bound of two outside Weyl algebras in characteristic 0. Stable
+range two follows from prescribed-tail compression of R/aR
+([rank consequences, Section 2](../docs/rank-consequences.md#2-prescribed-tail-triple-reduction-proved-from-torsion-compression)),
+which is the open δ=1 compression itself, so the literature offers no
+independent route.
