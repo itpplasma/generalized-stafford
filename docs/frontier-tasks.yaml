@@ -7079,3 +7079,25 @@ tasks:
     outcome: >-
       Duplicate of TA-2 (corner transfer). The brief credited UM-13 with all tails, but UM-13 needs a regular
       tail, and the corner transfer needs a zero-divisor tail. (G_0) unchanged.
+  - id: RC17-E
+    lane: RC17
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: docs/lane-RC16-blind-rounds.md#8-conclusion
+    inputs: [lane-RC16-blind-rounds.md, finite-intrinsic-endomorphisms.md, lane-W23-D-closed-point-sieve.md, lane-L1b-fs-delta1.md, lane-RC14-G-rh-avoidance.md, test-ring-catalogue.md]
+    allowed_files: [docs/lane-RC17-*.md]
+    mechanism: >-
+      Function-field dichotomy and power pencil at Krull dimension 2 with finite centre. (A) Decide whether
+      the function field E(C), the endomorphism ring of a 1-critical C modulo finite length, can be algebraic
+      over F_p. (B) If E(C) has a transcendental element, organize the places of C by it and prove that
+      candidates built from its powers (Frobenius powers in place of a central parameter) generate for large
+      exponents, naming the rigidity statement that replaces Gabber involutivity or the twist dynamics of R_H.
+      (C) If E(C) can be algebraic, test that C against the remainder of RC16 round B3.
+    accept: >-
+      A proof of (A) or a construction refuting it, together with a power-pencil theorem or its exact first gap.
+    reject: >-
+      Central or normalizing scalar pencils, window counts, finite coset avoidance, scalar extension,
+      extension-class genericity (DI-135), uniform top-annihilator forms (DI-137, FA-46), corner transfer (TA-2).
+    budget: one wave
