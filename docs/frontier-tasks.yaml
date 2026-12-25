@@ -6939,3 +6939,114 @@ tasks:
     outcome: >-
       UM-31: structured case proved universally (PID of endomorphisms, CRT avoidance,
       infinite evaluation rank by simplicity plus Kaplansky). Spread case open.
+
+  - id: RC16-A1
+    lane: RC16
+    rung: G1
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-RC16-blind-rounds.md#1-round-a1-the-first-generator-for-g1
+    inputs: [lane-RC8-G2-comaximal-first-gap.md, test-ring-catalogue.md]
+    allowed_files: [docs/lane-RC16-*.md]
+    mechanism: >-
+      Blind Generator round: choose the first generator a of a right ideal E so that
+      E/aR is cyclic, from the extension class of 0 -> E/aR -> R/aR -> R/E -> 0.
+    accept: >-
+      A proof that every right ideal of a simple right Noetherian ring is two-generated,
+      or the exact first gap.
+    outcome: >-
+      DI-134 (CONDITIONAL). Cyclic torsion plus finite top is cyclic, and an anchor whose
+      class vanishes on a cyclic summand gives E = aR + gR. First gap: anchors whose
+      class vanishes on a cyclic summand that carries the infinite top.
+
+  - id: RC16-A2
+    lane: RC16
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-RC16-blind-rounds.md#2-round-a2-the-extension-class-for-g2
+    inputs: [lane-RC8-G2-comaximal-first-gap.md, test-ring-catalogue.md]
+    allowed_files: [docs/lane-RC16-*.md]
+    mechanism: >-
+      Blind Generator round: confine the places of the delta=1 normal form through the
+      extension class and choose y + n outside every bad coset.
+    accept: >-
+      A generator of every delta=1 normal form, or a refutation of the mechanism with
+      its first gap.
+    outcome: >-
+      DI-135 (PROVED-OBSTRUCTION). rad M is the intersection of the locally split places
+      B, M is cyclic unless B is dense, and generation is a zero-free condition in the
+      product over B. Confinement fails (R_H, u = w y^-1 commutes with z).
+
+  - id: RC16-A3
+    lane: RC16
+    rung: G1
+    mode: FALSIFY
+    role: falsifier
+    status: done
+    packet: docs/lane-RC16-blind-rounds.md#3-round-a3-the-k_0-filter-as-a-falsifier-for-g1
+    inputs: [lane-W64-K-k0-filter.md, test-ring-catalogue.md, lane-L4-rp-candidate.md]
+    allowed_files: [docs/lane-RC16-*.md]
+    mechanism: >-
+      Blind falsifier round: a simple right Noetherian crossed product with 2[R] - [P]
+      not projective for a projective right ideal P.
+    accept: >-
+      An explicit simple ring with a right ideal needing three generators, or the exact
+      reason the construction fails.
+    outcome: >-
+      FA-45 (PROVED-OBSTRUCTION). K_0 = Z for torsion-free polycyclic crossed products
+      over regular rings with trivial K_0 (R_H included), so projective right ideals are
+      stably free and a counterexample needs sr = 3. Crossed products of commutative
+      rings of Kdim >= 1 finitely generated over a finite field are never simple.
+
+  - id: RC16-B1
+    lane: RC16
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: docs/lane-RC16-blind-rounds.md#2-round-a2-the-extension-class-for-g2
+    inputs: [lane-RC16-blind-rounds.md]
+    allowed_files: [docs/lane-RC16-*.md]
+    mechanism: >-
+      Blind Generator round: a zero-free element of z + Phi(C) in the product over the
+      locally split places B.
+    accept: >-
+      A zero-free element for every radical-zero delta=1 normal form, or the exact
+      first gap.
+    outcome: pending
+
+  - id: RC16-B2
+    lane: RC16
+    rung: G1
+    mode: DISCOVER
+    role: creative
+    status: running
+    packet: docs/idea-inbox.md#blind15-b1b3-rc16-round-2-running
+    inputs: [lane-RC16-blind-rounds.md]
+    allowed_files: [docs/lane-RC16-*.md]
+    mechanism: >-
+      Blind Generator round: maximal right ideals of simple right Noetherian domains of
+      Krull dimension two with finite centre are two-generated.
+    accept: >-
+      A proof for maximal right ideals, or the exact first gap.
+    outcome: pending
+
+  - id: RC16-B3
+    lane: RC16
+    rung: G2
+    mode: FALSIFY
+    role: falsifier
+    status: running
+    packet: docs/idea-inbox.md#blind15-b1b3-rc16-round-2-running
+    inputs: [lane-RC16-blind-rounds.md, test-ring-catalogue.md]
+    allowed_files: [docs/lane-RC16-*.md]
+    mechanism: >-
+      Blind falsifier round: a simple right Noetherian ring with a radical-zero delta=1
+      normal form whose bad set has a root in every coset.
+    accept: >-
+      An explicit simple ring and non-cyclic torsion module, or the exact reason the
+      construction fails.
+    outcome: pending
