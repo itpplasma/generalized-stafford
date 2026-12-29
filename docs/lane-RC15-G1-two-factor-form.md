@@ -75,3 +75,37 @@ free factor adds nothing.
 **Not tested.** Lemma 3 with $d\ne0$ on $s=w-(1+x+y)$ and $s=(1+x+y)(1+w)$ in
 $R_H$. For $s=z-1$ the round recovers the commutator with $w$ of
 [DI-132](lane-RC15-G1-commutator-witnesses.md).
+
+## Separation over a prime Noetherian ring
+
+The two conditions in the open question differ without simplicity. Let
+\(A=\mathbb Q[x,y,z,(1+z^2)^{-1}]/(x^2+y^2+z^2-1)\),
+\(R=M_3(A[t])\), \(v=(x,y,z)^T\), \(e=1-vv^T\), and
+\(s=e+t(1-e)\). Then \(R\) is prime and Noetherian and \(s\) is regular,
+with \(\det(s)=t\). There are \(f_1,f_2\in R\) with
+\(f_1sR+f_2sR=R\), but no \(f\in R\) with \(sR+fsR=R\).
+
+For the first assertion work in \(A[i]\), where \(i^2=-1\). Put
+\(a=(x-iy)/2\), \(b=(x+iy)/2\), \(c=(1+z)/2\), \(d=(1-z)/2\), and
+\[
+ r=(a^2-c^2,\ i(a^2+c^2),\ 2ca),\qquad
+ q=(d^2-b^2,\ i(d^2+b^2),\ 2db).
+\]
+Real and imaginary parts refer to the basis \(1,i\) over \(A\). Set
+\[
+ F=4\begin{pmatrix}\operatorname{Re}r\\\operatorname{Im}r\\\operatorname{Re}q\end{pmatrix},\qquad
+ G=4\begin{pmatrix}-\operatorname{Re}q\\\operatorname{Im}q\\\operatorname{Re}r\end{pmatrix}.
+\]
+Direct polynomial reduction modulo \(x^2+y^2+z^2-1\) gives
+\[
+ Fs(eF^T)+Gs(eG^T)=8(1+z^2)1.                                      \tag{3}
+\]
+The scalar on the right is a unit of \(A\), giving the two-factor identity.
+
+For the second assertion, reduce a putative identity modulo \(t\). It gives
+\(eA^3+\bar f eA^3=A^3\), hence the map
+\(v^T\bar f:eA^3\to A\) is onto. A preimage of \(1\) defines a continuous
+nowhere-zero tangent vector field on the real unit sphere. The denominator
+\(1+z^2\) never vanishes there, so this contradicts the hairy ball theorem.
+The example does not settle the question for simple rings, since \(tR\) is a
+proper nonzero two-sided ideal.

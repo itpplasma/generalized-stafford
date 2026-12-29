@@ -152,3 +152,34 @@ NON-CLAIMS: no proof of DI-92 in general, no counterexample, no audit, nothing a
 LEDGER: PR-157, DI-141, DI-92 updated
 NEXT DISTINCT ACTION: independent audit of Lemmas 2 and 4, the transfer and Theorem H, then jd(T/xT)
 ```
+
+## 5. Test-free uniform bound
+
+Fix \(t\ne0\) and a finite integer \(N\ge0\). Suppose that for every regular
+\(s\in R\) there is \(H\in R\) such that
+\[
+ R/(I+HtsR)\in\mathcal S_N.                                          \tag{4}
+\]
+Then for every \(x\in R\) and every finite list of the tests used in
+Theorem H, some \(f\in x+Rt\) satisfies the tests and \(I+fR=R\).
+
+Choose \(f_0\in x+Rts\) satisfying the tests and a regular \(b\) with
+\(f_0b\in I\). Apply (4) at \(sb\) and put \(g=Hts\). For all nonzero
+central scalars \(\lambda\),
+\[
+ I+gbR\subseteq I+(f_0+\lambda g)R.                                  \tag{5}
+\]
+Pencil stability chooses \(\lambda\) so that \(f_0+\lambda g\) satisfies the
+original tests. Its residual belongs to \(\mathcal S_N\) by (4) and (5).
+This supplies the initial bound uniformly for offsets, tests and tails \(ts\).
+The induction in Theorem H applies to this family because its second call uses
+tail \(tsb\), and products of regular elements are regular. At the final
+step the residual lies in \(\mathcal S_0=0\).
+
+The same conclusion follows from a uniform finite Krull-dimension bound on
+(4), since Lemma 3 places those residuals in one finite filtration level.
+For an \(\omega\)-critical \(R/I\), failure at \(t\) therefore forces the
+least residual filtration level, minimized over \(H\), to be unbounded as
+\(s\) ranges over regular elements. This does not provide the uniform bound.
+The argument supplies the extra tests missing from the unconstrained source
+minimum in [the earlier note](ordinal-source-minima-2026-11-01.md#6-exact-boundary-of-the-conclusion).

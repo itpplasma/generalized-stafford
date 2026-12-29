@@ -492,3 +492,37 @@ needs a consequence of simplicity or of right Noetherianity that fails in `B` an
 not one of the lemmas of Proposition 3.4. Two candidates are the fullness of nonzero
 sums and differences of full elements and the ascending chain condition on right ideals
 of the ring; which of them a proof can use is not decided here.
+
+## 7. A noncyclic torsion module over the covering ring
+
+For \(p\ge3\), the finitely generated Goldie-torsion \(B\)-module
+\(N\oplus B/tB\) is not cyclic. Here \(B,N,t\) are the covering model of
+Section 3, so this is not a counterexample over a simple Noetherian ring.
+
+Suppose \((f,v+tB)\) generates, with \(f\in O\) and
+\(v=\sum_j u^jv_j(z)\in B\). For each \(a\in K^\times\), take
+\(\beta\in K^\times\) with \(\beta^{p-1}=a\). The map \(B/tB\to S_a\)
+sending \(1+tB\) to \(\beta\) is well defined. Together with evaluation
+\(N\to S_a\), it sends the proposed generator to
+\[
+ \bigl(f(a),\ \beta V(a)\bigr),\qquad
+ V=\sum_j z^{(p^j-1)/(p-1)}v_j\in O.                               \tag{6}
+\]
+The exponents in (6) lie in \(\mathbb Z[1/p]\), also for negative \(j\).
+Since \(\operatorname{End}_B(S_a)=\mathbb F_p\), this pair must be linearly
+independent over \(\mathbb F_p\) for every \(a\). In particular \(f\) and
+\(V\) are nonzero and
+\[
+ D=f^{p-1}-zV^{p-1}                                                   \tag{7}
+\]
+must have no zero in \(K^\times\).
+
+Choose \(k\) with \(f,V\in K[w,w^{-1}]\), \(w=z^{1/p^k}\). The least and greatest exponents
+of \(f^{p-1}\) are divisible by \(p-1\), while those of
+\(zV^{p-1}=w^{p^k}V^{p-1}\) are congruent to \(1\) modulo \(p-1\).
+The least exponents of the two terms differ, as do their greatest exponents.
+Thus the extreme terms of \(D\) do not cancel and occur at distinct
+exponents, so \(D\) is not a unit of \(K[w,w^{-1}]\). Since \(K\) is
+algebraically closed, \(D\) has a nonzero root, contradicting (7).
+Both summands are torsion because \(B\) is an Ore domain and their generators
+are killed by nonzero elements.
