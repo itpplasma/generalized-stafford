@@ -347,10 +347,36 @@ contains a copy of \(Z(S)\).
 
 For \(R_H\), \(Z(S_H)=K_H=\mathbb F_p(q_1,q_2)\). So a rigid 1-critical \(R_H\)-module has
 \(T(C)=0\): every nonzero \(cS_H\) has Krull dimension 1. Anchors \(R_H/(w-u)R_H\) are
-of this kind and are not rigid (DI-138). The test of Conjecture K at \(R_H\) is now
-the 1-critical modules with \(T(C)=0\) that are not anchors. For such \(C=eR_H\) and
-\(f=\sum_{i=a}^bs_iw^i\) with \(ef=0\), the \(S_H\)-modules
-\(M_n=\sum_{a-n\le i<b+n}ew^iS_H\) exhaust \(C\) with factors of finite length.
+of this kind and are not rigid (DI-138).
+
+**Proposition 7.** Let \(S\) be a right Noetherian domain of Krull dimension 1 with
+quotient division ring \(D\), \(R=S[w^{\pm1};\tau]\), and \(C\) a 1-critical
+\(R\)-module with \(T(C)=0\). Then \(C\) is torsion-free over \(S\) of finite rank \(r\),
+\(V=C\otimes_SD\cong D^r\) carries the \(\tau\)-semilinear bijection \(\Phi\) induced by
+\(w\), and
+
+\[
+                  E(C)\hookrightarrow\operatorname{End}(V,\Phi)
+                 =\{\varphi\in\operatorname{End}_D(V):\varphi\Phi=\Phi\varphi\}.  \tag{8}
+\]
+
+*Proof.*
+1. A nonzero torsion element \(c\) has \(\operatorname{ann}(c)\) essential, so \(cS\)
+   has finite length, because \(S/J\) has finite length for essential \(J\) when
+   \(\operatorname{Kdim}S=1\). So \(T(C)=0\) means torsion-free.
+2. For \(C=eR\) and \(ef=0\), the \(M_n\) above are finitely generated with torsion factors.
+   So all have the rank of \(M_0\), and \(V=M_0\otimes D\).
+3. A germ \(C'\to C\) is \(S\)-linear and commutes with \(w\). Since \(C/C'\) is torsion over
+   \(S\), \(C'\otimes D=V\), and the germ extends uniquely to a \(D\)-linear map
+   commuting with \(\Phi\). Distinct germs give distinct maps. \(\square\)
+
+In rank 1, \(V=D\), \(\Phi(v)=u\tau(v)\) for some \(u\in D^\times\), and
+\(\operatorname{End}(V,\Phi)=D^{\tau_u}\) with \(\tau_u(d)=u\tau(d)u^{-1}\). The anchors are
+\(u\in S^\times\). There DI-138 shows that a proper \(\Phi\)-stable lattice produces a
+transcendental element of \(D^{\tau_u}\). So at \(R_H\), Conjecture K becomes: a
+\(\tau\)-difference module over \(D=\operatorname{Frac}S_H\) whose endomorphism algebra is
+algebraic over \(\mathbb F_p\) has no 1-critical cyclic \(S_H\)-lattice. Rigidity would
+have to make every stable lattice simple, as it does for the anchors.
 
 ## Cycle record
 
@@ -361,5 +387,5 @@ EVIDENCE: proofs above; independent proof-audit of Lemma 2 to Theorem 4: PASS af
 FIRST GAP: exponent saving over (3) at a general radical-zero 1-critical module
 NON-CLAIMS: no new case of G1-G3, no statement at other anchors of R_iota
 LEDGER: DI-142 added, FA-44 updated
-NEXT DISTINCT ACTION: Conjecture K at R_H for 1-critical C with T(C)=0 (does M_n stabilise, so that C is finite over S_H?), places over one orbit at the FA-20 anchor (length of T/I_O T), Conjecture H at R_3, then test (2) at 1-critical modules of R_H with non-principal places
+NEXT DISTINCT ACTION: rank-1 case of Conjecture K at R_H (u in D^x not a unit of S_H, extending RC17-E Theorem 4), then higher rank at the FA-20 anchor (length of T/I_O T), Conjecture H at R_3, then test (2) at 1-critical modules of R_H with non-principal places
 ```
