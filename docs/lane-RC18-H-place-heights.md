@@ -235,6 +235,37 @@ simple right Noetherian ring and a tail \(t\), find windows \(V_n\subseteq[Rt]\)
 saving over (3), or show that a positive proportion of the elements of \(U_n\) lie in a
 new place. The second case must then produce the endomorphisms.
 
+## 5. Conjecture for the rigid case
+
+Write \(E(C)\) for the division ring of germs of endomorphisms of a 1-critical \(C\)
+([RC17-E, (0.1)](lane-RC17-E-function-field-dichotomy.md#0-setting)).
+
+**Conjecture H.** Let \(R\) be simple right Noetherian with centre containing
+\(\mathbb F_q\), \(C\) cyclic 1-critical with \(\operatorname{rad}C=0\), \(b\in C\) and
+\(0\ne t\in R\). If \(E(C)\) is algebraic over \(\mathbb F_q\), there are windows
+\(V_n\subseteq[Rt]\) for which (2) holds at \(a=b\).
+
+**Reduction.** G2 at finite centre reduces to its \(\delta=1\) normal form at a
+radical-zero anchor \(C\) (`RC8-G2`, finite-top compression when
+\(\operatorname{rad}C\ne0\)). There Theorem 1 and Conjecture H cover algebraic \(E(C)\).
+For transcendental \(E(C)\) the remaining input is the finiteness condition (R2) of
+DI-139 for an integral transcendental element. So G2 at finite centre follows from
+Conjecture H together with (R2) and integrality.
+
+**Evidence.**
+
+| Module | \(E(C)\) | Places | (2) |
+| --- | --- | --- | --- |
+| \(R_\iota\) anchor | \(\mathbb F_p\) | torsion points of a 2-torus (Theorem 3) | converges (Theorem 4) |
+| FA-20 anchor \(X'\) | \(\mathbb F_p\) | finite orbits over \(I_n=(u_1^n-1,u_2^n-1)\) ([W23-C, Thm. 3](lane-W23-C-function-field-dichotomy.md#3-a-rigid-1-critical-module)) | not computed |
+| Covering model | \(\mathbb F_p\) | \(a\in K^\times\), one per constant | diverges, ring not simple |
+
+The third row shows that a proof must use simplicity of \(R\): there the places are
+two-sided ideals \(\mathfrak m_aB\), while in a simple ring every \(C/P\) is faithful.
+In the first two rows a place is cut out by two independent equations, because the
+twist leaves no periodic curve (Theorem 3, step 1). Conjecture H asserts that rigidity
+of \(C\) forces this codimension.
+
 ## Cycle record
 
 ```text
@@ -244,5 +275,5 @@ EVIDENCE: proofs above; independent proof-audit of Lemma 2 to Theorem 4: PASS af
 FIRST GAP: exponent saving over (3) at a general radical-zero 1-critical module
 NON-CLAIMS: no new case of G1-G3, Theorem 1 not audited, no statement at other anchors of R_iota
 LEDGER: DI-142 added, FA-44 updated
-NEXT DISTINCT ACTION: audit Theorem 1, then test (2) at 1-critical modules of R_H with non-principal places
+NEXT DISTINCT ACTION: audit Theorem 1, prove or refute Conjecture H on skew Laurent anchors over a 1-dimensional coefficient ring, then test (2) at 1-critical modules of R_H with non-principal places
 ```
