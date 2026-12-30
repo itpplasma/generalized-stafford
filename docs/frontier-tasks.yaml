@@ -7132,3 +7132,23 @@ tasks:
       New E2 producer (note lane-RC17-V): the fixed-I theorem holds whenever the head filtration has finite
       length jd(R/I) (PR-157). Shape of an omega-critical failure (DI-141). Threshold lemma open, first gap:
       bounded jd over the proper quotients of an omega-critical R/I.
+  - id: RC18-H
+    lane: RC18
+    rung: G2
+    mode: DISCOVER
+    role: creative
+    status: done
+    packet: docs/lane-RC14-S-structured-places.md
+    inputs: [lane-RC14-S-structured-places.md, lane-W21-E-window-sieve.md, lane-W26-U-uniform-evaluation-rank.md, test-ring-catalogue.md]
+    allowed_files: [docs/lane-RC18-H-place-heights.md, docs/strategic-ideas-gln.md]
+    mechanism: >-
+      Intrinsic height on the places of a radical-zero 1-critical module, given by the first finite window
+      that meets a place, and a convergent sum over places in place of a uniform place count.
+    accept: >-
+      A height with convergent sum at a rigid radical-zero anchor, or the exact reason why none exists.
+    reject: >-
+      Rank functions (SJ-5), finite coset avoidance (DI-128), uniform evaluation rank alone (SJ-26).
+    budget: one wave
+    outcome: >-
+      Convergence criterion (DI-142), convergent at the anchor of R_iota, divergent at two controls. No
+      universal rung moved. First gap: an exponent saving at a general radical-zero 1-critical module.
