@@ -325,6 +325,33 @@ need only the transcendental inputs of DI-139. The test case \(R_\iota\) satisfi
 So every known module with algebraic \(E(C)\), now including the \(R_\iota\) anchor, lies
 at \(\operatorname{Kdim}R\ge3\). RC17-E Theorem 1, Corollary 2 and Proposition 5 passed an independent audit.
 
+**Proposition 6.** Let \(R=S[w^{\pm1};\tau]\) with \(S\) right Noetherian and \(Z(S)\) a field,
+and let \(C\) be a 1-critical right \(R\)-module. Put
+\(T(C)=\{c\in C:cS\text{ has finite length over }S\}\). If \(T(C)\ne0\), then \(E(C)\)
+contains a copy of \(Z(S)\).
+
+*Proof.*
+1. \(T(C)\) is a submodule, since \((cw)S=(cS)w\cong(cS)^{\tau}\).
+2. Let \(0\ne c\in T(C)\) and \(N_1\subseteq cS\) a simple \(S\)-submodule.
+   \(R\) is free as a left \(S\)-module, so \(N_1\otimes_SR=\bigoplus_iN_1w^i\), and the
+   multiplication map \(\mu:N_1\otimes_SR\to C\) is injective on \(N_1\otimes1\).
+3. If \(K=\ker\mu\ne0\), take \(k=\sum_{i=a}^bn_iw^i\in K\) with \(n_a,n_b\ne0\). Since
+   \(n_bS=N_1\), every \(mw^e\) with \(e\ge b\) equals \(k\,\tau^{-b}(s)w^{e-b}\) plus terms of
+   lower degree, for suitable \(s\), and symmetrically below \(a\). So
+   \((N_1\otimes R)/K\) is a sum of the finitely many simple \(S\)-modules \(N_1w^i\),
+   \(a\le i<b\), and has finite length. Its image in \(C\) is nonzero, which is
+   impossible: a 1-critical module has no nonzero submodule of finite length.
+4. So \(N_1\otimes_SR\subseteq C\). For \(f\in Z(S)\), \(n\otimes r\mapsto fn\otimes r\) is an
+   \(R\)-endomorphism, injective for \(f\ne0\). Germs of endomorphisms of a nonzero
+   submodule embed in \(E(C)\). \(\square\)
+
+For \(R_H\), \(Z(S_H)=K_H=\mathbb F_p(q_1,q_2)\). So a rigid 1-critical \(R_H\)-module has
+\(T(C)=0\): every nonzero \(cS_H\) has Krull dimension 1. Anchors \(R_H/(w-u)R_H\) are
+of this kind and are not rigid (DI-138). The test of Conjecture K at \(R_H\) is now
+the 1-critical modules with \(T(C)=0\) that are not anchors. For such \(C=eR_H\) and
+\(f=\sum_{i=a}^bs_iw^i\) with \(ef=0\), the \(S_H\)-modules
+\(M_n=\sum_{a-n\le i<b+n}ew^iS_H\) exhaust \(C\) with factors of finite length.
+
 ## Cycle record
 
 ```text
@@ -334,5 +361,5 @@ EVIDENCE: proofs above; independent proof-audit of Lemma 2 to Theorem 4: PASS af
 FIRST GAP: exponent saving over (3) at a general radical-zero 1-critical module
 NON-CLAIMS: no new case of G1-G3, no statement at other anchors of R_iota
 LEDGER: DI-142 added, FA-44 updated
-NEXT DISTINCT ACTION: prove Conjecture K beyond fixed points (a rigid C forces a point of height 2 with infinite stabiliser?), places over one orbit at the FA-20 anchor (length of T/I_O T), Conjecture H at R_3, then test (2) at 1-critical modules of R_H with non-principal places
+NEXT DISTINCT ACTION: Conjecture K at R_H for 1-critical C with T(C)=0 (does M_n stabilise, so that C is finite over S_H?), places over one orbit at the FA-20 anchor (length of T/I_O T), Conjecture H at R_3, then test (2) at 1-critical modules of R_H with non-principal places
 ```
