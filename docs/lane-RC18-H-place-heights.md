@@ -291,6 +291,19 @@ are simple, because the required twisted coboundary does not exist. A counterexa
 has to use non-layered rings, irreducible layers of rank at least 3, or modules
 \(R/dR\) with \(d\) not a twisted unit.
 
+**Conjecture K.** If a simple right Noetherian ring \(R\) with finite centre has a
+1-critical module \(C\) with \(E(C)\) algebraic over the centre, then
+\(\operatorname{Kdim}R\ge3\).
+
+Every known module with algebraic \(E(C)\) has a point of height 2 with infinite
+stabiliser, and FA-47 proves \(\operatorname{Kdim}R\ge3\) when that point lies in a flat
+commutative subring. Conjecture K would make Conjecture H vacuous at
+\(\operatorname{Kdim}R\le2\). G2 at finite centre and \(\operatorname{Kdim}R\le2\) would then
+need only the transcendental inputs of DI-139. Test case: \(R_\iota\). Its anchor has
+\(E=\mathbb F_p\), and the point \(z=1\) of \(C_0\) is fixed by \(\tau\) and \(\iota\).
+FA-47 does not apply directly, because \(C_0\) is not flat over \(C_0^\iota\) at the
+fixed points of the inversion.
+
 ## Cycle record
 
 ```text
@@ -300,5 +313,5 @@ EVIDENCE: proofs above; independent proof-audit of Lemma 2 to Theorem 4: PASS af
 FIRST GAP: exponent saving over (3) at a general radical-zero 1-critical module
 NON-CLAIMS: no new case of G1-G3, no statement at other anchors of R_iota
 LEDGER: DI-142 added, FA-44 updated
-NEXT DISTINCT ACTION: places over one orbit at the FA-20 anchor (length of T/I_O T), Conjecture H at R_3, then test (2) at 1-critical modules of R_H with non-principal places
+NEXT DISTINCT ACTION: Kdim of R_iota (Conjecture K), places over one orbit at the FA-20 anchor (length of T/I_O T), Conjecture H at R_3, then test (2) at 1-critical modules of R_H with non-principal places
 ```
