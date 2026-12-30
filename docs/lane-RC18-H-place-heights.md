@@ -266,6 +266,20 @@ In the first two rows a place is cut out by two independent equations, because t
 twist leaves no periodic curve (Theorem 3, step 1). Conjecture H asserts that rigidity
 of \(C\) forces this codimension.
 
+**Layered anchors.** Let \(T=T_n\) be layered as in
+[RC17-E, Theorem 5](lane-RC17-E-function-field-dichotomy.md#2-layered-anchors) and
+\(X=T[w^{\pm1};\alpha]/(w-1)\). A rank-1 layer gives a transcendental element of
+\(E(C)\) (case (a) there). For a commutative torus layer this is the eigenvalue
+\(\pm1\) of \(\alpha\) on \(GL_1(\mathbb Z)\). For example, if \(\alpha(u)=c\,u^{\varepsilon}\)
+with \(c\) a monomial in hyperbolically twisted constants, then \((N-\varepsilon)x=0\) has a
+rational solution for the exponent matrix \(N\). So a monomial \(m\) satisfies
+\(\alpha(m)=m^{\varepsilon}\), and \(m\) or \(m+m^{-1}\) is \(\alpha\)-fixed. Algebraic \(E(C)\)
+therefore leaves only case (b). Its places have finite codimension over a rank-2
+hyperbolic layer, which is the point situation of Theorem 3. Within layered anchors,
+Conjecture H thus becomes a height count for stable right ideals of finite codimension
+in \(Q*\mathbb Z^2\), with \(Q\) a division ring. With commutative bottom layer this case
+forces \(\operatorname{Kdim}R\ge3\) (FA-47), and at Krull dimension 2 it is the wall (W).
+
 ## Cycle record
 
 ```text
