@@ -489,5 +489,5 @@ FIRST GAP: exponent saving over (3) at a general radical-zero 1-critical module
 NON-CLAIMS: no new case of G1-G3, no statement at other anchors of R_iota
 LEDGER: DI-142 added, FA-44 updated
 RANK ONE: Theorems 8-9, Example 10 (independent audit PASS, repairs applied): E(C)=D^{tau_u}; F_p under the orbit condition; X_u simple for unit extreme coefficients
-NEXT DISTINCT ACTION: finite length of X_u for u in S with non-unit extreme coefficients (iterate Example 10), u in D mixed, then higher rank at the FA-20 anchor (length of T/I_O T), Conjecture H at R_3, then test (2) at 1-critical modules of R_H with non-principal places
+NEXT DISTINCT ACTION: for G2, the DI-139 inputs ((R2), integrality, cyclic phi-stable submodule). For Conjecture K at R_H: soc X_u != 0 for u in S_H with non-unit extreme coefficients (iterate Example 10), then mixed u in D, then rank >= 2
 ```
