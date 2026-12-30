@@ -37,9 +37,9 @@ E(X) = Frac(T)^α.
 
 ## 1. Dimension cost of a fixed point
 
-**Theorem 1.** Let F ⊆ R be a commutative Noetherian subring with R flat as a
+**Theorem 1.** Let R be right Noetherian and F ⊆ R be a commutative Noetherian subring with R flat as a
 left F-module. Let n be a maximal ideal of F with dim F_n ≥ 2, and let l ∈ n
-satisfy l·r = 0 ⇒ r = 0 in R. If R/nR has infinite length, then Kdim R ≥ 3. (CC)
+satisfy l·r = 0 ⇒ r = 0 in R. If R/nR has infinite length, then Kdim R ≥ 3. (CC; independent audit PASS, RC18-H)
 
 *Proof.*
 1. r ↦ l^i r induces R/lR ≅ l^iR/l^{i+1}R. The chain R ⊋ lR ⊋ l²R ⊋ … has all

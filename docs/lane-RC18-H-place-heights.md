@@ -68,7 +68,7 @@ Notation of the [test-ring catalogue, §4](test-ring-catalogue.md#4-secondary-ca
 - \(B=K[z^{\pm1}][y^{\pm1};\sigma]\), \(\sigma(z^a)=q^az^a\);
 - \(\tau\) acts by a hyperbolic \(M\in GL_2(\mathbb Z)\) on exponents of \(q\) and
   \(z\), \(\tau(r_i)=r_{i+1}\), \(\tau(y)=r_0y\);
-- \(\iota\) inverts \(z_j,y,r_i\), \(R=R_\iota=B^\iota[w^{\pm1};\tau]\) and
+- \(\iota\) inverts \(z_j,y,r_i\) and fixes \(q_1,q_2\), \(R=R_\iota=B^\iota[w^{\pm1};\tau]\) and
   \(N=R/(w-1)R\).
 
 As a \(B^\iota\)-module \(N=B^\iota\), and its submodules are the \(\tau\)-stable right
@@ -318,12 +318,12 @@ need only the transcendental inputs of DI-139. The test case \(R_\iota\) satisfi
 3. Right \(\tilde R\)-submodules of \(\tilde R\) are right \(R_\iota\)-submodules, so the
    deviation of the lattice of right ideals of \(\tilde R\) is at most that of the right
    \(R_\iota\)-module \(\tilde R\). By step 2 this module is a quotient of
-   \(R_\iota^2\). Hence \(3\le\operatorname{Kdim}\tilde R\le\operatorname{Kdim}R_\iota\).
+   \(R_\iota^2\). \(R_\iota\) is right Noetherian, because averaging gives
+   \(I\tilde R\cap R_\iota=I\) for every right ideal \(I\). Hence \(3\le\operatorname{Kdim}\tilde R\le\operatorname{Kdim}R_\iota\).
    \(\square\)
 
 So every known module with algebraic \(E(C)\), now including the \(R_\iota\) anchor, lies
-at \(\operatorname{Kdim}R\ge3\). Step 1 rests on RC17-E Theorem 1, which is controller-checked
-but not independently audited.
+at \(\operatorname{Kdim}R\ge3\). RC17-E Theorem 1, Corollary 2 and Proposition 5 passed an independent audit.
 
 ## Cycle record
 
