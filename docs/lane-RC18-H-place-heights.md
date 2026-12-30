@@ -299,10 +299,31 @@ Every known module with algebraic \(E(C)\) has a point of height 2 with infinite
 stabiliser, and FA-47 proves \(\operatorname{Kdim}R\ge3\) when that point lies in a flat
 commutative subring. Conjecture K would make Conjecture H vacuous at
 \(\operatorname{Kdim}R\le2\). G2 at finite centre and \(\operatorname{Kdim}R\le2\) would then
-need only the transcendental inputs of DI-139. Test case: \(R_\iota\). Its anchor has
-\(E=\mathbb F_p\), and the point \(z=1\) of \(C_0\) is fixed by \(\tau\) and \(\iota\).
-FA-47 does not apply directly, because \(C_0\) is not flat over \(C_0^\iota\) at the
-fixed points of the inversion.
+need only the transcendental inputs of DI-139. The test case \(R_\iota\) satisfies Conjecture K.
+
+**Proposition 5.** \(\operatorname{Kdim}R_\iota\ge3\).
+
+*Proof.* Put \(\tilde R=B[w^{\pm1};\tau]\). Then \(\iota\) extends to \(\tilde R\) by
+\(\iota(w)=w\), because \(\tau\iota=\iota\tau\) on \(B\), and \(R_\iota=\tilde R^{\iota}\).
+1. \(\operatorname{Kdim}\tilde R\ge3\). \(\tilde R=\bigoplus_{b,n}C\,y^bw^n\) is a right
+   Noetherian crossed product over the commutative Noetherian domain
+   \(C=K[z_1^{\pm1},z_2^{\pm1}]\). The maximal ideal \(\mathfrak m=(z_1-1,z_2-1)\) has
+   height 2, and \(\tau(\mathfrak m)=\mathfrak m\) because
+   \(z^{Ma}-1\in\mathfrak m\). So \(w\) lies in its stabiliser and has infinite order.
+   [RC17-E, Corollary 2](lane-RC17-E-function-field-dichotomy.md#1-dimension-cost-of-a-fixed-point)
+   applies.
+2. \(\tilde R=R_\iota+sR_\iota\) with \(s=r_0-r_0^{-1}\). Indeed \(s\in K^\times\) is a unit
+   with \(\iota(s)=-s\). For \(x\in\tilde R\), \(x=\tfrac12(x+\iota x)+s\cdot
+   \tfrac12s^{-1}(x-\iota x)\), and both halves are \(\iota\)-fixed (\(p\) odd).
+3. Right \(\tilde R\)-submodules of \(\tilde R\) are right \(R_\iota\)-submodules, so the
+   deviation of the lattice of right ideals of \(\tilde R\) is at most that of the right
+   \(R_\iota\)-module \(\tilde R\). By step 2 this module is a quotient of
+   \(R_\iota^2\). Hence \(3\le\operatorname{Kdim}\tilde R\le\operatorname{Kdim}R_\iota\).
+   \(\square\)
+
+So every known module with algebraic \(E(C)\), now including the \(R_\iota\) anchor, lies
+at \(\operatorname{Kdim}R\ge3\). Step 1 rests on RC17-E Theorem 1, which is controller-checked
+but not independently audited.
 
 ## Cycle record
 
@@ -313,5 +334,5 @@ EVIDENCE: proofs above; independent proof-audit of Lemma 2 to Theorem 4: PASS af
 FIRST GAP: exponent saving over (3) at a general radical-zero 1-critical module
 NON-CLAIMS: no new case of G1-G3, no statement at other anchors of R_iota
 LEDGER: DI-142 added, FA-44 updated
-NEXT DISTINCT ACTION: Kdim of R_iota (Conjecture K), places over one orbit at the FA-20 anchor (length of T/I_O T), Conjecture H at R_3, then test (2) at 1-critical modules of R_H with non-principal places
+NEXT DISTINCT ACTION: prove Conjecture K beyond fixed points (a rigid C forces a point of height 2 with infinite stabiliser?), places over one orbit at the FA-20 anchor (length of T/I_O T), Conjecture H at R_3, then test (2) at 1-critical modules of R_H with non-principal places
 ```
