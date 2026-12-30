@@ -378,6 +378,107 @@ transcendental element of \(D^{\tau_u}\). So at \(R_H\), Conjecture K becomes: a
 algebraic over \(\mathbb F_p\) has no 1-critical cyclic \(S_H\)-lattice. Rigidity would
 have to make every stable lattice simple, as it does for the anchors.
 
+**Rank one at \(R_H\).** Write \(S=S_H=\bigoplus_{e\in\mathbb Z^2}\Lambda m_e\) with
+\(\Lambda=K_H[z^{\pm1}]\), \(m_{(i,j)}=x^iy^j\), so \(S\) is a \(\mathbb Z^2\)-graded domain whose
+monomials are units, and \(\tau(\Lambda m_e)=\Lambda m_{Me}\) with \(M=\begin{pmatrix}2&1\\1&1\end{pmatrix}\).
+\(N(a)\) is the Newton polygon of \(a\in S\) (convex hull of its degrees), and
+\(h_a(\xi)=\max_{N(a)}\xi\) for \(\xi\in(\mathbb R^2)^*\). The convention is \(sw=w\tau(s)\), so \(\Phi=u\tau\). The catalogue's \(ws=\tau(s)w\) replaces \(w\) by \(w^{-1}\), \(\tau\) by \(\tau^{-1}\) and \(\ell'\) below by \(\ell\) with \(\ell M=\lambda\ell\). For irrational \(\xi\) the top component
+gives a valuation of \(D\) with residue field \(\Lambda_0=K_H(z)\), and
+\(\operatorname{res}_\xi(ab^{-1})=\operatorname{in}_\xi a\,(\operatorname{in}_\xi b)^{-1}\) when
+\(h_a(\xi)=h_b(\xi)\). Let \(\ell'\) be the eigenform with \(\ell'M=\lambda^{-1}\ell'\),
+\(\lambda=(3+\sqrt5)/2\), normalised as \(\ell'=(1,-\varphi)\), \(\varphi=(1+\sqrt5)/2\), so \(\ell'(e_1)>0\).
+Put \(N_n=u\tau(u)\cdots\tau^{n-1}(u)\) and \(N_{-n}=(\tau^{-n}(u)\cdots\tau^{-1}(u))^{-1}\) for \(n\ge0\). Then
+\(X_u=R_H/(w-u)R_H\cong C_u=\sum_{n\ge0}N_{-n}S\subset D\): \((w-u)R\cap S=0\) by comparing
+extreme \(w\)-degrees, and \(e=ew^{-1}\tau^{-1}(u)\), so \(X_u\) is a nested union of copies of \(S\).
+
+**Theorem 8 (rank-one fixed rings).** Let \(u\in D^\times\) and \(C\subset D\) a critical (simple or 1-critical)
+\(\Phi\)-stable lattice, \(\Phi(v)=u\tau(v)\).
+1. \(E(C)\cong D^{\tau_u}\) for every such \(C\), with \(E(C)=\operatorname{End}C\) if \(C\) is simple.
+2. \(D^{\tau_u}\) is a field. If \(u\in\Lambda m_d\), then \(D^{\tau_u}\) contains the
+   transcendental monomial \(\mu_d=q^{a}z\) with \((M-I)a=-(1,1)-d\) (sign conventions of
+   \(\psi_d\) below).
+3. If the vertex map \(d(\xi)\) of \(h_u\) is not constant and no two of its break rays
+   (the edge normals of \(N(u)\) for \(u\in S\)) lie in one orbit of \(M^T\), then \(D^{\tau_u}=\mathbb F_p\).
+
+*Proof.*
+1. For \(c\in D^{\tau_u}\), left multiplication commutes with \(\Phi\) and right
+   multiplication by \(S\). \(C\cap c^{-1}C\ne0\) by the Ore condition, so \(c\) gives a germ,
+   and distinct \(c\) give distinct germs. With (8) this is a bijection. If \(C\) is simple, \(C\cap c^{-1}C=C\).
+2. \(cu=u\tau(c)\) gives \(h_c=h_c\circ M^T\), because \(h_{\tau a}=h_a\circ M^T\). An irrational
+   eigenray of \(M^T\) lies in an open sector where \(h_c=L\) is linear, and \(M^T\) or its inverse maps a
+   small cone around the ray into it. So \(L=L\circ M^T\) and \(L=0\), since 1 is not an eigenvalue.
+   This holds at all four eigenrays, and every ray converges to one of them under \((M^T)^{\pm n}\), so
+   \(h_c\equiv0\) by homogeneity and invariance. Thus \(D^{\tau_u}\setminus0\)
+   consists of valuation units, and \(\operatorname{res}_\xi\) is an injective ring map
+   \(D^{\tau_u}\to\Lambda_0\) for every irrational \(\xi\). Taking initial forms,
+   \[
+   F(\xi)=\psi_{d(\xi)}\bigl(F(M^T\xi)\bigr),\qquad F(\xi)=\operatorname{res}_\xi(c),\quad
+   \psi_d(f)=m_d\tau(f)m_d^{-1}.                                                \tag{9}
+   \]
+   For \(u=gm_d\), \(g\in\Lambda\), the element \(\mu_d\) is \(\psi_d\)-fixed, and it commutes with \(g\), so \(\mu_du=u\tau(\mu_d)\).
+3. \(F\) is constant off finitely many rational rays. If \(F\) jumps at a ray
+   \(\omega\) that is not an edge normal of \(N(u)\), (9) shows that it jumps at \(M^T\omega\), and
+   conversely. \(M^T\) has no periodic rays, and each orbit meets the edge normals at most
+   once, so a jump propagates forever in one direction. Hence \(F\equiv F_0\), and (9) on
+   both sides of an edge normal gives \(F_0=\psi_d(F_0)=\psi_{d'}(F_0)\) for two vertices
+   \(d\ne d'\). \(\psi_d\psi_{d'}^{-1}\) is \(z\mapsto q^{\pm(d-d')}z\), so \(F_0\in K_H\), and
+   \(K_H^\tau=\mathbb F_p\): for \(f=a/b\) in lowest terms \(\tau a=\varepsilon a\) with \(\varepsilon\) a unit, so
+   \(MN(a)\) is a translate of \(N(a)\). Its \(\ell'\)-width is \(\lambda^{-1}\) times that of \(N(a)\), so \(N(a)\) is a point,
+   \(f=cq^n\) with \(Mn=n\), and \(n=0\). \(\square\)
+
+So in rank one, rigidity is a property of the difference module, not of the lattice, and a
+rigid rank-one module has \(E(C)=\mathbb F_p\) exactly. Theorem 8.3 applies to
+\(u=1+x\) and \(u=1+x+y\), whose edge normals lie in distinct orbits (two for \(1+x\), three for \(1+x+y\)).
+
+If one \(\Phi\)-stable lattice has a simple submodule \(P\), every lattice meets \(P\), so contains \(P\)
+and is not 1-critical. Otherwise \(\operatorname{soc}X_u=0\) and \(\operatorname{Kdim}X_u=1\), which is
+below \(\operatorname{Kdim}R_H=2\) by the chain \(d^nR\), \(d=w-u\). Then \(X_u\) contains a 1-critical submodule.
+So Conjecture K at \((D,u\tau)\) with \(D^{\tau_u}=\mathbb F_p\) is equivalent to
+\(\operatorname{soc}X_u\ne0\). Finite length suffices. The step uses \(\operatorname{Kdim}R_H=2\), which the
+catalogue records as outline-checked.
+
+**Theorem 9 (simplicity).** Let \(u\in S\) with \(N(u)\) not a point, and suppose the
+coefficients of \(u\) at the \(\ell'\)-maximal and \(\ell'\)-minimal vertices of \(N(u)\) are units
+of \(\Lambda\). Then \(X_u\) is simple, with \(\operatorname{End}X_u\cong D^{\tau_u}\).
+
+*Proof.*
+1. Let \(N\) be a maximal submodule and \(Q=X_u/N\ne0\), with \(q\) the image of \(1\) and
+   \(W(q')=q'w\), a \(\tau\)-semilinear bijection. \(N\ne0\) has rank 1, so \(Q\) is
+   \(S\)-torsion and \(qS\) has finite length. \(W(qS)=quS\subseteq qS\) with equal lengths, so
+   \(Q=qS\cong S/I\), \(I\ne0\), and \(W\) gives \(Q\cong Q^\tau\).
+2. \(W\) extends to \(Q\otimes_SE\cong E/IE\), so
+   [RC14-P (NP)](lane-RC14-P-extensions-by-P.md) gives \(E/IE=0\): \(Q\) is
+   \(\Lambda\)-torsion. \(Q=\bigoplus_{\mathfrak p}Q[\mathfrak p^\infty]\), \(m_e\) moves
+   \(Q[\mathfrak p^\infty]\) to the part at \(\mathfrak p\cdot e\) (a free action of \(\mathbb Z^2\)), and the support of \(Q\)
+   meets finitely many orbits. Some \(W^k\) preserves each of them and acts on an orbit
+   \(O\cong\mathbb Z^2\) by \(g\mapsto M^kg+t\).
+3. \(W^k(q)=qN_k\). Let \(F\) be the support of the \(O\)-component \(q_O\ne0\), with \(\ell'\)-range
+   \(r\). The support of \(W^k(q_O)\) has range \(\lambda^{-k}r\). The \(\ell'\)-extreme coefficients of
+   \(N_k\) are products of \(\tau^j\) of those of \(u\) and of units, because \(\ell'\circ M^j\) is a
+   positive multiple of \(\ell'\). They act invertibly, so both extreme points of
+   \(F+N(N_k)\) lie in the support of \(q_ON_k\), whose range is at least \(r+\rho\), with
+   \(\rho>0\) the \(\ell'\)-range of \(N(u)\). \(\lambda^{-k}r\ge r+\rho\) is impossible.
+4. \(\operatorname{End}X_u\) is computed in Theorem 8.1 with \(C=X_u\). \(\square\)
+
+This proves the claim of DI-130 that \(X_{1+x+y}\) is simple with
+\(\operatorname{End}=\mathbb F_p\). Theorem 9 needs the unit coefficients.
+
+**Example 10.** \(u=1+x(z-q_1^2)\) has \(D^{\tau_u}=\mathbb F_p\), and \(X_u\) has length 2.
+- \(\tau(z-q_1)=q_1q_2(z-q_1)\), so \(W(s)=\tau(s)\) is defined on \(Q=S/(z-q_1)S\), with
+  \(v_0=\bar1\). \(v_0x\) has weight \(q_1^2\), so \(v_0u=v_0=W(v_0)\), and \(X_u\to Q\) is onto.
+- The kernel is \(n_0R\), \(n_0=z-q_1\), and \(n_0R\cong X_{u'}\) with
+  \(u'=q_1q_2\,n_0^{-1}un_0=q_1q_2\bigl(1+q_1x(z-q_1)\bigr)\), by \(q_1(z-q_1)x=x(z-q_1^2)\).
+- \(X_{u'}\) is simple. Steps 1 to 3 above reduce to the orbit of \(z-q_1\), where
+  \(W\) is \(g\mapsto Mg\). The minimal term is a unit, so \(\min_F\ell'=0\). The maximal term
+  survives unless \(g^*=-e_1\), which has \(\ell'(-e_1)<0\). Either way there is a contradiction.
+- \(X_u/n_0R\) is generated by \(\bar e\) with \(\bar e(z-q_1)=0\) and \(\bar ew\in\bar eS\), so it
+  is \(\bar eS\cong Q\), simple.
+
+So non-unit extreme coefficients allow non-simple anchors, and the example still has
+finite length. In rank one, Conjecture K at \(R_H\) is now proved, through \(\operatorname{soc}X_u\ne0\), for \(u\in S\) with \(N(u)\) a point
+(Theorem 8.2) or with unit extreme coefficients (Theorem 9). It is open for other
+\(u\in S\), for \(u\in D\setminus(S\cup S^{-1})\) (\(u^{-1}\in S\) is Theorem 9 for \(\tau^{-1}\)), and in rank at least 2.
+
 ## Cycle record
 
 ```text
@@ -387,5 +488,6 @@ EVIDENCE: proofs above; independent proof-audit of Lemma 2 to Theorem 4: PASS af
 FIRST GAP: exponent saving over (3) at a general radical-zero 1-critical module
 NON-CLAIMS: no new case of G1-G3, no statement at other anchors of R_iota
 LEDGER: DI-142 added, FA-44 updated
-NEXT DISTINCT ACTION: rank-1 case of Conjecture K at R_H (u in D^x not a unit of S_H, extending RC17-E Theorem 4), then higher rank at the FA-20 anchor (length of T/I_O T), Conjecture H at R_3, then test (2) at 1-critical modules of R_H with non-principal places
+RANK ONE: Theorems 8-9, Example 10 (independent audit PASS, repairs applied): E(C)=D^{tau_u}; F_p under the orbit condition; X_u simple for unit extreme coefficients
+NEXT DISTINCT ACTION: finite length of X_u for u in S with non-unit extreme coefficients (iterate Example 10), u in D mixed, then higher rank at the FA-20 anchor (length of T/I_O T), Conjecture H at R_3, then test (2) at 1-critical modules of R_H with non-principal places
 ```
